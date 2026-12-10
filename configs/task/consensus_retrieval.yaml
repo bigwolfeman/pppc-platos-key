@@ -1,0 +1,6 @@
+name: consensus_retrieval
+n_pairs: 4000
+depths: [0.25, 0.5, 0.75]
+batch_size: 64
+n_rel_anchors: 1024
+anchor_chars: 300

@@ -1,0 +1,47 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify template layout
+        run: env -u APPIMAGE -u APPDIR -u LD_LIBRARY_PATH python scripts/verify_template.py
+
+      - name: Verify campaign template
+        run: env -u APPIMAGE -u APPDIR -u LD_LIBRARY_PATH python scripts/verify_campaign.py lab/templates/campaign
+
+      - name: Install CPU torch and the package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e ".[dev]"
+
+      - name: Run tests (CPU)
+        run: env -u APPIMAGE -u APPDIR -u LD_LIBRARY_PATH python -m pytest tests -q -m "not gpu"
+
+  optional-proofs:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Optional Z3 check on offline SMT sketch
+        run: |
+          if command -v z3 >/dev/null 2>&1; then
+            z3 lab/templates/proofs/examples/tile-limits.smt2
+          else
+            echo "z3 not installed; skipping live solver check"
+          fi

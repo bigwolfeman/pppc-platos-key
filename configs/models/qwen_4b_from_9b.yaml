@@ -1,0 +1,7 @@
+# Portability target: memories fitted on the 9B, moved into the 4B (and the reverse with the roles swapped).
+host:
+  name: Qwen/Qwen3.5-4B
+  revision: null
+  dtype: bfloat16
+  device: cuda:0
+donors: []

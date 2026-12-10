@@ -1,0 +1,9 @@
+name: memory_portability
+dataset: quality
+n_docs: 40
+teacher: host
+source: {name: Qwen/Qwen3.5-9B, revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a, dtype: bfloat16, device: cuda:1}
+memories_dir: ???               # memories/ folder of a memory_tokens run on the source host
+target_memories_dir: null       # memories/ folder of a memory_tokens run on the target host (native arm)
+via: null                       # optional intermediate model spec for a chained map
+n_anchor_tokens: 60000

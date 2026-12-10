@@ -1,0 +1,7 @@
+# Portability target host (newer, larger hybrid). Used as models.host for memory_tokens (native arm) and memory_portability.
+host:
+  name: Qwen/Qwen3.6-27B
+  revision: null   # pin on the compute machine
+  dtype: bfloat16
+  device: cuda:0
+donors: []

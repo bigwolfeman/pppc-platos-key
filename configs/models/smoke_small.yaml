@@ -1,0 +1,11 @@
+# Two small public models with one shared tokenizer. For the smoke run (CPU or one GPU), not for results.
+host:
+  name: HuggingFaceTB/SmolLM2-135M
+  revision: null
+  dtype: float32
+  device: ${oc.env:SMOKE_DEVICE,cpu}
+donors:
+  - name: HuggingFaceTB/SmolLM2-360M
+    revision: null
+    dtype: float32
+    device: ${oc.env:SMOKE_DEVICE,cpu}

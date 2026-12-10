@@ -1,0 +1,13 @@
+name: memory_tokens
+dataset: quality
+n_docs: 40
+writer: host            # host | donor
+teachers: [host, donor] # donor needs the host vocabulary
+chunk_chars: 3000
+q_per_chunk: 8
+topk: 64
+max_answer: 48
+m: 64
+steps: 300
+lr: 0.01
+batch: 8

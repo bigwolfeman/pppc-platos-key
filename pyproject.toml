@@ -1,0 +1,37 @@
+[project]
+name = "platokey"
+version = "0.1.0"
+description = "Shared-geometry (Plato's Key) tests for PPPC: portable activation memory for frozen LLMs"
+requires-python = ">=3.11"
+dependencies = [
+  "torch>=2.6",
+  "transformers>=5.0",
+  "accelerate>=1.0",
+  "datasets>=3.0",
+  "safetensors>=0.4",
+  "hydra-core>=1.3",
+  "omegaconf>=2.3",
+  "wandb>=0.19",
+  "numpy>=1.26",
+  "tqdm>=4.66",
+  "peft>=0.13",
+  "tokenizers>=0.20",
+]
+
+[project.optional-dependencies]
+fla = ["flash-linear-attention", "causal-conv1d"]   # fast GatedDeltaNet kernels for Qwen3.5 hosts; strongly recommended on H100
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["gpu: needs a CUDA GPU and real model weights"]
+
+[tool.ruff]
+line-length = 120

@@ -1,0 +1,26 @@
+# Public data only. NO private transcripts reach this repo or the compute machine.
+# Every id below loaded through scripts/verify_datasets.py on 2026-12-10. Rerun it on a new machine.
+corpora:
+  web:   {id: HuggingFaceFW/fineweb-edu, config: sample-10BT, split: train, text_field: text, streaming: true}
+  code:  {id: codeparrot/codeparrot-clean-valid, split: train, text_field: content, streaming: true}   # ungated Python
+  agent: {id: nebius/SWE-agent-trajectories, split: train, join_field: trajectory, message_field: text, streaming: true}
+facts:
+  id: NeelNanda/counterfact-tracing
+  split: train
+  fields: {prompt: prompt, subject: subject, target: target_true, relation: relation_id}
+pairs:
+  id: google-research-datasets/paws
+  config: labeled_final
+  split: test
+  fields: {a: sentence1, b: sentence2, label: label}
+qa:
+  quality:      {id: emozilla/quality, split: validation, kind: mcq, answer_base: 0,
+                 fields: {evidence: article, question: question, options: options, answer_index: answer}}
+  hotpot:       {id: hotpotqa/hotpot_qa, config: distractor, split: validation, kind: hotpot,
+                 fields: {id: id, question: question, answer: answer, context: context}}
+  babilong_qa2_16k: {id: RMT-team/babilong, config: 16k, split: qa2, kind: babilong,
+                     fields: {evidence: input, question: question, answer: target}}
+  babilong_qa3_16k: {id: RMT-team/babilong, config: 16k, split: qa3, kind: babilong,
+                     fields: {evidence: input, question: question, answer: target}}
+  babilong_qa2_32k: {id: RMT-team/babilong, config: 32k, split: qa2, kind: babilong,
+                     fields: {evidence: input, question: question, answer: target}}

@@ -1,0 +1,9 @@
+name: reader_transfer
+datasets: [babilong_qa2_16k, babilong_qa3_16k, hotpot, quality]
+n_per_dataset: 400
+layer_pairs: [[0.125, 0.125], [0.25, 0.25], [0.375, 0.375], [0.5, 0.5]]   # [donor depth, host depth]
+screen_path: null
+n_harm_check: 100
+min_kept: 40
+note_arm: true
+note_tokens: 512

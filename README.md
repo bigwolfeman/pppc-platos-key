@@ -1,0 +1,48 @@
+# pppc-platos-key
+
+Can different language models share one activation space well enough to carry a **memory** between them?
+
+This repo tests "Plato's Key" style maps (one rotation plus one scale between two models' hidden states) on a hybrid frozen host, **Qwen3.5-9B** (GatedDeltaNet plus attention). It asks three questions for a long-running memory system (PPPC):
+
+1. **Portability.** Can a memory fitted on one host move to the next model version with a closed-form map?
+2. **Stronger reader.** Can a stronger model (Qwen3.6-27B) read evidence and hand its translated states to the frozen 9B, so the 9B answers what it fails to answer with the same evidence in its own context?
+3. **Concept keys.** Does the consensus of several models' mapped states match paraphrases better than any one model?
+
+The host's weights never change. Data is public only.
+
+## Start
+
+An agent with GPUs starts at [docs/start-here.md](docs/start-here.md). Everyone else:
+
+| Read | For |
+|---|---|
+| [docs/constitution.md](docs/constitution.md) | goal, scope, principles |
+| [docs/reference/pppc-history.md](docs/reference/pppc-history.md) | what the parent program measured, including the "teacher limit" |
+| [docs/reference/literature.md](docs/reference/literature.md) | what the shared-geometry papers support, with per-paper summaries |
+| [lab/experiments/planned/](lab/experiments/planned/) | seven experiments with predictions written before any run |
+| [lab/spikes/probe-bank/README.md](lab/spikes/probe-bank/README.md) | quick variants and GPU queue files |
+
+## Quickstart
+
+```sh
+uv venv && source .venv/bin/activate
+uv pip install -e ".[dev,fla]"
+python -m pytest tests -q                 # CPU: maps, hooks, self-replay identity, every config and queue line
+bash scripts/smoke.sh                     # every task end to end on two small public models
+python scripts/run.py task=key_swap models=qwen_9b_from_27b      # one real run (2 GPUs, W&B online)
+python scripts/gpu_queue.py lab/spikes/probe-bank/queue_wave1.txt # a wave, packed onto free GPUs
+```
+
+## Layout
+
+```
+src/platokey/          library: align (maps), hooks (read/write residual stream), positions, extract, scoring, memtok
+src/platokey/evals/    one module per task; scripts/run.py dispatches task=<name>
+configs/               Hydra: models/, data/public.yaml, task/
+lab/experiments/       predictions before results (template protocol)
+lab/spikes/probe-bank/ quick probes and wave queues
+docs/                  constitution, reference, paper summaries
+.agents/               decision notes, skills, cookbooks (AI project template)
+```
+
+The repo follows the [AI project template](https://github.com/bigwolfeman/ai-project-template): predictions before results, one main prediction, verdicts filed as supported, not supported, or can't tell. Check the tree with `python scripts/verify_template.py`.

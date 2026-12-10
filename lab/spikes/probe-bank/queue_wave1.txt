@@ -1,0 +1,13 @@
+# Wave 1: format gates and premise tests. Each line: <gpus> <command>. Run: python scripts/gpu_queue.py lab/spikes/probe-bank/queue_wave1.txt
+# Map fits are cached in $PLATOKEY_CACHE/maps, so later lines that reuse a (donor, layer, anchors) fit start fast.
+2 python scripts/run.py task=frame_sweep models=qwen_9b_from_27b
+2 python scripts/run.py task=key_swap models=qwen_9b_from_27b seed=0
+2 python scripts/run.py task=key_swap models=qwen_9b_from_27b seed=1
+2 python scripts/run.py task=key_swap models=qwen_9b_from_27b seed=2
+2 python scripts/run.py task=key_swap models=qwen_9b_multi_donor run_name=key_swap-breadth
+2 python scripts/run.py task=transplant_loss models=qwen_9b_from_27b
+2 python scripts/run.py task=transplant_loss models=qwen_9b_multi_donor run_name=transplant-pooled
+2 python scripts/run.py task=consensus_retrieval models=qwen_9b_multi_donor
+2 python scripts/run.py task=memory_tokens models=qwen_9b_from_27b
+1 python scripts/run.py task=memory_tokens models=qwen_4b_from_9b task.teachers=[host] run_name=memtok-native-4b
+1 python scripts/run.py task=memory_tokens models=host_qwen3_8b task.teachers=[host] run_name=memtok-native-qwen3-8b

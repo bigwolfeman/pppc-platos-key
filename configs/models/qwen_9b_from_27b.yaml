@@ -1,0 +1,12 @@
+# Host = the frozen PPPC host. Donor = the strong reader / writer.
+# VERIFY every id and pin a revision on the compute machine (docs/start-here.md, step 2).
+host:
+  name: Qwen/Qwen3.5-9B
+  revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a   # the revision the PPPC program used
+  dtype: bfloat16
+  device: cuda:0
+donors:
+  - name: Qwen/Qwen3.6-27B      # hybrid GatedDeltaNet + attention; used by Inter-Model Semantic Hub (2611.05401)
+    revision: null
+    dtype: bfloat16
+    device: cuda:1

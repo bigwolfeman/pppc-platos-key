@@ -1,0 +1,13 @@
+# Several donors for consensus keys, pooled transplants and family breadth. Donors load one at a time.
+# VERIFY ids. Families chosen to mirror TransLatent's core set (2612.09098) plus a same-family older version.
+host:
+  name: Qwen/Qwen3.5-9B
+  revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  dtype: bfloat16
+  device: cuda:0
+donors:
+  - {name: Qwen/Qwen3.6-27B, revision: null, dtype: bfloat16, device: cuda:1}
+  - {name: Qwen/Qwen3.5-4B, revision: null, dtype: bfloat16, device: cuda:1}
+  - {name: Qwen/Qwen3-8B, revision: null, dtype: bfloat16, device: cuda:1}          # older version, dense
+  - {name: allenai/Olmo-3-7B, revision: null, dtype: bfloat16, device: cuda:1}      # VERIFY id
+  - {name: meta-llama/Llama-3.1-8B, revision: null, dtype: bfloat16, device: cuda:1} # gated; needs HF access

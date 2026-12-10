@@ -1,0 +1,33 @@
+# Root config. Every run logs this whole tree (resolved) to W&B and to result.json.
+defaults:
+  - models: qwen_9b_from_27b
+  - data: public
+  - task: key_swap
+  - _self_
+
+seed: 0
+run_name: ${task.name}-${hydra:runtime.choices.models}
+
+wandb:
+  project: pppc-platos-key
+  entity: null          # set on the compute machine
+  mode: online          # online | offline | disabled (tests use disabled)
+  tags: []
+
+# Frame maps (shared by every task that maps one model's states into another's)
+frame:
+  anchor_mix: {web: 125, code: 64, agent: 64}   # documents per corpus; coverage law: include in-domain text
+  per_doc: 256              # aligned position pairs kept per document
+  max_len: 2048             # tokens per anchor document
+  depths: [0.25, 0.375, 0.5]
+  scale: spread             # spread | lstsq | none (Plato's Key: keep the receiver's spread)
+  ridge_alpha: 1.0
+  pca_dims: null
+  cache_dir: ${oc.env:PLATOKEY_CACHE,ignored/cache}/maps
+
+hydra:
+  run:
+    dir: ignored/runs/${task.name}/${now:%Y-%m-%d_%H-%M-%S}_${hydra:runtime.choices.models}
+  sweep:
+    dir: ignored/sweeps/${task.name}/${now:%Y-%m-%d_%H-%M-%S}
+    subdir: ${hydra:job.num}

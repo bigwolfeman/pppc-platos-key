@@ -1,0 +1,10 @@
+# Wave 2: the main questions. BEFORE RUNNING: set layer_pairs from wave 1 (best key_swap / transplant depths),
+# and fill MEM9B / MEM4B / MEM8B with the memories/ folders of the wave 1 memory_tokens runs.
+# If wave 1 showed ridge beats rotation, amend the planned files' Method first (dated), then run.
+2 python scripts/run.py task=reader_transfer models=qwen_9b_from_27b
+2 python scripts/run.py task=reader_transfer models=qwen_9b_from_27b task.datasets=[babilong_qa2_32k] run_name=reader-32k
+2 python scripts/run.py task=memory_portability models=qwen_4b_from_9b task.memories_dir=MEM9B task.target_memories_dir=MEM4B
+2 python scripts/run.py task=memory_portability models=host_qwen3_8b task.memories_dir=MEM9B task.target_memories_dir=MEM8B
+2 python scripts/run.py task=memory_portability models=host_qwen3_8b task.memories_dir=MEM9B task.target_memories_dir=MEM8B 'task.via={name:"Qwen/Qwen3.5-4B",revision:null,dtype:bfloat16,device:"cuda:1"}' run_name=portability-chain
+1 python scripts/run.py task=ft_oracle models=qwen_4b_from_9b run_name=ft-oracle-4b-pilot
+2 python scripts/run.py task=ft_oracle models=qwen_9b_from_27b

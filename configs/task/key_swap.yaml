@@ -1,0 +1,6 @@
+name: key_swap
+n_facts: 8000
+batch_size: 32
+depth_grid: [0.125, 0.25, 0.3125, 0.375, 0.5, 0.625]
+max_pairs: 2000
+max_dark: 3000

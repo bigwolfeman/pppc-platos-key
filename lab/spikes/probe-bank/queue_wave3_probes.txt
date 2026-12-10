@@ -1,0 +1,11 @@
+# Wave 3: probe bank starters. Write the three answers for each probe in results/ BEFORE you run it (README.md).
+2 python scripts/run.py task=transplant_loss models=qwen_9b_from_27b task.depths=[0.03125,0.0625,0.09375,0.125,0.15625,0.1875,0.21875,0.25,0.28125,0.3125,0.34375,0.375,0.40625,0.4375,0.46875,0.5,0.5625,0.625,0.6875,0.75] run_name=probe-gdn-vs-attn
+2 python scripts/run.py task=key_swap models=qwen_9b_from_27b frame.anchor_mix.web=250 frame.anchor_mix.code=0 frame.anchor_mix.agent=0 run_name=probe-web-only-anchors
+2 python scripts/run.py task=key_swap models=qwen_9b_from_27b frame.pca_dims=256 run_name=probe-pca256
+2 python scripts/run.py task=key_swap models=qwen_9b_from_27b frame.scale=lstsq run_name=probe-scale-lstsq
+2 python scripts/run.py task=key_swap models=qwen_9b_from_27b frame.scale=none run_name=probe-scale-none
+2 python scripts/run.py task=memory_tokens models=qwen_9b_from_27b task.m=16 run_name=probe-memtok-m16
+2 python scripts/run.py task=memory_tokens models=qwen_9b_from_27b task.m=256 run_name=probe-memtok-m256
+2 python scripts/run.py task=memory_tokens models=qwen_9b_from_27b task.m=512 task.steps=600 run_name=probe-memtok-m512
+2 python scripts/run.py task=memory_tokens models=qwen_9b_from_27b task.writer=donor run_name=probe-memtok-writer-donor
+# Donor swaps for reader transfer need a models file with that donor; copy qwen_9b_from_27b.yaml and change donors[0].

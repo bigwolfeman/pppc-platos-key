@@ -1,0 +1,6 @@
+name: transplant_loss
+depths: [0.125, 0.25, 0.375, 0.5, 0.625]
+eval_mix: {web: 48, code: 48, agent: 48}
+max_len: 2048
+skip_first: 8
+self_gate_docs: 8
