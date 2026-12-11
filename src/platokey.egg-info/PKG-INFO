@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: platokey
+Version: 0.1.0
+Summary: Shared-geometry (Plato's Key) tests for PPPC: portable activation memory for frozen LLMs
+Requires-Python: >=3.11
+Requires-Dist: torch>=2.6
+Requires-Dist: transformers>=5.0
+Requires-Dist: accelerate>=1.0
+Requires-Dist: datasets>=3.0
+Requires-Dist: safetensors>=0.4
+Requires-Dist: hydra-core>=1.3
+Requires-Dist: omegaconf>=2.3
+Requires-Dist: wandb>=0.19
+Requires-Dist: numpy>=1.26
+Requires-Dist: tqdm>=4.66
+Requires-Dist: peft>=0.13
+Requires-Dist: tokenizers>=0.20
+Provides-Extra: fla
+Requires-Dist: flash-linear-attention; extra == "fla"
+Requires-Dist: causal-conv1d; extra == "fla"
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
