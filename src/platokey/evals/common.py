@@ -41,6 +41,19 @@ def anchor_texts(cfg) -> list[str]:
     return out
 
 
+def check_prefixes(model: Loaded, fit: dict, holdout: dict, max_len: int) -> None:
+    """Reject identical model inputs across partitions, including matches caused by token truncation."""
+    def hashes(domains):
+        for texts in domains.values():
+            for text in texts:
+                ids = model.tok(text, add_special_tokens=False, truncation=True, max_length=max_len)["input_ids"]
+                yield hashlib.sha256(json.dumps(ids).encode()).digest()
+
+    overlap = set(hashes(fit)).intersection(hashes(holdout))
+    if overlap:
+        raise ValueError(f"{model.name}: {len(overlap)} duplicate token prefixes across fit and holdout")
+
+
 def layer_pairs(cfg, a: Loaded, b: Loaded) -> list[tuple[int, int]]:
     """Explicit (la, lb) pairs, or matched relative depths from cfg.frame.depths."""
     if cfg.frame.get("layer_pairs"):
@@ -57,7 +70,7 @@ def _cache_key(a: Loaded, la: int, b: Loaded, lb: int, kind: str, cfg) -> str:
 def frame_map(cfg, a: Loaded, la: int, b: Loaded, lb: int, kind: str = "rotation",
               anchors: tuple[torch.Tensor, torch.Tensor] | None = None) -> tuple[align.LinearMap, dict]:
     """Fit (or load from cfg.frame.cache_dir) a map from a's state(la) to b's state(lb).
-    Returns the map and its held-out quality on 10% of anchor pairs."""
+    Returns a position-level diagnostic on 10% of anchor pairs, not a document holdout."""
     cache = Path(cfg.frame.cache_dir)
     cache.mkdir(parents=True, exist_ok=True)
     key = _cache_key(a, la, b, lb, kind, cfg)

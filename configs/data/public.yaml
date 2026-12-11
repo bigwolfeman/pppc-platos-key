@@ -1,9 +1,9 @@
 # Public data only. NO private transcripts reach this repo or the compute machine.
 # Every id below loaded through scripts/verify_datasets.py on 2026-12-10. Rerun it on a new machine.
 corpora:
-  web:   {id: HuggingFaceFW/fineweb-edu, config: sample-10BT, split: train, text_field: text, streaming: true}
-  code:  {id: codeparrot/codeparrot-clean-valid, split: train, text_field: content, streaming: true}   # ungated Python
-  agent: {id: nebius/SWE-agent-trajectories, split: train, join_field: trajectory, message_field: text, streaming: true}
+  web:   {id: HuggingFaceFW/fineweb-edu, revision: 87f09149ef4734204d70ed1d046ddc9ca3f2b8f9, config: sample-10BT, split: train, text_field: text, streaming: true}
+  code:  {id: codeparrot/codeparrot-clean-valid, revision: 4db92d2ec0c1b4c41eeb439cfae16854511d9dcd, split: train, text_field: content, streaming: true}   # ungated Python
+  agent: {id: nebius/SWE-agent-trajectories, revision: 68195a1450865274106246d0d0296a1d6807b88e, split: train, join_field: trajectory, message_field: text, streaming: true}
 facts:
   id: NeelNanda/counterfact-tracing
   split: train

@@ -1,7 +1,7 @@
 """Whole-sequence state transplant: can the host read a stronger model's translated states, and can they make the
 host BETTER than itself?
 
-Experiment: lab/experiments/planned/2026-12-10-stronger-donor-state-transplant.md
+Experiment: lab/experiments/refuted/2026-12-10-stronger-donor-state-transplant.md
 
 Pseudocode:
 
@@ -23,7 +23,7 @@ import torch
 from .. import align, data, extract, hooks, scoring, stats
 from ..positions import aligned_positions, encode
 from ..runlog import Run
-from .common import anchor_texts, load_donors, load_host, short
+from .common import check_prefixes, load_donors, load_host, short
 
 
 @torch.no_grad()
@@ -37,12 +37,14 @@ def _nll(host, ids, lh, P_host=None, values=None):
 def run(cfg):
     run = Run(cfg)
     t = cfg.task
+    fit, texts_by_dom, manifest = data.document_split(cfg.data.corpora, cfg.frame.anchor_mix, t.eval_mix, cfg.seed)
+    anchors = [text for docs in fit.values() for text in docs]
+    prefix_len = min(cfg.frame.max_len, t.max_len)
     host = load_host(cfg)
+    check_prefixes(host, fit, texts_by_dom, prefix_len)
     run.pin("host", host.pin())
     lh_by_depth = [host.layer_at_depth(f) for f in t.depths]
     lh_list = sorted(set(lh_by_depth))
-    texts_by_dom = {d: data.texts(cfg.data.corpora[d], int(n), seed=cfg.seed + 1) for d, n in t.eval_mix.items() if n}
-    anchors = anchor_texts(cfg)
 
     # host-side pass: native NLL and per-layer states once per text
     host_enc, host_states, host_nll = {}, {}, {}
@@ -58,6 +60,7 @@ def run(cfg):
     mapped: dict = {}   # (dom, k, lh, donor, kind) -> (P_host, values)
     rows = []
     for donor in load_donors(cfg):
+        check_prefixes(donor, fit, texts_by_dom, prefix_len)
         dn = short(donor.name)
         run.pin(f"donor/{dn}", donor.pin())
         ld_list = [donor.layer_at_depth(f) for f in t.depths]
@@ -128,5 +131,5 @@ def run(cfg):
                           "nll_minus_native": stats.paired_diff([r[a] for r in rr], [r["native"] for r in rr])}
             summary[f"L{lh}/{dom}"] = out
             run.log({f"recovery/L{lh}/{dom}/{a}": v["recovery"] for a, v in out.items()})
-    run.finish({"summary": summary, "rows": rows})
+    run.finish({"summary": summary, "rows": rows, "document_split": manifest})
     return summary
