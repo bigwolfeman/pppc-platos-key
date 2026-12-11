@@ -22,8 +22,8 @@ Budget plan B: about $47 of credit. One 2 x H100 VM (3.75 h, about $36, 7.5 GPU-
 
 ## What surprised me
 
-- Held-out R² picks the wrong map. Ridge has higher R² than rotation at all 64 layer pairs (0.51 against 0.38 at depth 0.5), yet rotation swaps keys as well or better at 31 to 32 of 36 pairs.
-- On agent trajectories (SWE-agent), 27B states give lower loss than the host's own at four of five depths (layer 11: -0.755 nats [-0.83, -0.70]). That was not predicted, so it is a post-hoc lead and not a verdict. On web the same transplant loses 0.016 nats and on code 0.07.
+- Held-out R² picks the wrong map. Ridge has higher R² than rotation at all 64 layer pairs (0.51 against 0.38 at depth 0.5), yet rotation swaps keys as well or better at 30 to 32 of 36 pairs.
+- On agent trajectories (SWE-agent), 27B states give lower loss than the host's own at four of five depths (layer 11: -0.755 nats [-0.83, -0.70]). That was not predicted, so it is a post-hoc lead and not a verdict. On web the same transplant loses 0.016 nats at its best layer, and on code 0.06 to 0.31.
 - The 27B and sometimes the 9B open raw-text answers with an empty `<think>` block. The harness took the first line as the answer, so `memory_tokens` failed its smoke test and `reader_transfer` would have scored every donor answer as wrong. Both are fixed (`src/platokey/memtok.py`, `src/platokey/evals/reader_transfer.py`, a CPU test). Any other task that parses generations needs the same check.
 - The `anchor_curve` rows in `frame_sweep` store the held-out count in `n`, not the anchor count.
 
@@ -38,10 +38,10 @@ Budget plan B: about $47 of credit. One 2 x H100 VM (3.75 h, about $36, 7.5 GPU-
 - Smoke test ended `smoke ok` on the real 9B + 27B (after the fix above). `self_replay` equals native in every run that checks it.
 - The best frame-transfer layer was chosen on the same swap pairs it is scored on; seeds resample pairs only.
 - Model ids and revisions were verified and pinned for Qwen3.6-27B, Qwen3.5-9B, Qwen3.5-4B, Qwen3-8B and Llama-3.1-8B (`configs/models/*.yaml`). Olmo is unpinned.
-- `scripts/gpu_queue.py` was not used (single-job chain scripts instead, since two jobs cannot share 2 GPUs). The 135-to-139 CPU tests pass.
+- `scripts/gpu_queue.py` was not used (single-job chain scripts instead, since two jobs cannot share 2 GPUs). All 139 CPU tests pass.
 
 ## GPU use
 
 - Total: 7.5 GPU-hours (2 GPUs x 3.75 h), about $36.
-- Mean utilization over the whole VM life was 25 percent per GPU (sampled every 5 s, `ignored` log not kept; the sample is in `lab/experiments/results/2026-12-10-stronger-reader-evidence-transfer/gpu_util.csv`). That includes model downloads, the smoke test, a compile of `causal-conv1d` and my debugging, so it understates steady-state use. During runs one GPU was usually busy and the other idle: the donor GPU idles in `key_swap`'s swap loop and in `frame_sweep`'s fits, and the host GPU idles during donor-only generation. A second job could not share the GPUs (the 27B takes 54 GB of 80).
-- Mixed-run partner idea not implemented: run fits on the donor GPU, or stage the 27B in CPU memory.
+- Mean utilization over the whole VM life was 25 percent per GPU (sampled every 5 s with nvidia-smi; log in `lab/experiments/results/2026-12-10-frame-transfer-hybrid-host/gpu_util_whole_vm.csv`). That includes model downloads, the smoke test, a compile of `causal-conv1d` and my debugging, so it understates steady-state use. During runs one GPU was usually busy and the other idle: the donor GPU idles in `key_swap`'s swap loop and in `frame_sweep`'s fits, and the host GPU idles during donor-only generation. A second job could not share the GPUs (the 27B takes 54 GB of 80).
+- Not implemented: run the map fits on the donor GPU, or batch the state extraction (it runs one document at a time).
