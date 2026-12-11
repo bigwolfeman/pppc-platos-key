@@ -52,3 +52,5 @@ The experiments in `lab/experiments/planned/` map onto the parts:
 - Domain coverage: maps fitted on web text fail off-domain (90% of off-domain cells negative in 2611.12675). Agent and code anchors are required and may still be too far from a given private project.
 - The stronger-reader premise may fail for a reason the papers predict: the host's upper layers may be unable to use states that carry computations its own lower layers did not do. That would move the program toward text notes plus a trained reader.
 - Public benchmarks are a proxy. The owner holds a private benchmark (plan B) for the final check.
+
+Related proposal: [Learn the next decision](2026-12-11-home-decision-replay.md) tests experience selection separately from the cross-model format.

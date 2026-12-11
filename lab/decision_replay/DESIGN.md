@@ -1,0 +1,42 @@
+# Home decision replay — test register
+
+**Classification:** individually gated experiments, not an automated trial search. No queue runs through a decision point. This register comes before implementation and observation. The first two study whether memory helps and which lesson to retain. Later rows are conditional designs, not runnable claims. Give each conditional row its own frozen planned file, independent evaluation data and budget before measuring it. Do not recycle a development result as confirmation. Design rationale: [home learning note](../../.agents/notes/proposed/architecture/2026-12-11-home-decision-replay.md).
+
+## First controlled world
+
+Use twelve public, synthetic coding-workflow families, each in two opaque projects with opposite valid conventions. Each decision offers three actions in seeded order. One is a context-specific exception. A deterministic, non-LLM checker applies the selected action to a sandboxed toy state and checks its postcondition. Never execute arbitrary generated text. This is **constrained first-action choice** with supplied rules, not learning to write rules or solving entire issues. Score the next single label by logits. Fresh context per decision; never expose the gold index, future outcome, phase, family ID or checker to the model. Same choices across arms. No chain-of-thought generation. Include a simple lexical baseline and report action-position skew. Keep the formats and token limits fixed before confirmation.
+
+```
+observe one adjudicated incident per project and family; hold back at least one delayed correction
+probe later, different prefixes with/without that family's correct note; record wins and losses
+freeze stores and chooser using only information then available
+score new task variants and exceptions under common history (no audit feedback)
+reveal changed rules for a subset; invalidate the old versions before retrieval
+score changed rules plus retained old rules; keep before and after scores separate
+```
+
+Observe, replay and audit examples differ in work items. Order and project assignments come from a fixed seed; multiple renderings are repeated measures, not independent families. An explicit rule change must be visible as feedback before a policy is expected to adapt. Delayed outcomes, a stale record, identical basenames in different projects, and an untrusted event are plumbing tests. Policy input excludes future facts; the evaluator alone can look up the correct family for oracle and deliberately wrong controls. Fix the history across systems to estimate a decision effect, not the effect of changed future trajectories. No adapter updates during evaluation.
+
+## Test order and stopping decisions
+
+| ID | Single comparison or check | What would change the next step |
+|---|---|---|
+| G0 Evaluation integrity | Stable document and group splits before sampling, duplicate detection, holdout hashes, log provenance; fixing a seed alone is insufficient. | Mark historical transplant generalization invalid; no paid rerun by default. |
+| G1 Offline gates | Unique project/event/time, no future or gold input, exact checker, balanced twins, shuffled choices, untrusted and delayed events, supersession, deterministic restart, identity/off switch. | Fail closed. A cheap heuristic ceiling means redesign before spending. |
+| E1 [Project decision transfer](../experiments/planned/2026-12-11-project-decision-transfer.md) | Automatic lesson vs no memory. Diagnostics: forced correct vs wrong twin, recent, lexical raw retrieval, curated instructions, exceptions and reversals. | No forced benefit: check prompts, checker or task capability. Forced beats automatic: address retrieval. If a fixed rule solves it, keep it. |
+| E2 [Counterfactual write selection](../experiments/planned/2026-12-11-counterfactual-write-selection.md) | Historical paired uplift vs recency under equal storage. Credible random and surprise diagnostic arms. | If tied, do not build a more complex selector yet. Inspect selected-set overlap and variance. |
+| D1 Writer bottleneck | With routing forced, compare rules distilled from a failed action, fix and evidence vs supplied rules, raw trace and hindsight demonstration. Verify content, scope and exceptions with executable evidence. | If generated rules lose, fix writer or feedback attribution before training. |
+| D2 Intervention chooser | Train a regularized rescue/regression predictor from earlier paired replays; compare abstain vs lexical trigger with the same store, plus always-fire and never-fire. Hold out families and calibrate on development only. | If tied use the trigger. Count correct tasks lost as well as newly solved. |
+| D3 Transfer beyond labels | On public chronological repo snapshots, restore the pre-decision prefix and evaluate free-form patches with hidden tests and a fixed call/time budget. Include curated instructions, deterministic tool, raw retrieval and the winning lesson system. Compare dependent and unrelated tasks. | No gain: stop generalizing from this simulator; inspect action-generation failures. |
+| D4 Targeted parameter learning | Corrected-action-only rank-4 LoRA vs strongest text arm, alone and combined. Replay old valid decisions, exceptions and unrelated tasks. Compare targeted output projections to matched-size broader placement on independent families, not the CounterFact peak. | Proceed only on repeat errors despite correct context, or demonstrated serving savings. No merging. |
+| D5 Gated residual | At the last prefill decision site, h' = h + gate · B A norm(h); compare rank-4 intervention vs D4, off, forced-on and wrong-scope. Test separately whether paired with/without-note activation differences help initialization vs action loss alone. | If the gate explains the gain, keep only the gate. Require cache reset, base identity and actual serving measurements. |
+| D6 Dream teacher | Compare verified corrective actions vs same-model hindsight distillation vs stronger offline demonstrations. Identical prefixes and verifier; teacher alone sees hindsight. Compare to no night, matched replay tokens and no replay. | Drop self-teaching if errors compound. Train on action spans, never private reasoning traces. |
+| D7 Long horizon | Interleave projects over seven staged updates, switch conventions twice, delay a correction, retract one false lesson and test reconstruction and rollback. Compare no updates, retrieval and best approved learner in separate closed loops. | Report time to correction, recovered and lost tasks, old-rule intrusions, bytes and cumulative time. Reject irreproducible rollback or cross-project activation. |
+| D8 Replacement | Replay the same retained ledger on a new pinned host. Compare fresh, text, rebuilt parameters and activation mapping at matched adaptation cost. | Prefer rebuilding unless the translated carrier saves cost at matched behavior. |
+| D9 Optional geometry | After G0, repeat held-out web and agent transplant grouped by issue; on new reader tasks compare question-first, post-question summary, question positions, evidence-minus-no-evidence delta vs full replacement and same-information text. | Only if a stronger teacher is useful and text/serving cost is limiting. Not required for E1–E2. |
+
+Keep old v2 consensus, teacher tokens, memory portability and article LoRA oracle plans separate. Do not treat an unrelated QA score as evidence for home learning. For any training branch: tiny loss/gradient, memory, checkpoint/resume and rollback smoke first; select learning rate and sites on development, lock a separate promotion set, test once on a future audit slice. Hard invalidations precede model scoring. Save lineage from source episodes to each candidate, including negative results and deletions.
+
+## Evidence standard
+
+Report numerator/denominator, paired rescues/losses, cost per net rescue, exceptions, wrong-project effect, retention and reversal separately. Bootstrap whole rule families with both projects attached; also show per-family effects. The interval describes these synthetic families under a resampling assumption, not population-level certainty. Shared templates, same model and correlated errors limit inference. One seed by default; more seeds measure sensitivity, not more independent projects. Separate constrained policy tests from end-to-end coding outcomes. No changes to prediction meaning after observing data.
