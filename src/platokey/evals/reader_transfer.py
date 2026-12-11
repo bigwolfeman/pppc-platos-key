@@ -136,7 +136,11 @@ def run(cfg):
         "donor_ridge": align.fit_ridge(Xw[ld].to(dev), Yw[lh].to(dev), alpha=cfg.frame.ridge_alpha),
         "random_rotation": align.random_rotation(Xw[ld].to(dev), Yw[lh].to(dev), seed=cfg.seed)} for ld, lh in pairs}
 
-    notes = {it["id"]: _note(donor, it, t.note_tokens) for it in keep + harm} if t.note_arm else {}
+    notes = {}
+    if t.note_arm:
+        for i, it in enumerate(keep + harm):
+            notes[it["id"]] = _note(donor, it, t.note_tokens)
+            print(f"[reader_transfer] note {i + 1}/{len(keep) + len(harm)}", flush=True)
 
     rows = []
     for subset, its in (("screened", keep), ("harm_check", harm)):
@@ -164,6 +168,9 @@ def run(cfg):
                 for k, v in arms.items():
                     row[f"L{ld}-{lh}:{k}"] = float(_answer(host, it, text, (lh, hooks.replace_at(hp, v))))
             rows.append(row)
+            with open(out / "rows.partial.jsonl", "a") as fh:   # survive a killed run (H100 run 2026-12-11 had no progress output)
+                fh.write(json.dumps(row) + "\n")
+            print(f"[reader_transfer] {subset} {len(rows)} rows done", flush=True)
     (out / "rows.jsonl").write_text("\n".join(json.dumps(r) for r in rows))
 
     summary = {}

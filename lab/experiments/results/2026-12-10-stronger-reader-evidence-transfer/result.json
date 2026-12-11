@@ -1,0 +1,248 @@
+{
+  "task": "reader_transfer",
+  "seconds": 2294.0,
+  "pins": {
+    "git": "4fcbce8de4a30d55c80963e5374fbcef7029292e-dirty",
+    "host": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "commit": null,
+      "n_layers": 32,
+      "d_model": 4096,
+      "dtype": "torch.bfloat16"
+    },
+    "donor": {
+      "name": "Qwen/Qwen3.6-27B",
+      "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+      "commit": null,
+      "n_layers": 64,
+      "d_model": 5120,
+      "dtype": "torch.bfloat16"
+    }
+  },
+  "config": {
+    "models": {
+      "host": {
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "dtype": "bfloat16",
+        "device": "cuda:0"
+      },
+      "donors": [
+        {
+          "name": "Qwen/Qwen3.6-27B",
+          "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+          "dtype": "bfloat16",
+          "device": "cuda:1"
+        }
+      ]
+    },
+    "data": {
+      "corpora": {
+        "web": {
+          "id": "HuggingFaceFW/fineweb-edu",
+          "config": "sample-10BT",
+          "split": "train",
+          "text_field": "text",
+          "streaming": true
+        },
+        "code": {
+          "id": "codeparrot/codeparrot-clean-valid",
+          "split": "train",
+          "text_field": "content",
+          "streaming": true
+        },
+        "agent": {
+          "id": "nebius/SWE-agent-trajectories",
+          "split": "train",
+          "join_field": "trajectory",
+          "message_field": "text",
+          "streaming": true
+        }
+      },
+      "facts": {
+        "id": "NeelNanda/counterfact-tracing",
+        "split": "train",
+        "fields": {
+          "prompt": "prompt",
+          "subject": "subject",
+          "target": "target_true",
+          "relation": "relation_id"
+        }
+      },
+      "pairs": {
+        "id": "google-research-datasets/paws",
+        "config": "labeled_final",
+        "split": "test",
+        "fields": {
+          "a": "sentence1",
+          "b": "sentence2",
+          "label": "label"
+        }
+      },
+      "qa": {
+        "quality": {
+          "id": "emozilla/quality",
+          "split": "validation",
+          "kind": "mcq",
+          "answer_base": 0,
+          "fields": {
+            "evidence": "article",
+            "question": "question",
+            "options": "options",
+            "answer_index": "answer"
+          }
+        },
+        "hotpot": {
+          "id": "hotpotqa/hotpot_qa",
+          "config": "distractor",
+          "split": "validation",
+          "kind": "hotpot",
+          "fields": {
+            "id": "id",
+            "question": "question",
+            "answer": "answer",
+            "context": "context"
+          }
+        },
+        "babilong_qa2_16k": {
+          "id": "RMT-team/babilong",
+          "config": "16k",
+          "split": "qa2",
+          "kind": "babilong",
+          "fields": {
+            "evidence": "input",
+            "question": "question",
+            "answer": "target"
+          }
+        },
+        "babilong_qa3_16k": {
+          "id": "RMT-team/babilong",
+          "config": "16k",
+          "split": "qa3",
+          "kind": "babilong",
+          "fields": {
+            "evidence": "input",
+            "question": "question",
+            "answer": "target"
+          }
+        },
+        "babilong_qa2_32k": {
+          "id": "RMT-team/babilong",
+          "config": "32k",
+          "split": "qa2",
+          "kind": "babilong",
+          "fields": {
+            "evidence": "input",
+            "question": "question",
+            "answer": "target"
+          }
+        }
+      }
+    },
+    "task": {
+      "name": "reader_transfer",
+      "datasets": [
+        "babilong_qa2_16k",
+        "babilong_qa3_16k",
+        "hotpot",
+        "quality"
+      ],
+      "n_per_dataset": 120,
+      "layer_pairs": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "screen_path": "/root/screen_main.jsonl",
+      "n_harm_check": 30,
+      "min_kept": 40,
+      "note_arm": true,
+      "note_tokens": 256
+    },
+    "seed": 0,
+    "run_name": "reader-transfer-rescue",
+    "wandb": {
+      "project": "pppc-platos-key",
+      "entity": null,
+      "mode": "disabled",
+      "tags": []
+    },
+    "frame": {
+      "anchor_mix": {
+        "web": 125,
+        "code": 64,
+        "agent": 64
+      },
+      "per_doc": 256,
+      "max_len": 2048,
+      "depths": [
+        0.25,
+        0.375,
+        0.5
+      ],
+      "scale": "spread",
+      "ridge_alpha": 1.0,
+      "pca_dims": null,
+      "cache_dir": "/root/platokey/maps"
+    }
+  },
+  "summary": {
+    "screened": {
+      "host_evidence": 0.03571428571428571,
+      "donor_note": 0.05357142857142857,
+      "evidence_plus_note": 0.125,
+      "L31-15:donor_rotation": 0.07142857142857142,
+      "L31-15:donor_ridge": 0.10714285714285714,
+      "L31-15:random_rotation": 0.017857142857142856,
+      "L31-15:position_shuffled": 0.10714285714285714,
+      "L31-15:self_replay": 0.03571428571428571,
+      "L31-15:donor_rotation_vs_host_evidence": {
+        "mean": 0.03571428571428571,
+        "lo": 0.0,
+        "hi": 0.125,
+        "n": 56,
+        "above_zero": false,
+        "below_zero": false
+      },
+      "L31-15:donor_rotation_vs_donor_note": {
+        "mean": 0.017857142857142856,
+        "lo": -0.07142857142857142,
+        "hi": 0.10714285714285714,
+        "n": 56,
+        "above_zero": false,
+        "below_zero": false
+      }
+    },
+    "harm_check": {
+      "host_evidence": 1.0,
+      "donor_note": 0.5333333333333333,
+      "evidence_plus_note": 0.9666666666666667,
+      "L31-15:donor_rotation": 0.9,
+      "L31-15:donor_ridge": 0.9,
+      "L31-15:random_rotation": 0.5666666666666667,
+      "L31-15:position_shuffled": 0.8666666666666667,
+      "L31-15:self_replay": 1.0,
+      "L31-15:donor_rotation_vs_host_evidence": {
+        "mean": -0.1,
+        "lo": -0.5,
+        "hi": 0.0,
+        "n": 30,
+        "above_zero": false,
+        "below_zero": false
+      },
+      "L31-15:donor_rotation_vs_donor_note": {
+        "mean": 0.36666666666666664,
+        "lo": 0.2,
+        "hi": 0.5333333333333333,
+        "n": 30,
+        "above_zero": true,
+        "below_zero": false
+      }
+    }
+  },
+  "n_screened": 56,
+  "n_harm": 30,
+  "donor": "Qwen3.6-27B"
+}
