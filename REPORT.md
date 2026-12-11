@@ -47,3 +47,7 @@ Budget plan B: about $47 of credit. One 2 x H100 VM (3.75 h, about $36, 7.5 GPU-
 - Total: 7.5 GPU-hours (2 GPUs x 3.75 h), about $36.
 - Mean utilization over the whole VM life was 25 percent per GPU (sampled every 5 s with nvidia-smi; log in `lab/experiments/results/2026-12-10-frame-transfer-hybrid-host/gpu_util_whole_vm.csv`). That includes model downloads, the smoke test, a compile of `causal-conv1d` and my debugging, so it understates steady-state use. During runs one GPU was usually busy and the other idle: the donor GPU idles in `key_swap`'s swap loop and in `frame_sweep`'s fits, and the host GPU idles during donor-only generation. A second job could not share the GPUs (the 27B takes 54 GB of 80).
 - Not implemented: run the map fits on the donor GPU, or batch the state extraction (it runs one document at a time).
+
+### Audit of the agent source (2026-12-11)
+
+Replaying the original prefix selection on the [pinned SWE-agent revision](https://huggingface.co/datasets/nebius/SWE-agent-trajectories/tree/68195a1450865274106246d0d0296a1d6807b88e) gave **48/48** evaluation documents in the 64 fitting documents. The 48 came from **3** issue IDs: `Melevir__cognitive_complexity-15` (22), `Azure__azure-functions-python-worker-890` (15), and `AnalogJ__lexicon-336` (11). The Hub rows endpoint returned this revision with no truncated cells. This reconstructs the selection on a known revision, not the missing historical manifest. The nominal 48-document interval cannot establish performance across new issues. This check did not rerun a model.

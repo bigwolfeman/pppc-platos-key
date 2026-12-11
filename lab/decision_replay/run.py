@@ -106,6 +106,31 @@ def render(rows, selection):
             "",
             json.dumps(selection["overlap_with_uplift"], sort_keys=True),
         ]
+        lines += [
+            "",
+            "## Diagnostic only: perfect routing within the retained bank",
+            "",
+            "Use the forced rule if retained, otherwise no memory. No new calls or independent observations.",
+        ]
+        for group, diag in selection["ideal"].items():
+            lines += ["", f"### {group}", ""]
+            for name, counts in diag["arms"].items():
+                routing = diag["contrasts"][f"{name}-{name.removeprefix('ideal_')}"]
+                lines.append(
+                    f"- {name}: {counts['correct']}/{counts['n']}; perfect vs lexical "
+                    f"gained {routing['gained']}, lost {routing['lost']}."
+                )
+            for other in ("recency", "random", "surprise"):
+                diff = diag["contrasts"][f"ideal_uplift-ideal_{other}"]
+                lines.append(f"- Replay vs {other} with perfect routing: gained {diff['gained']}, lost {diff['lost']}.")
+            u = diag["uniform_banks"]
+            lines += [
+                "",
+                (
+                    f"Replay beat {u['uplift_strict_wins']}/{u['count']} possible uniform bank pairs, "
+                    f"tied {u['ties']}, lost to {u['uplift_strict_losses']}. Conditional reference, not a p-value."
+                ),
+            ]
     return summary, "\n".join(lines) + "\n"
 
 

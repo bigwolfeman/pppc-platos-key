@@ -52,6 +52,8 @@ def evaluate(seed, count, stage, scorer):
     score(i for i in items if i.group != "past")
     if len(rows) != len({(r["id"], r["arm"]) for r in rows}):
         raise RuntimeError("duplicate decision")
+    if selection:
+        selection["ideal"] = ideal_diagnostics(rows, selection["banks"])
     return rows, selection
 
 
@@ -115,6 +117,13 @@ def summarize(rows):
             ("forced", "automatic"),
             ("automatic", "raw"),
             ("automatic", "instructions"),
+            ("forced", "instructions"),
+            ("instructions", "none"),
+            ("raw", "none"),
+            ("recent", "none"),
+            *[("ideal_uplift", "ideal_" + k) for k in SELECTORS if k != "uplift"],
+            *[("ideal_" + k, k) for k in SELECTORS],
+            *[("ideal_" + k, "none") for k in SELECTORS],
             ("automatic", "stale"),
             ("uplift", "recency"),
             ("uplift", "random"),
@@ -133,3 +142,63 @@ def summarize(rows):
             }
         result[group] = {"arms": counts, "contrasts": contrasts}
     return result
+
+
+def ideal_diagnostics(rows, selected):
+    """Post-selection only. Replay retained exact rules, otherwise abstain. Never call a scorer."""
+    from itertools import combinations
+
+    from .protocol import PROJECTS
+
+    out = {}
+    for group in ("ordinary", "exception"):
+        actual = [r for r in rows if r["group"] == group]
+        table = {(r["id"], r["arm"]): r for r in actual}
+        cases = sorted(r["id"] for r in actual if r["arm"] == "none")
+        if not cases or len(table) != len(actual):
+            raise ValueError("missing or duplicate diagnostic cases")
+        derived, by_project = [], {}
+        for key in cases:
+            off, on = table[key, "none"], table[key, "forced"]
+            project = off["project"]
+            (rule,) = on["records"]
+            if rule != f"{project}/{off['family']}/v1" or off["records"]:
+                raise ValueError("wrong scope/version for ideal read")
+            gain = by_project.setdefault(project, {})
+            if rule in gain:
+                raise ValueError("expected one decision per rule per group")
+            gain[rule] = on["ok"] - off["ok"]
+            for arm in SELECTORS:
+                source = on if rule in selected[project][arm] else off
+                derived.append(dict(source, arm="ideal_" + arm))
+        # Under exact retrieval each action depends on membership of just one rule.
+        # Convolve integer histograms instead of evaluating every pair of projects.
+        counts = Counter({0: 1})
+        for project in PROJECTS:
+            gains = by_project[project]
+            k = len(selected[project]["uplift"])
+            for arm in SELECTORS:
+                keys = selected[project][arm]
+                if not 0 < k < len(gains) or len(keys) != k or len(set(keys)) != k or not set(keys) <= gains.keys():
+                    raise ValueError("invalid bank capacity or scope")
+            local = Counter(sum(vals) for vals in combinations(gains.values(), k))
+            combined = Counter()
+            for a, n in counts.items():
+                for b, m in local.items():
+                    combined[a + b] += n * m
+            counts = combined
+        report = summarize(actual + derived)[group]
+        locked = report["arms"]["ideal_uplift"]["correct"] - report["arms"]["none"]["correct"]
+        out[group] = {
+            "arms": {k: v for k, v in report["arms"].items() if k.startswith("ideal_")},
+            "contrasts": {k: v for k, v in report["contrasts"].items() if k.startswith("ideal_")},
+            "uniform_banks": {
+                "count": sum(counts.values()),
+                "net_flips_vs_none": {str(k): v for k, v in counts.items()},
+                "uplift_net": locked,
+                "uplift_strict_wins": sum(v for k, v in counts.items() if k < locked),
+                "ties": counts[locked],
+                "uplift_strict_losses": sum(v for k, v in counts.items() if k > locked),
+            },
+        }
+    return out

@@ -53,6 +53,7 @@ def test_selection_from_past_only(tmp_path):
     rows, selection = evaluate(0, 12, "selection", cache)
     assert len(rows) == preflight(0, 12)["selection_rows_including_replay"] == 720
     assert cache.fresh < len(rows)
+    assert all(s["uniform_banks"]["count"] == 245025 for s in selection["ideal"].values())
     assert all(len(keys) == len(set(keys)) == 4 for bank in selection["banks"].values() for keys in bank.values())
     for r in rows:
         if r["arm"] in SELECTORS:
@@ -223,3 +224,35 @@ def test_quote_with_overhead_and_limits():
     for balance, minutes, cap in [("2.34", 60, 3), ("50", 61, 3), ("50", 60, 2), ("50", 60, 6)]:
         with pytest.raises(ValueError):
             quote(limits, {"compute_balance_usd": balance}, "L40S", minutes, Decimal(cap))
+
+
+def test_exact_reference_reuses_only_observed_scores(tmp_path):
+    from collections import Counter
+    from itertools import product
+
+    from lab.decision_replay.evaluate import ideal_diagnostics
+
+    rows, detail = evaluate(0, 3, "selection", CachedScores(tmp_path, 4, scripted))
+    # Two of three rules per side. One helpful, one neutral and one harmful rule per side.
+    for r in rows:
+        if r["group"] == "ordinary":
+            idx = sorted({x["family"] for x in rows}).index(r["family"])
+            if r["arm"] == "forced":
+                r["ok"] = int(idx == 0)
+            if r["arm"] == "none":
+                r["ok"] = int(idx == 2)
+    report = ideal_diagnostics(rows, detail["banks"])["ordinary"]
+    ref = report["uniform_banks"]
+    assert ref["net_flips_vs_none"] == Counter(str(a + b) for a, b in product((-1, 0, 1), repeat=2))
+    assert ref["uplift_strict_wins"] + ref["ties"] + ref["uplift_strict_losses"] == ref["count"] == 9
+    assert all(v["n"] == 6 for v in report["arms"].values())
+    assert report["arms"]["ideal_uplift"]["correct"] == 2 + ref["uplift_net"]
+    # Changing actual routing cannot change ideal selection or the reference.
+    for r in rows:
+        if r["arm"] in SELECTORS:
+            r["ok"] = 1 - r["ok"]
+    changed = ideal_diagnostics(rows, detail["banks"])["ordinary"]
+    assert changed["arms"] == report["arms"] and changed["uniform_banks"] == ref
+    detail["banks"]["Cedar"]["uplift"][0] = "Slate/not-a-Cedar-rule/v1"
+    with pytest.raises(ValueError, match="scope"):
+        ideal_diagnostics(rows, detail["banks"])
