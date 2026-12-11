@@ -36,6 +36,7 @@ from pathlib import Path
 import torch
 
 from .. import align, data, extract, hooks, scoring, stats
+from ..memtok import _first_line, _strip_think
 from ..positions import aligned_positions, encode
 from ..runlog import Run
 from .common import anchor_texts, load_donors, load_host, short
@@ -73,7 +74,8 @@ def _answer(m, it, text, patch_spec=None, max_new=24) -> bool:
     if it.get("options"):
         opt = scoring.single_token_ids(m.tok, [" " + LETTERS[i] for i in range(len(it["options"]))])
         return int(scoring.option_scores(m, enc.input_ids, opt, patch_spec).argmax()) == it["answer_index"]
-    out = scoring.greedy(m, enc.input_ids, max_new, patch_spec).strip().split("\n")[0]
+    # Qwen3.5/3.6 can open with an empty <think> block; without this the first line is "<think>" and every answer is wrong.
+    out = _first_line(scoring.greedy(m, enc.input_ids, max_new, patch_spec))
     gold = _norm(it["answer"])
     return bool(gold) and gold in " ".join(_norm(out).split())
 
@@ -81,7 +83,7 @@ def _answer(m, it, text, patch_spec=None, max_new=24) -> bool:
 def _note(donor, it, max_new):
     p = ("Read the document. Write short notes that keep every fact, name, number and relation needed to answer "
          "questions about it.\n\nDocument:\n" + it["evidence"] + "\n\nNotes:")
-    return scoring.greedy(donor, encode(donor.tok, p).input_ids, max_new).strip()
+    return _strip_think(scoring.greedy(donor, encode(donor.tok, p).input_ids, max_new)).strip()
 
 
 def run(cfg):
