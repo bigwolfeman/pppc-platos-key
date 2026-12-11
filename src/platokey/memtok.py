@@ -16,6 +16,7 @@ models.same_vocab before you mix them.
 from __future__ import annotations
 
 import random
+import re
 from dataclasses import dataclass
 
 import torch
@@ -37,9 +38,25 @@ class Target:
 def write_questions(writer: Loaded, chunk: str, k: int, max_new: int = 256) -> list[str]:
     p = (f"Passage:\n{chunk}\n\nWrite {k} different questions that test understanding of this passage. "
          "Mix detail questions and questions about the gist. One question per line, no numbering.\nQuestions:\n")
-    out = scoring.greedy(writer, encode(writer.tok, p).input_ids, max_new)
+    out = _strip_think(scoring.greedy(writer, encode(writer.tok, p).input_ids, max_new))
     qs = [q.strip(" -*0123456789.").strip() for q in out.split("\n")]
     return [q for q in qs if q.endswith("?") and len(q) > 10][:k]
+
+
+def _strip_think(text: str) -> str:
+    """Qwen3.5/3.6 may open with an (often empty) <think> block, or a leading blank line, even in raw-text prompts.
+    Drop a closed block, and cut at an unclosed one. Found on the H100 smoke: the 27B teacher answered
+    '\\n\\n<think>\\n\\n</think>\\n\\n...' so the first line was empty and every target was dropped."""
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)
+    return text.split("<think>")[0]
+
+
+def _first_line(text: str) -> str:
+    """First non-empty line of the answer after removing think blocks."""
+    for line in _strip_think(text).split("\n"):
+        if line.strip():
+            return line.strip()
+    return ""
 
 
 def q_prompt(q: str) -> str:
@@ -51,7 +68,7 @@ def teacher_target(teacher: Loaded, context: str | None, q: str, topk: int, max_
     """Teacher answers q (greedy), then its per-token distributions over that answer are recorded."""
     pre = (f"Document:\n{context}\n\n" if context else "") + q_prompt(q)
     pre_ids = encode(teacher.tok, pre).input_ids
-    ans = scoring.greedy(teacher, pre_ids, max_answer).split("\n")[0].strip()
+    ans = _first_line(scoring.greedy(teacher, pre_ids, max_answer))
     if not ans:
         return None
     ans_ids = encode(teacher.tok, " " + ans).input_ids
