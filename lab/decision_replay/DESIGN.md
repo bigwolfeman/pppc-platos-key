@@ -57,3 +57,22 @@ restart and compare with uninterrupted run; disable and prove base identity
 ```
 
 These checks establish mechanics only. Choose the actual candidate, training schedule, retention criteria and deployment format in a new protocol after the earlier decision points. A later test of real action spans needs token masks, not training on A/B/C shortcuts.
+
+## Locked pilot details
+
+Two opaque scopes (Cedar, Slate), randomized opposite assignments for each family, identical work items and option order across twins. Six virtual file-discovery and six formatting families use executable postconditions. The pre-audit ledger has twelve adjudicated corrections per scope, one delayed, plus an ignored untrusted event. The available-at check is strict. Two separate replay requests per family and scope precede the audit. A later feedback wave flips six families in both scopes; score another item in every family. Immediate response to announced changes is tested, not discovery of hidden drift. Never adapt on audit outcomes. The task checks use public fixtures, not actual builds. The untrusted event is a plumbing check, not evidence of adversarial robustness.
+
+Use a plain, fixed `Answer:` prefix and first-token scores of ` A`, ` B` and ` C`, not generated reasoning or a multiple-choice judge. The actor sees only project, guidance, current request and choices. Decision pass = selected operation satisfies its postcondition. For the diagnostic `both_twins` count, both opposite projects must be correct on the same work item. A project-blind choice can be right on at most one of a pair of ordinary items. On exceptions both twins need the same special action. Counts use one independent resampling unit per family, not per choice or prompt. No cross-seed pooling.
+
+| Arm | Visible guidance and selection |
+|---|---|
+| `none` | Empty. The project name is present in all arms. |
+| `recent` | Most recently available trusted current rule in scope. |
+| `raw` | One lexically selected incident correction, not a structured rule. |
+| `instructions` | All current supplied rules in availability order. More tokens; cost comparator. |
+| `automatic` | One lexically selected rule from all current trusted records. |
+| `forced`, `wrong_twin` | Evaluator selects the correct family in this project or its opposite. Diagnostic only. |
+| `stale` | Same lexical reader but frozen at the first audit, not a forced obsolete match. |
+| `recency`, `random`, `surprise`, `uplift` | E2: four eligible records per scope selected by time, fixed random draw, historical verified-label surprise conditional on the three choices, or average historical correctness change from a forced rule. Same one-rule lexical reader. |
+
+Lexical matching uses request-only cosine on binary lowercase alphanumeric words after the fixed stop list in `protocol.py`. Abstain on zero, break ties by most recent availability. Scope and eligibility are determined before similarity; never use the hidden family for automatic routing. Controls share full rendered prompts and logits when identical. `family_hits` counts project/family matches, not version validity or causal benefit. The selector uses privileged **past** labels available in this simulator. It is not an online estimate from unobserved actions. Neither E1 nor E2 tests spontaneous rule extraction, nor do four slots imply exactly equal token counts.

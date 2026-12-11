@@ -27,8 +27,8 @@ The experiments in `lab/experiments/planned/` map onto the parts:
 
 | Part | Experiment |
 |---|---|
-| Format | [Frame transfer on hybrid host](../../../../lab/experiments/planned/2026-12-10-frame-transfer-hybrid-host.md) |
-| Writer -> reader through format | [Stronger donor state transplant](../../../../lab/experiments/planned/2026-12-10-stronger-donor-state-transplant.md), [Stronger reader evidence transfer](../../../../lab/experiments/planned/2026-12-10-stronger-reader-evidence-transfer.md) |
+| Format | [Frame transfer on hybrid host](../../../../lab/experiments/successes/2026-12-10-frame-transfer-hybrid-host.md) |
+| Writer -> reader through format | [Stronger donor state transplant](../../../../lab/experiments/refuted/2026-12-10-stronger-donor-state-transplant.md), [Stronger reader evidence transfer](../../../../lab/experiments/refuted/2026-12-10-stronger-reader-evidence-transfer.md) |
 | Writer for the memory carrier | [Stronger teacher memory tokens](../../../../lab/experiments/planned/2026-12-10-stronger-teacher-memory-tokens.md), [Fine-tune oracle imitation](../../../../lab/experiments/planned/2026-12-10-fine-tune-oracle-imitation.md) |
 | Store across host versions | [Memory portability across versions](../../../../lab/experiments/planned/2026-12-10-memory-portability-across-versions.md) |
 | Store addressing | [Consensus keys for concept matching](../../../../lab/experiments/planned/2026-12-10-consensus-keys-concept-matching.md) |

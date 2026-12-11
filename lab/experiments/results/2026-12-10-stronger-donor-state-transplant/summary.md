@@ -1,8 +1,8 @@
 # Stronger donor state transplant: summary
 
-Run: `python scripts/run.py task=transplant_loss models=qwen_9b_from_27b` on 2 x H100 (host Qwen3.5-9B on one GPU, donor Qwen3.6-27B on the other), 48 held-out documents per domain, donor depth = host depth (host layers 3, 7, 11, 15, 19 = depths 0.125 to 0.625; all five are full-attention layers). Run time 406 s. Data: this folder.
+Run: `python scripts/run.py task=transplant_loss models=qwen_9b_from_27b` on 2 x H100 (host Qwen3.5-9B on one GPU, donor Qwen3.6-27B on the other), 48 potentially overlapping documents per domain, donor depth = host depth (host layers 3, 7, 11, 15, 19 = depths 0.125 to 0.625; all five are full-attention layers). Run time 406 s. Data: this folder.
 
-Gates all held: `self` equals `native` to 0.000000 nats on all 8 gate documents per domain and depth; the mean-state floor is far worse than native (8.8 to 14.7 nats against 1.0 to 3.0); `random_rotation` recovery is 0.00 to 0.24 (near zero, never above the fitted maps). 97.9 to 99.6 percent of host positions were patched.
+Replay and floor checks (not independence): `self` equals `native` to 0.000000 nats on all 8 gate documents per domain and depth; the mean-state floor is far worse than native (8.8 to 14.7 nats against 1.0 to 3.0); `random_rotation` recovery is 0.00 to 0.24 (near zero, never above the fitted maps). 97.9 to 99.6 percent of host positions were patched.
 
 Host NLL with 27B states minus the host's own NLL (nats per token; negative = the 27B states predict the text better than the host's own states). 95% interval in brackets. n = 48 documents per cell.
 
@@ -18,4 +18,4 @@ Native host NLL: web 2.10, code 0.99, agent 3.02 nats per token.
 
 Not run (cut for budget): pooled multi-donor transplant (`models=qwen_9b_multi_donor`), which the second other-prediction needs.
 
-Verdict: not supported (see the filed experiment).
+Correction (2026-12-11): the original verdict is withdrawn. The document split was invalid. See the [corrected filing](../../refuted/2026-12-10-stronger-donor-state-transplant.md#results).
