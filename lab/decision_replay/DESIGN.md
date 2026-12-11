@@ -40,3 +40,20 @@ Keep old v2 consensus, teacher tokens, memory portability and article LoRA oracl
 ## Evidence standard
 
 Report numerator/denominator, paired rescues/losses, cost per net rescue, exceptions, wrong-project effect, retention and reversal separately. Bootstrap whole rule families with both projects attached; also show per-family effects. The interval describes these synthetic families under a resampling assumption, not population-level certainty. Shared templates, same model and correlated errors limit inference. One seed by default; more seeds measure sensitivity, not more independent projects. Separate constrained policy tests from end-to-end coding outcomes. No changes to prediction meaning after observing data.
+
+## Conditional training plumbing (D4–D5 only)
+
+No real-model adaptation is part of E1–E2. Build and test the following primitives on **random tiny models only**, without fitting to any benchmark labels. The scope check is external, not a learned policy. The projection branch is an additive low-rank update with scale one (equivalent to LoRA alpha = rank); the residual branch edits only the last valid prefill state. The full sequence cannot be the loss target. No merge, serialization of the base, recurrent-state writes or concurrent serving.
+
+```
+lock host in eval, no gradients; choose named linear projection OR decoder layer
+initialize FP32 factor A, zero B; require host identity at step zero
+for a verified one-token decision: recompute prefix, no cache, gate by scope
+    projection: add BAx to the linear output on prefill
+    residual: add BA rmsnorm(h) at last decision site only
+    minimize CE on the verified next action; detach hook after forward
+save factors and optimizer with host, shape, site and evidence digest
+restart and compare with uninterrupted run; disable and prove base identity
+```
+
+These checks establish mechanics only. Choose the actual candidate, training schedule, retention criteria and deployment format in a new protocol after the earlier decision points. A later test of real action spans needs token masks, not training on A/B/C shortcuts.

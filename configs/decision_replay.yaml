@@ -1,0 +1,18 @@
+# python -m lab.decision_replay.run   (default is CPU preflight, no model download)
+defaults:
+  - models: host_qwen35_9b
+  - _self_
+
+stage: preflight  # preflight | smoke | transfer | selection
+seed: 0
+batch_size: 4
+max_tokens: 2048
+root: ignored/decision-replay
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/decision-replay/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING

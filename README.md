@@ -10,6 +10,10 @@ This repo tests "Plato's Key" style maps (one rotation plus one scale between tw
 
 The host's weights never change. Data is public only.
 
+## Home continual learning
+
+For the single-host decision experiments start with the [operator handoff](lab/decision_replay/RUN.md), [test register](lab/decision_replay/DESIGN.md) and [research brief](lab/decision_replay/RESEARCH_PROMPT.md). They do not run the original two-GPU queue. Read the [holdout correction](REPORT.md) before interpreting historical loss results.
+
 ## Start
 
 An agent with GPUs starts at [docs/start-here.md](docs/start-here.md). Everyone else:
