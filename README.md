@@ -12,6 +12,8 @@ The host's weights never change. Data is public only.
 
 ## Home continual learning
 
+Next: [CPU-only exception rehearsal and writer checks](lab/home_followup/README.md). The [project history audit](lab/home_followup/SOURCES.md) did not qualify a confirmation cohort. No paid run is enabled.
+
 Read the [completed single-host pilot](lab/decision_replay/PILOT.md), [operator handoff](lab/decision_replay/RUN.md), [test register](lab/decision_replay/DESIGN.md) and [research brief](lab/decision_replay/RESEARCH_PROMPT.md). They do not run the original two-GPU queue. Read the [holdout correction](REPORT.md) before interpreting historical loss results.
 
 ## Start

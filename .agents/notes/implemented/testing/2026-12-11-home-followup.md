@@ -17,3 +17,5 @@ Reusing the old templates would measure sensitivity on a known pilot. Sampling t
 ## Consequences
 
 No real-data collection until a distinct reviewed change. Exact option accuracy is not end-to-end patch quality. Abort on a broken writer backend. Count an invalid answer as abstention, keep the case, and compare its unaided choice. Writer formatting can reject nonsense but does not check whether a plausible instruction follows from the correction. Review it before any use outside this laboratory.
+
+The development smoke showed that even a formatting example can supply the wrong action. Use only bracketed field descriptions, not an unrelated worked answer. Reject placeholder output, repeated fields and abstention markers inside any field. A missing or malformed note must not silently remove a decision from the denominator.

@@ -15,6 +15,7 @@ Pseudocode:
 
 from __future__ import annotations
 
+import re
 from collections.abc import Callable
 
 import torch
@@ -33,9 +34,8 @@ CONTRACT = (
     "condition plus alternative for an exception. Omit incident-specific names and numbers. "
     "If the usual action cannot be determined, return the single word ABSTAIN instead. "
     "If no exception is given, use NONE only in the EXCEPTION field.\n"
-    "Format example (unrelated; do not copy):\n"
-    "TRIGGER: sending a parcel\nACTION: use standard shipping\n"
-    "EXCEPTION: for urgent parcels, use express shipping\n"
+    "Required format, one line per field; replace all bracketed descriptions:\n"
+    "TRIGGER: [task type]\nACTION: [default action]\nEXCEPTION: [condition and alternative, or NONE]\n"
 )
 _OPEN, _CLOSE = "<<<INCIDENT", "INCIDENT>>>"
 
@@ -73,7 +73,7 @@ def parse(text: str) -> tuple[str, dict | str]:
             return "abstain_malformed", f"long {key.lower()}"
         fields[key.lower()] = value
     normalized = {k: " ".join(v.casefold().strip(" .!?:").split()) for k, v in fields.items()}
-    if any(not value or value == "abstain" for value in normalized.values()):
+    if any(not value or re.search(r"\babstain\b", value) for value in normalized.values()):
         return "abstain_missing", "absent field or nested abstention"
     if normalized["trigger"] == "none" or normalized["action"] == "none":
         return "abstain_missing", "trigger or action absent"
@@ -81,8 +81,8 @@ def parse(text: str) -> tuple[str, dict | str]:
         return "abstain_malformed", "duplicate fields"
     if normalized["exception"] == "none":
         fields["exception"] = ABSENT
-    if normalized["trigger"] == "sending a parcel" and normalized["action"] == "use standard shipping":
-        return "abstain_malformed", "copied format example"
+    if any("[" in value or "]" in value for value in normalized.values()):
+        return "abstain_malformed", "unfilled placeholder"
     return OK, fields
 
 

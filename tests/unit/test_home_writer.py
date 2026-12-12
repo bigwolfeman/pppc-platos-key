@@ -170,7 +170,8 @@ def test_generator_bound_validated_and_end_to_end():
         "TRIGGER: a correction was made.\nACTION: ABSTAIN\nEXCEPTION: NONE",
         "TRIGGER: use a rounded size.\nACTION: Use a rounded size\nEXCEPTION: NONE",
         "TRIGGER: a task\nACTION: abstain.\nEXCEPTION: NONE",
-        "TRIGGER: sending a parcel\nACTION: use standard shipping\nEXCEPTION: NONE",
+        "TRIGGER: [task type]\nACTION: a default\nEXCEPTION: NONE",
+        "TRIGGER: counting blank days\nACTION: use standard shipping\nEXCEPTION: for blank days, use ABSTAIN",
     ],
 )
 def test_no_empty_or_repeated_advice(text):
