@@ -1,5 +1,7 @@
 # pppc-platos-key
 
+**Continuing the home-learning research? Start with [HANDOFF.md](HANDOFF.md).** It links the findings, CPU replay and the next unrun test. The H100 queue below is a separate, paused program.
+
 Can different language models share one activation space well enough to carry a **memory** between them?
 
 This repo tests "Plato's Key" style maps (one rotation plus one scale between two models' hidden states) on a hybrid frozen host, **Qwen3.5-9B** (GatedDeltaNet plus attention). It asks three questions for a long-running memory system (PPPC):
@@ -12,7 +14,7 @@ The host's weights never change. Data is public only.
 
 ## Home continual learning
 
-Next: [CPU-only exception rehearsal and writer checks](lab/home_followup/README.md). The [project history audit](lab/home_followup/SOURCES.md) did not qualify a confirmation cohort. No paid run is enabled.
+Next: [test whether authority follows the reason](lab/experiments/planned/2026-12-11-authority-follows-evidence.md). See also [CPU-only exception rehearsal and writer checks](lab/home_followup/README.md). The [project history audit](lab/home_followup/SOURCES.md) did not qualify a confirmation cohort. No paid run is enabled.
 
 Read the [completed single-host pilot](lab/decision_replay/PILOT.md), [operator handoff](lab/decision_replay/RUN.md), [test register](lab/decision_replay/DESIGN.md) and [research brief](lab/decision_replay/RESEARCH_PROMPT.md). They do not run the original two-GPU queue. Read the [holdout correction](REPORT.md) before interpreting historical loss results.
 
@@ -25,7 +27,7 @@ An agent with GPUs starts at [docs/start-here.md](docs/start-here.md). Everyone 
 | [docs/constitution.md](docs/constitution.md) | goal, scope, principles |
 | [docs/reference/pppc-history.md](docs/reference/pppc-history.md) | what the parent program measured, including the "teacher limit" |
 | [docs/reference/literature.md](docs/reference/literature.md) | what the shared-geometry papers support, with per-paper summaries |
-| [lab/experiments/planned/](lab/experiments/planned/) | seven experiments with predictions written before any run |
+| [lab/experiments/planned/](lab/experiments/planned/) | unrun experiments with predictions written before measurement |
 | [lab/spikes/probe-bank/README.md](lab/spikes/probe-bank/README.md) | quick variants and GPU queue files |
 
 ## Quickstart

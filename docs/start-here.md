@@ -1,5 +1,7 @@
 # Start here (compute-machine agent)
 
+**Historical H100 procedure.** For the current home-learning work, use the [handoff](../HANDOFF.md). Do not launch these queues as part of that handoff.
+
 Tutorial. You are an agent on a machine with H100 GPUs. This repo was prepared for you by an orchestrator session that cannot run GPUs. Your job: run the experiments, throw many variants at the wall, file honest verdicts, and report back. Follow the steps in order.
 
 ## 1. Read (30 minutes, once per context window)
