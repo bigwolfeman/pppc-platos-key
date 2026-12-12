@@ -34,3 +34,7 @@ bootstrap 10,000 paired whole-family draws, seed zero
 ```
 
 Before spending, lock the independent cases, sample-size analysis, budget and no-leakage checks. Any extension reusing the old 24 families is exploratory only. Compare to a model reading the scope directly in text; a separate feature readout needs to earn its latency. No automated deployment.
+
+### Method lock · 2026-12-11, before observation
+
+Use [48 fresh families and the frozen self-cue protocol](../../self_cue/PROTOCOL.md). The direct text classifier, inconsistency gating, pooled base logits and intervention locations are diagnostics, not additions to the primary prediction. Score the two conditional text continuations for every case; hold scope estimates fixed before reading their scores. No deployment, no update to model weights.
