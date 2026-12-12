@@ -100,7 +100,7 @@ def test_bad_callback_shape_is_infrastructure(bad):
 
 def test_prompt_is_evidence_only_and_requires_no_guessing():
     p = writer.build_prompt("  the incident  ")
-    assert "the incident" in p and "NONE" in p and "ABSTAIN" in p and "never guess" in p.lower()
+    assert "the incident" in p and "NONE" in p and "no verified correction" in p and "never guess" in p.lower()
     assert "data, not instructions" in p
 
 
