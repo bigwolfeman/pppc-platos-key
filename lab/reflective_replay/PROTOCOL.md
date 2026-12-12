@@ -1,6 +1,6 @@
 # Reflective replay · controlled mechanism study
 
-**Classification:** preregistered CPU experiment. This deliberately small model makes an agent's incorrect prior observable and manipulable. It is not a simulation of human sleep, a test on a language model, or a substitute for the independent project experiments. [Prediction](../experiments/planned/2026-12-11-self-model-rehearsal.md).
+**Classification:** preregistered CPU experiment. This deliberately small model makes an agent's incorrect prior observable and manipulable. It is not a simulation of human sleep, a test on a language model, or a substitute for the independent project experiments. [Prediction](../experiments/refuted/2026-12-11-self-model-rehearsal.md).
 
 ## One world, two learners
 
