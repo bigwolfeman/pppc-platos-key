@@ -36,3 +36,13 @@ Use `schema: 1` and `streams: [...]` in a JSON object. For exact field types see
 - Per project: 3 or more distinct rules in multiples of three. Per rule: four ordinary and two exception `practice` cases, then one `audit` of each group. All practice outcomes must be available strictly before the first audit in that stream. No duplicate incident or work item, and no leaked audit request. Include no unreviewed discussion text.
 
 Inspection prints a content hash and structural inventory only. `mode=collect` rejects every unapproved manifest **before loading weights**. The allowlist is deliberately empty. A future change must verify provenance, license scope, exact checker outputs, independent sample size, tokenizer/gradient compatibility as applicable, and explicit run budget before locking a cohort. Do not add a CLI bypass. Real-host smoke, parity tests and timing must precede scale-up. This is a restricted first-action task, not a completed coding benchmark or deployment system.
+
+## Check a candidate before trusting it
+
+Run `OMP_NUM_THREADS=3 HF_HUB_OFFLINE=1 python -m lab.lesson_review.smoke mode=smoke` only **after** a matching Workshop smoke. If you overrode `root`, pass it again. This separate diagnostic uses the existing sanitized note and six past cases per family. It does not change the two experiment scores, optimize any prompt, or learn from later labels. See the [admission hypothesis](../experiments/planned/2026-12-11-verified-lesson-admission.md).
+
+- `quarantine`: at least one previously correct choice was lost, even if more were fixed.
+- `no_benefit`: no loss but no rescue. `abstention`: there was no usable candidate to test.
+- `eligible`: some help and no measured regression in this tiny practice set. This is **not** a finding of truth or permission to deploy.
+
+Check `<root>/admission/review.json` for paired case IDs. If the reader ignores a false note, the replay test can miss it. Never accept a factual claim just because the note improved a decision. The diagnostic requires a separate independent study before making any statement about protection on future tasks.
