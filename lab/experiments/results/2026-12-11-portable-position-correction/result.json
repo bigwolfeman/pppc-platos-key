@@ -1,0 +1,138 @@
+{
+  "counts": {
+    "debias": {
+      "pairs_both_correct": {
+        "k": 9,
+        "n": 192
+      },
+      "pairs_differ": {
+        "k": 24,
+        "n": 192
+      },
+      "pairs_stale": {
+        "k": 168,
+        "n": 192
+      },
+      "requests_correct": {
+        "k": 141,
+        "n": 384
+      }
+    },
+    "single": {
+      "pairs_both_correct": {
+        "k": 10,
+        "n": 192
+      },
+      "pairs_differ": {
+        "k": 24,
+        "n": 192
+      },
+      "pairs_stale": {
+        "k": 168,
+        "n": 192
+      },
+      "requests_correct": {
+        "k": 147,
+        "n": 384
+      }
+    },
+    "wrong_sign": {
+      "pairs_both_correct": {
+        "k": 7,
+        "n": 192
+      },
+      "pairs_differ": {
+        "k": 32,
+        "n": 192
+      },
+      "pairs_stale": {
+        "k": 160,
+        "n": 192
+      },
+      "requests_correct": {
+        "k": 142,
+        "n": 384
+      }
+    }
+  },
+  "letters": {
+    "balanced": {
+      "A": 133,
+      "B": 130,
+      "C": 121
+    },
+    "debias": {
+      "A": 271,
+      "B": 67,
+      "C": 46
+    },
+    "gold_under_I": {
+      "A": 128,
+      "B": 127,
+      "C": 129
+    },
+    "single": {
+      "A": 169,
+      "B": 102,
+      "C": 113
+    },
+    "single_all_six_orders": {
+      "A": 952,
+      "B": 678,
+      "C": 674
+    },
+    "unbalanced": {
+      "A": 140,
+      "B": 119,
+      "C": 125
+    },
+    "wrong_sign": {
+      "A": 45,
+      "B": 105,
+      "C": 234
+    }
+  },
+  "n_families": 64,
+  "primary": {
+    "above_zero": false,
+    "below_zero": false,
+    "hi": 0.01822916666666667,
+    "lo": -0.04947916666666666,
+    "mean": -0.015624999999999997,
+    "n": 64,
+    "request_gains_harms": {
+      "both_right": 109,
+      "both_wrong": 205,
+      "gains": 32,
+      "harms": 38
+    },
+    "unit": "family mean of request correctness (6 requests)",
+    "verdict": "inconclusive"
+  },
+  "prior": {
+    "bias": [
+      -0.31512225115740833,
+      0.07550274884259167,
+      0.2396195023148131
+    ],
+    "old_count": 1152,
+    "source_sha256": "10da3c2d25383bbe3b2a8e4afb345b3ed4f03ddea118abe83e96f6135796c95d",
+    "thin_margin": 1.0
+  },
+  "secondary": {
+    "above_zero": false,
+    "below_zero": false,
+    "hi": 0.04427083333333334,
+    "lo": -0.04947916666666667,
+    "mean": -0.0026041666666666644,
+    "n": 64,
+    "verdict": "inconclusive"
+  },
+  "sha256": {
+    "manifest.json": "26595827509e4930c6e630af03220c5952b48924737c60bcd3d6216b66866f2d",
+    "result.json": "fdff27cc0a9f4795d4d2d71c210fe653be296ea273626b52834fce26530781e3",
+    "rows.jsonl": "ddd40db7ad73e72b0cfe1bbf18e40855c379415b9dc2cff2368eee6421c24cc0"
+  },
+  "shared_grid": "../2026-12-11-invariant-decision-audit",
+  "source_commit": "862cc6128402a5b6eb31479711cca0a95db2b62f"
+}

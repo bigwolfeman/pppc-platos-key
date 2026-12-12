@@ -1,6 +1,6 @@
 # Experiment: Portable position correction
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-11
 Owner: PPPC home · one-pass calibration
@@ -31,3 +31,15 @@ count gains and harms; resample whole functions, 10,000 draws at seed zero
 ```
 
 Use the [shared prospective grid](../../invariance/PROTOCOL.md), 384 original requests in 64 families. It is not independent replication of the balanced-order experiment. The three stored scalars are calibration state, not a weight update. Check that changing old labels leaves the estimate fixed. Exclude every new audit score from the estimate.
+
+## Results
+
+[Full counts, offsets and shared scores](../results/2026-12-11-portable-position-correction/summary.md). The frozen historical subtraction solved 141/384 vs 147/384 without calibration: 32 fixes and 38 regressions. Addition solved 142/384. Although the correct answer was A on only 128 requests, subtraction selected it 271 times vs 169 before. The test used the same grid as the order audit, not an independent replication.
+
+## Verdict
+
+can't tell: historical correction minus unmodified first pass −1.56 percentage points, paired 95% interval [−4.95, +1.82] across 64 functions. This does not support adoption.
+
+## Updated hypothesis
+
+The historical offset is not an invariant property we can rely on across tasks. The larger [local reference transfer](../planned/2026-12-11-local-reference-transfer.md) plan repeats this comparison on independent domains and separately tests task-local history. No recalibration on the scored grid.
