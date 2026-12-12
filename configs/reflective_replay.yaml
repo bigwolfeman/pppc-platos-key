@@ -1,0 +1,6 @@
+# NumPy-only mechanism experiment; registered cohort size and seeds fixed by protocol.
+mode: smoke
+output: ignored/reflective-replay/${mode}
+hydra:
+  run:
+    dir: ignored/hydra/reflective-replay/${now:%Y-%m-%d_%H-%M-%S}
