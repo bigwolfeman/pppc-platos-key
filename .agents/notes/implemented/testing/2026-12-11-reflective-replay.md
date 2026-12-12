@@ -17,3 +17,5 @@ A second model's opinion cannot establish a causal fault. Reward maximization al
 ## Consequences
 
 A null result can separate diagnosis from the ability to act on it. A positive result establishes at most an effect inside this known family with observable intermediate states, not evidence that LLMs introspect or that dreams work this way. It does not authorize a new training run. Offline logging only, synthetic data, no GPUs.
+
+The [opposed-motion study](../../../../lab/reflective_replay/opposed.py) uses an independent seed block and recomputes predicted effects from reversed inputs. Simply negating an earlier output assumes the very symmetry at issue. Compare with the same top four repeated and with random opposites. The learner-centered fit checks dependence on the shared, well-calibrated nominal starting point.

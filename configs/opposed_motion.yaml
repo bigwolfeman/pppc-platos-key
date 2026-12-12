@@ -1,0 +1,5 @@
+mode: smoke
+output: ignored/opposed-motion/${mode}
+hydra:
+  run:
+    dir: ignored/hydra/opposed-motion/${now:%Y-%m-%d_%H-%M-%S}
