@@ -1,9 +1,9 @@
 # Experiment: Mirrored boundary audit
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-11
-Owner: PPPC home · next mechanism question, not scheduled
+Owner: PPPC home · mirrored comparison
 
 ## Question
 
@@ -38,3 +38,15 @@ Use full permutations of three clauses or a balanced Latin design that covers ev
 ### Method lock · 2026-12-11, before measurement
 
 [Shared protocol](../../why/PROTOCOL.md). Use all six clause permutations, two directions and two predicate forms. 48 fresh positive two-digit scalar scenarios, 24 prose and 24 code, half singleton. Primary comparison uses 96 repeated measurements per family, graded by **displayed numeric side** after reflection. Endpoint and far probes are separate.
+
+## Results
+
+[All clause permutations, controls and raw rows](../results/2026-12-11-mirrored-boundary-audit/summary.md). Errors one above 840/2,304 vs one below 1,081/2,304. The high side was harder only in the two orders with middle first. Chained minus conjunction gap −0.78 points [−4.08, +2.52]. The model got both members of 922/2,304 semantically equivalent mirror pairs right.
+
+## Verdict
+
+not supported: high minus low miss rate −10.46 percentage points [−16.28, −4.90], paired by 48 scenarios. The sign reversed under the locked design.
+
+## Updated hypothesis
+
+The earlier upper-edge error is not a transferable numeric prior. Clause position and the placement of a competing middle condition interact with the side being tested. Use fixed-fact perturbations before attributing errors to deficient numerical understanding. Do not write an upper-only correction.
