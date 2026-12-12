@@ -1,0 +1,50 @@
+{
+  "config": {
+    "batch_size": 4,
+    "max_tokens": 2048,
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/decision-replay",
+    "seed": 0,
+    "stage": "transfer",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "device": "NVIDIA L40S",
+  "dirty": false,
+  "fixture": {
+    "events": 38,
+    "families": 12,
+    "groups": {
+      "exception": 24,
+      "ordinary": 24,
+      "past": 48,
+      "retained": 12,
+      "reversed": 12
+    },
+    "lexical_action_only": [
+      8,
+      24
+    ],
+    "manifest_hash": "cdf9d50cea811052364502d6f8ef6ba0853e39f677347b3de19a2dbc81aa392b",
+    "max_baseline_chars": 1680,
+    "selection_rows_including_replay": 720,
+    "transfer_rows": 432
+  },
+  "git": "9f9f690a29c87dca0100a64aaa9e6fff6d3737c4",
+  "sources": "609880606df34db4f1e6414a3fa5ee7cda561b8c84b2c7642dc9bc133c383c9b",
+  "versions": {
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}

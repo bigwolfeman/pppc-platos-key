@@ -1,0 +1,43 @@
+{
+  "config": {
+    "batch_size": 4,
+    "max_tokens": 2048,
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/decision-replay",
+    "seed": 0,
+    "stage": "smoke",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "git": "9f9f690a29c87dca0100a64aaa9e6fff6d3737c4",
+  "manifest_sha256": "43528c1bb31b89fcb71fe2146337810b0074a66744f43fff5c29443c1a71f8ac",
+  "performance": {
+    "invocation_seconds": 131.881410718,
+    "new_prompts": 12,
+    "new_tokens": 2155,
+    "peak_allocated_bytes": 18282579968,
+    "scoring_seconds": 0.32717990700001565
+  },
+  "pins": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "selection": {},
+  "summary": {
+    "checked_prompts": 12,
+    "max_tokens": 337
+  }
+}
