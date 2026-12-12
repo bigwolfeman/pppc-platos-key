@@ -1,9 +1,9 @@
 # Experiment: Invariant decision audit
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-11
-Owner: PPPC home, no run approved
+Owner: PPPC home
 
 ## Question
 
@@ -38,3 +38,15 @@ Lock sample size, independent source checks, tie handling, exact prompts and bud
 ### Method lock · 2026-12-11, before measurement
 
 Use the [prospective protocol](../../invariance/PROTOCOL.md): 64 new synthetic functions, three verified pairs each, a prospectively selected three-cycle and pivot control. Primary outcome: 192 pair successes possible per arm, summarized by 64 family means. Rewordings and the held-out prediction check are separate. This tests constrained decisions, not deployment or the independent real-project cohort.
+
+## Results
+
+[Results, runtime and exact rows](../results/2026-12-11-invariant-decision-audit/summary.md). Each arm solved 14/192 pairs (three gains and three losses). Individual correctness was 153/384 vs 152/384. Balanced choices stayed unchanged across 157/192 necessary input changes. Held-order errors: 95/151 on disagreement vs 140/233 on unanimity. Reversing equivalent clauses changed 155/384 decisions.
+
+## Verdict
+
+can't tell: balanced minus pivot pair success 0.00 percentage points, paired 95% interval [−2.60, +2.60] across 64 functions. Neither a positive result nor proof of equality.
+
+## Updated hypothesis
+
+A reader can stabilize its answer without computing the relevant change. Factor execution from choice: the larger [conditioned order audit](../planned/2026-12-11-conditioned-order-audit.md) compares fresh unaided and checked-intermediate conditions. Do not extrapolate from the earlier retrospective cycle.

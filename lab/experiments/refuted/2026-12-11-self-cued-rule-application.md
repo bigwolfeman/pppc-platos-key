@@ -50,4 +50,4 @@ can't tell. Reversed self-text minus base +4.69 percentage points [−0.35, +9.9
 
 ## Updated hypothesis
 
-Use consistency as an intervention signal, not proof of correctness. In the reversed set, intervening only on order disagreement preserved all 85 gains and avoided 37 of 58 regressions. Even simpler, pooling six sets of baseline scores solved 92/96 requests, with six reads instead of one. Test [invariant decision audit](../planned/2026-12-11-invariant-decision-audit.md) on new cases before any persistent adapter.
+Use consistency as an intervention signal, not proof of correctness. In the reversed set, intervening only on order disagreement preserved all 85 gains and avoided 37 of 58 regressions. Even simpler, pooling six sets of baseline scores solved 92/96 requests, with six reads instead of one. Test [invariant decision audit](../refuted/2026-12-11-invariant-decision-audit.md) on new cases before any persistent adapter.

@@ -1,0 +1,819 @@
+{
+  "config": {
+    "batch_size": 8,
+    "max_tokens": 512,
+    "mode": "smoke",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/invariance",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "git": "862cc6128402a5b6eb31479711cca0a95db2b62f",
+  "labels": [
+    357,
+    417,
+    351
+  ],
+  "manifest_sha256": "fc1cd2b502541a21f3edfd7275a42f1b7c2d575a70cbe29b18f16ea3c80c0fc4",
+  "n_rows": 12,
+  "names": [
+    3605,
+    8432,
+    7592
+  ],
+  "peak_bytes": 18212619776,
+  "pin": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "results": {
+    "diagnostics": {
+      "methods": {
+        "balanced": {
+          "both": 0,
+          "broken": 0,
+          "correct": 4,
+          "fixed": 0,
+          "tokens": 3765,
+          "total": 12,
+          "vs_balanced": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2
+          },
+          "vs_single": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2
+          }
+        },
+        "name": {
+          "both": 0,
+          "broken": 2,
+          "correct": 4,
+          "fixed": 2,
+          "tokens": 1111,
+          "total": 12,
+          "vs_balanced": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2
+          },
+          "vs_single": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2
+          }
+        },
+        "selective": {
+          "both": 0,
+          "broken": 0,
+          "correct": 4,
+          "fixed": 0,
+          "tokens": 3765,
+          "total": 12,
+          "vs_balanced": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2
+          },
+          "vs_single": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2
+          }
+        },
+        "single": {
+          "both": 0,
+          "broken": 0,
+          "correct": 4,
+          "fixed": 0,
+          "tokens": 1255,
+          "total": 12,
+          "vs_balanced": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2
+          },
+          "vs_single": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2
+          }
+        }
+      },
+      "reread": 12,
+      "unbalanced_tokens": 3765
+    },
+    "summary": {
+      "alarm": {
+        "auroc_flag_predicts_h_error": 0.4166666666666667,
+        "confident_threshold": 0.9,
+        "flagged": {
+          "h_error_rate": 0.0,
+          "h_errors": 0,
+          "mistake_confidence_mean": null,
+          "mistakes_confident": {
+            "k": 0,
+            "n": 0
+          },
+          "n": 1
+        },
+        "rate_difference_flagged_minus_unflagged": -0.5454545454545454,
+        "unflagged": {
+          "h_error_rate": 0.5454545454545454,
+          "h_errors": 6,
+          "mistake_confidence_mean": 0.49260585105894655,
+          "mistakes_confident": {
+            "k": 0,
+            "n": 6
+          },
+          "n": 11
+        }
+      },
+      "bias": [
+        -0.31512225115740833,
+        0.07550274884259167,
+        0.2396195023148131
+      ],
+      "by_domain": {
+        "integer": {
+          "balanced_vs_unbalanced_pair_success": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 1,
+            "verdict": "inconclusive"
+          },
+          "debias_vs_single_request_correct": {
+            "above_zero": false,
+            "below_zero": true,
+            "hi": -0.16666666666666666,
+            "lo": -0.16666666666666666,
+            "mean": -0.16666666666666666,
+            "n": 1,
+            "verdict": "contradicted"
+          },
+          "methods": {
+            "balanced": {
+              "pairs_both_correct": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 2,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 1,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 2,
+                "n": 6
+              }
+            },
+            "debias": {
+              "pairs_both_correct": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 3,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 1,
+                "n": 6
+              }
+            },
+            "single": {
+              "pairs_both_correct": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 2,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 1,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 2,
+                "n": 6
+              }
+            },
+            "unbalanced": {
+              "pairs_both_correct": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 1,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 2,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 3,
+                "n": 6
+              }
+            },
+            "wrong_sign": {
+              "pairs_both_correct": {
+                "k": 1,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 2,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 1,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 4,
+                "n": 6
+              }
+            }
+          },
+          "n_families": 1
+        },
+        "string": {
+          "balanced_vs_unbalanced_pair_success": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 1,
+            "verdict": "inconclusive"
+          },
+          "debias_vs_single_request_correct": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 1,
+            "verdict": "inconclusive"
+          },
+          "methods": {
+            "balanced": {
+              "pairs_both_correct": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 3,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 2,
+                "n": 6
+              }
+            },
+            "debias": {
+              "pairs_both_correct": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 3,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 2,
+                "n": 6
+              }
+            },
+            "single": {
+              "pairs_both_correct": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 3,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 2,
+                "n": 6
+              }
+            },
+            "unbalanced": {
+              "pairs_both_correct": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 0,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 3,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 2,
+                "n": 6
+              }
+            },
+            "wrong_sign": {
+              "pairs_both_correct": {
+                "k": 1,
+                "n": 3
+              },
+              "pairs_differ": {
+                "k": 2,
+                "n": 3
+              },
+              "pairs_stale": {
+                "k": 1,
+                "n": 3
+              },
+              "requests_correct": {
+                "k": 4,
+                "n": 6
+              }
+            }
+          },
+          "n_families": 1
+        }
+      },
+      "gains_harms": {
+        "balanced_vs_unbalanced_requests": {
+          "both_right": 4,
+          "both_wrong": 7,
+          "gains": 0,
+          "harms": 1
+        },
+        "debias_vs_single_pairs": {
+          "both_right": 0,
+          "both_wrong": 6,
+          "gains": 0,
+          "harms": 0
+        },
+        "flips_vs_U_note": "balanced_vs_unbalanced_requests gains=fixed by B, harms=broken by B; pair-level in primary.balanced_vs_unbalanced_pair_success.pair_gains_harms",
+        "wrong_sign_vs_single_requests": {
+          "both_right": 4,
+          "both_wrong": 4,
+          "gains": 4,
+          "harms": 0
+        }
+      },
+      "letters": {
+        "balanced": {
+          "A": 7,
+          "B": 2,
+          "C": 3
+        },
+        "debias": {
+          "A": 10,
+          "B": 2,
+          "C": 0
+        },
+        "gold_under_I": {
+          "A": 4,
+          "B": 3,
+          "C": 5
+        },
+        "single": {
+          "A": 7,
+          "B": 2,
+          "C": 3
+        },
+        "single_all_six_orders": {
+          "A": 26,
+          "B": 23,
+          "C": 23
+        },
+        "unbalanced": {
+          "A": 6,
+          "B": 3,
+          "C": 3
+        },
+        "wrong_sign": {
+          "A": 4,
+          "B": 3,
+          "C": 5
+        }
+      },
+      "methods": {
+        "balanced": {
+          "pairs_both_correct": {
+            "k": 0,
+            "n": 6
+          },
+          "pairs_differ": {
+            "k": 2,
+            "n": 6
+          },
+          "pairs_stale": {
+            "k": 4,
+            "n": 6
+          },
+          "requests_correct": {
+            "k": 4,
+            "n": 12
+          }
+        },
+        "debias": {
+          "pairs_both_correct": {
+            "k": 0,
+            "n": 6
+          },
+          "pairs_differ": {
+            "k": 0,
+            "n": 6
+          },
+          "pairs_stale": {
+            "k": 6,
+            "n": 6
+          },
+          "requests_correct": {
+            "k": 3,
+            "n": 12
+          }
+        },
+        "single": {
+          "pairs_both_correct": {
+            "k": 0,
+            "n": 6
+          },
+          "pairs_differ": {
+            "k": 2,
+            "n": 6
+          },
+          "pairs_stale": {
+            "k": 4,
+            "n": 6
+          },
+          "requests_correct": {
+            "k": 4,
+            "n": 12
+          }
+        },
+        "unbalanced": {
+          "pairs_both_correct": {
+            "k": 0,
+            "n": 6
+          },
+          "pairs_differ": {
+            "k": 1,
+            "n": 6
+          },
+          "pairs_stale": {
+            "k": 5,
+            "n": 6
+          },
+          "requests_correct": {
+            "k": 5,
+            "n": 12
+          }
+        },
+        "wrong_sign": {
+          "pairs_both_correct": {
+            "k": 2,
+            "n": 6
+          },
+          "pairs_differ": {
+            "k": 4,
+            "n": 6
+          },
+          "pairs_stale": {
+            "k": 2,
+            "n": 6
+          },
+          "requests_correct": {
+            "k": 8,
+            "n": 12
+          }
+        }
+      },
+      "n_boot": 10000,
+      "n_families": 2,
+      "n_pairs": 6,
+      "n_requests": 12,
+      "primary": {
+        "balanced_vs_unbalanced_pair_success": {
+          "above_zero": false,
+          "below_zero": false,
+          "hi": 0.0,
+          "lo": 0.0,
+          "mean": 0.0,
+          "n": 2,
+          "pair_gains_harms": {
+            "both_right": 0,
+            "both_wrong": 6,
+            "gains": 0,
+            "harms": 0
+          },
+          "unit": "family mean of pair success (3 pairs)",
+          "verdict": "inconclusive"
+        },
+        "debias_vs_single_request_correct": {
+          "above_zero": false,
+          "below_zero": false,
+          "hi": 0.0,
+          "lo": -0.16666666666666666,
+          "mean": -0.08333333333333333,
+          "n": 2,
+          "request_gains_harms": {
+            "both_right": 2,
+            "both_wrong": 7,
+            "gains": 1,
+            "harms": 2
+          },
+          "unit": "family mean of request correctness (6 requests)",
+          "verdict": "inconclusive"
+        }
+      },
+      "secondary": {
+        "balanced_vs_single_pair_success": {
+          "above_zero": false,
+          "below_zero": false,
+          "hi": 0.0,
+          "lo": 0.0,
+          "mean": 0.0,
+          "n": 2,
+          "verdict": "inconclusive"
+        },
+        "balanced_vs_unbalanced_request_correct": {
+          "above_zero": false,
+          "below_zero": false,
+          "hi": 0.0,
+          "lo": -0.16666666666666669,
+          "mean": -0.08333333333333334,
+          "n": 2,
+          "verdict": "inconclusive"
+        },
+        "debias_vs_single_pair_success": {
+          "above_zero": false,
+          "below_zero": false,
+          "hi": 0.0,
+          "lo": 0.0,
+          "mean": 0.0,
+          "n": 2,
+          "verdict": "inconclusive"
+        },
+        "debias_vs_wrong_sign_request_correct": {
+          "above_zero": false,
+          "below_zero": true,
+          "hi": -0.3333333333333333,
+          "lo": -0.5,
+          "mean": -0.41666666666666663,
+          "n": 2,
+          "verdict": "contradicted"
+        },
+        "unbalanced_vs_single_pair_success": {
+          "above_zero": false,
+          "below_zero": false,
+          "hi": 0.0,
+          "lo": 0.0,
+          "mean": 0.0,
+          "n": 2,
+          "verdict": "inconclusive"
+        }
+      },
+      "seed": 0,
+      "ties": {
+        "balanced": {
+          "k": 0,
+          "n": 12
+        },
+        "clause": {
+          "k": 0,
+          "n": 12
+        },
+        "debias": {
+          "k": 0,
+          "n": 12
+        },
+        "rename": {
+          "k": 0,
+          "n": 12
+        },
+        "single": {
+          "k": 1,
+          "n": 12
+        },
+        "unbalanced": {
+          "k": 0,
+          "n": 12
+        },
+        "view": {
+          "k": 1,
+          "n": 12
+        },
+        "wrong_sign": {
+          "k": 0,
+          "n": 12
+        }
+      },
+      "variants": {
+        "clause": {
+          "consistent_with_plain_balanced_pairs": {
+            "k": 1,
+            "n": 6
+          },
+          "consistent_with_plain_balanced_requests": {
+            "k": 4,
+            "n": 12
+          },
+          "correct_vs_plain_balanced_requests": {
+            "both_right": 2,
+            "both_wrong": 4,
+            "gains": 4,
+            "harms": 2
+          },
+          "pair_success_minus_plain_balanced": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.3333333333333333,
+            "lo": 0.0,
+            "mean": 0.16666666666666666,
+            "n": 2,
+            "verdict": "inconclusive"
+          },
+          "pairs_both_correct": {
+            "k": 1,
+            "n": 6
+          },
+          "pairs_differ": {
+            "k": 3,
+            "n": 6
+          },
+          "requests_correct": {
+            "k": 6,
+            "n": 12
+          }
+        },
+        "rename": {
+          "consistent_with_plain_balanced_pairs": {
+            "k": 5,
+            "n": 6
+          },
+          "consistent_with_plain_balanced_requests": {
+            "k": 11,
+            "n": 12
+          },
+          "correct_vs_plain_balanced_requests": {
+            "both_right": 4,
+            "both_wrong": 7,
+            "gains": 1,
+            "harms": 0
+          },
+          "pair_success_minus_plain_balanced": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2,
+            "verdict": "inconclusive"
+          },
+          "pairs_both_correct": {
+            "k": 0,
+            "n": 6
+          },
+          "pairs_differ": {
+            "k": 1,
+            "n": 6
+          },
+          "requests_correct": {
+            "k": 5,
+            "n": 12
+          }
+        },
+        "view": {
+          "consistent_with_plain_balanced_pairs": {
+            "k": 5,
+            "n": 6
+          },
+          "consistent_with_plain_balanced_requests": {
+            "k": 11,
+            "n": 12
+          },
+          "correct_vs_plain_balanced_requests": {
+            "both_right": 4,
+            "both_wrong": 7,
+            "gains": 1,
+            "harms": 0
+          },
+          "pair_success_minus_plain_balanced": {
+            "above_zero": false,
+            "below_zero": false,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2,
+            "verdict": "inconclusive"
+          },
+          "pairs_both_correct": {
+            "k": 0,
+            "n": 6
+          },
+          "pairs_differ": {
+            "k": 1,
+            "n": 6
+          },
+          "requests_correct": {
+            "k": 5,
+            "n": 12
+          }
+        }
+      }
+    }
+  },
+  "rows_sha256": "1193067f1303cf8227724543a9def687f33da212746ebe3ee629b450f66780d4",
+  "score_seconds": 3.7232516650000207,
+  "seconds": 138.292112741,
+  "timings": {
+    "held": {
+      "n": 12,
+      "new": 12,
+      "seconds": 0.19134853600002089,
+      "tokens": 1255
+    },
+    "main": {
+      "n": 60,
+      "new": 60,
+      "seconds": 1.7774714470000106,
+      "tokens": 6275
+    },
+    "name": {
+      "n": 12,
+      "new": 12,
+      "seconds": 0.1852445199999977,
+      "tokens": 1111
+    },
+    "views": {
+      "n": 108,
+      "new": 108,
+      "seconds": 1.5580199279999931,
+      "tokens": 11331
+    }
+  }
+}
