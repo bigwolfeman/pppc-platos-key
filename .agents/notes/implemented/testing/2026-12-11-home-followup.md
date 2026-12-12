@@ -1,0 +1,19 @@
+# Agent Note: Verify practice before audit
+
+Status: implemented
+
+## Problem
+
+The [first pilot](../../../../lab/decision_replay/PILOT.md) supplied rules and valued them on ordinary decisions. It cannot establish whether a writer extracts useful guidance from past corrections or whether mixed practice helps. Those comparisons need independent data and must not inherit the first pilot's templates as confirmation.
+
+## Decision
+
+Implement the [two comparisons](../../../../lab/home_followup/PROTOCOL.md) in a separate lab directory. Reuse the pinned, frozen host loader and three-label reader. The input inspector only validates structure; the checked-in approved-cohort set is empty. Never treat manifest assertions as licensing or independence proof. The development command uses synthetic cases and the small CPU model, with no inferential intervals. Save sanitized writer decisions before the audit, then verify results from cached notes, token counts and prompt scores. Offline verification detects accidental mixing, not forged provenance.
+
+## Alternatives considered
+
+Reusing the old templates would measure sensitivity on a known pilot. Sampling thousands of prompts from one repo would not increase the independent project count. Training a sidecar now would conflate ability to extract a rule with ability to use it. A model judge could mistake a fluent summary for a useful correction. Use externally checked choices and keep both harm and benefit visible.
+
+## Consequences
+
+No real-data collection until a distinct reviewed change. Exact option accuracy is not end-to-end patch quality. Abort on a broken writer backend. Count an invalid answer as abstention, keep the case, and compare its unaided choice. Writer formatting can reject nonsense but does not check whether a plausible instruction follows from the correction. Review it before any use outside this laboratory.

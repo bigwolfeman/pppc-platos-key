@@ -1,0 +1,18 @@
+defaults:
+  - models: cpu_qwen35_08b
+  - _self_
+
+mode: check  # check | inspect | smoke | verify | collect (requires a reviewed manifest lock)
+manifest: null
+root: ignored/home-followup
+batch_size: 4
+max_tokens: 2048
+seed: 0
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/home-followup/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING

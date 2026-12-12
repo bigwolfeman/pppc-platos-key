@@ -10,3 +10,23 @@ count gained and broken decisions by scope and condition; resample whole indepen
 ```
 
 Implementation and engineering tests only until explicit sample-size, provenance, budget and checker review. Each stream has at least three rules, divisible by three, and each rule has four ordinary plus two exception practice cases, then one audit case of each kind. Rule evidence predates all its practice. All practice outcomes must be available before any audit, never train on audit feedback. Trusted external adjudication supplies the unique verified action; model output is data, never code. A smoke is not a verdict.
+
+## Analysis and stopping contract
+
+For both comparisons estimate the mean **within-project accuracy change**, with one vote per independent project regardless of its number of decisions. Average ordinary and exception cases equally; each verified family has one audit case of each type. Count raw paired gains and losses as diagnostics; never pool prompt rows across arms as trials. Use a paired 95% percentile bootstrap over project effects, 10,000 draws, seed 0. An interval crossing zero is inconclusive, not equivalence. Never compute an inferential interval for the engineering fixture.
+
+Replay: spend four paired probes per rule per policy. Mixed shares the earliest two ordinary probes and adds the two exception probes; ordinary uses all four ordinary. Surprise uses verified-action NLL among the same three options without a note on the four ordinary probes. Candidate policy costs are accounted as if run separately, even though identical prompts share one score. Use descending priority then latest available rule then stable ID; report ties. In each bank, a missing rule means no context, not the nearest irrelevant note. Every arm sees the same fresh task prefix and options. A fixed seed controls option order independently of the verified action.
+
+Writer: force the family and use only a historical incident to produce a note. Freeze generated notes before scoring audit decisions. Compare raw vs generated at the same 192-token cap, plus no memory and curated controls. Count input and generated tokens, parse status, actual visible lengths and abstentions; do not filter out poor extractions. A generated note over budget counts as abstention. An oversized raw or curated input invalidates the stream before any generation. Never execute suggestions. This is an extraction test, not a fine-tune.
+
+## Planning sensitivity, not a power claim
+
+The first pilot has only one dependent pair of projects and cannot estimate between-project variability. For a transparent planning exercise, suppose a paired project effect has SD s. For a two-sided 5% test at 80% nominal power against change d, the normal approximation needs ceil(((1.96 + 0.842) s / d)^2) independent projects. This is not a guarantee for discrete outcomes or bootstrap coverage.
+
+| Hypothetical SD | Detect 10 percentage points | Detect 5 percentage points |
+|---|---:|---:|
+| 0.10 | 8 | 32 |
+| 0.15 | 18 | 71 |
+| 0.20 | 32 | 126 |
+
+Provisional planning case: 32 separate projects for a 10-point effect if s=0.20, at least three rules per project. That is 96 historical rules and 768 distinct decision episodes before adding any replication. The effect is a planning target, **not** a verdict threshold. A real proposal must justify its independent unit, dependence among forks and shared maintainers, detectable effect and cost using separate development data before locking n. If an adequate stream is unavailable, report feasibility only; never substitute repetitions, a synthetic benchmark, or a smaller paid study without a new design.
