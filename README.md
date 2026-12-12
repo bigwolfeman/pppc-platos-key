@@ -64,3 +64,7 @@ The repo follows the [AI project template](https://github.com/bigwolfeman/ai-pro
 ## Self-cued decisions · frozen 9B
 
 The [self-cue report](lab/experiments/results/2026-12-11-self-cued-rule-application/summary.md) separates reading a condition, acting on a cue, detecting order dependence and pooling scores. The main result is inconclusive. Gated and pooled results are diagnostics, not a learned memory.
+
+## Does the decision follow the input? · frozen 9B
+
+The [matched order audit](lab/experiments/results/2026-12-11-invariant-decision-audit/summary.md) and [historical calibration](lab/experiments/results/2026-12-11-portable-position-correction/summary.md) share one verified grid; both were inconclusive. [Post hoc score differences](lab/spikes/paired-drift/NOTES.md) motivate a [test of local references](lab/experiments/planned/2026-12-11-local-reference-transfer.md) on independently sampled histories. No model change or deployment.
