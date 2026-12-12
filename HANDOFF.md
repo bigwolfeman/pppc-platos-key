@@ -46,7 +46,7 @@ uv venv --python 3.12
 source .venv/bin/activate
 uv pip install '.[dev]'
 # Always activate the environment first; legacy tests spawn `python`.
-export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}" OMP_NUM_THREADS=2 HF_HUB_OFFLINE=1
+export PYTHONPATH="$PWD:$PWD/src${PYTHONPATH:+:$PYTHONPATH}" OMP_NUM_THREADS=2 HF_HUB_OFFLINE=1
 python scripts/verify_template.py
 python -m pytest tests -q -m 'not gpu'
 D="$PWD/lab/experiments/results"
