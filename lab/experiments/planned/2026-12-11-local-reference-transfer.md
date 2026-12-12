@@ -35,3 +35,7 @@ bootstrap within-family differences over families, 10000 draws seed 0
 ```
 
 Freeze history before drawing future outcomes. No finite balanced pool from which future class counts follow by elimination. Prefer a separate test sequence of naturally skewed inputs and controls for stale conventions. Report historic class skew only after collection. Include independently generated same-action and changed-action probe pairs with matched edit distances as diagnostics separate from the primary unfiltered stream. Measure correct stability, joint success, rescue and harm, ties and amortized prompt costs. Use two independent checkers, not the actor's own answer. Include an executable tool ceiling and raw vs checked intermediate to separate competence from action readout. Lock generators, fingerprints, number of queries, tie policy, sensitivity analysis, smoke and budget before funding. No reuse of the pilot's stimuli; no training or user data.
+
+### Method lock · 2026-12-11, before measurement
+
+[Detailed prospective protocol](../../local_reference/PROTOCOL.md). 128 synthetic rules, four histories each, eight independently drawn future inputs each after process reset. The only primary is 1,024 single-pass name decisions, aggregated by rule. Native chat, verified intermediate, skew, stale-binding and matched same/different-action probes are controls. One capped L40S, no training.

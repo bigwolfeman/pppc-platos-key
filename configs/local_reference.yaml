@@ -1,0 +1,16 @@
+defaults:
+  - models: host_qwen35_9b
+  - _self_
+mode: check
+seed: 0
+batch_size: 16
+max_tokens: 512
+root: ignored/local_reference
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/local_reference/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
