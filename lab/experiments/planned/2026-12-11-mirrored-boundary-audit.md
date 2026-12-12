@@ -34,3 +34,7 @@ average within family before testing; resample independent families in pairs, 10
 ```
 
 Use full permutations of three clauses or a balanced Latin design that covers every clause in every position, locked before collection. Hold digit length, signs, widths and tokens as comparable as possible. Use independent validation for each equivalence; check semantic stability under reflection and sensitivity to genuine changes separately. Include cases where the center is a singleton, cases where it is not, and equivalent coding-style predicates outside the routing template. Freeze count, sources, tie rules, stimulus hash, sensitivity and cost before running. Observed asymmetries are not evidence for a learned skill. For deployment a deterministic checker on an available scalar is the serious reference, not another model call.
+
+### Method lock · 2026-12-11, before measurement
+
+[Shared protocol](../../why/PROTOCOL.md). Use all six clause permutations, two directions and two predicate forms. 48 fresh positive two-digit scalar scenarios, 24 prose and 24 code, half singleton. Primary comparison uses 96 repeated measurements per family, graded by **displayed numeric side** after reflection. Endpoint and far probes are separate.

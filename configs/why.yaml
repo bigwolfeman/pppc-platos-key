@@ -1,0 +1,16 @@
+defaults:
+  - models: host_qwen35_9b
+  - _self_
+mode: check
+seed: 0
+batch_size: 16
+max_tokens: 512
+root: ignored/why
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/why/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
