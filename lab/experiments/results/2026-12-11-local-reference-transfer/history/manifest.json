@@ -1,0 +1,35 @@
+{
+  "contract": {
+    "config": {
+      "batch_size": 16,
+      "max_tokens": 512,
+      "models": {
+        "donors": [],
+        "host": {
+          "device": "cuda:0",
+          "dtype": "bfloat16",
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "root": "ignored/local_reference",
+      "seed": 0,
+      "wandb": {
+        "mode": "disabled"
+      }
+    },
+    "device": "NVIDIA L40S",
+    "git": "fcb7fa2edd8ff412a739fd2bcdfa820cbad09139",
+    "versions": {
+      "hydra-core": "1.3.8",
+      "numpy": "2.5.5",
+      "torch": "2.15.0+cu132",
+      "transformers": "5.27.0"
+    }
+  },
+  "inventory": "eba77bfbb71e68e6196bb3ee7b12e63332dc8f4c66d18c479eff149ccde7c05e",
+  "memory": null,
+  "phase": "history",
+  "prompts": "159b6fcd8c62947c3a241ac803306943cebec4e3af083697ef542095e8f08872",
+  "source": "6b3ffc6d02da36008566ef88b8813ee2ddd2c13111d8fbb0f535ad7ce8d19c77"
+}

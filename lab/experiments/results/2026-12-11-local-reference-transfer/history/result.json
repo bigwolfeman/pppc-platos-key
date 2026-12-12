@@ -1,0 +1,44 @@
+{
+  "manifest": "0b156bfb484b05bf431c932feb26e13b759d3f484c0c0e3be579a7f40fdcdb98",
+  "memory": "5c604b807ac1038761e3d54fb90feb064f4730d59c1fe22beda435f20d3b051c",
+  "model": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "n": 512,
+  "peak_bytes": 18935223808,
+  "scores": "a45a794326ee72e74262a08bcfbfcd7c870abd26a3db658c30ab5d4cbbad367b",
+  "seconds": 21.220561748999984,
+  "slots": 1024,
+  "stages": {
+    "chat": {
+      "checksum": "1b7be3fc6c2b492294859581a615976bd49bfba7337659aef7d7ea96ef319654",
+      "fresh": 512,
+      "ids": [
+        5844,
+        10025,
+        18978
+      ],
+      "seconds": 10.838736487000006,
+      "tokens": 73412,
+      "unique": 512
+    },
+    "name": {
+      "checksum": "571388bcb2efaccc023e3c9e03ac68a9ea541a43d58e612205d142832d114c0e",
+      "fresh": 512,
+      "ids": [
+        3605,
+        8432,
+        7592
+      ],
+      "seconds": 10.33671425899999,
+      "tokens": 68804,
+      "unique": 512
+    }
+  },
+  "started_at": 1797050844.5602193
+}

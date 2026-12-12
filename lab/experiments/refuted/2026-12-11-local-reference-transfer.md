@@ -1,9 +1,9 @@
 # Experiment: Local reference transfer
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-11
-Owner: PPPC home · prospective follow-up, not scheduled
+Owner: PPPC home · independent history pilot
 
 ## Question
 
@@ -39,3 +39,15 @@ Freeze history before drawing future outcomes. No finite balanced pool from whic
 ### Method lock · 2026-12-11, before measurement
 
 [Detailed prospective protocol](../../local_reference/PROTOCOL.md). 128 synthetic rules, four histories each, eight independently drawn future inputs each after process reset. The only primary is 1,024 single-pass name decisions, aggregated by rule. Native chat, verified intermediate, skew, stale-binding and matched same/different-action probes are controls. One capped L40S, no training.
+
+## Results
+
+[Full comparisons, smoke, prior, raw rows and replay](../results/2026-12-11-local-reference-transfer/summary.md). Corrected one-pass names 382/1,024 vs unmodified 375/1,024, with 231 gains and 224 losses. Subtraction with unrelated references scored 373/1,024. Old letter correction 364 vs 373/1,024. The local name correction switched actions on 49/128 probes that required a switch and 50/128 that required stability. Native chat improved from 369 to 925/1,024 when given a checked intermediate, a privileged diagnostic.
+
+## Verdict
+
+can't tell: local minus raw +0.68 percentage points [−3.81, +5.18] by paired bootstrap of 128 functions. There is no dependable overall advantage here. The skew probe is not a substitute for the primary outcome.
+
+## Updated hypothesis
+
+Subtracting a shared reference changes which action tends to win, but need not help identify when it should win. Disentangle computation from conditional application and keep the default unchanged. The [larger replication](../planned/2026-12-11-reference-precision-replication.md) needs about 600 independent families for three-point sensitivity and is deferred. Do not train on a synthetic gain from always pushing the actor to switch.

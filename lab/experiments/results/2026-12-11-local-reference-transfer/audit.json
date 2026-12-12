@@ -1,0 +1,44 @@
+{
+  "exposure_counts": {
+    "0": {
+      "broken": 32,
+      "fixed": 43,
+      "local": 71,
+      "n": 186,
+      "raw": 60
+    },
+    "1": {
+      "broken": 65,
+      "fixed": 93,
+      "local": 137,
+      "n": 364,
+      "raw": 109
+    },
+    "2": {
+      "broken": 104,
+      "fixed": 74,
+      "local": 135,
+      "n": 371,
+      "raw": 165
+    },
+    "3": {
+      "broken": 22,
+      "fixed": 18,
+      "local": 34,
+      "n": 92,
+      "raw": 38
+    },
+    "4": {
+      "broken": 1,
+      "fixed": 3,
+      "local": 5,
+      "n": 11,
+      "raw": 3
+    }
+  },
+  "no_top_ties": {
+    "local": 282,
+    "n": 740,
+    "raw": 268
+  }
+}
