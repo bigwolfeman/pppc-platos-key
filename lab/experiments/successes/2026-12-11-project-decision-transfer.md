@@ -59,4 +59,4 @@ supported. Automatic vs no memory: 18/24 vs 9/24; +37.5 percentage points, paire
 
 ## Updated hypothesis
 
-Explicit scoped rules affect decisions after context reset; retrieving the right text is not enough to guarantee correct application. Use the full current bank as the accuracy comparator and a single retrieved rule as the cheaper comparator. The [write-selection experiment](../planned/2026-12-11-counterfactual-write-selection.md) tests a tighter store.
+Explicit scoped rules affect decisions after context reset; retrieving the right text is not enough to guarantee correct application. Use the full current bank as the accuracy comparator and a single retrieved rule as the cheaper comparator. The [write-selection experiment](../refuted/2026-12-11-counterfactual-write-selection.md) tests a tighter store.
