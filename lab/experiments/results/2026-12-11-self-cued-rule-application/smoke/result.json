@@ -1,0 +1,2708 @@
+{
+  "analysis": {
+    "all_orders_correct": {
+      "base": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "copy15": {
+        "original": {
+          "all": {
+            "k": 0,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        }
+      },
+      "copy7": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        }
+      },
+      "default_text": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "direct_text": {
+        "original": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "exception_text": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        }
+      },
+      "gated_direct_text": {
+        "original": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "gated_self_text": {
+        "original": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "neutral": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "opposite_text": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "oracle_text": {
+        "original": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "projection": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "self": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 0,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "self_text": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        }
+      }
+    },
+    "arms": {
+      "base": {
+        "original": {
+          "all": {
+            "k": 10,
+            "n": 12
+          },
+          "exception": {
+            "k": 4,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 10,
+            "n": 12
+          },
+          "exception": {
+            "k": 4,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "copy15": {
+        "original": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 5,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 4,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 10,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 4,
+            "n": 6
+          }
+        }
+      },
+      "copy7": {
+        "original": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 3,
+            "n": 6
+          }
+        }
+      },
+      "default_text": {
+        "original": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 3,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 3,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "direct_text": {
+        "original": {
+          "all": {
+            "k": 12,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 12,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "exception_text": {
+        "original": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 3,
+            "n": 6
+          }
+        }
+      },
+      "gated_direct_text": {
+        "original": {
+          "all": {
+            "k": 12,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 12,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "gated_self_text": {
+        "original": {
+          "all": {
+            "k": 12,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 12,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "neutral": {
+        "original": {
+          "all": {
+            "k": 11,
+            "n": 12
+          },
+          "exception": {
+            "k": 5,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 10,
+            "n": 12
+          },
+          "exception": {
+            "k": 4,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "opposite_text": {
+        "original": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 3,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 3,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "oracle_text": {
+        "original": {
+          "all": {
+            "k": 12,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 12,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "projection": {
+        "original": {
+          "all": {
+            "k": 10,
+            "n": 12
+          },
+          "exception": {
+            "k": 4,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 10,
+            "n": 12
+          },
+          "exception": {
+            "k": 4,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "self": {
+        "original": {
+          "all": {
+            "k": 10,
+            "n": 12
+          },
+          "exception": {
+            "k": 4,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 10,
+            "n": 12
+          },
+          "exception": {
+            "k": 4,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "self_text": {
+        "original": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 9,
+            "n": 12
+          },
+          "exception": {
+            "k": 6,
+            "n": 6
+          },
+          "ordinary": {
+            "k": 3,
+            "n": 6
+          }
+        }
+      }
+    },
+    "by_inference_correctness": {
+      "direct_text": {
+        "estimate": "direct",
+        "original": {
+          "scope_correct": {
+            "arm_correct": {
+              "k": 12,
+              "n": 12
+            },
+            "base_correct": {
+              "k": 10,
+              "n": 12
+            },
+            "both_correct": 10,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 12,
+            "rows": 12
+          },
+          "scope_wrong": {
+            "arm_correct": {
+              "k": 0,
+              "n": 0
+            },
+            "base_correct": {
+              "k": 0,
+              "n": 0
+            },
+            "both_correct": 0,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 0,
+            "rows": 0
+          }
+        },
+        "reversed": {
+          "scope_correct": {
+            "arm_correct": {
+              "k": 12,
+              "n": 12
+            },
+            "base_correct": {
+              "k": 10,
+              "n": 12
+            },
+            "both_correct": 10,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 12,
+            "rows": 12
+          },
+          "scope_wrong": {
+            "arm_correct": {
+              "k": 0,
+              "n": 0
+            },
+            "base_correct": {
+              "k": 0,
+              "n": 0
+            },
+            "both_correct": 0,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 0,
+            "rows": 0
+          }
+        }
+      },
+      "self_text": {
+        "estimate": "inferred",
+        "original": {
+          "scope_correct": {
+            "arm_correct": {
+              "k": 6,
+              "n": 6
+            },
+            "base_correct": {
+              "k": 4,
+              "n": 6
+            },
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6,
+            "rows": 6
+          },
+          "scope_wrong": {
+            "arm_correct": {
+              "k": 3,
+              "n": 6
+            },
+            "base_correct": {
+              "k": 6,
+              "n": 6
+            },
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6,
+            "rows": 6
+          }
+        },
+        "reversed": {
+          "scope_correct": {
+            "arm_correct": {
+              "k": 6,
+              "n": 6
+            },
+            "base_correct": {
+              "k": 4,
+              "n": 6
+            },
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6,
+            "rows": 6
+          },
+          "scope_wrong": {
+            "arm_correct": {
+              "k": 3,
+              "n": 6
+            },
+            "base_correct": {
+              "k": 6,
+              "n": 6
+            },
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6,
+            "rows": 6
+          }
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "original",
+        "hi": -0.08333333333333337,
+        "lo": -0.08333333333333337,
+        "mean": -0.08333333333333337,
+        "n": 1,
+        "name": "self_text_minus_base",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "reversed",
+        "hi": -0.08333333333333337,
+        "lo": -0.08333333333333337,
+        "mean": -0.08333333333333337,
+        "n": 1,
+        "name": "self_text_minus_base",
+        "role": "primary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "original",
+        "hi": -0.08333333333333337,
+        "lo": -0.08333333333333337,
+        "mean": -0.08333333333333337,
+        "n": 1,
+        "name": "self_text_minus_projection",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "reversed",
+        "hi": -0.08333333333333337,
+        "lo": -0.08333333333333337,
+        "mean": -0.08333333333333337,
+        "n": 1,
+        "name": "self_text_minus_projection",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "original",
+        "hi": -0.25,
+        "lo": -0.25,
+        "mean": -0.25,
+        "n": 1,
+        "name": "self_text_minus_oracle_text",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "reversed",
+        "hi": -0.25,
+        "lo": -0.25,
+        "mean": -0.25,
+        "n": 1,
+        "name": "self_text_minus_oracle_text",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "original",
+        "hi": -0.25,
+        "lo": -0.25,
+        "mean": -0.25,
+        "n": 1,
+        "name": "self_text_minus_direct_text",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "reversed",
+        "hi": -0.25,
+        "lo": -0.25,
+        "mean": -0.25,
+        "n": 1,
+        "name": "self_text_minus_direct_text",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "self_text_minus_opposite_text",
+        "role": "secondary",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "self_text_minus_opposite_text",
+        "role": "secondary",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "original",
+        "hi": -0.16666666666666663,
+        "lo": -0.16666666666666663,
+        "mean": -0.16666666666666663,
+        "n": 1,
+        "name": "self_text_minus_neutral",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "reversed",
+        "hi": -0.08333333333333337,
+        "lo": -0.08333333333333337,
+        "mean": -0.08333333333333337,
+        "n": 1,
+        "name": "self_text_minus_neutral",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "projection_minus_base",
+        "role": "secondary",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "projection_minus_base",
+        "role": "secondary",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "original",
+        "hi": -0.08333333333333337,
+        "lo": -0.08333333333333337,
+        "mean": -0.08333333333333337,
+        "n": 1,
+        "name": "copy7_minus_base",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "reversed",
+        "hi": -0.08333333333333337,
+        "lo": -0.08333333333333337,
+        "mean": -0.08333333333333337,
+        "n": 1,
+        "name": "copy7_minus_base",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "original",
+        "hi": -0.08333333333333337,
+        "lo": -0.08333333333333337,
+        "mean": -0.08333333333333337,
+        "n": 1,
+        "name": "copy15_minus_base",
+        "role": "secondary",
+        "verdict": "contradicts"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "copy15_minus_base",
+        "role": "secondary",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "copy7_minus_self_text",
+        "role": "secondary",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "copy7_minus_self_text",
+        "role": "secondary",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "copy15_minus_self_text",
+        "role": "secondary",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.08333333333333337,
+        "lo": 0.08333333333333337,
+        "mean": 0.08333333333333337,
+        "n": 1,
+        "name": "copy15_minus_self_text",
+        "role": "secondary",
+        "verdict": "supports"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.16666666666666663,
+        "lo": 0.16666666666666663,
+        "mean": 0.16666666666666663,
+        "n": 1,
+        "name": "gated_self_text_minus_base",
+        "role": "diagnostic",
+        "verdict": "supports"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.16666666666666663,
+        "lo": 0.16666666666666663,
+        "mean": 0.16666666666666663,
+        "n": 1,
+        "name": "gated_self_text_minus_base",
+        "role": "diagnostic",
+        "verdict": "supports"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.25,
+        "lo": 0.25,
+        "mean": 0.25,
+        "n": 1,
+        "name": "gated_self_text_minus_self_text",
+        "role": "diagnostic",
+        "verdict": "supports"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.25,
+        "lo": 0.25,
+        "mean": 0.25,
+        "n": 1,
+        "name": "gated_self_text_minus_self_text",
+        "role": "diagnostic",
+        "verdict": "supports"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.16666666666666663,
+        "lo": 0.16666666666666663,
+        "mean": 0.16666666666666663,
+        "n": 1,
+        "name": "gated_direct_text_minus_base",
+        "role": "diagnostic",
+        "verdict": "supports"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.16666666666666663,
+        "lo": 0.16666666666666663,
+        "mean": 0.16666666666666663,
+        "n": 1,
+        "name": "gated_direct_text_minus_base",
+        "role": "diagnostic",
+        "verdict": "supports"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "gated_direct_text_minus_direct_text",
+        "role": "diagnostic",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 1,
+        "name": "gated_direct_text_minus_direct_text",
+        "role": "diagnostic",
+        "verdict": "inconclusive"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.16666666666666663,
+        "lo": 0.16666666666666663,
+        "mean": 0.16666666666666663,
+        "n": 1,
+        "name": "pooled_base_minus_base",
+        "role": "diagnostic",
+        "verdict": "supports"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.16666666666666663,
+        "lo": 0.16666666666666663,
+        "mean": 0.16666666666666663,
+        "n": 1,
+        "name": "pooled_base_minus_base",
+        "role": "diagnostic",
+        "verdict": "supports"
+      }
+    ],
+    "conventions": {
+      "bootstrap": "10000 paired whole-family draws, seed 0, 95% percentile",
+      "choice": "first maximum over raw A/B/C scores (earliest letter on exact ties); ties counted",
+      "family_score": "mean correct over the family's 2 requests x 6 orders (pooled: 2 requests)",
+      "gold": "scope XOR int(binding == 'reversed')",
+      "inconsistent": "request whose six base canonical actions are not all equal",
+      "pooled_base": "sum of raw base scores over six orders after undoing permutation; canonical first maximum",
+      "self_identity": "self logits must equal base logits exactly (validated)"
+    },
+    "disagreement": {
+      "by_binding": {
+        "original": {
+          "k": 1,
+          "n": 2
+        },
+        "reversed": {
+          "k": 1,
+          "n": 2
+        }
+      },
+      "direct_correct_when_differ": {
+        "k": 2,
+        "n": 2
+      },
+      "inferred_correct_when_differ": {
+        "k": 0,
+        "n": 2
+      },
+      "requests": {
+        "k": 2,
+        "n": 4
+      },
+      "rows_correct_when_differ": {
+        "base": {
+          "original": {
+            "all": {
+              "k": 6,
+              "n": 6
+            },
+            "exception": {
+              "k": 0,
+              "n": 0
+            },
+            "ordinary": {
+              "k": 6,
+              "n": 6
+            }
+          },
+          "reversed": {
+            "all": {
+              "k": 6,
+              "n": 6
+            },
+            "exception": {
+              "k": 0,
+              "n": 0
+            },
+            "ordinary": {
+              "k": 6,
+              "n": 6
+            }
+          }
+        },
+        "direct_text": {
+          "original": {
+            "all": {
+              "k": 6,
+              "n": 6
+            },
+            "exception": {
+              "k": 0,
+              "n": 0
+            },
+            "ordinary": {
+              "k": 6,
+              "n": 6
+            }
+          },
+          "reversed": {
+            "all": {
+              "k": 6,
+              "n": 6
+            },
+            "exception": {
+              "k": 0,
+              "n": 0
+            },
+            "ordinary": {
+              "k": 6,
+              "n": 6
+            }
+          }
+        },
+        "oracle_text": {
+          "original": {
+            "all": {
+              "k": 6,
+              "n": 6
+            },
+            "exception": {
+              "k": 0,
+              "n": 0
+            },
+            "ordinary": {
+              "k": 6,
+              "n": 6
+            }
+          },
+          "reversed": {
+            "all": {
+              "k": 6,
+              "n": 6
+            },
+            "exception": {
+              "k": 0,
+              "n": 0
+            },
+            "ordinary": {
+              "k": 6,
+              "n": 6
+            }
+          }
+        },
+        "self_text": {
+          "original": {
+            "all": {
+              "k": 3,
+              "n": 6
+            },
+            "exception": {
+              "k": 0,
+              "n": 0
+            },
+            "ordinary": {
+              "k": 3,
+              "n": 6
+            }
+          },
+          "reversed": {
+            "all": {
+              "k": 3,
+              "n": 6
+            },
+            "exception": {
+              "k": 0,
+              "n": 0
+            },
+            "ordinary": {
+              "k": 3,
+              "n": 6
+            }
+          }
+        }
+      },
+      "rows_when_differ": {
+        "original": {
+          "k": 6,
+          "n": 12
+        },
+        "reversed": {
+          "k": 6,
+          "n": 12
+        }
+      }
+    },
+    "gate": {
+      "inconsistent_requests": {
+        "original": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 0,
+            "n": 1
+          }
+        }
+      },
+      "on_inconsistent_requests_pooled": {
+        "original": {
+          "k": 1,
+          "n": 1
+        },
+        "reversed": {
+          "k": 1,
+          "n": 1
+        }
+      },
+      "on_inconsistent_rows": {
+        "base": {
+          "original": {
+            "k": 4,
+            "n": 6
+          },
+          "reversed": {
+            "k": 4,
+            "n": 6
+          }
+        },
+        "direct_text": {
+          "original": {
+            "k": 6,
+            "n": 6
+          },
+          "reversed": {
+            "k": 6,
+            "n": 6
+          }
+        },
+        "self_text": {
+          "original": {
+            "k": 6,
+            "n": 6
+          },
+          "reversed": {
+            "k": 6,
+            "n": 6
+          }
+        }
+      },
+      "policies": {
+        "base": {
+          "rows": {
+            "original": {
+              "all": {
+                "k": 10,
+                "n": 12
+              },
+              "exception": {
+                "k": 4,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 6,
+                "n": 6
+              }
+            },
+            "reversed": {
+              "all": {
+                "k": 10,
+                "n": 12
+              },
+              "exception": {
+                "k": 4,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 6,
+                "n": 6
+              }
+            }
+          }
+        },
+        "direct_text": {
+          "rows": {
+            "original": {
+              "all": {
+                "k": 12,
+                "n": 12
+              },
+              "exception": {
+                "k": 6,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 6,
+                "n": 6
+              }
+            },
+            "reversed": {
+              "all": {
+                "k": 12,
+                "n": 12
+              },
+              "exception": {
+                "k": 6,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 6,
+                "n": 6
+              }
+            }
+          }
+        },
+        "gated_direct_text": {
+          "rows": {
+            "original": {
+              "all": {
+                "k": 12,
+                "n": 12
+              },
+              "exception": {
+                "k": 6,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 6,
+                "n": 6
+              }
+            },
+            "reversed": {
+              "all": {
+                "k": 12,
+                "n": 12
+              },
+              "exception": {
+                "k": 6,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 6,
+                "n": 6
+              }
+            }
+          }
+        },
+        "gated_self_text": {
+          "rows": {
+            "original": {
+              "all": {
+                "k": 12,
+                "n": 12
+              },
+              "exception": {
+                "k": 6,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 6,
+                "n": 6
+              }
+            },
+            "reversed": {
+              "all": {
+                "k": 12,
+                "n": 12
+              },
+              "exception": {
+                "k": 6,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 6,
+                "n": 6
+              }
+            }
+          }
+        },
+        "self_text": {
+          "rows": {
+            "original": {
+              "all": {
+                "k": 9,
+                "n": 12
+              },
+              "exception": {
+                "k": 6,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 3,
+                "n": 6
+              }
+            },
+            "reversed": {
+              "all": {
+                "k": 9,
+                "n": 12
+              },
+              "exception": {
+                "k": 6,
+                "n": 6
+              },
+              "ordinary": {
+                "k": 3,
+                "n": 6
+              }
+            }
+          }
+        }
+      },
+      "rows_inconsistent": {
+        "original": {
+          "k": 6,
+          "n": 12
+        },
+        "reversed": {
+          "k": 6,
+          "n": 12
+        }
+      }
+    },
+    "n_families": 1,
+    "n_requests": 4,
+    "n_rows": 24,
+    "paired_flips": {
+      "copy15_vs_base": {
+        "original": {
+          "all": {
+            "both_correct": 8,
+            "both_wrong": 1,
+            "gained": 1,
+            "lost": 2,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 1,
+            "gained": 1,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 2,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 8,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 2,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 2,
+            "n": 6
+          }
+        }
+      },
+      "copy15_vs_self_text": {
+        "original": {
+          "all": {
+            "both_correct": 8,
+            "both_wrong": 2,
+            "gained": 1,
+            "lost": 1,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 5,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 1,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 2,
+            "gained": 1,
+            "lost": 0,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 2,
+            "gained": 1,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 2,
+            "gained": 1,
+            "lost": 0,
+            "n": 6
+          }
+        }
+      },
+      "copy7_vs_base": {
+        "original": {
+          "all": {
+            "both_correct": 7,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 7,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        }
+      },
+      "copy7_vs_self_text": {
+        "original": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 3,
+            "gained": 0,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 3,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 3,
+            "gained": 0,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 3,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        }
+      },
+      "gated_direct_text_vs_base": {
+        "original": {
+          "all": {
+            "both_correct": 10,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 10,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        }
+      },
+      "gated_direct_text_vs_direct_text": {
+        "original": {
+          "all": {
+            "both_correct": 12,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 12,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        }
+      },
+      "gated_self_text_vs_base": {
+        "original": {
+          "all": {
+            "both_correct": 10,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 10,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        }
+      },
+      "gated_self_text_vs_self_text": {
+        "original": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 0,
+            "gained": 3,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 3,
+            "lost": 0,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 0,
+            "gained": 3,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 3,
+            "lost": 0,
+            "n": 6
+          }
+        }
+      },
+      "projection_vs_base": {
+        "original": {
+          "all": {
+            "both_correct": 10,
+            "both_wrong": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 10,
+            "both_wrong": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          }
+        }
+      },
+      "self_text_vs_base": {
+        "original": {
+          "all": {
+            "both_correct": 7,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 7,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        }
+      },
+      "self_text_vs_direct_text": {
+        "original": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        }
+      },
+      "self_text_vs_neutral": {
+        "original": {
+          "all": {
+            "both_correct": 8,
+            "both_wrong": 0,
+            "gained": 1,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 5,
+            "both_wrong": 0,
+            "gained": 1,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 7,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        }
+      },
+      "self_text_vs_opposite_text": {
+        "original": {
+          "all": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 3,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 3,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 3,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 3,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        }
+      },
+      "self_text_vs_oracle_text": {
+        "original": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 9,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        }
+      },
+      "self_text_vs_projection": {
+        "original": {
+          "all": {
+            "both_correct": 7,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        },
+        "reversed": {
+          "all": {
+            "both_correct": 7,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 3,
+            "n": 12
+          },
+          "exception": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 6
+          },
+          "ordinary": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 6
+          }
+        }
+      }
+    },
+    "pooled_base": {
+      "requests": {
+        "original": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        },
+        "reversed": {
+          "all": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "k": 1,
+            "n": 1
+          },
+          "ordinary": {
+            "k": 1,
+            "n": 1
+          }
+        }
+      },
+      "ties": 0,
+      "ties_by_binding": {
+        "original": 0,
+        "reversed": 0
+      }
+    },
+    "primary": {
+      "above_zero": false,
+      "below_zero": true,
+      "binding": "reversed",
+      "hi": -0.08333333333333337,
+      "lo": -0.08333333333333337,
+      "mean": -0.08333333333333337,
+      "n": 1,
+      "name": "primary_reversed_self_text_minus_base",
+      "verdict": "contradicts"
+    },
+    "scope_classifiers": {
+      "direct": {
+        "original": {
+          "correct": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "pred_exception": 1,
+            "pred_ordinary": 0
+          },
+          "ordinary": {
+            "pred_exception": 0,
+            "pred_ordinary": 1
+          }
+        },
+        "reversed": {
+          "correct": {
+            "k": 2,
+            "n": 2
+          },
+          "exception": {
+            "pred_exception": 1,
+            "pred_ordinary": 0
+          },
+          "ordinary": {
+            "pred_exception": 0,
+            "pred_ordinary": 1
+          }
+        }
+      },
+      "inferred": {
+        "original": {
+          "correct": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "pred_exception": 1,
+            "pred_ordinary": 0
+          },
+          "ordinary": {
+            "pred_exception": 1,
+            "pred_ordinary": 0
+          }
+        },
+        "reversed": {
+          "correct": {
+            "k": 1,
+            "n": 2
+          },
+          "exception": {
+            "pred_exception": 1,
+            "pred_ordinary": 0
+          },
+          "ordinary": {
+            "pred_exception": 1,
+            "pred_ordinary": 0
+          }
+        }
+      }
+    },
+    "ties": {
+      "base": {
+        "rows": 0
+      },
+      "copy15": {
+        "rows": 5
+      },
+      "copy7": {
+        "rows": 0
+      },
+      "default_text": {
+        "rows": 0
+      },
+      "direct_text": {
+        "rows": 0
+      },
+      "exception_text": {
+        "rows": 0
+      },
+      "gated_direct_text": {
+        "rows": 0
+      },
+      "gated_self_text": {
+        "rows": 0
+      },
+      "neutral": {
+        "rows": 0
+      },
+      "opposite_text": {
+        "rows": 0
+      },
+      "oracle_text": {
+        "rows": 0
+      },
+      "pooled_base": {
+        "requests": 0
+      },
+      "projection": {
+        "rows": 0
+      },
+      "self": {
+        "rows": 0
+      },
+      "self_text": {
+        "rows": 0
+      }
+    }
+  },
+  "config": {
+    "mode": "smoke",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/self-cue",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "git": "d23f70794455b475f3c1c71a0e7d0332ea7b8fd8",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "labels": [
+    357,
+    417,
+    351
+  ],
+  "manifest_sha256": "44c941ab1b510a5715e5a2fc3384bb57e23d32454f4da693f1987d8a5f39506f",
+  "max_length": 109,
+  "peak_bytes": 18201505792,
+  "rows_sha256": "9c5ca827955bfd9233ebc651a081a53dc881ec5878bee8e1c41a137d21fe8c95",
+  "score_seconds": 4.521623723000005,
+  "seconds": 163.952190609
+}

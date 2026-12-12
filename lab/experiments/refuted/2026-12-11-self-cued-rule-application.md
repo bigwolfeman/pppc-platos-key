@@ -1,9 +1,10 @@
 # Experiment: Self cued rule application
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-11
-Owner: PPPC home, not run
+Owner: PPPC home
+Date run: 2026-12-11 (America/Chicago)
 
 ## Question
 
@@ -38,3 +39,15 @@ Before spending, lock the independent cases, sample-size analysis, budget and no
 ### Method lock · 2026-12-11, before observation
 
 Use [48 fresh families and the frozen self-cue protocol](../../self_cue/PROTOCOL.md). The direct text classifier, inconsistency gating, pooled base logits and intervention locations are diagnostics, not additions to the primary prediction. Score the two conditional text continuations for every case; hold scope estimates fixed before reading their scores. No deployment, no update to model weights.
+
+## Results
+
+[Counts, controls, selective policies, costs, and limitations](../results/2026-12-11-self-cued-rule-application/summary.md). The inferred-bit text cue scored 496/576 reversed presentations vs 469/576 for base (85 gained, 58 lost); on the original binding, 506/576 vs 481/576. It was correct across all six orders for 70/96 reversed requests vs 39/96 for base. Under reversal, the bit was right on 74/96 requests and all 58 regressions happened where it was wrong. An equal-length neutral rewording alone got 513/576. The independent unit is the workflow family, not the presentation.
+
+## Verdict
+
+can't tell. Reversed self-text minus base +4.69 percentage points [−0.35, +9.90] over 48 families. The secondary self-text minus historical projection contrast also included zero (+4.86 [−0.17, +10.07]). Both outcomes are compatible with a useful benefit or no improvement. The planned diagnostics do not replace the primary test.
+
+## Updated hypothesis
+
+Use consistency as an intervention signal, not proof of correctness. In the reversed set, intervening only on order disagreement preserved all 85 gains and avoided 37 of 58 regressions. Even simpler, pooling six sets of baseline scores solved 92/96 requests, with six reads instead of one. Test [invariant decision audit](../planned/2026-12-11-invariant-decision-audit.md) on new cases before any persistent adapter.

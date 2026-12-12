@@ -60,3 +60,7 @@ The repo follows the [AI project template](https://github.com/bigwolfeman/ai-pro
 ## Latent scope transfer · frozen 9B
 
 [Pre-choice correction results](lab/experiments/results/2026-12-11-latent-scope-transfer/summary.md) compare historical projections with an explicit textual scope cue after a rule reversal, including every answer order. This is a synthetic intervention study, not a test of persistent learning.
+
+## Self-cued decisions · frozen 9B
+
+The [self-cue report](lab/experiments/results/2026-12-11-self-cued-rule-application/summary.md) separates reading a condition, acting on a cue, detecting order dependence and pooling scores. The main result is inconclusive. Gated and pooled results are diagnostics, not a learned memory.

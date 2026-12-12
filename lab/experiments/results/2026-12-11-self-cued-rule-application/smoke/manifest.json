@@ -1,0 +1,35 @@
+{
+  "config": {
+    "mode": "smoke",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/self-cue",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "copy_layers": [
+    7,
+    15
+  ],
+  "device": "NVIDIA L40S",
+  "git": "d23f70794455b475f3c1c71a0e7d0332ea7b8fd8",
+  "inventory": "5e685a896bf9c33b41c0ccbf8d9bbe7bd706be9b4f1fdabc431dad0613d82bf9",
+  "projection_layer": 15,
+  "source": "107abb7a18d6e1bf6ebe733c2da63aba0d427d6817d5068c885e9cd1f8d67159",
+  "versions": {
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  },
+  "width": 4
+}
