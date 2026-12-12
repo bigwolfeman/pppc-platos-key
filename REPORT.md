@@ -1,5 +1,7 @@
 # REPORT: H100 run, 2026-12-11
 
+For the separate one-L40S home experiments see [the decision replay pilot](lab/decision_replay/PILOT.md).
+
 Budget plan B: about $47 of credit. One 2 x H100 VM (3.75 h, about $36, 7.5 GPU-hours), then deleted (`lor vm list` was empty at 07:06 UTC). Four of seven planned experiments were not run. W&B was skipped at the owner's request (runs used `wandb.mode=disabled` or `offline`; nothing was uploaded). At the end of this run the commits were local on the Lor sandbox.
 
 **Evaluation correction (2026-12-11).** The transplant run did not establish generalization. With deterministic streams the old loader selected evaluation documents from the fitting set: 48 of 48 per domain in a synthetic reproduction. The historical run did not record document hashes, so its exact overlap is unknown. The [filing](lab/experiments/refuted/2026-12-10-stronger-donor-state-transplant.md#results) retains the original measurements. The [split fix](.agents/notes/implemented/bug-fix/2026-12-11-document-holdouts.md) does not change them. No rerun is reported here.

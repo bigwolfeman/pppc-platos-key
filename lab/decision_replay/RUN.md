@@ -1,6 +1,6 @@
 # First local decisions: operator handoff
 
-**Start here for home PPPC, not the old H100 queues.** Tutorial for two bounded public-data experiments; no paid run has been requested in this build. Read [DESIGN.md](DESIGN.md) first. The first two prediction files were committed before the implementation. Do not edit predictions or add seeds, donors, training or probes to fill a budget. Do not upload prompts, raw logs, weights or private data. W&B is disabled. The registered host is a single BF16 Qwen3.5-9B, no donor, no judge, no sampling. This is a first-action simulator, not a claim of real software proficiency.
+**Pilot complete.** Read the [results](PILOT.md) before using this reproduction tutorial. No repeat rental or follow-up authorized. Use source `9f9f690` for exact reproduction. Read [DESIGN.md](DESIGN.md) first. The first two prediction files were committed before the implementation. Do not edit predictions or add seeds, donors, training or probes to fill a budget. Do not upload prompts, raw logs, weights or private data. W&B is disabled. The registered host is a single BF16 Qwen3.5-9B, no donor, no judge, no sampling. This is a first-action simulator, not a claim of real software proficiency.
 
 ## 1. Establish the budget and exact checkout
 

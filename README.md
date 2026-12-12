@@ -12,7 +12,7 @@ The host's weights never change. Data is public only.
 
 ## Home continual learning
 
-For the single-host decision experiments start with the [operator handoff](lab/decision_replay/RUN.md), [test register](lab/decision_replay/DESIGN.md) and [research brief](lab/decision_replay/RESEARCH_PROMPT.md). They do not run the original two-GPU queue. Read the [holdout correction](REPORT.md) before interpreting historical loss results.
+Read the [completed single-host pilot](lab/decision_replay/PILOT.md), [operator handoff](lab/decision_replay/RUN.md), [test register](lab/decision_replay/DESIGN.md) and [research brief](lab/decision_replay/RESEARCH_PROMPT.md). They do not run the original two-GPU queue. Read the [holdout correction](REPORT.md) before interpreting historical loss results.
 
 ## Start
 
