@@ -1,8 +1,9 @@
 # Experiment: Opposed motion rehearsal
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-11
+Date run: 2026-12-11 (America/Chicago)
 Owner: PPPC home; synthetic CPU study only
 
 ## Question
@@ -38,3 +39,15 @@ compare on fresh scenes under every command, group both learners within world be
 ```
 
 Use the identical selected rows for comparisons within a reconstruction condition where indicated. Check opposite pairing, distinct eight rows except intentional duplicate control, evaluation separation, finite fits and fixed denominators. No successful-only subsampling here. A paired advantage tests this intervention, not unique causality of sign reversal: it also changes coverage. No additional search on these worlds.
+
+## Results
+
+[Complete scores, sensitivity check and limits](../results/2026-12-11-opposed-motion-rehearsal/summary.md). The selected four inputs and their opposites reduced MSE in 250/256 fresh worlds vs the original eight. The same comparison held in 253/256 worlds when all three reconstructions started at the biased learner. All gates passed. No extra measured experiences entered rehearsal. The direct fit using all waking cases remained far better than the eight-example methods.
+
+## Verdict
+
+supported. Opposed minus top-eight final-outcome mean squared error −0.011813, paired 95% interval [−0.012676, −0.010966]. The improvement over random reflected examples was smaller and not uniform: 146/256 worlds had lower error. The primary effect is for this controlled design only.
+
+## Updated hypothesis
+
+Rehearsal should distinguish rival explanations of an error. Reversal can separate a signed slope from an offset in this model. It changes coverage and correlation simultaneously, so the advantage does not uniquely identify that mechanism. New work should vary one suspected cause while holding the others fixed, hide some intermediate observations, and ask whether the learner knows when multiple explanations remain possible. For PPPC specifically, retain the full evidence and compare personalized diagnostics to generic balanced examples before any adaptation.

@@ -1,0 +1,226 @@
+{
+  "config": {
+    "mode": "registered",
+    "output": "ignored/opposed-motion/registered"
+  },
+  "git": "03a2c7351e51a6995b342a2552325956dcf277ae",
+  "numpy": "2.5.5",
+  "personal": {
+    "arms": {
+      "base": {
+        "broken": 0,
+        "fixed": 0,
+        "success": 29130,
+        "z": 0.03028534959567862
+      },
+      "full": {
+        "broken": 27,
+        "fixed": 21678,
+        "success": 50781,
+        "z": 0.00042221977723032366
+      },
+      "mixed": {
+        "broken": 1213,
+        "fixed": 13581,
+        "success": 41498,
+        "z": 0.00814440578157389
+      },
+      "opposed": {
+        "broken": 1184,
+        "fixed": 14859,
+        "success": 42805,
+        "z": 0.007072502172753685
+      },
+      "repeated": {
+        "broken": 5586,
+        "fixed": 10039,
+        "success": 33583,
+        "z": 0.01936496749773157
+      },
+      "teacher": {
+        "broken": 34,
+        "fixed": 21861,
+        "success": 50957,
+        "z": 0.0002601195315810697
+      },
+      "top": {
+        "broken": 5387,
+        "fixed": 10793,
+        "success": 34536,
+        "z": 0.018050995747284422
+      },
+      "uniform": {
+        "broken": 480,
+        "fixed": 12548,
+        "success": 41198,
+        "z": 0.008713768844603502
+      },
+      "uniform_opposed": {
+        "broken": 328,
+        "fixed": 12839,
+        "success": 41641,
+        "z": 0.008245261174700182
+      }
+    },
+    "decisions": 65536,
+    "opposed_minus": {
+      "mixed": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.0006724687558861845,
+        "lo": -0.0014763064232886682,
+        "lower_worlds": 152,
+        "mean": -0.0010719036088202034,
+        "n": 256
+      },
+      "repeated": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.011553559364305863,
+        "lo": -0.013048303094897434,
+        "lower_worlds": 256,
+        "mean": -0.012292465324977884,
+        "n": 256
+      },
+      "top": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.0102243819668918,
+        "lo": -0.011741904906106295,
+        "lower_worlds": 253,
+        "mean": -0.010978493574530736,
+        "n": 256
+      },
+      "uniform": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.001106832329846061,
+        "lo": -0.002202816860662407,
+        "lower_worlds": 160,
+        "mean": -0.001641266671849816,
+        "n": 256
+      },
+      "uniform_opposed": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.0005809851185650487,
+        "lo": -0.0017955972197486333,
+        "lower_worlds": 146,
+        "mean": -0.001172759001946496,
+        "n": 256
+      }
+    },
+    "oracle_success": 51200,
+    "worlds": 256
+  },
+  "seconds": 5.861450195894577,
+  "seed": 20261212,
+  "shared": {
+    "arms": {
+      "base": {
+        "broken": 0,
+        "fixed": 0,
+        "success": 29130,
+        "z": 0.03028534959567862
+      },
+      "full": {
+        "broken": 27,
+        "fixed": 21678,
+        "success": 50781,
+        "z": 0.00042221977723032366
+      },
+      "mixed": {
+        "broken": 1300,
+        "fixed": 13974,
+        "success": 41804,
+        "z": 0.0077551999854509265
+      },
+      "opposed": {
+        "broken": 1242,
+        "fixed": 15363,
+        "success": 43251,
+        "z": 0.00663102623859938
+      },
+      "repeated": {
+        "broken": 5913,
+        "fixed": 9956,
+        "success": 33173,
+        "z": 0.01981239013518802
+      },
+      "teacher": {
+        "broken": 70,
+        "fixed": 21958,
+        "success": 51018,
+        "z": 0.00019112080255379696
+      },
+      "top": {
+        "broken": 5797,
+        "fixed": 10795,
+        "success": 34128,
+        "z": 0.01844376628256432
+      },
+      "uniform": {
+        "broken": 499,
+        "fixed": 13059,
+        "success": 41690,
+        "z": 0.008177745638479374
+      },
+      "uniform_opposed": {
+        "broken": 339,
+        "fixed": 13396,
+        "success": 42187,
+        "z": 0.00768841254537385
+      }
+    },
+    "decisions": 65536,
+    "opposed_minus": {
+      "mixed": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.0007158625024260393,
+        "lo": -0.001538127962480041,
+        "lower_worlds": 158,
+        "mean": -0.0011241737468515463,
+        "n": 256
+      },
+      "repeated": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.012390911046930127,
+        "lo": -0.014010251195517928,
+        "lower_worlds": 256,
+        "mean": -0.01318136389658864,
+        "n": 256
+      },
+      "top": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.010965535174890321,
+        "lo": -0.012675527250964996,
+        "lower_worlds": 250,
+        "mean": -0.011812740043964941,
+        "n": 256
+      },
+      "uniform": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.0009867768137036984,
+        "lo": -0.002131997893818424,
+        "lower_worlds": 155,
+        "mean": -0.0015467193998799944,
+        "n": 256
+      },
+      "uniform_opposed": {
+        "above_zero": false,
+        "below_zero": true,
+        "hi": -0.00046316412259056374,
+        "lo": -0.0016717449266462226,
+        "lower_worlds": 146,
+        "mean": -0.0010573863067744695,
+        "n": 256
+      }
+    },
+    "oracle_success": 51200,
+    "worlds": 256
+  }
+}

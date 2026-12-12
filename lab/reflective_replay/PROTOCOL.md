@@ -37,3 +37,10 @@ Use NumPy PCG64 via `default_rng(SeedSequence([20261211, world_index]))`, 256 in
 Gates: finite arrays; disjoint waking, proposal and evaluation states; no true parameters or test data supplied to the night policy; every budgeted method exactly 8 distinct examples except documented positive shortages; identical targets for identical imagined inputs aside from self-confirmation; paired learner exchange leaves ranking equivariant; self-confirmation must preserve the starting model within numerical tolerance. A small disjoint smoke seed checks integration before the full run. Stop after this single registered run. No private data, W&B or accelerator.
 
 Implementation detail fixed before the registered run: use `SeedSequence([20261211, world_index]).spawn(3)` and `default_rng` separately for experience, selection and tests. This prevents changes to draw counts at night from shifting the evaluation scenes. The disjoint plumbing seed uses 17001 instead of 20261211. Stable sort breaks ties except for specified random draws. Equal work means equal update rows, not equal design-matrix rank: when only the goal changes, two different scenarios need not give distinct evidence about dynamics. Record this limitation rather than silently filtering such pairs.
+
+## Filed outcomes
+
+- [Self model rehearsal](../experiments/refuted/2026-12-11-self-model-rehearsal.md) and [all controls](../experiments/results/2026-12-11-self-model-rehearsal/summary.md).
+- [Opposed motion rehearsal](../experiments/successes/2026-12-11-opposed-motion-rehearsal.md) and [fresh-world results](../experiments/results/2026-12-11-opposed-motion-rehearsal/summary.md).
+
+The source hashes and protocol as run are in the recorded source revisions. These simulations are separate from the real-project cohort gate. The actual generator of proposed outcomes can be used directly in these tiny worlds. Rehearsal is a deliberately constrained way to transfer its information to the acting learner, not an improvement over that generator.

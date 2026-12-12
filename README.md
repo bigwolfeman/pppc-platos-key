@@ -52,3 +52,7 @@ docs/                  constitution, reference, paper summaries
 ```
 
 The repo follows the [AI project template](https://github.com/bigwolfeman/ai-project-template): predictions before results, one main prediction, verdicts filed as supported, not supported, or can't tell. Check the tree with `python scripts/verify_template.py`.
+
+## Reflective replay · separate CPU mechanism study
+
+[Matched learner protocol and results](lab/reflective_replay/PROTOCOL.md): vary the learner's mistaken prior while keeping the world and experience fixed. Compare predictions under new actions, not just whether the goal was reached. This small explicit simulator is not an LLM benchmark, a real-project trial or a model of sleep physiology.
