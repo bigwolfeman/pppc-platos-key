@@ -1,6 +1,6 @@
 # Latent scope transfer · preregistered mechanism test
 
-A new cross-binding control, **not** the real-project follow-up. The [prediction](../experiments/planned/2026-12-11-latent-scope-transfer.md) concerns Qwen3.5-9B BF16 at `c202236235762e1c871ad0ccb60c8ee5ba337b9a`. CPU fixtures and one extra synthetic smoke family test plumbing only. No personal histories, weight changes, paid judge, W&B or second model.
+A new cross-binding control, **not** the real-project follow-up. The [prediction](../experiments/refuted/2026-12-11-latent-scope-transfer.md) concerns Qwen3.5-9B BF16 at `c202236235762e1c871ad0ccb60c8ee5ba337b9a`. CPU fixtures and one extra synthetic smoke family test plumbing only. No personal histories, weight changes, paid judge, W&B or second model.
 
 ## What can transfer?
 
@@ -34,3 +34,5 @@ Use float32 for vector math then cast to the model's resident dtype; make one ac
 Practice and audit use the same suffix ending in “Choose one of these actions”. Cues are “Check the condition.” (free), “Apply the default.” and “Apply the exception.” Historical cued and free centroids are per family. The first action in the data is the original default, the second the original exception and the third a distractor. Even-indexed families state the default first; odd-indexed families state the exception first. Greedy argmax breaks exact ties by first maximal letter as in the decision pilot; separately count ties. A flat intervention is not a broken hook: verify the hook itself rather than requiring a changed choice.
 
 From a clean checkout with the project source on `PYTHONPATH`, use `python -m lab.latent_scope.run` for offline inventory, then `mode=smoke`, `mode=registered`, `mode=verify_registered`. Both verify modes recompute summaries without model weights. Keep runtime outputs in `ignored/latent-scope`; export to a fresh local folder before VM deletion. Use the exact source revision in the recorded manifest. Model runs are gated and do not overwrite completed rows. No new rental for a repeat without approval.
+
+[Results and cross-machine verification](../experiments/results/2026-12-11-latent-scope-transfer/summary.md).

@@ -1,8 +1,9 @@
 # Experiment: Latent scope transfer
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-11
+Date run: 2026-12-11 (America/Chicago)
 Owner: PPPC home, synthetic mechanism test only
 
 ## Question
@@ -35,3 +36,15 @@ score constrained argmax; report actual first-choice accuracy, both branches, fl
 ```
 
 See [locked protocol](../../latent_scope/PROTOCOL.md). No tuning on outcomes. One 9B, one seed, no fine-tuning, no private inputs. This tests a short-lived intervention, not autonomous learning, and the oracle arm knows the applicable branch, not the displayed letter. Do not count multiple renderings as independent examples.
+
+## Results
+
+[All arms, paired comparisons, controls, timing and reconstruction](../results/2026-12-11-latent-scope-transfer/summary.md). The current binding was stated in every arm. The no-intervention reader was right on 203/288 reversed presentations, the historical projection on 204/288, the opposite projection on 204/288, and the random direction on 204/288. All three interventions gained exactly the same top tie resolved in favor of A. Requiring correctness in all six permutations, all four scored 14/48. Self replay was exact. The explicit textual scope cue scored 270/288 and 37/48 across every order. It fixed 67 mistakes and broke none. It had the same privileged branch information as the targeted projection; neither was a self-generated correction.
+
+## Verdict
+
+can't tell. Projection minus no intervention: +0.35 percentage points [0.00, +1.04] using 24 paired families. The interval is not above zero, and the apparent win was identical under opposite and random controls. Do not promote this write mechanism. This is not evidence of equivalence of all possible interventions.
+
+## Updated hypothesis
+
+Historical free-state centroids identified the branch for 36/48 reversed requests, but moving four pre-choice states along the cued contrast failed to exercise the computation that made the full text cue effective. A readable bit is not necessarily a causal control input at that site. Test [self-cued rule application](../planned/2026-12-11-self-cued-rule-application.md) next before tuning any adapter.

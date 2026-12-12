@@ -17,3 +17,5 @@ Patching the last position after options admits direct steering of letter identi
 ## Consequences
 
 An intervention can be correctly executed yet irrelevant to the downstream readout. Only a prospective accuracy comparison informs the prediction. No deployment, hypothesis expansion, persistent tuning or implicit claim about subjective experience follows from this instrument.
+
+The same archived rows produced a one-ULP discrepancy in one descriptive softmax average on a different CPU. The [portable verifier](../../../../scripts/verify_scope_result.py) logs and bounds only that class of diagnostic differences. Require identical input hashes and exact primary metrics. The original same-machine reconstruction remains strict.

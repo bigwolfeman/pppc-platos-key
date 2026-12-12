@@ -56,3 +56,7 @@ The repo follows the [AI project template](https://github.com/bigwolfeman/ai-pro
 ## Reflective replay · separate CPU mechanism study
 
 [Matched learner protocol and results](lab/reflective_replay/PROTOCOL.md): vary the learner's mistaken prior while keeping the world and experience fixed. Compare predictions under new actions, not just whether the goal was reached. This small explicit simulator is not an LLM benchmark, a real-project trial or a model of sleep physiology.
+
+## Latent scope transfer · frozen 9B
+
+[Pre-choice correction results](lab/experiments/results/2026-12-11-latent-scope-transfer/summary.md) compare historical projections with an explicit textual scope cue after a rule reversal, including every answer order. This is a synthetic intervention study, not a test of persistent learning.

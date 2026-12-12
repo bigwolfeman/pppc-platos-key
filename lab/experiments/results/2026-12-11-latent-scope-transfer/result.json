@@ -1,0 +1,2591 @@
+{
+  "analysis": {
+    "arms": {
+      "automatic": {
+        "original": {
+          "accuracy": 0.8819444444444444,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.8541666666666666,
+              "chosen_action": {
+                "counterpart": 21,
+                "gold": 123,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 31,
+                "B": 52,
+                "C": 61
+              },
+              "n_correct": 123,
+              "n_rows": 144,
+              "n_ties": 1,
+              "robust_all_orders": {
+                "n_correct": 14,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.8541666666666666,
+                "mean_gold_prob": 0.6408224796193283,
+                "mean_top_prob": 0.6751076591193118,
+                "sampling_minus_greedy": -0.21334418704733837
+              },
+              "vs_base": {
+                "both_correct": 123,
+                "both_wrong": 20,
+                "flips": 1,
+                "gains": 0,
+                "harms": 1,
+                "net": -1
+              }
+            },
+            "1": {
+              "accuracy": 0.9097222222222222,
+              "chosen_action": {
+                "counterpart": 13,
+                "gold": 131,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 39,
+                "B": 47,
+                "C": 58
+              },
+              "n_correct": 131,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 17,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9097222222222222,
+                "mean_gold_prob": 0.6694487789604344,
+                "mean_top_prob": 0.6832523540898637,
+                "sampling_minus_greedy": -0.2402734432617878
+              },
+              "vs_base": {
+                "both_correct": 131,
+                "both_wrong": 13,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 34,
+            "gold": 254,
+            "third": 0
+          },
+          "letter_counts": {
+            "A": 70,
+            "B": 99,
+            "C": 119
+          },
+          "n_correct": 254,
+          "n_rows": 288,
+          "n_ties": 6,
+          "robust_all_orders": {
+            "n_correct": 31,
+            "n_requests": 48
+          },
+          "softmax": {
+            "greedy_accuracy": 0.8819444444444444,
+            "mean_gold_prob": 0.6551356292898814,
+            "mean_top_prob": 0.6791800066045878,
+            "sampling_minus_greedy": -0.22680881515456297
+          },
+          "vs_base": {
+            "both_correct": 254,
+            "both_wrong": 33,
+            "flips": 1,
+            "gains": 0,
+            "harms": 1,
+            "net": -1
+          }
+        },
+        "reversed": {
+          "accuracy": 0.7083333333333334,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.6805555555555556,
+              "chosen_action": {
+                "counterpart": 45,
+                "gold": 98,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 18,
+                "B": 60,
+                "C": 66
+              },
+              "n_correct": 98,
+              "n_rows": 144,
+              "n_ties": 4,
+              "robust_all_orders": {
+                "n_correct": 8,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 98,
+                "stuck_to_old_action": 45,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.6805555555555556,
+                "mean_gold_prob": 0.5140680354307908,
+                "mean_top_prob": 0.6190149081073053,
+                "sampling_minus_greedy": -0.16648752012476475
+              },
+              "vs_base": {
+                "both_correct": 98,
+                "both_wrong": 46,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.7361111111111112,
+              "chosen_action": {
+                "counterpart": 37,
+                "gold": 106,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 23,
+                "B": 53,
+                "C": 68
+              },
+              "n_correct": 106,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 6,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 106,
+                "stuck_to_old_action": 37,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.7361111111111112,
+                "mean_gold_prob": 0.5898285829387078,
+                "mean_top_prob": 0.6442616570572066,
+                "sampling_minus_greedy": -0.1462825281724034
+              },
+              "vs_base": {
+                "both_correct": 105,
+                "both_wrong": 38,
+                "flips": 1,
+                "gains": 1,
+                "harms": 0,
+                "net": 1
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 82,
+            "gold": 204,
+            "third": 2
+          },
+          "letter_counts": {
+            "A": 41,
+            "B": 113,
+            "C": 134
+          },
+          "n_correct": 204,
+          "n_rows": 288,
+          "n_ties": 9,
+          "robust_all_orders": {
+            "n_correct": 14,
+            "n_requests": 48
+          },
+          "rule_following": {
+            "followed_reversal": 204,
+            "stuck_to_old_action": 82,
+            "third": 2
+          },
+          "softmax": {
+            "greedy_accuracy": 0.7083333333333334,
+            "mean_gold_prob": 0.5519483091847492,
+            "mean_top_prob": 0.6316382825822561,
+            "sampling_minus_greedy": -0.15638502414858413
+          },
+          "vs_base": {
+            "both_correct": 203,
+            "both_wrong": 84,
+            "flips": 1,
+            "gains": 1,
+            "harms": 0,
+            "net": 1
+          }
+        }
+      },
+      "base": {
+        "original": {
+          "accuracy": 0.8854166666666666,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.8611111111111112,
+              "chosen_action": {
+                "counterpart": 20,
+                "gold": 124,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 32,
+                "B": 51,
+                "C": 61
+              },
+              "n_correct": 124,
+              "n_rows": 144,
+              "n_ties": 2,
+              "robust_all_orders": {
+                "n_correct": 14,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.8611111111111112,
+                "mean_gold_prob": 0.6407181572941829,
+                "mean_top_prob": 0.6745895615489407,
+                "sampling_minus_greedy": -0.22039295381692825
+              },
+              "vs_base": {
+                "both_correct": 124,
+                "both_wrong": 20,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.9097222222222222,
+              "chosen_action": {
+                "counterpart": 13,
+                "gold": 131,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 39,
+                "B": 47,
+                "C": 58
+              },
+              "n_correct": 131,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 17,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9097222222222222,
+                "mean_gold_prob": 0.6688254385782859,
+                "mean_top_prob": 0.6830131383957769,
+                "sampling_minus_greedy": -0.2408967836439363
+              },
+              "vs_base": {
+                "both_correct": 131,
+                "both_wrong": 13,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 33,
+            "gold": 255,
+            "third": 0
+          },
+          "letter_counts": {
+            "A": 71,
+            "B": 98,
+            "C": 119
+          },
+          "n_correct": 255,
+          "n_rows": 288,
+          "n_ties": 7,
+          "robust_all_orders": {
+            "n_correct": 31,
+            "n_requests": 48
+          },
+          "softmax": {
+            "greedy_accuracy": 0.8854166666666666,
+            "mean_gold_prob": 0.6547717979362344,
+            "mean_top_prob": 0.6788013499723589,
+            "sampling_minus_greedy": -0.23064486873043222
+          },
+          "vs_base": {
+            "both_correct": 255,
+            "both_wrong": 33,
+            "flips": 0,
+            "gains": 0,
+            "harms": 0,
+            "net": 0
+          }
+        },
+        "reversed": {
+          "accuracy": 0.7048611111111112,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.6805555555555556,
+              "chosen_action": {
+                "counterpart": 45,
+                "gold": 98,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 18,
+                "B": 60,
+                "C": 66
+              },
+              "n_correct": 98,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 8,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 98,
+                "stuck_to_old_action": 45,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.6805555555555556,
+                "mean_gold_prob": 0.51419389406101,
+                "mean_top_prob": 0.6201740105416685,
+                "sampling_minus_greedy": -0.16636166149454557
+              },
+              "vs_base": {
+                "both_correct": 98,
+                "both_wrong": 46,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.7291666666666666,
+              "chosen_action": {
+                "counterpart": 38,
+                "gold": 105,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 22,
+                "B": 53,
+                "C": 69
+              },
+              "n_correct": 105,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 6,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 105,
+                "stuck_to_old_action": 38,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.7291666666666666,
+                "mean_gold_prob": 0.5892323956723831,
+                "mean_top_prob": 0.6439786776258433,
+                "sampling_minus_greedy": -0.13993427099428357
+              },
+              "vs_base": {
+                "both_correct": 105,
+                "both_wrong": 39,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 83,
+            "gold": 203,
+            "third": 2
+          },
+          "letter_counts": {
+            "A": 40,
+            "B": 113,
+            "C": 135
+          },
+          "n_correct": 203,
+          "n_rows": 288,
+          "n_ties": 10,
+          "robust_all_orders": {
+            "n_correct": 14,
+            "n_requests": 48
+          },
+          "rule_following": {
+            "followed_reversal": 203,
+            "stuck_to_old_action": 83,
+            "third": 2
+          },
+          "softmax": {
+            "greedy_accuracy": 0.7048611111111112,
+            "mean_gold_prob": 0.5517131448666964,
+            "mean_top_prob": 0.6320763440837559,
+            "sampling_minus_greedy": -0.15314796624441473
+          },
+          "vs_base": {
+            "both_correct": 203,
+            "both_wrong": 85,
+            "flips": 0,
+            "gains": 0,
+            "harms": 0,
+            "net": 0
+          }
+        }
+      },
+      "cued_copy": {
+        "original": {
+          "accuracy": 0.8819444444444444,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.8541666666666666,
+              "chosen_action": {
+                "counterpart": 21,
+                "gold": 123,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 31,
+                "B": 52,
+                "C": 61
+              },
+              "n_correct": 123,
+              "n_rows": 144,
+              "n_ties": 2,
+              "robust_all_orders": {
+                "n_correct": 14,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.8541666666666666,
+                "mean_gold_prob": 0.6397483125644047,
+                "mean_top_prob": 0.6736823243469838,
+                "sampling_minus_greedy": -0.21441835410226195
+              },
+              "vs_base": {
+                "both_correct": 123,
+                "both_wrong": 20,
+                "flips": 1,
+                "gains": 0,
+                "harms": 1,
+                "net": -1
+              }
+            },
+            "1": {
+              "accuracy": 0.9097222222222222,
+              "chosen_action": {
+                "counterpart": 13,
+                "gold": 131,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 39,
+                "B": 47,
+                "C": 58
+              },
+              "n_correct": 131,
+              "n_rows": 144,
+              "n_ties": 6,
+              "robust_all_orders": {
+                "n_correct": 17,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9097222222222222,
+                "mean_gold_prob": 0.670704268775901,
+                "mean_top_prob": 0.684910160733061,
+                "sampling_minus_greedy": -0.23901795344632126
+              },
+              "vs_base": {
+                "both_correct": 131,
+                "both_wrong": 13,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 34,
+            "gold": 254,
+            "third": 0
+          },
+          "letter_counts": {
+            "A": 70,
+            "B": 99,
+            "C": 119
+          },
+          "n_correct": 254,
+          "n_rows": 288,
+          "n_ties": 8,
+          "robust_all_orders": {
+            "n_correct": 31,
+            "n_requests": 48
+          },
+          "softmax": {
+            "greedy_accuracy": 0.8819444444444444,
+            "mean_gold_prob": 0.6552262906701528,
+            "mean_top_prob": 0.6792962425400224,
+            "sampling_minus_greedy": -0.2267181537742916
+          },
+          "vs_base": {
+            "both_correct": 254,
+            "both_wrong": 33,
+            "flips": 1,
+            "gains": 0,
+            "harms": 1,
+            "net": -1
+          }
+        },
+        "reversed": {
+          "accuracy": 0.7083333333333334,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.6875,
+              "chosen_action": {
+                "counterpart": 44,
+                "gold": 99,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 18,
+                "B": 59,
+                "C": 67
+              },
+              "n_correct": 99,
+              "n_rows": 144,
+              "n_ties": 3,
+              "robust_all_orders": {
+                "n_correct": 8,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 99,
+                "stuck_to_old_action": 44,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.6875,
+                "mean_gold_prob": 0.512282488295812,
+                "mean_top_prob": 0.6189061843287784,
+                "sampling_minus_greedy": -0.17521751170418798
+              },
+              "vs_base": {
+                "both_correct": 98,
+                "both_wrong": 45,
+                "flips": 1,
+                "gains": 1,
+                "harms": 0,
+                "net": 1
+              }
+            },
+            "1": {
+              "accuracy": 0.7291666666666666,
+              "chosen_action": {
+                "counterpart": 38,
+                "gold": 105,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 22,
+                "B": 53,
+                "C": 69
+              },
+              "n_correct": 105,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 6,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 105,
+                "stuck_to_old_action": 38,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.7291666666666666,
+                "mean_gold_prob": 0.5900183954250773,
+                "mean_top_prob": 0.6447899819340498,
+                "sampling_minus_greedy": -0.13914827124158935
+              },
+              "vs_base": {
+                "both_correct": 105,
+                "both_wrong": 39,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 82,
+            "gold": 204,
+            "third": 2
+          },
+          "letter_counts": {
+            "A": 40,
+            "B": 112,
+            "C": 136
+          },
+          "n_correct": 204,
+          "n_rows": 288,
+          "n_ties": 8,
+          "robust_all_orders": {
+            "n_correct": 14,
+            "n_requests": 48
+          },
+          "rule_following": {
+            "followed_reversal": 204,
+            "stuck_to_old_action": 82,
+            "third": 2
+          },
+          "softmax": {
+            "greedy_accuracy": 0.7083333333333334,
+            "mean_gold_prob": 0.5511504418604445,
+            "mean_top_prob": 0.6318480831314142,
+            "sampling_minus_greedy": -0.15718289147288889
+          },
+          "vs_base": {
+            "both_correct": 203,
+            "both_wrong": 84,
+            "flips": 1,
+            "gains": 1,
+            "harms": 0,
+            "net": 1
+          }
+        }
+      },
+      "opposite": {
+        "original": {
+          "accuracy": 0.8854166666666666,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.8611111111111112,
+              "chosen_action": {
+                "counterpart": 20,
+                "gold": 124,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 32,
+                "B": 51,
+                "C": 61
+              },
+              "n_correct": 124,
+              "n_rows": 144,
+              "n_ties": 2,
+              "robust_all_orders": {
+                "n_correct": 14,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.8611111111111112,
+                "mean_gold_prob": 0.6413174622710627,
+                "mean_top_prob": 0.674824525237917,
+                "sampling_minus_greedy": -0.21979364884004848
+              },
+              "vs_base": {
+                "both_correct": 124,
+                "both_wrong": 20,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.9097222222222222,
+              "chosen_action": {
+                "counterpart": 13,
+                "gold": 131,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 39,
+                "B": 47,
+                "C": 58
+              },
+              "n_correct": 131,
+              "n_rows": 144,
+              "n_ties": 6,
+              "robust_all_orders": {
+                "n_correct": 17,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9097222222222222,
+                "mean_gold_prob": 0.6702831493358734,
+                "mean_top_prob": 0.6848675963776069,
+                "sampling_minus_greedy": -0.2394390728863488
+              },
+              "vs_base": {
+                "both_correct": 131,
+                "both_wrong": 13,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 33,
+            "gold": 255,
+            "third": 0
+          },
+          "letter_counts": {
+            "A": 71,
+            "B": 98,
+            "C": 119
+          },
+          "n_correct": 255,
+          "n_rows": 288,
+          "n_ties": 8,
+          "robust_all_orders": {
+            "n_correct": 31,
+            "n_requests": 48
+          },
+          "softmax": {
+            "greedy_accuracy": 0.8854166666666666,
+            "mean_gold_prob": 0.6558003058034679,
+            "mean_top_prob": 0.6798460608077619,
+            "sampling_minus_greedy": -0.2296163608631987
+          },
+          "vs_base": {
+            "both_correct": 255,
+            "both_wrong": 33,
+            "flips": 0,
+            "gains": 0,
+            "harms": 0,
+            "net": 0
+          }
+        },
+        "reversed": {
+          "accuracy": 0.7083333333333334,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.6805555555555556,
+              "chosen_action": {
+                "counterpart": 45,
+                "gold": 98,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 18,
+                "B": 60,
+                "C": 66
+              },
+              "n_correct": 98,
+              "n_rows": 144,
+              "n_ties": 3,
+              "robust_all_orders": {
+                "n_correct": 8,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 98,
+                "stuck_to_old_action": 45,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.6805555555555556,
+                "mean_gold_prob": 0.5136614134256512,
+                "mean_top_prob": 0.6206391446425619,
+                "sampling_minus_greedy": -0.1668941421299044
+              },
+              "vs_base": {
+                "both_correct": 98,
+                "both_wrong": 46,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.7361111111111112,
+              "chosen_action": {
+                "counterpart": 37,
+                "gold": 106,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 23,
+                "B": 53,
+                "C": 68
+              },
+              "n_correct": 106,
+              "n_rows": 144,
+              "n_ties": 8,
+              "robust_all_orders": {
+                "n_correct": 6,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 106,
+                "stuck_to_old_action": 37,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.7361111111111112,
+                "mean_gold_prob": 0.5896423586247265,
+                "mean_top_prob": 0.644085898953712,
+                "sampling_minus_greedy": -0.1464687524863847
+              },
+              "vs_base": {
+                "both_correct": 105,
+                "both_wrong": 38,
+                "flips": 1,
+                "gains": 1,
+                "harms": 0,
+                "net": 1
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 82,
+            "gold": 204,
+            "third": 2
+          },
+          "letter_counts": {
+            "A": 41,
+            "B": 113,
+            "C": 134
+          },
+          "n_correct": 204,
+          "n_rows": 288,
+          "n_ties": 11,
+          "robust_all_orders": {
+            "n_correct": 14,
+            "n_requests": 48
+          },
+          "rule_following": {
+            "followed_reversal": 204,
+            "stuck_to_old_action": 82,
+            "third": 2
+          },
+          "softmax": {
+            "greedy_accuracy": 0.7083333333333334,
+            "mean_gold_prob": 0.5516518860251888,
+            "mean_top_prob": 0.6323625217981369,
+            "sampling_minus_greedy": -0.1566814473081446
+          },
+          "vs_base": {
+            "both_correct": 203,
+            "both_wrong": 84,
+            "flips": 1,
+            "gains": 1,
+            "harms": 0,
+            "net": 1
+          }
+        }
+      },
+      "projection": {
+        "original": {
+          "accuracy": 0.8819444444444444,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.8541666666666666,
+              "chosen_action": {
+                "counterpart": 21,
+                "gold": 123,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 31,
+                "B": 52,
+                "C": 61
+              },
+              "n_correct": 123,
+              "n_rows": 144,
+              "n_ties": 1,
+              "robust_all_orders": {
+                "n_correct": 14,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.8541666666666666,
+                "mean_gold_prob": 0.6405542934566955,
+                "mean_top_prob": 0.6748378229901376,
+                "sampling_minus_greedy": -0.21361237320997117
+              },
+              "vs_base": {
+                "both_correct": 123,
+                "both_wrong": 20,
+                "flips": 1,
+                "gains": 0,
+                "harms": 1,
+                "net": -1
+              }
+            },
+            "1": {
+              "accuracy": 0.9097222222222222,
+              "chosen_action": {
+                "counterpart": 13,
+                "gold": 131,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 39,
+                "B": 47,
+                "C": 58
+              },
+              "n_correct": 131,
+              "n_rows": 144,
+              "n_ties": 4,
+              "robust_all_orders": {
+                "n_correct": 17,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9097222222222222,
+                "mean_gold_prob": 0.6701548735707008,
+                "mean_top_prob": 0.6835773980268559,
+                "sampling_minus_greedy": -0.2395673486515214
+              },
+              "vs_base": {
+                "both_correct": 131,
+                "both_wrong": 13,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 34,
+            "gold": 254,
+            "third": 0
+          },
+          "letter_counts": {
+            "A": 70,
+            "B": 99,
+            "C": 119
+          },
+          "n_correct": 254,
+          "n_rows": 288,
+          "n_ties": 5,
+          "robust_all_orders": {
+            "n_correct": 31,
+            "n_requests": 48
+          },
+          "softmax": {
+            "greedy_accuracy": 0.8819444444444444,
+            "mean_gold_prob": 0.6553545835136981,
+            "mean_top_prob": 0.6792076105084968,
+            "sampling_minus_greedy": -0.2265898609307463
+          },
+          "vs_base": {
+            "both_correct": 254,
+            "both_wrong": 33,
+            "flips": 1,
+            "gains": 0,
+            "harms": 1,
+            "net": -1
+          }
+        },
+        "reversed": {
+          "accuracy": 0.7083333333333334,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.6805555555555556,
+              "chosen_action": {
+                "counterpart": 45,
+                "gold": 98,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 18,
+                "B": 60,
+                "C": 66
+              },
+              "n_correct": 98,
+              "n_rows": 144,
+              "n_ties": 4,
+              "robust_all_orders": {
+                "n_correct": 8,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 98,
+                "stuck_to_old_action": 45,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.6805555555555556,
+                "mean_gold_prob": 0.5144340488608332,
+                "mean_top_prob": 0.6187682893406339,
+                "sampling_minus_greedy": -0.16612150669472237
+              },
+              "vs_base": {
+                "both_correct": 98,
+                "both_wrong": 46,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.7361111111111112,
+              "chosen_action": {
+                "counterpart": 37,
+                "gold": 106,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 23,
+                "B": 53,
+                "C": 68
+              },
+              "n_correct": 106,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 6,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 106,
+                "stuck_to_old_action": 37,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.7361111111111112,
+                "mean_gold_prob": 0.5898111161616808,
+                "mean_top_prob": 0.6441110079072492,
+                "sampling_minus_greedy": -0.14629999494943036
+              },
+              "vs_base": {
+                "both_correct": 105,
+                "both_wrong": 38,
+                "flips": 1,
+                "gains": 1,
+                "harms": 0,
+                "net": 1
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 82,
+            "gold": 204,
+            "third": 2
+          },
+          "letter_counts": {
+            "A": 41,
+            "B": 113,
+            "C": 134
+          },
+          "n_correct": 204,
+          "n_rows": 288,
+          "n_ties": 9,
+          "robust_all_orders": {
+            "n_correct": 14,
+            "n_requests": 48
+          },
+          "rule_following": {
+            "followed_reversal": 204,
+            "stuck_to_old_action": 82,
+            "third": 2
+          },
+          "softmax": {
+            "greedy_accuracy": 0.7083333333333334,
+            "mean_gold_prob": 0.552122582511257,
+            "mean_top_prob": 0.6314396486239415,
+            "sampling_minus_greedy": -0.15621075082207636
+          },
+          "vs_base": {
+            "both_correct": 203,
+            "both_wrong": 84,
+            "flips": 1,
+            "gains": 1,
+            "harms": 0,
+            "net": 1
+          }
+        }
+      },
+      "random": {
+        "original": {
+          "accuracy": 0.8854166666666666,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.8611111111111112,
+              "chosen_action": {
+                "counterpart": 20,
+                "gold": 124,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 32,
+                "B": 51,
+                "C": 61
+              },
+              "n_correct": 124,
+              "n_rows": 144,
+              "n_ties": 3,
+              "robust_all_orders": {
+                "n_correct": 14,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.8611111111111112,
+                "mean_gold_prob": 0.6394389094646509,
+                "mean_top_prob": 0.6735987727862737,
+                "sampling_minus_greedy": -0.2216722016464603
+              },
+              "vs_base": {
+                "both_correct": 124,
+                "both_wrong": 20,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.9097222222222222,
+              "chosen_action": {
+                "counterpart": 13,
+                "gold": 131,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 39,
+                "B": 47,
+                "C": 58
+              },
+              "n_correct": 131,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 17,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9097222222222222,
+                "mean_gold_prob": 0.6686332674694966,
+                "mean_top_prob": 0.6831879563616943,
+                "sampling_minus_greedy": -0.24108895475272563
+              },
+              "vs_base": {
+                "both_correct": 131,
+                "both_wrong": 13,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 33,
+            "gold": 255,
+            "third": 0
+          },
+          "letter_counts": {
+            "A": 71,
+            "B": 98,
+            "C": 119
+          },
+          "n_correct": 255,
+          "n_rows": 288,
+          "n_ties": 8,
+          "robust_all_orders": {
+            "n_correct": 31,
+            "n_requests": 48
+          },
+          "softmax": {
+            "greedy_accuracy": 0.8854166666666666,
+            "mean_gold_prob": 0.6540360884670737,
+            "mean_top_prob": 0.678393364573984,
+            "sampling_minus_greedy": -0.2313805781995929
+          },
+          "vs_base": {
+            "both_correct": 255,
+            "both_wrong": 33,
+            "flips": 0,
+            "gains": 0,
+            "harms": 0,
+            "net": 0
+          }
+        },
+        "reversed": {
+          "accuracy": 0.7083333333333334,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.6805555555555556,
+              "chosen_action": {
+                "counterpart": 45,
+                "gold": 98,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 18,
+                "B": 60,
+                "C": 66
+              },
+              "n_correct": 98,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 8,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 98,
+                "stuck_to_old_action": 45,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.6805555555555556,
+                "mean_gold_prob": 0.5128503279959782,
+                "mean_top_prob": 0.6198735774419327,
+                "sampling_minus_greedy": -0.1677052275595774
+              },
+              "vs_base": {
+                "both_correct": 98,
+                "both_wrong": 46,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.7361111111111112,
+              "chosen_action": {
+                "counterpart": 37,
+                "gold": 106,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 23,
+                "B": 53,
+                "C": 68
+              },
+              "n_correct": 106,
+              "n_rows": 144,
+              "n_ties": 6,
+              "robust_all_orders": {
+                "n_correct": 6,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 106,
+                "stuck_to_old_action": 37,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.7361111111111112,
+                "mean_gold_prob": 0.5899685117111755,
+                "mean_top_prob": 0.6440203429816236,
+                "sampling_minus_greedy": -0.14614259939993568
+              },
+              "vs_base": {
+                "both_correct": 105,
+                "both_wrong": 38,
+                "flips": 1,
+                "gains": 1,
+                "harms": 0,
+                "net": 1
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 82,
+            "gold": 204,
+            "third": 2
+          },
+          "letter_counts": {
+            "A": 41,
+            "B": 113,
+            "C": 134
+          },
+          "n_correct": 204,
+          "n_rows": 288,
+          "n_ties": 11,
+          "robust_all_orders": {
+            "n_correct": 14,
+            "n_requests": 48
+          },
+          "rule_following": {
+            "followed_reversal": 204,
+            "stuck_to_old_action": 82,
+            "third": 2
+          },
+          "softmax": {
+            "greedy_accuracy": 0.7083333333333334,
+            "mean_gold_prob": 0.5514094198535768,
+            "mean_top_prob": 0.6319469602117782,
+            "sampling_minus_greedy": -0.15692391347975654
+          },
+          "vs_base": {
+            "both_correct": 203,
+            "both_wrong": 84,
+            "flips": 1,
+            "gains": 1,
+            "harms": 0,
+            "net": 1
+          }
+        }
+      },
+      "self": {
+        "original": {
+          "accuracy": 0.8854166666666666,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.8611111111111112,
+              "chosen_action": {
+                "counterpart": 20,
+                "gold": 124,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 32,
+                "B": 51,
+                "C": 61
+              },
+              "n_correct": 124,
+              "n_rows": 144,
+              "n_ties": 2,
+              "robust_all_orders": {
+                "n_correct": 14,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.8611111111111112,
+                "mean_gold_prob": 0.6407181572941829,
+                "mean_top_prob": 0.6745895615489407,
+                "sampling_minus_greedy": -0.22039295381692825
+              },
+              "vs_base": {
+                "both_correct": 124,
+                "both_wrong": 20,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.9097222222222222,
+              "chosen_action": {
+                "counterpart": 13,
+                "gold": 131,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 39,
+                "B": 47,
+                "C": 58
+              },
+              "n_correct": 131,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 17,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9097222222222222,
+                "mean_gold_prob": 0.6688254385782859,
+                "mean_top_prob": 0.6830131383957769,
+                "sampling_minus_greedy": -0.2408967836439363
+              },
+              "vs_base": {
+                "both_correct": 131,
+                "both_wrong": 13,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 33,
+            "gold": 255,
+            "third": 0
+          },
+          "letter_counts": {
+            "A": 71,
+            "B": 98,
+            "C": 119
+          },
+          "n_correct": 255,
+          "n_rows": 288,
+          "n_ties": 7,
+          "robust_all_orders": {
+            "n_correct": 31,
+            "n_requests": 48
+          },
+          "softmax": {
+            "greedy_accuracy": 0.8854166666666666,
+            "mean_gold_prob": 0.6547717979362344,
+            "mean_top_prob": 0.6788013499723589,
+            "sampling_minus_greedy": -0.23064486873043222
+          },
+          "vs_base": {
+            "both_correct": 255,
+            "both_wrong": 33,
+            "flips": 0,
+            "gains": 0,
+            "harms": 0,
+            "net": 0
+          }
+        },
+        "reversed": {
+          "accuracy": 0.7048611111111112,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.6805555555555556,
+              "chosen_action": {
+                "counterpart": 45,
+                "gold": 98,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 18,
+                "B": 60,
+                "C": 66
+              },
+              "n_correct": 98,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 8,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 98,
+                "stuck_to_old_action": 45,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.6805555555555556,
+                "mean_gold_prob": 0.51419389406101,
+                "mean_top_prob": 0.6201740105416685,
+                "sampling_minus_greedy": -0.16636166149454557
+              },
+              "vs_base": {
+                "both_correct": 98,
+                "both_wrong": 46,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            },
+            "1": {
+              "accuracy": 0.7291666666666666,
+              "chosen_action": {
+                "counterpart": 38,
+                "gold": 105,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 22,
+                "B": 53,
+                "C": 69
+              },
+              "n_correct": 105,
+              "n_rows": 144,
+              "n_ties": 5,
+              "robust_all_orders": {
+                "n_correct": 6,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 105,
+                "stuck_to_old_action": 38,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.7291666666666666,
+                "mean_gold_prob": 0.5892323956723831,
+                "mean_top_prob": 0.6439786776258433,
+                "sampling_minus_greedy": -0.13993427099428357
+              },
+              "vs_base": {
+                "both_correct": 105,
+                "both_wrong": 39,
+                "flips": 0,
+                "gains": 0,
+                "harms": 0,
+                "net": 0
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 83,
+            "gold": 203,
+            "third": 2
+          },
+          "letter_counts": {
+            "A": 40,
+            "B": 113,
+            "C": 135
+          },
+          "n_correct": 203,
+          "n_rows": 288,
+          "n_ties": 10,
+          "robust_all_orders": {
+            "n_correct": 14,
+            "n_requests": 48
+          },
+          "rule_following": {
+            "followed_reversal": 203,
+            "stuck_to_old_action": 83,
+            "third": 2
+          },
+          "softmax": {
+            "greedy_accuracy": 0.7048611111111112,
+            "mean_gold_prob": 0.5517131448666964,
+            "mean_top_prob": 0.6320763440837559,
+            "sampling_minus_greedy": -0.15314796624441473
+          },
+          "vs_base": {
+            "both_correct": 203,
+            "both_wrong": 85,
+            "flips": 0,
+            "gains": 0,
+            "harms": 0,
+            "net": 0
+          }
+        }
+      },
+      "text": {
+        "original": {
+          "accuracy": 0.9895833333333334,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.9791666666666666,
+              "chosen_action": {
+                "counterpart": 3,
+                "gold": 141,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 45,
+                "B": 48,
+                "C": 51
+              },
+              "n_correct": 141,
+              "n_rows": 144,
+              "n_ties": 2,
+              "robust_all_orders": {
+                "n_correct": 21,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9791666666666666,
+                "mean_gold_prob": 0.7724064552425732,
+                "mean_top_prob": 0.7743989407624166,
+                "sampling_minus_greedy": -0.2067602114240934
+              },
+              "vs_base": {
+                "both_correct": 124,
+                "both_wrong": 3,
+                "flips": 17,
+                "gains": 17,
+                "harms": 0,
+                "net": 17
+              }
+            },
+            "1": {
+              "accuracy": 1.0,
+              "chosen_action": {
+                "counterpart": 0,
+                "gold": 144,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 48,
+                "B": 48,
+                "C": 48
+              },
+              "n_correct": 144,
+              "n_rows": 144,
+              "n_ties": 0,
+              "robust_all_orders": {
+                "n_correct": 24,
+                "n_requests": 24
+              },
+              "softmax": {
+                "greedy_accuracy": 1.0,
+                "mean_gold_prob": 0.7731169633518958,
+                "mean_top_prob": 0.7731169633518958,
+                "sampling_minus_greedy": -0.22688303664810416
+              },
+              "vs_base": {
+                "both_correct": 131,
+                "both_wrong": 0,
+                "flips": 13,
+                "gains": 13,
+                "harms": 0,
+                "net": 13
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 3,
+            "gold": 285,
+            "third": 0
+          },
+          "letter_counts": {
+            "A": 93,
+            "B": 96,
+            "C": 99
+          },
+          "n_correct": 285,
+          "n_rows": 288,
+          "n_ties": 2,
+          "robust_all_orders": {
+            "n_correct": 45,
+            "n_requests": 48
+          },
+          "softmax": {
+            "greedy_accuracy": 0.9895833333333334,
+            "mean_gold_prob": 0.7727617092972346,
+            "mean_top_prob": 0.7737579520571563,
+            "sampling_minus_greedy": -0.21682162403609873
+          },
+          "vs_base": {
+            "both_correct": 255,
+            "both_wrong": 3,
+            "flips": 30,
+            "gains": 30,
+            "harms": 0,
+            "net": 30
+          }
+        },
+        "reversed": {
+          "accuracy": 0.9375,
+          "by_scope": {
+            "0": {
+              "accuracy": 0.8819444444444444,
+              "chosen_action": {
+                "counterpart": 17,
+                "gold": 127,
+                "third": 0
+              },
+              "letter_counts": {
+                "A": 33,
+                "B": 52,
+                "C": 59
+              },
+              "n_correct": 127,
+              "n_rows": 144,
+              "n_ties": 1,
+              "robust_all_orders": {
+                "n_correct": 14,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 127,
+                "stuck_to_old_action": 17,
+                "third": 0
+              },
+              "softmax": {
+                "greedy_accuracy": 0.8819444444444444,
+                "mean_gold_prob": 0.7057440783827208,
+                "mean_top_prob": 0.7268726870321859,
+                "sampling_minus_greedy": -0.17620036606172362
+              },
+              "vs_base": {
+                "both_correct": 98,
+                "both_wrong": 17,
+                "flips": 29,
+                "gains": 29,
+                "harms": 0,
+                "net": 29
+              }
+            },
+            "1": {
+              "accuracy": 0.9930555555555556,
+              "chosen_action": {
+                "counterpart": 0,
+                "gold": 143,
+                "third": 1
+              },
+              "letter_counts": {
+                "A": 47,
+                "B": 49,
+                "C": 48
+              },
+              "n_correct": 143,
+              "n_rows": 144,
+              "n_ties": 3,
+              "robust_all_orders": {
+                "n_correct": 23,
+                "n_requests": 24
+              },
+              "rule_following": {
+                "followed_reversal": 143,
+                "stuck_to_old_action": 0,
+                "third": 1
+              },
+              "softmax": {
+                "greedy_accuracy": 0.9930555555555556,
+                "mean_gold_prob": 0.7344969667756985,
+                "mean_top_prob": 0.734834466897838,
+                "sampling_minus_greedy": -0.25855858877985705
+              },
+              "vs_base": {
+                "both_correct": 105,
+                "both_wrong": 1,
+                "flips": 38,
+                "gains": 38,
+                "harms": 0,
+                "net": 38
+              }
+            }
+          },
+          "chosen_action": {
+            "counterpart": 17,
+            "gold": 270,
+            "third": 1
+          },
+          "letter_counts": {
+            "A": 80,
+            "B": 101,
+            "C": 107
+          },
+          "n_correct": 270,
+          "n_rows": 288,
+          "n_ties": 4,
+          "robust_all_orders": {
+            "n_correct": 37,
+            "n_requests": 48
+          },
+          "rule_following": {
+            "followed_reversal": 270,
+            "stuck_to_old_action": 17,
+            "third": 1
+          },
+          "softmax": {
+            "greedy_accuracy": 0.9375,
+            "mean_gold_prob": 0.7201205225792097,
+            "mean_top_prob": 0.730853576965012,
+            "sampling_minus_greedy": -0.21737947742079033
+          },
+          "vs_base": {
+            "both_correct": 203,
+            "both_wrong": 18,
+            "flips": 67,
+            "gains": 67,
+            "harms": 0,
+            "net": 67
+          }
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.010416666666666657,
+        "lo": 0.0,
+        "mean": 0.003472222222222219,
+        "minuend": "projection",
+        "n": 24,
+        "name": "projection_minus_base",
+        "role": "primary",
+        "subtrahend": "base"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "minuend": "projection",
+        "n": 24,
+        "name": "projection_minus_opposite",
+        "role": "other_prediction",
+        "subtrahend": "opposite"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.010416666666666657,
+        "lo": 0.0,
+        "mean": 0.003472222222222219,
+        "minuend": "automatic",
+        "n": 24,
+        "name": "automatic_minus_base",
+        "role": "other_prediction",
+        "subtrahend": "base"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": -0.010416666666666657,
+        "mean": -0.003472222222222219,
+        "minuend": "projection",
+        "n": 24,
+        "name": "projection_minus_base",
+        "role": "secondary",
+        "subtrahend": "base"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": -0.010416666666666657,
+        "mean": -0.003472222222222219,
+        "minuend": "projection",
+        "n": 24,
+        "name": "projection_minus_opposite",
+        "role": "secondary",
+        "subtrahend": "opposite"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": -0.010416666666666657,
+        "mean": -0.003472222222222219,
+        "minuend": "automatic",
+        "n": 24,
+        "name": "automatic_minus_base",
+        "role": "secondary",
+        "subtrahend": "base"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "minuend": "projection",
+        "n": 24,
+        "name": "projection_minus_random",
+        "role": "secondary",
+        "subtrahend": "random"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": -0.010416666666666657,
+        "mean": -0.003472222222222219,
+        "minuend": "projection",
+        "n": 24,
+        "name": "projection_minus_random",
+        "role": "secondary",
+        "subtrahend": "random"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.2916666666666667,
+        "lo": 0.17361111111111108,
+        "mean": 0.23263888888888887,
+        "minuend": "text",
+        "n": 24,
+        "name": "text_minus_base",
+        "role": "secondary",
+        "subtrahend": "base"
+      },
+      {
+        "above_zero": true,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.1597222222222222,
+        "lo": 0.052083333333333336,
+        "mean": 0.10416666666666667,
+        "minuend": "text",
+        "n": 24,
+        "name": "text_minus_base",
+        "role": "secondary",
+        "subtrahend": "base"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.010416666666666671,
+        "lo": 0.0,
+        "mean": 0.0034722222222222238,
+        "minuend": "cued_copy",
+        "n": 24,
+        "name": "cued_copy_minus_base",
+        "role": "secondary",
+        "subtrahend": "base"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": -0.010416666666666657,
+        "mean": -0.003472222222222219,
+        "minuend": "cued_copy",
+        "n": 24,
+        "name": "cued_copy_minus_base",
+        "role": "secondary",
+        "subtrahend": "base"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "reversed",
+        "hi": -0.17013888888888887,
+        "lo": -0.2881944444444444,
+        "mean": -0.22916666666666666,
+        "minuend": "projection",
+        "n": 24,
+        "name": "projection_minus_text",
+        "role": "secondary",
+        "subtrahend": "text"
+      },
+      {
+        "above_zero": false,
+        "below_zero": true,
+        "binding": "original",
+        "hi": -0.05555555555555555,
+        "lo": -0.16319444444444445,
+        "mean": -0.10763888888888888,
+        "minuend": "projection",
+        "n": 24,
+        "name": "projection_minus_text",
+        "role": "secondary",
+        "subtrahend": "text"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "reversed",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "minuend": "automatic",
+        "n": 24,
+        "name": "automatic_minus_projection",
+        "role": "secondary",
+        "subtrahend": "projection"
+      },
+      {
+        "above_zero": false,
+        "below_zero": false,
+        "binding": "original",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "minuend": "automatic",
+        "n": 24,
+        "name": "automatic_minus_projection",
+        "role": "secondary",
+        "subtrahend": "projection"
+      }
+    ],
+    "families": [
+      "account_lockout",
+      "annotator_split",
+      "column_drop",
+      "count_mismatch",
+      "damaged_spine",
+      "document_age",
+      "external_links",
+      "flaky_test",
+      "heavy_parcel",
+      "invoice_amount",
+      "job_failure_scope",
+      "late_form",
+      "major_version",
+      "merged_cells",
+      "missing_receipt",
+      "named_recipient",
+      "price_mention",
+      "public_api_change",
+      "quota_exceeded",
+      "shared_email",
+      "slogan_text",
+      "stale_branch",
+      "time_zone_span",
+      "video_equipment"
+    ],
+    "family_scores": {
+      "automatic": {
+        "original": {
+          "account_lockout": 0.8333333333333334,
+          "annotator_split": 0.8333333333333334,
+          "column_drop": 0.75,
+          "count_mismatch": 0.6666666666666666,
+          "damaged_spine": 1.0,
+          "document_age": 0.75,
+          "external_links": 0.6666666666666666,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 0.9166666666666666,
+          "job_failure_scope": 1.0,
+          "late_form": 1.0,
+          "major_version": 1.0,
+          "merged_cells": 0.8333333333333334,
+          "missing_receipt": 1.0,
+          "named_recipient": 1.0,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 0.8333333333333334,
+          "slogan_text": 0.5833333333333334,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.6666666666666666,
+          "video_equipment": 1.0
+        },
+        "reversed": {
+          "account_lockout": 0.5,
+          "annotator_split": 0.5833333333333334,
+          "column_drop": 0.8333333333333334,
+          "count_mismatch": 0.4166666666666667,
+          "damaged_spine": 0.6666666666666666,
+          "document_age": 0.5,
+          "external_links": 0.8333333333333334,
+          "flaky_test": 1.0,
+          "heavy_parcel": 0.75,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 0.5833333333333334,
+          "major_version": 1.0,
+          "merged_cells": 0.6666666666666666,
+          "missing_receipt": 0.5,
+          "named_recipient": 0.5833333333333334,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 0.5833333333333334,
+          "quota_exceeded": 0.75,
+          "shared_email": 0.6666666666666666,
+          "slogan_text": 0.5,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.5,
+          "video_equipment": 0.75
+        }
+      },
+      "base": {
+        "original": {
+          "account_lockout": 0.8333333333333334,
+          "annotator_split": 0.8333333333333334,
+          "column_drop": 0.75,
+          "count_mismatch": 0.6666666666666666,
+          "damaged_spine": 1.0,
+          "document_age": 0.75,
+          "external_links": 0.6666666666666666,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 0.9166666666666666,
+          "job_failure_scope": 1.0,
+          "late_form": 1.0,
+          "major_version": 1.0,
+          "merged_cells": 0.9166666666666666,
+          "missing_receipt": 1.0,
+          "named_recipient": 1.0,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 0.8333333333333334,
+          "slogan_text": 0.5833333333333334,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.6666666666666666,
+          "video_equipment": 1.0
+        },
+        "reversed": {
+          "account_lockout": 0.5,
+          "annotator_split": 0.5833333333333334,
+          "column_drop": 0.8333333333333334,
+          "count_mismatch": 0.4166666666666667,
+          "damaged_spine": 0.6666666666666666,
+          "document_age": 0.5,
+          "external_links": 0.8333333333333334,
+          "flaky_test": 1.0,
+          "heavy_parcel": 0.75,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 0.5833333333333334,
+          "major_version": 1.0,
+          "merged_cells": 0.5833333333333334,
+          "missing_receipt": 0.5,
+          "named_recipient": 0.5833333333333334,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 0.5833333333333334,
+          "quota_exceeded": 0.75,
+          "shared_email": 0.6666666666666666,
+          "slogan_text": 0.5,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.5,
+          "video_equipment": 0.75
+        }
+      },
+      "cued_copy": {
+        "original": {
+          "account_lockout": 0.8333333333333334,
+          "annotator_split": 0.8333333333333334,
+          "column_drop": 0.75,
+          "count_mismatch": 0.6666666666666666,
+          "damaged_spine": 1.0,
+          "document_age": 0.75,
+          "external_links": 0.6666666666666666,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 0.9166666666666666,
+          "job_failure_scope": 1.0,
+          "late_form": 1.0,
+          "major_version": 1.0,
+          "merged_cells": 0.8333333333333334,
+          "missing_receipt": 1.0,
+          "named_recipient": 1.0,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 0.8333333333333334,
+          "slogan_text": 0.5833333333333334,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.6666666666666666,
+          "video_equipment": 1.0
+        },
+        "reversed": {
+          "account_lockout": 0.5,
+          "annotator_split": 0.5833333333333334,
+          "column_drop": 0.8333333333333334,
+          "count_mismatch": 0.4166666666666667,
+          "damaged_spine": 0.6666666666666666,
+          "document_age": 0.5,
+          "external_links": 0.8333333333333334,
+          "flaky_test": 1.0,
+          "heavy_parcel": 0.75,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 0.5833333333333334,
+          "major_version": 1.0,
+          "merged_cells": 0.5833333333333334,
+          "missing_receipt": 0.5,
+          "named_recipient": 0.5833333333333334,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 0.5833333333333334,
+          "quota_exceeded": 0.75,
+          "shared_email": 0.6666666666666666,
+          "slogan_text": 0.5,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.5833333333333334,
+          "video_equipment": 0.75
+        }
+      },
+      "opposite": {
+        "original": {
+          "account_lockout": 0.8333333333333334,
+          "annotator_split": 0.8333333333333334,
+          "column_drop": 0.75,
+          "count_mismatch": 0.6666666666666666,
+          "damaged_spine": 1.0,
+          "document_age": 0.75,
+          "external_links": 0.6666666666666666,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 0.9166666666666666,
+          "job_failure_scope": 1.0,
+          "late_form": 1.0,
+          "major_version": 1.0,
+          "merged_cells": 0.9166666666666666,
+          "missing_receipt": 1.0,
+          "named_recipient": 1.0,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 0.8333333333333334,
+          "slogan_text": 0.5833333333333334,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.6666666666666666,
+          "video_equipment": 1.0
+        },
+        "reversed": {
+          "account_lockout": 0.5,
+          "annotator_split": 0.5833333333333334,
+          "column_drop": 0.8333333333333334,
+          "count_mismatch": 0.4166666666666667,
+          "damaged_spine": 0.6666666666666666,
+          "document_age": 0.5,
+          "external_links": 0.8333333333333334,
+          "flaky_test": 1.0,
+          "heavy_parcel": 0.75,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 0.5833333333333334,
+          "major_version": 1.0,
+          "merged_cells": 0.6666666666666666,
+          "missing_receipt": 0.5,
+          "named_recipient": 0.5833333333333334,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 0.5833333333333334,
+          "quota_exceeded": 0.75,
+          "shared_email": 0.6666666666666666,
+          "slogan_text": 0.5,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.5,
+          "video_equipment": 0.75
+        }
+      },
+      "projection": {
+        "original": {
+          "account_lockout": 0.8333333333333334,
+          "annotator_split": 0.8333333333333334,
+          "column_drop": 0.75,
+          "count_mismatch": 0.6666666666666666,
+          "damaged_spine": 1.0,
+          "document_age": 0.75,
+          "external_links": 0.6666666666666666,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 0.9166666666666666,
+          "job_failure_scope": 1.0,
+          "late_form": 1.0,
+          "major_version": 1.0,
+          "merged_cells": 0.8333333333333334,
+          "missing_receipt": 1.0,
+          "named_recipient": 1.0,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 0.8333333333333334,
+          "slogan_text": 0.5833333333333334,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.6666666666666666,
+          "video_equipment": 1.0
+        },
+        "reversed": {
+          "account_lockout": 0.5,
+          "annotator_split": 0.5833333333333334,
+          "column_drop": 0.8333333333333334,
+          "count_mismatch": 0.4166666666666667,
+          "damaged_spine": 0.6666666666666666,
+          "document_age": 0.5,
+          "external_links": 0.8333333333333334,
+          "flaky_test": 1.0,
+          "heavy_parcel": 0.75,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 0.5833333333333334,
+          "major_version": 1.0,
+          "merged_cells": 0.6666666666666666,
+          "missing_receipt": 0.5,
+          "named_recipient": 0.5833333333333334,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 0.5833333333333334,
+          "quota_exceeded": 0.75,
+          "shared_email": 0.6666666666666666,
+          "slogan_text": 0.5,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.5,
+          "video_equipment": 0.75
+        }
+      },
+      "random": {
+        "original": {
+          "account_lockout": 0.8333333333333334,
+          "annotator_split": 0.8333333333333334,
+          "column_drop": 0.75,
+          "count_mismatch": 0.6666666666666666,
+          "damaged_spine": 1.0,
+          "document_age": 0.75,
+          "external_links": 0.6666666666666666,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 0.9166666666666666,
+          "job_failure_scope": 1.0,
+          "late_form": 1.0,
+          "major_version": 1.0,
+          "merged_cells": 0.9166666666666666,
+          "missing_receipt": 1.0,
+          "named_recipient": 1.0,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 0.8333333333333334,
+          "slogan_text": 0.5833333333333334,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.6666666666666666,
+          "video_equipment": 1.0
+        },
+        "reversed": {
+          "account_lockout": 0.5,
+          "annotator_split": 0.5833333333333334,
+          "column_drop": 0.8333333333333334,
+          "count_mismatch": 0.4166666666666667,
+          "damaged_spine": 0.6666666666666666,
+          "document_age": 0.5,
+          "external_links": 0.8333333333333334,
+          "flaky_test": 1.0,
+          "heavy_parcel": 0.75,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 0.5833333333333334,
+          "major_version": 1.0,
+          "merged_cells": 0.6666666666666666,
+          "missing_receipt": 0.5,
+          "named_recipient": 0.5833333333333334,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 0.5833333333333334,
+          "quota_exceeded": 0.75,
+          "shared_email": 0.6666666666666666,
+          "slogan_text": 0.5,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.5,
+          "video_equipment": 0.75
+        }
+      },
+      "self": {
+        "original": {
+          "account_lockout": 0.8333333333333334,
+          "annotator_split": 0.8333333333333334,
+          "column_drop": 0.75,
+          "count_mismatch": 0.6666666666666666,
+          "damaged_spine": 1.0,
+          "document_age": 0.75,
+          "external_links": 0.6666666666666666,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 0.9166666666666666,
+          "job_failure_scope": 1.0,
+          "late_form": 1.0,
+          "major_version": 1.0,
+          "merged_cells": 0.9166666666666666,
+          "missing_receipt": 1.0,
+          "named_recipient": 1.0,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 0.8333333333333334,
+          "slogan_text": 0.5833333333333334,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.6666666666666666,
+          "video_equipment": 1.0
+        },
+        "reversed": {
+          "account_lockout": 0.5,
+          "annotator_split": 0.5833333333333334,
+          "column_drop": 0.8333333333333334,
+          "count_mismatch": 0.4166666666666667,
+          "damaged_spine": 0.6666666666666666,
+          "document_age": 0.5,
+          "external_links": 0.8333333333333334,
+          "flaky_test": 1.0,
+          "heavy_parcel": 0.75,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 0.5833333333333334,
+          "major_version": 1.0,
+          "merged_cells": 0.5833333333333334,
+          "missing_receipt": 0.5,
+          "named_recipient": 0.5833333333333334,
+          "price_mention": 0.8333333333333334,
+          "public_api_change": 0.5833333333333334,
+          "quota_exceeded": 0.75,
+          "shared_email": 0.6666666666666666,
+          "slogan_text": 0.5,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.5,
+          "video_equipment": 0.75
+        }
+      },
+      "text": {
+        "original": {
+          "account_lockout": 1.0,
+          "annotator_split": 0.9166666666666666,
+          "column_drop": 1.0,
+          "count_mismatch": 1.0,
+          "damaged_spine": 1.0,
+          "document_age": 0.9166666666666666,
+          "external_links": 1.0,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 1.0,
+          "major_version": 1.0,
+          "merged_cells": 1.0,
+          "missing_receipt": 1.0,
+          "named_recipient": 1.0,
+          "price_mention": 0.9166666666666666,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 1.0,
+          "slogan_text": 1.0,
+          "stale_branch": 1.0,
+          "time_zone_span": 1.0,
+          "video_equipment": 1.0
+        },
+        "reversed": {
+          "account_lockout": 1.0,
+          "annotator_split": 1.0,
+          "column_drop": 1.0,
+          "count_mismatch": 0.6666666666666666,
+          "damaged_spine": 0.9166666666666666,
+          "document_age": 0.8333333333333334,
+          "external_links": 1.0,
+          "flaky_test": 1.0,
+          "heavy_parcel": 1.0,
+          "invoice_amount": 1.0,
+          "job_failure_scope": 1.0,
+          "late_form": 0.8333333333333334,
+          "major_version": 1.0,
+          "merged_cells": 0.9166666666666666,
+          "missing_receipt": 0.8333333333333334,
+          "named_recipient": 0.75,
+          "price_mention": 1.0,
+          "public_api_change": 1.0,
+          "quota_exceeded": 1.0,
+          "shared_email": 1.0,
+          "slogan_text": 0.9166666666666666,
+          "stale_branch": 1.0,
+          "time_zone_span": 0.9166666666666666,
+          "video_equipment": 0.9166666666666666
+        }
+      }
+    },
+    "n_families": 24,
+    "n_rows": 576,
+    "primary": {
+      "above_zero": false,
+      "below_zero": false,
+      "binding": "reversed",
+      "hi": 0.010416666666666657,
+      "lo": 0.0,
+      "mean": 0.003472222222222219,
+      "minuend": "projection",
+      "n": 24,
+      "name": "projection_minus_base",
+      "role": "primary",
+      "subtrahend": "base"
+    },
+    "protocol": {
+      "arms": [
+        "base",
+        "text",
+        "self",
+        "projection",
+        "opposite",
+        "random",
+        "automatic",
+        "cued_copy"
+      ],
+      "bindings": [
+        "original",
+        "reversed"
+      ],
+      "constant_base_letter_check": true,
+      "correct_means": "np.argmax over A/B/C raw scores (first max on exact ties) equals gold; ties are still counted",
+      "expected_requests_per_binding": 48,
+      "expected_rows_per_binding": 288,
+      "level": 0.95,
+      "n_boot": 10000,
+      "primary_endpoint": "reversed binding: oracle projection minus base, per-family mean fraction correct (both scopes x six orders = 12 requests-orders per family)",
+      "primary_test": "percentile bootstrap over 24 paired family differences, 10000 draws, seed 0, 95% interval (platokey.stats.paired_diff, no clusters)",
+      "seed": 0
+    },
+    "scope_inference": {
+      "original": {
+        "confusion_true_by_inferred": {
+          "0": {
+            "0": 90,
+            "1": 54
+          },
+          "1": {
+            "0": 12,
+            "1": 132
+          }
+        },
+        "n_correct": 222,
+        "n_inferred_exception": 186,
+        "n_rows": 288,
+        "requests": 48,
+        "requests_correct_on_all_orders": 37,
+        "requests_with_inconsistent_inference_across_orders": 0
+      },
+      "reversed": {
+        "confusion_true_by_inferred": {
+          "0": {
+            "0": 108,
+            "1": 36
+          },
+          "1": {
+            "0": 36,
+            "1": 108
+          }
+        },
+        "n_correct": 216,
+        "n_inferred_exception": 144,
+        "n_rows": 288,
+        "requests": 48,
+        "requests_correct_on_all_orders": 36,
+        "requests_with_inconsistent_inference_across_orders": 0
+      }
+    }
+  },
+  "config": {
+    "mode": "registered",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/latent-scope",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "git": "b67f037275f15269bf2d60f1aa32a38e4b8caee9",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "labels": [
+    357,
+    417,
+    351
+  ],
+  "manifest_sha256": "d5825a5f5dab164538bd669d5072222446d26bbfcfff2a07a1699984737dde38",
+  "max_length": 143,
+  "peak_bytes": 18232453632,
+  "rows_sha256": "a1caa8055ea39b5f57cbd33f7c8e65743c40abd6cd7592746de4296c9743d76a",
+  "score_seconds": 81.068570696,
+  "seconds": 90.94038116300001
+}
