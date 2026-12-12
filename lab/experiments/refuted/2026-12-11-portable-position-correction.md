@@ -42,4 +42,4 @@ can't tell: historical correction minus unmodified first pass −1.56 percentage
 
 ## Updated hypothesis
 
-The historical offset is not an invariant property we can rely on across tasks. The larger [local reference transfer](../planned/2026-12-11-local-reference-transfer.md) plan repeats this comparison on independent domains and separately tests task-local history. No recalibration on the scored grid.
+The historical offset is not an invariant property we can rely on across tasks. The larger [local reference transfer](../refuted/2026-12-11-local-reference-transfer.md) plan repeats this comparison on independent domains and separately tests task-local history. No recalibration on the scored grid.
