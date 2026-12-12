@@ -1,0 +1,14 @@
+defaults:
+  - models: host_qwen35_9b
+  - _self_
+mode: check  # check | smoke | registered
+seed: 0
+root: ignored/latent-scope
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/latent-scope/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
