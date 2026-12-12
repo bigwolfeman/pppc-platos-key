@@ -13,9 +13,10 @@ import hydra
 from omegaconf import OmegaConf
 
 from lab.decision_replay.run import REGISTERED, ROOT, seal
-from lab.decision_replay.scorer import CachedScores, ModelScores, digest, write_json
+from lab.decision_replay.scorer import CachedScores, digest, write_json
 
 from .engine import evaluate
+from .reader import decision_reader
 from .validation import qualify, validate
 
 # A change here needs a new reviewed commit with the exact source and checker manifest,
@@ -76,7 +77,7 @@ def pipeline(streams, development, out, batch, host=None, limit=2048):
     if host is None:
         score = extract = count = None
     else:
-        score = ModelScores(host, limit)
+        score = decision_reader(host, limit, development=development)
         generate = make_generator(host)
 
         def extract(evidence):
@@ -151,6 +152,7 @@ def main(cfg):
         "source": source_hash(),
         "cohort": report,
         "development": development,
+        "reader": "chat-bare-label" if development else "plain-space-label",
         "git": git,
         "dirty": dirty,
         "config": OmegaConf.to_container(cfg, resolve=True),

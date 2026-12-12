@@ -50,3 +50,20 @@ def test_replay_uses_the_actual_candidate_and_never_audit():
 
     r = replay_candidate(s, s.rules[0].family, note, check_prompts)
     assert r["status"] == "no_benefit" and len(r["practice"]) == 12
+
+
+def test_constant_position_blocks_admission_without_looking_at_audit():
+    from lab.home_followup.reader import reader_gate
+
+    controls = [
+        {"phase": "practice", "id": str(i), "target": i, "arm": arm, "pred": 0}
+        for i in range(3)
+        for arm in ("none", "forced")
+    ]
+    audit = [{"phase": "audit", "id": "other", "arm": "none", "pred": 2}]
+    assert reader_gate(controls + audit)["status"] == "invalid_constant_label"
+    assert reader_gate(controls + audit)["counts_abc"] == {"none": [3, 0, 0], "forced": [3, 0, 0]}
+    controls[-1]["pred"] = 1
+    assert reader_gate(controls)["status"] == "variable_labels"
+    with pytest.raises(ValueError, match="incomplete"):
+        reader_gate(controls[:-1])

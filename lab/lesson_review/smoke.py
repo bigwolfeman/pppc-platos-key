@@ -7,7 +7,8 @@ import hydra
 from omegaconf import OmegaConf
 
 from lab.decision_replay.run import ROOT
-from lab.decision_replay.scorer import CachedScores, ModelScores, digest, write_json
+from lab.decision_replay.scorer import CachedScores, digest, write_json
+from lab.home_followup.reader import decision_reader, reader_gate
 from lab.home_followup.run import cohort, verify
 
 from .admission import replay_candidate
@@ -27,20 +28,26 @@ def main(cfg):
     (stream,) = streams
     data = json.loads((root / "result.json").read_text())["data"]
     notes = data["writings"][stream.project]
+    gate = reader_gate(data["rows"])
+    checks = root / "admission"
+    checks.mkdir(exist_ok=True)
+    if gate["status"] != "variable_labels":
+        write_json(checks / "review.json", {"development": True, "gate": gate, "reviews": {}})
+        raise RuntimeError(f"admission blocked: {gate}")
     # The training side sees only prior requests and the frozen notes. No score from the audit is used.
     from platokey.models import load
 
     host = load(cfg.models.host)
-    checks = root / "admission"
-    checks.mkdir(exist_ok=True)
-    scorer = CachedScores(checks, cfg.batch_size, ModelScores(host, cfg.max_tokens))
+    scorer = CachedScores(checks, cfg.batch_size, decision_reader(host, cfg.max_tokens, development=True))
     statuses = {}
     for family, entry in notes.items():
         if entry["status"] == "ok":
             statuses[family] = replay_candidate(stream, family, entry["note"], scorer)
         else:
             statuses[family] = {"status": "abstention"}
-    write_json(checks / "review.json", {"development": True, "input_hash": digest(notes), "reviews": statuses})
+    write_json(
+        checks / "review.json", {"development": True, "input_hash": digest(notes), "gate": gate, "reviews": statuses}
+    )
     print("Engineering checks only; never deploy:", {k: v["status"] for k, v in statuses.items()})
 
 

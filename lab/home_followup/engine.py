@@ -14,6 +14,7 @@ from statistics import mean
 from lab.decision_replay.scorer import digest
 
 from . import replay
+from .reader import reader_gate
 from .validation import validate
 
 CAP = 192
@@ -160,6 +161,9 @@ def evaluate(streams, scorer, extract, token_count, *, development):
         ),
         scorer,
     )
+    gate = reader_gate(practice)
+    if gate["status"] != "variable_labels" and not development:
+        raise RuntimeError(f"reader failed before audit: {gate}")
     past = defaultdict(lambda: defaultdict(dict))
     for row in practice:
         past[row["project"]][row["id"]][row["arm"]] = {k: row[k] for k in ("ok", "tokens", "nll")}
@@ -183,6 +187,7 @@ def evaluate(streams, scorer, extract, token_count, *, development):
     costs = {k: sum(entry[k] for entry in written) for k in ("input_tokens", "output_tokens")}
     return {
         "inventory": inventory,
+        "reader_gate": gate,
         "development": development,
         "writer_tokens": costs,
         "writer_status": dict(Counter(r["status"] for r in written)),
