@@ -34,3 +34,7 @@ resample independent families as paired units; count useful changes, stale choic
 ```
 
 Lock sample size, independent source checks, tie handling, exact prompts and budget before any measurements. Test the pinned host without training. Never score all six permutations and choose a subset for the main result. Maintain the real project gate separately.
+
+### Method lock · 2026-12-11, before measurement
+
+Use the [prospective protocol](../../invariance/PROTOCOL.md): 64 new synthetic functions, three verified pairs each, a prospectively selected three-cycle and pivot control. Primary outcome: 192 pair successes possible per arm, summarized by 64 family means. Rewordings and the held-out prediction check are separate. This tests constrained decisions, not deployment or the independent real-project cohort.
