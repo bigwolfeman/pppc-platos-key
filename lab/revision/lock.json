@@ -1,0 +1,31 @@
+{
+  "examiner": "0912664c3b3e9a99f84eb4695b29c2a9681d392b763a8b3c4067fdcb4fda6335",
+  "first": "7d9bb603c940d94ccc6b9695c477474d5a01bd7813c6b7c56e7d267f5b2bb6b4",
+  "future": "36cb132e3ce030781e2b7109b8a21aceacd33a608d6baf3a383a967aaa79f8cb",
+  "provenance": {
+    "crop_data_sha256": "8d135e60f729f5f5703cd8390123790930ad3c965728da20f8aa8515a0aa4928",
+    "crop_data_vs_pin": "verified",
+    "difficulty": 3,
+    "horizon": 16,
+    "instrument": "controlled Farm instrument, not an official SelfImprove-Bench leaderboard",
+    "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+    "planner_sha256": "1268a70e2760b383502dce5f6259880e2f326320cfa2ceb844fa28af6d7a8702",
+    "planner_vs_pin": "verified",
+    "rng": "random.Random(repr((0, seed)))",
+    "stages": {
+      "audit": {
+        "first_seed": 53000,
+        "n": 128
+      },
+      "calibrate": {
+        "first_seed": 52000,
+        "n": 32
+      },
+      "smoke": {
+        "first_seed": 51000,
+        "n": 8
+      }
+    },
+    "upstream": "SelfImprove-Bench benches/farm/farm_planner.py, unmodified"
+  }
+}
