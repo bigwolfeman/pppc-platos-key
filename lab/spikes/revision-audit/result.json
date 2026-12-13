@@ -1,0 +1,638 @@
+{
+  "selection": {
+    "chat_to_chat": {
+      "revision": [
+        119.0,
+        119.0,
+        0.0
+      ],
+      "drop": [
+        128.0,
+        126.0,
+        0.0
+      ],
+      "first_change": [
+        122.0,
+        119.0,
+        5.0
+      ],
+      "changed_then_js": [
+        127.0,
+        127.0,
+        0.0
+      ],
+      "margin": [
+        82.0,
+        68.0,
+        2.0
+      ],
+      "entropy": [
+        79.0,
+        66.0,
+        0.0
+      ],
+      "first": [
+        77.0,
+        65.0,
+        4.0
+      ],
+      "random": [
+        81.875,
+        71.0,
+        1.5
+      ],
+      "disagreement": [
+        125.096,
+        122.171,
+        2.154
+      ],
+      "differences": {
+        "margin": {
+          "mean": 0.2890625,
+          "lo": 0.203125,
+          "hi": 0.375,
+          "n": 128,
+          "above_zero": true,
+          "below_zero": false
+        },
+        "disagreement": {
+          "mean": -0.047628348214285715,
+          "lo": -0.09538016183035711,
+          "hi": -0.005310639880952379,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": true
+        },
+        "random": {
+          "mean": 0.2900390625,
+          "lo": 0.2412109375,
+          "hi": 0.3349609375,
+          "n": 128,
+          "above_zero": true,
+          "below_zero": false
+        }
+      },
+      "drop_vs_margin": {
+        "mean": 0.359375,
+        "lo": 0.2734375,
+        "hi": 0.4453125,
+        "n": 128,
+        "above_zero": true,
+        "below_zero": false
+      },
+      "unchanged_top_js": 9,
+      "unchanged_top_js_strengthen": 9,
+      "available": 128,
+      "n": 128
+    },
+    "chat_to_plain": {
+      "revision": [
+        103.0,
+        89.0,
+        1.0
+      ],
+      "drop": [
+        96.0,
+        80.0,
+        1.0
+      ],
+      "first_change": [
+        107.0,
+        71.0,
+        0.0
+      ],
+      "changed_then_js": [
+        107.0,
+        89.0,
+        1.0
+      ],
+      "margin": [
+        93.0,
+        55.0,
+        0.0
+      ],
+      "entropy": [
+        87.0,
+        55.0,
+        0.0
+      ],
+      "first": [
+        86.0,
+        47.0,
+        0.0
+      ],
+      "random": [
+        81.125,
+        50.375,
+        1.0
+      ],
+      "disagreement": [
+        104.78,
+        71.882,
+        0.617
+      ],
+      "differences": {
+        "margin": {
+          "mean": 0.078125,
+          "lo": -0.015625,
+          "hi": 0.171875,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": false
+        },
+        "disagreement": {
+          "mean": -0.01390438988095238,
+          "lo": -0.07587797619047615,
+          "hi": 0.045973307291666675,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": false
+        },
+        "random": {
+          "mean": 0.1708984375,
+          "lo": 0.1015625,
+          "hi": 0.236328125,
+          "n": 128,
+          "above_zero": true,
+          "below_zero": false
+        }
+      },
+      "drop_vs_margin": {
+        "mean": 0.0234375,
+        "lo": -0.0859375,
+        "hi": 0.1328125,
+        "n": 128,
+        "above_zero": false,
+        "below_zero": false
+      },
+      "unchanged_top_js": 9,
+      "unchanged_top_js_strengthen": 9,
+      "available": 128,
+      "n": 128
+    },
+    "plain_to_chat": {
+      "revision": [
+        80.0,
+        80.0,
+        0.0
+      ],
+      "drop": [
+        106.0,
+        105.0,
+        1.0
+      ],
+      "first_change": [
+        105.0,
+        101.0,
+        2.0
+      ],
+      "changed_then_js": [
+        109.0,
+        109.0,
+        0.0
+      ],
+      "margin": [
+        86.0,
+        75.0,
+        1.0
+      ],
+      "entropy": [
+        86.0,
+        73.0,
+        1.0
+      ],
+      "first": [
+        77.0,
+        65.0,
+        4.0
+      ],
+      "random": [
+        81.875,
+        71.0,
+        1.5
+      ],
+      "disagreement": [
+        103.298,
+        101.012,
+        0.742
+      ],
+      "differences": {
+        "margin": {
+          "mean": -0.046875,
+          "lo": -0.1484375,
+          "hi": 0.0546875,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": false
+        },
+        "disagreement": {
+          "mean": -0.1820126488095238,
+          "lo": -0.2828594680059524,
+          "hi": -0.07914713541666667,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": true
+        },
+        "random": {
+          "mean": -0.0146484375,
+          "lo": -0.0927734375,
+          "hi": 0.0625,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": false
+        }
+      },
+      "drop_vs_margin": {
+        "mean": 0.15625,
+        "lo": 0.0625,
+        "hi": 0.25,
+        "n": 128,
+        "above_zero": true,
+        "below_zero": false
+      },
+      "unchanged_top_js": 69,
+      "unchanged_top_js_strengthen": 67,
+      "available": 128,
+      "n": 128
+    },
+    "plain_to_plain": {
+      "revision": [
+        62.0,
+        57.0,
+        1.0
+      ],
+      "drop": [
+        126.0,
+        114.0,
+        2.0
+      ],
+      "first_change": [
+        126.0,
+        113.0,
+        1.0
+      ],
+      "changed_then_js": [
+        121.0,
+        118.0,
+        1.0
+      ],
+      "margin": [
+        88.0,
+        59.0,
+        0.0
+      ],
+      "entropy": [
+        86.0,
+        53.0,
+        0.0
+      ],
+      "first": [
+        86.0,
+        47.0,
+        0.0
+      ],
+      "random": [
+        81.125,
+        50.375,
+        1.0
+      ],
+      "disagreement": [
+        122.0,
+        114.035,
+        2.375
+      ],
+      "differences": {
+        "margin": {
+          "mean": -0.203125,
+          "lo": -0.3046875,
+          "hi": -0.1015625,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": true
+        },
+        "disagreement": {
+          "mean": -0.46875,
+          "lo": -0.5556640625,
+          "hi": -0.3831298828125001,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": true
+        },
+        "random": {
+          "mean": -0.1494140625,
+          "lo": -0.23046875,
+          "hi": -0.0673828125,
+          "n": 128,
+          "above_zero": false,
+          "below_zero": true
+        }
+      },
+      "drop_vs_margin": {
+        "mean": 0.296875,
+        "lo": 0.2109375,
+        "hi": 0.375,
+        "n": 128,
+        "above_zero": true,
+        "below_zero": false
+      },
+      "unchanged_top_js": 69,
+      "unchanged_top_js_strengthen": 67,
+      "available": 128,
+      "n": 128
+    }
+  },
+  "conflicting": {
+    "true": {
+      "median_js": 0.00055353161604333,
+      "changed": 5,
+      "fixed": 5,
+      "broken": 0
+    },
+    "false": {
+      "median_js": 0.4450807932324472,
+      "changed": 86,
+      "fixed": 0,
+      "broken": 86
+    },
+    "true_span": {
+      "median_js": 0.0004450018572246231,
+      "changed": 5,
+      "fixed": 5,
+      "broken": 0
+    },
+    "false_span": {
+      "median_js": 0.3562524797433191,
+      "changed": 81,
+      "fixed": 0,
+      "broken": 81
+    },
+    "true_tail": {
+      "median_js": 3.0258023751559893e-06,
+      "changed": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    "false_tail": {
+      "median_js": 2.9129374202019385e-06,
+      "changed": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    "conflict_drop_larger": 122,
+    "wrong_when_larger": 0
+  },
+  "scope": {
+    "true": {
+      "families": 24,
+      "with_error": 20,
+      "total_errors": 118,
+      "revision": [
+        14.0,
+        14.0,
+        0.0
+      ],
+      "drop": [
+        20.0,
+        19.0,
+        0.0
+      ],
+      "first_change": [
+        20.0,
+        20.0,
+        0.0
+      ],
+      "changed_then_js": [
+        20.0,
+        20.0,
+        0.0
+      ],
+      "margin": [
+        3.0,
+        3.0,
+        0.0
+      ],
+      "entropy": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "first": [
+        7.0,
+        7.0,
+        0.0
+      ],
+      "random": [
+        4.917,
+        4.042,
+        0.0
+      ],
+      "disagreement": [
+        20.0,
+        20.0,
+        0.0
+      ]
+    },
+    "opposite": {
+      "families": 24,
+      "with_error": 20,
+      "total_errors": 118,
+      "revision": [
+        6.0,
+        1.0,
+        0.0
+      ],
+      "drop": [
+        7.0,
+        1.0,
+        0.0
+      ],
+      "first_change": [
+        8.0,
+        1.0,
+        0.0
+      ],
+      "changed_then_js": [
+        6.0,
+        1.0,
+        0.0
+      ],
+      "margin": [
+        3.0,
+        0.0,
+        0.0
+      ],
+      "entropy": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "first": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "random": [
+        4.917,
+        0.042,
+        0.0
+      ],
+      "disagreement": [
+        5.667,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "self_cue": {
+    "true": {
+      "families": 48,
+      "with_error": 41,
+      "total_errors": 202,
+      "revision": [
+        30.0,
+        30.0,
+        0.0
+      ],
+      "drop": [
+        40.0,
+        40.0,
+        0.0
+      ],
+      "first_change": [
+        41.0,
+        41.0,
+        0.0
+      ],
+      "changed_then_js": [
+        41.0,
+        41.0,
+        0.0
+      ],
+      "margin": [
+        9.0,
+        9.0,
+        0.0
+      ],
+      "entropy": [
+        16.0,
+        16.0,
+        0.0
+      ],
+      "first": [
+        16.0,
+        15.0,
+        0.0
+      ],
+      "random": [
+        8.417,
+        8.042,
+        0.0
+      ],
+      "disagreement": [
+        41.0,
+        41.0,
+        0.0
+      ]
+    },
+    "inferred": {
+      "families": 48,
+      "with_error": 41,
+      "total_errors": 202,
+      "revision": [
+        20.0,
+        19.0,
+        15.0
+      ],
+      "drop": [
+        24.0,
+        24.0,
+        17.0
+      ],
+      "first_change": [
+        27.0,
+        27.0,
+        15.0
+      ],
+      "changed_then_js": [
+        25.0,
+        25.0,
+        17.0
+      ],
+      "margin": [
+        9.0,
+        7.0,
+        11.0
+      ],
+      "entropy": [
+        16.0,
+        14.0,
+        5.0
+      ],
+      "first": [
+        16.0,
+        13.0,
+        7.0
+      ],
+      "random": [
+        8.417,
+        6.708,
+        4.542
+      ],
+      "disagreement": [
+        25.93,
+        25.93,
+        16.07
+      ]
+    },
+    "neutral": {
+      "families": 48,
+      "with_error": 41,
+      "total_errors": 202,
+      "revision": [
+        24.0,
+        20.0,
+        0.0
+      ],
+      "drop": [
+        36.0,
+        32.0,
+        2.0
+      ],
+      "first_change": [
+        34.0,
+        31.0,
+        4.0
+      ],
+      "changed_then_js": [
+        37.0,
+        34.0,
+        1.0
+      ],
+      "margin": [
+        9.0,
+        7.0,
+        2.0
+      ],
+      "entropy": [
+        16.0,
+        11.0,
+        2.0
+      ],
+      "first": [
+        16.0,
+        9.0,
+        0.0
+      ],
+      "random": [
+        8.417,
+        4.333,
+        0.292
+      ],
+      "disagreement": [
+        33.583,
+        32.417,
+        2.583
+      ]
+    }
+  }
+}

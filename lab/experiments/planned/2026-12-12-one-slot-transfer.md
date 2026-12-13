@@ -32,3 +32,7 @@ score the resulting plan in the Farm simulator; compare policies on identical ne
 ```
 
 [Shared protocol](../../revision/PROTOCOL.md). Same farms as localization, not an independent replication. This is one-slot external memory with privileged correct addressing, no weight change.
+
+### Method status · 2026-12-12
+
+[Invalid attempt](../../spikes/revision-audit/invalid/README.md): constant audit actor. No verdict. Do not reuse the exposed instrument as confirmation. Require a fresh inventory, disjoint actor-input checks and matched dominance controls on a separate interface pilot before any new attempt. No further rental authorized.

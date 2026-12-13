@@ -34,3 +34,7 @@ resample whole generated farms in paired comparisons
 ```
 
 [Locked protocol](../../revision/PROTOCOL.md). This is an adapted experiment using the Farm simulator, not a claim to the SelfImprove-Bench leaderboard. Score all 128 audit episodes; a case without any profitable single edit is a miss for all selectors. Report conditional counts too.
+
+### Method status · 2026-12-12
+
+[Invalid attempt](../../spikes/revision-audit/invalid/README.md): constant audit actor. No verdict. Do not reuse the exposed instrument as confirmation. Require a fresh inventory, disjoint actor-input checks and matched dominance controls on a separate interface pilot before any new attempt. No further rental authorized.
