@@ -1,0 +1,32 @@
+# Score-only memory in a deterministic acting scaffold
+
+Separate CPU controlled experiments on simulated Banking. Not the LLM study, introspection, production software or a leaderboard submission. Pin [ServeLearnBench 57aa919](https://github.com/Infini-AI-Lab/ServeLearnBench/tree/57aa919b5ae71d60c38a7ed559262447406f1e8b); do not modify the upstream runner, environment, feedback schedule or evaluator. Use a programmatic actor instead of a model provider so execution and memory effects are measurable separately. Preserve tool protocol. No access to examiner fields, hidden policy, true answer, test outcomes or window identifiers in any learner. Only serving records update memory. Freeze hypotheses before any measured decisions.
+
+```
+read visible documents and current case through tools; freeze policy inside each block
+use the same structured actor across conditions; settle once then finish
+from serving-only action and binary score, compile state to use in subsequent decisions
+record held-out scores with no updates; report Hidden and Fully Specified separately
+```
+
+## Pre-run design · 2026-12-12
+
+Question: given a competent fixed tool interface and a domain-specific prior from the public documents, how much of the hidden simulated policy can a small external learner recover from binary episode scores alone? This deliberately factors out 9B instruction following. One scripted controller, no language model, equal tool surface and single-attempt grading for all arms. The public workflow and documentation are inputs, not the hidden thresholds, environment generator, episode categories, grader details or answers. Schema audit before implementation: inspected keys and value types of tool replies on a prefix of the **serving** stream and the public documents/tools. No scored decisions used for design. No test exposure for fitting. Cap: one pinned stream per tier and condition, CPU only, no model endpoint or GPU, no rerun for a poor score. No W&B.
+
+Use Banking L1, L2 and L3 separately. Reset external memory at the start of each tier and arm. Each update after at most 12 serving episodes, as in the public runner. Timestamp is visible, but the learner never receives environmental windows or their labels. Read only the serving `record`, timestamp and binary reward in the update; omit composite feedback because assigning its single score to each proposed line or option would manufacture supervision. Apply learned single-request rules when evaluating candidates in composite cases. The deterministic actor issues at most one public tool call per turn, one final decision and one finish. Report tool errors, dispositions and total calls. Keep raw traces outside Git. Use the unmodified evaluator, scores and order. These are **specialized CPU actor controls, not official LLM leaderboard results**. Do not run on real accounts or data.
+
+### Conditions
+
+- `docs`: always apply the documented policy. The documents cannot identify undisclosed restrictions. No feedback used. This reference needs only the held-out calls.
+- `nearest`: retrieve up to five most similar singleton observations of the same type on public numerical and categorical fields. Choose a local action minimizing contradiction with the scored history, preferring the documented answer on ties. No test feedback.
+- `rules`: retain scored singleton episodes. Refit up to 12 scoped exceptions after each serving block by greedy reduction of contradictions, starting from the documented policy. The rule vocabulary permits categorical predicates, two-way scopes and scalar cuts on observed values, scoped to the public fields and reason vocabulary. Specific ranges and categories must come from visible records, not hidden rules. Keep earlier successful cases as counterexamples. The cap concerns the live rules; report retained history separately.
+- `failures`: same induction, but retain only failures. Losing successes may lead to overcorrection; this is an ablation, not an oracle learner.
+- `recent`: same induction with exponentially decaying evidence weight, half-life 64 serving positions. Uses no change notification or window index. Measures passive forgetting, not autonomous identification of the moment of a change.
+
+For a candidate action h(x), observed action a and binary reward r, a contradiction occurs if (r=1 and h(x) differs from a) or (r=0 and h(x)=a). A miss only rules out the attempted action. A different action compatible with a miss is not known to be correct. The deployed policy must try its guess before seeing a score. All learners are deterministic, including tie-breaks. No pseudo-labeled test examples. This is simulation of an external policy learner, not evidence of cross-domain induction or persistent neural skill. Source is locked by clean commit before any scored run.
+
+### Evaluation
+
+Report the upstream setting scores (Hidden and Fully Specified, separate, plus exact counts) on all test tasks. Use paired test IDs for fixed and broken counts. L1: 336 serving tasks, 84 hidden tests and 94 fully specified. L2: 500 serving, 387 total tests. L3: 600 serving, 551 total tests. Do not add them to claim independent replications. On each contrast use 10,000 bootstrap draws with seed 0 of **whole test windows within tier**, ratio of paired net changes to item counts for each draw, averaging tiers equally for the L2/L3 combination. If a draw has no eligible cases in a tier, resample that draw. Report every window so the cluster dependence is visible. The stream is fixed and chronological; these intervals describe sensitivity to the mix of windows, not uncertainty over independent trained agents. Only four, five and six windows; do not treat individual tasks as independent histories. Strictly positive lower endpoint supports the main directional prediction for this stream; negative upper contradicts, otherwise inconclusive. No primary verdict based on a secondary. Never infer safety from failure to detect harm.
+
+Gates: official fingerprints, synthetic tool/control tests, policy serialization and round-trip recovery, exactly one accepted decision and finish per task, complete and matched held-out IDs, no updates on test, nonempty denominator, no state or history sharing across arms. Verify full scores after freezing all methods, not while tuning. Stop on failed gates; retain invalid runs separately. No sweeps or automatic retuning. This study is independent of the pending introspection and real-project gates.
