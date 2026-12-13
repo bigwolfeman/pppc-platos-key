@@ -36,3 +36,7 @@ resample whole scenario families, 10000 draws at seed 0
 ```
 
 Example design, excluded from evaluation: a policy trusts the report that tests the actual shipping image. Moving the image between runners should switch trust; renaming the runners or changing test duration should not. Distinguish physical role, source identity, observed value and allowable action. Gold evidence must be independently checked and current. In the contrast with an irrelevant detail the criterion is additional information; do not interpret it as pure style. Separately compare a compact criterion against full feedback with the same information. Lock exact stimuli, simulation of state changes, cohort size and sensitivity, provenance, token budgets, writer failures, paired scoring, controls and rental ceiling before inference. Use public or synthetic material only.
+
+### Method lock · 2026-12-12, before measurement
+
+Use the [independent writer and matched-state protocol](../../authority/PROTOCOL.md). The main comparison is the reviewed criterion vs a matched irrelevant filing detail, with the same past source and incident, on 128 semantic switch/stay pairs across 64 scenario families. A second literal rendering and direct source selection are separate diagnostics. No new model outcome is implied by the CPU writer audit.
