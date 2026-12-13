@@ -1,6 +1,6 @@
 # Experiment: Scoped evidence retirement
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-13
 Owner: PPPC home · independent CPU mechanism test
@@ -33,3 +33,15 @@ for independent synthetic worlds and each fixed schedule and noise condition:
 ```
 
 [Simulation protocol](../../scoped_retirement/PROTOCOL.md). This isolates clocks and regularization. No real application, no LLM, no hidden benchmark policies or evaluator calls.
+
+## Results
+
+[Paired outcomes, rates and full archive](../results/2026-12-13-scoped-evidence-retirement/summary.md). Local vs global time: 1,076,622 vs 897,701 of 1,179,648 second-half decisions, 200,008 rescued and 21,087 lost. On unchanged projects 573,904 vs 465,038 of 589,824. Without the fixed margin: 1,108,745 vs 1,116,041, a reversal.
+
+## Verdict
+
+supported: +15.17 percentage points [14.52, 15.82] over 256 paired worlds with the registered admission hurdle. The effect shrinks and changes sign without that hurdle, −0.62 [−0.81, −0.42]. These are synthetic worlds with supplied project membership and shared random action logs, not an agent benchmark.
+
+## Updated hypothesis
+
+Separate the confidence needed to adopt a rule from the confidence needed to keep it. Preserve the incumbent during unrelated work and require relevant contradictory evidence to replace it. Compare change-sensitive updating against the strongest unpenalized decay control before transferring it to application logs.

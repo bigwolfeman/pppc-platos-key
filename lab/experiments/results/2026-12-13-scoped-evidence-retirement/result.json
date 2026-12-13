@@ -1,0 +1,257 @@
+{
+  "activity_weighted": [
+    0.04632817021122686,
+    0.043671304208261,
+    0.0489709077058015
+  ],
+  "cells": {
+    "calendar_burst": {
+      "correct": {
+        "cumulative": 111097,
+        "cumulative0": 110847,
+        "default": 65920,
+        "global": 143954,
+        "global0": 179520,
+        "local": 169913,
+        "local0": 177876
+      },
+      "difference": [
+        0.1320343017578125,
+        0.124481201171875,
+        0.1396434783935547
+      ],
+      "losses": 5607,
+      "n": 196608,
+      "wins": 31566
+    },
+    "calendar_clean": {
+      "correct": {
+        "cumulative": 108155,
+        "cumulative0": 107915,
+        "default": 65920,
+        "global": 154398,
+        "global0": 187734,
+        "local": 180421,
+        "local0": 182082
+      },
+      "difference": [
+        0.13235982259114581,
+        0.12511189778645831,
+        0.13968912760416666
+      ],
+      "losses": 2653,
+      "n": 196608,
+      "wins": 28676
+    },
+    "calendar_independent": {
+      "correct": {
+        "cumulative": 110348,
+        "cumulative0": 110076,
+        "default": 65920,
+        "global": 144564,
+        "global0": 181880,
+        "local": 173047,
+        "local0": 180714
+      },
+      "difference": [
+        0.14487202962239581,
+        0.13689155578613282,
+        0.15275077819824218
+      ],
+      "losses": 3975,
+      "n": 196608,
+      "wins": 32458
+    },
+    "local_burst": {
+      "correct": {
+        "cumulative": 172093,
+        "cumulative0": 172094,
+        "default": 64904,
+        "global": 147922,
+        "global0": 185715,
+        "local": 179672,
+        "local0": 187321
+      },
+      "difference": [
+        0.16148885091145831,
+        0.15390001932779948,
+        0.16899630228678386
+      ],
+      "losses": 4625,
+      "n": 196608,
+      "wins": 36375
+    },
+    "local_clean": {
+      "correct": {
+        "cumulative": 172050,
+        "cumulative0": 172009,
+        "default": 64904,
+        "global": 158402,
+        "global0": 193489,
+        "local": 189951,
+        "local0": 190706
+      },
+      "difference": [
+        0.16046651204427084,
+        0.15338630676269532,
+        0.1676128387451172
+      ],
+      "losses": 1300,
+      "n": 196608,
+      "wins": 32849
+    },
+    "local_independent": {
+      "correct": {
+        "cumulative": 172246,
+        "cumulative0": 172231,
+        "default": 64904,
+        "global": 148461,
+        "global0": 187703,
+        "local": 183618,
+        "local0": 190046
+      },
+      "difference": [
+        0.1788177490234375,
+        0.17105089823404948,
+        0.18672205607096354
+      ],
+      "losses": 2927,
+      "n": 196608,
+      "wins": 38084
+    }
+  },
+  "changed": {
+    "correct": {
+      "cumulative": 195084,
+      "cumulative0": 194205,
+      "default": 181764,
+      "global": 408370,
+      "global0": 482581,
+      "local": 443796,
+      "local0": 461256
+    },
+    "losses": 15779,
+    "n": 528633,
+    "wins": 51205
+  },
+  "hurdle_interaction": [
+    0.1578581068250868,
+    0.15140277014838324,
+    0.16428924136691622
+  ],
+  "overall": {
+    "correct": {
+      "cumulative": 845989,
+      "cumulative0": 845172,
+      "default": 392472,
+      "global": 897701,
+      "global0": 1116041,
+      "local": 1076622,
+      "local0": 1108745
+    },
+    "losses": 21087,
+    "n": 1179648,
+    "wins": 200008
+  },
+  "pending": {
+    "correct": {
+      "cumulative": 61125,
+      "cumulative0": 61181,
+      "default": 17940,
+      "global": 24293,
+      "global0": 57390,
+      "local": 58922,
+      "local0": 60977
+    },
+    "losses": 2,
+    "n": 61191,
+    "wins": 34631
+  },
+  "primary": [
+    0.15167321099175346,
+    0.14519309997558597,
+    0.15819165971544052
+  ],
+  "rates": {
+    "1": {
+      "correct": {
+        "cumulative": 218377,
+        "cumulative0": 217889,
+        "default": 99315,
+        "global": 126943,
+        "global0": 263239,
+        "local": 250062,
+        "local0": 259211
+      },
+      "losses": 6246,
+      "n": 294912,
+      "wins": 129365
+    },
+    "2": {
+      "correct": {
+        "cumulative": 177726,
+        "cumulative0": 177642,
+        "default": 94629,
+        "global": 204215,
+        "global0": 277071,
+        "local": 263300,
+        "local0": 273625
+      },
+      "losses": 4146,
+      "n": 294912,
+      "wins": 63231
+    },
+    "4": {
+      "correct": {
+        "cumulative": 224394,
+        "cumulative0": 224207,
+        "default": 103296,
+        "global": 278384,
+        "global0": 287017,
+        "local": 280905,
+        "local0": 286994
+      },
+      "losses": 2247,
+      "n": 294912,
+      "wins": 4768
+    },
+    "8": {
+      "correct": {
+        "cumulative": 225492,
+        "cumulative0": 225434,
+        "default": 95232,
+        "global": 288159,
+        "global0": 288714,
+        "local": 282355,
+        "local0": 288915
+      },
+      "losses": 8448,
+      "n": 294912,
+      "wins": 2644
+    }
+  },
+  "stable": {
+    "correct": {
+      "cumulative": 589780,
+      "cumulative0": 589786,
+      "default": 192768,
+      "global": 465038,
+      "global0": 576070,
+      "local": 573904,
+      "local0": 586512
+    },
+    "losses": 5306,
+    "n": 589824,
+    "wins": 114172
+  },
+  "stable_effect": [
+    0.1845737033420139,
+    0.17148479885525175,
+    0.19834094577365452
+  ],
+  "unpenalized": [
+    -0.006184895833333334,
+    -0.008124457465277778,
+    -0.0042207294040256076
+  ]
+}

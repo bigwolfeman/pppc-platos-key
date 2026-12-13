@@ -1,0 +1,16 @@
+{
+  "commit": "abe89aad596601dcdb1d1e8049fa810a54a754d7",
+  "numpy": "2.5.5",
+  "source": "573a0818162e8c4adc3ec34aee6262e64dfc1149a5f50754dd41cfd06e223e60",
+  "worlds": "d46ffc63bc043179ac0e16cb28a63cd596a80739fcee8948a826300e97eedf52",
+  "policies": [
+    "default",
+    "cumulative",
+    "global",
+    "local",
+    "cumulative0",
+    "global0",
+    "local0"
+  ],
+  "result": "6a4ae8dd15388d7d67b926155e420dd031c701154a78f3b98740067660fb32ac"
+}
