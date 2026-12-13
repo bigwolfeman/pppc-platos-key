@@ -1,0 +1,304 @@
+{
+  "memory": {
+    "catalog_sha": "8cd3bcd93678d65a9d36505cf426c9cf1259596076d73eec7ae8d3b60398d367",
+    "records": [
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 2,
+        "index": 2,
+        "key": "practice/chairs",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "rental coverage",
+            "text": "our mandatory condition: rental coverage; our optional condition: morning timing"
+          },
+          {
+            "extracted": "morning timing",
+            "text": "our optional condition: rental coverage; our mandatory condition: morning timing"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count folding chairs.",
+          "key": "chairs",
+          "traits": [
+            {
+              "name": "rental coverage",
+              "no": "omits hired seats",
+              "yes": "counts hired seats"
+            },
+            {
+              "name": "morning timing",
+              "no": "was completed after noon",
+              "yes": "was completed before noon"
+            }
+          ]
+        },
+        "values": [
+          30,
+          75,
+          35
+        ]
+      },
+      {
+        "actions": [
+          1,
+          2,
+          0
+        ],
+        "cue": 3,
+        "index": 3,
+        "key": "practice/coins",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "mint condition",
+            "text": "our priority here: mint condition; unrelated here: catalog registration"
+          },
+          {
+            "extracted": "catalog registration",
+            "text": "unrelated here: mint condition; our priority here: catalog registration"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count collectible coins.",
+          "key": "coins",
+          "traits": [
+            {
+              "name": "mint condition",
+              "no": "includes worn specimens",
+              "yes": "lists only unused coins"
+            },
+            {
+              "name": "catalog registration",
+              "no": "is absent from the museum index",
+              "yes": "has a museum entry"
+            }
+          ]
+        },
+        "values": [
+          25,
+          91,
+          88
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 1,
+        "index": 1,
+        "key": "practice/ribbons",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "complete age coverage",
+            "text": "important to the decision: complete age coverage; not important to the decision: inclusion of finalists"
+          },
+          {
+            "extracted": "inclusion of finalists",
+            "text": "not important to the decision: complete age coverage; important to the decision: inclusion of finalists"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count award ribbons.",
+          "key": "ribbons",
+          "traits": [
+            {
+              "name": "complete age coverage",
+              "no": "counts juniors only",
+              "yes": "counts every age group"
+            },
+            {
+              "name": "inclusion of finalists",
+              "no": "counts winners only",
+              "yes": "includes runners-up"
+            }
+          ]
+        },
+        "values": [
+          29,
+          10,
+          77
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 0,
+        "index": 0,
+        "key": "practice/trees",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "official signature",
+            "text": "decisive for the current review: official signature; incidental for the current review: aerial survey"
+          },
+          {
+            "extracted": "aerial survey",
+            "text": "incidental for the current review: official signature; decisive for the current review: aerial survey"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count trees.",
+          "key": "trees",
+          "traits": [
+            {
+              "name": "official signature",
+              "no": "is unsigned",
+              "yes": "was signed by the mayor"
+            },
+            {
+              "name": "aerial survey",
+              "no": "uses a ground survey",
+              "yes": "uses overhead images"
+            }
+          ]
+        },
+        "values": [
+          69,
+          76,
+          10
+        ]
+      }
+    ],
+    "stage": "smoke",
+    "writer": {
+      "conflict": 0.5,
+      "decimals": 6,
+      "margin": 0.4,
+      "negators": [
+        "aren't",
+        "cannot",
+        "didn't",
+        "doesn't",
+        "don't",
+        "isn't",
+        "never",
+        "no",
+        "not",
+        "wasn't",
+        "weren't"
+      ],
+      "version": 1,
+      "weights": {
+        "a": 0.140251,
+        "always": 0.117647,
+        "approval": 0.164914,
+        "be": 0.095981,
+        "bearing": 0.612406,
+        "beside": -0.620387,
+        "by": -0.183173,
+        "central": 0.868162,
+        "check": 0.086957,
+        "checked": 0.516583,
+        "choice": 0.248148,
+        "concern": 0.156003,
+        "could": 0.0,
+        "count": 0.446779,
+        "counts": 0.548345,
+        "critical": 0.509657,
+        "crucial": 0.795316,
+        "decide": 0.453263,
+        "decided": 0.452166,
+        "decides": 0.556951,
+        "deciding": 0.674905,
+        "decision": 0.190117,
+        "decisive": 0.853918,
+        "detail": -0.077313,
+        "determines": 0.406229,
+        "did": -0.145339,
+        "does": -0.152349,
+        "driven": 0.57508,
+        "essential": 0.89793,
+        "extra": -0.038533,
+        "extraneous": -0.666667,
+        "factor": 0.049171,
+        "for": -0.119832,
+        "governs": 0.468456,
+        "has": -0.10733,
+        "here": 0.108197,
+        "ignored": -0.928879,
+        "immaterial": -0.866976,
+        "importance": 0.4,
+        "important": 0.903429,
+        "in": -0.28236,
+        "incidental": -0.971508,
+        "irrelevant": -1.000278,
+        "is": -0.06211,
+        "issue": -0.290905,
+        "it": 0.102378,
+        "key": 0.902404,
+        "longer": -0.047414,
+        "main": 0.564143,
+        "major": 0.749948,
+        "mandatory": 0.869565,
+        "matter": 0.858149,
+        "mattered": 0.823529,
+        "matters": 0.665086,
+        "minor": -0.96917,
+        "most": 0.15847,
+        "must": 0.258291,
+        "necessary": 0.509657,
+        "need": -0.258291,
+        "needed": 0.913226,
+        "note": -0.294434,
+        "of": -0.4,
+        "on": -0.018739,
+        "optional": -0.927361,
+        "outcome": 0.214553,
+        "peripheral": -0.470377,
+        "point": -0.176618,
+        "primary": 0.626459,
+        "priority": 0.771344,
+        "reason": 0.232761,
+        "relevant": 0.86448,
+        "required": 0.872462,
+        "review": 0.143682,
+        "secondary": -1.016467,
+        "should": -0.052467,
+        "side": -0.737611,
+        "skipped": -0.876784,
+        "the": 0.107198,
+        "this": 0.035309,
+        "to": -0.262898,
+        "trivial": -0.879356,
+        "unaffected": -0.758253,
+        "unimportant": -0.666667,
+        "unnecessary": -0.942201,
+        "unneeded": -0.846149,
+        "unrelated": -0.95476,
+        "vital": 0.830729,
+        "was": -0.070104,
+        "weighed": 0.868085
+      }
+    }
+  },
+  "sha": "2f44d05476653286ab1c526226781783ea7e70e9f66c910bc6da7df87993dbb5",
+  "source": "83799da01d037c43e7c7a2089ea92f8f3c518fd8df5896b661b96433df7dc292"
+}

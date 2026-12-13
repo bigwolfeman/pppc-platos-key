@@ -1,0 +1,84 @@
+{
+  "contract": {
+    "config": {
+      "batch_size": 16,
+      "max_tokens": 512,
+      "models": {
+        "donors": [],
+        "host": {
+          "device": "cuda:0",
+          "dtype": "bfloat16",
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "root": "ignored/authority",
+      "seed": 0,
+      "wandb": {
+        "mode": "disabled"
+      }
+    },
+    "device": "NVIDIA L40S",
+    "git": "33e744c84db75e58434c01035f72102eafb4fa39",
+    "versions": {
+      "hydra-core": "1.3.8",
+      "numpy": "2.5.5",
+      "torch": "2.15.0+cu132",
+      "transformers": "5.27.0"
+    }
+  },
+  "inventory": {
+    "inventory": "de4525453b4f02fb240d1051b783ff5c007b102325eb9915118a64744958f5ff",
+    "memory_sha": "2f44d05476653286ab1c526226781783ea7e70e9f66c910bc6da7df87993dbb5",
+    "slots": 384,
+    "source": "83799da01d037c43e7c7a2089ea92f8f3c518fd8df5896b661b96433df7dc292",
+    "unique": 256,
+    "writer": {
+      "by_cue": {
+        "0": {
+          "correct": 2
+        },
+        "1": {
+          "correct": 2
+        },
+        "2": {
+          "correct": 2
+        },
+        "3": {
+          "correct": 2
+        }
+      },
+      "constant_pointer_both": 0,
+      "extracted_tool_both": 8,
+      "pairs": 8,
+      "records": {
+        "correct": 8
+      },
+      "verified_both": 8
+    }
+  },
+  "labels": {
+    "Cloud": [
+      [
+        15582,
+        44332
+      ],
+      83
+    ],
+    "North": [
+      [
+        24420,
+        35139,
+        22581
+      ],
+      206
+    ],
+    "Oak": [
+      [
+        82875,
+        78486
+      ],
+      83
+    ]
+  }
+}

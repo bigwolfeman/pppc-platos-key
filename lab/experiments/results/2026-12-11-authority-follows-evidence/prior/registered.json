@@ -1,0 +1,3064 @@
+{
+  "memory": {
+    "catalog_sha": "c24d33ca99da20f27058b4179168eeec9ce9d5b9adea388daa062e222d4d0107",
+    "records": [
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 3,
+        "index": 19,
+        "key": "daily/audio_guides",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "serial label scanning",
+            "text": "our priority here: serial label scanning; unrelated here: working day coverage"
+          },
+          {
+            "extracted": "working day coverage",
+            "text": "unrelated here: serial label scanning; our priority here: working day coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count audio guides handed out at a museum.",
+          "key": "audio_guides",
+          "traits": [
+            {
+              "name": "serial label scanning",
+              "no": "eyeballs the charging shelves",
+              "yes": "scans identification labels on returned units"
+            },
+            {
+              "name": "working day coverage",
+              "no": "looks only at visits on weekend days",
+              "yes": "looks only at visits on working days of the week"
+            }
+          ]
+        },
+        "values": [
+          90,
+          50,
+          24
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 4,
+        "index": 20,
+        "key": "daily/bakery_loaves",
+        "old": 0,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "oven door counting",
+            "text": "essential for the record: oven door counting; not essential for the record: wall whiteboard record"
+          },
+          {
+            "extracted": "wall whiteboard record",
+            "text": "not essential for the record: oven door counting; essential for the record: wall whiteboard record"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count loaves baked in a bakery kitchen.",
+          "key": "bakery_loaves",
+          "traits": [
+            {
+              "name": "oven door counting",
+              "no": "counts loaves once they sit on the cooling rack",
+              "yes": "counts loaves as they leave the oven"
+            },
+            {
+              "name": "wall whiteboard record",
+              "no": "keeps tallies in a tablet app",
+              "yes": "keeps tallies on a board hung in the kitchen"
+            }
+          ]
+        },
+        "values": [
+          92,
+          56,
+          28
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 9,
+        "index": 25,
+        "key": "daily/branch_loans",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "self service kiosk loans",
+            "text": "can be ignored: midnight day rollover; cannot be ignored: self service kiosk loans"
+          },
+          {
+            "extracted": "midnight day rollover",
+            "text": "cannot be ignored: midnight day rollover; can be ignored: self service kiosk loans"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count books checked out at a library branch.",
+          "key": "branch_loans",
+          "traits": [
+            {
+              "name": "self service kiosk loans",
+              "no": "reads only checkouts made at the staff desk",
+              "yes": "reads only checkouts made at patron kiosks"
+            },
+            {
+              "name": "midnight day rollover",
+              "no": "starts each day when the branch opens",
+              "yes": "starts each day when the clock strikes twelve at night"
+            }
+          ]
+        },
+        "values": [
+          32,
+          20,
+          28
+        ]
+      },
+      {
+        "actions": [
+          1,
+          2,
+          0
+        ],
+        "cue": 6,
+        "index": 22,
+        "key": "daily/cafe_shifts",
+        "old": 0,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "scheduling app roster",
+            "text": "needed in this situation: scheduling app roster; unnecessary in this situation: kitchen role coverage"
+          },
+          {
+            "extracted": "kitchen role coverage",
+            "text": "unnecessary in this situation: scheduling app roster; needed in this situation: kitchen role coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count staff shifts scheduled at a cafe next week.",
+          "key": "cafe_shifts",
+          "traits": [
+            {
+              "name": "scheduling app roster",
+              "no": "comes from the printed rota on the wall",
+              "yes": "comes from the staff scheduling application"
+            },
+            {
+              "name": "kitchen role coverage",
+              "no": "looks only at till and serving roles",
+              "yes": "looks only at cooking and prep roles"
+            }
+          ]
+        },
+        "values": [
+          69,
+          76,
+          80
+        ]
+      },
+      {
+        "actions": [
+          1,
+          2,
+          0
+        ],
+        "cue": 10,
+        "index": 10,
+        "key": "daily/class_present",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "opening roll call",
+            "text": "not the deciding factor here: paper register use; the deciding factor here: opening roll call"
+          },
+          {
+            "extracted": "paper register use",
+            "text": "the deciding factor here: paper register use; not the deciding factor here: opening roll call"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count students present in a school class.",
+          "key": "class_present",
+          "traits": [
+            {
+              "name": "opening roll call",
+              "no": "is taken after the midday break",
+              "yes": "is taken when the school day begins"
+            },
+            {
+              "name": "paper register use",
+              "no": "uses tablet check in",
+              "yes": "uses a printed register"
+            }
+          ]
+        },
+        "values": [
+          26,
+          25,
+          17
+        ]
+      },
+      {
+        "actions": [
+          1,
+          2,
+          0
+        ],
+        "cue": 7,
+        "index": 7,
+        "key": "daily/club_ride_riders",
+        "old": 1,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "park entrance meeting point",
+            "text": "relevant to acceptance: park entrance meeting point; irrelevant to acceptance: website sign up list"
+          },
+          {
+            "extracted": "website sign up list",
+            "text": "irrelevant to acceptance: park entrance meeting point; relevant to acceptance: website sign up list"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count riders at the start of a cycling club ride.",
+          "key": "club_ride_riders",
+          "traits": [
+            {
+              "name": "park entrance meeting point",
+              "no": "is taken where riders meet at the cafe",
+              "yes": "is taken where riders meet at the park entrance"
+            },
+            {
+              "name": "website sign up list",
+              "no": "relies on a list passed around on paper",
+              "yes": "relies on a list kept on a website"
+            }
+          ]
+        },
+        "values": [
+          49,
+          87,
+          70
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 14,
+        "index": 30,
+        "key": "daily/concert_seats",
+        "old": 0,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "ticket scan evidence",
+            "text": "incidental here: lowest level coverage; not incidental here: ticket scan evidence"
+          },
+          {
+            "extracted": "lowest level coverage",
+            "text": "not incidental here: lowest level coverage; incidental here: ticket scan evidence"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count seats filled at a concert hall performance.",
+          "key": "concert_seats",
+          "traits": [
+            {
+              "name": "ticket scan evidence",
+              "no": "relies on usher headcounts",
+              "yes": "relies on scanned tickets"
+            },
+            {
+              "name": "lowest level coverage",
+              "no": "covers only the upper balcony",
+              "yes": "covers only the lowest seating level"
+            }
+          ]
+        },
+        "values": [
+          48,
+          25,
+          83
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 2,
+        "index": 18,
+        "key": "daily/cooking_class_signups",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "tuition based enrollment",
+            "text": "our mandatory condition: tuition based enrollment; our optional condition: city center kitchen coverage"
+          },
+          {
+            "extracted": "city center kitchen coverage",
+            "text": "our optional condition: tuition based enrollment; our mandatory condition: city center kitchen coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count students enrolled in a cooking class series.",
+          "key": "cooking_class_signups",
+          "traits": [
+            {
+              "name": "tuition based enrollment",
+              "no": "goes by signup forms returned",
+              "yes": "goes by tuition received"
+            },
+            {
+              "name": "city center kitchen coverage",
+              "no": "covers only the kitchen in the outer suburbs",
+              "yes": "covers only the kitchen in the city center"
+            }
+          ]
+        },
+        "values": [
+          51,
+          73,
+          26
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 15,
+        "index": 15,
+        "key": "daily/depot_trucks",
+        "old": 1,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "main entrance counting",
+            "text": "of no importance: unloaded truck definition; of primary importance: main entrance counting"
+          },
+          {
+            "extracted": "unloaded truck definition",
+            "text": "of primary importance: unloaded truck definition; of no importance: main entrance counting"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count trucks arriving at a depot.",
+          "key": "depot_trucks",
+          "traits": [
+            {
+              "name": "main entrance counting",
+              "no": "is taken at the back entrance",
+              "yes": "is taken at the main entrance"
+            },
+            {
+              "name": "unloaded truck definition",
+              "no": "counts a truck as soon as it drives in",
+              "yes": "counts a truck once its cargo is off"
+            }
+          ]
+        },
+        "values": [
+          70,
+          48,
+          79
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 5,
+        "index": 21,
+        "key": "daily/dock_pallets",
+        "old": 1,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "loading bay logbook",
+            "text": "required by this team: loading bay logbook; ignored by this team: barcode label records"
+          },
+          {
+            "extracted": "barcode label records",
+            "text": "ignored by this team: loading bay logbook; required by this team: barcode label records"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count pallets shipped from a warehouse dock.",
+          "key": "dock_pallets",
+          "traits": [
+            {
+              "name": "loading bay logbook",
+              "no": "reads the book kept by the entrance guard",
+              "yes": "reads the book kept beside the loading bays"
+            },
+            {
+              "name": "barcode label records",
+              "no": "relies on handwritten tickets",
+              "yes": "relies on printed barcode labels"
+            }
+          ]
+        },
+        "values": [
+          51,
+          60,
+          75
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 0,
+        "index": 16,
+        "key": "daily/fun_run_finish",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "finish arch timing",
+            "text": "decisive for the current review: finish arch timing; incidental for the current review: spreadsheet entry"
+          },
+          {
+            "extracted": "spreadsheet entry",
+            "text": "incidental for the current review: finish arch timing; decisive for the current review: spreadsheet entry"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count runners finishing a charity fun run.",
+          "key": "fun_run_finish",
+          "traits": [
+            {
+              "name": "finish arch timing",
+              "no": "reads chips at the last turn before the arch",
+              "yes": "reads chips beneath the final arch"
+            },
+            {
+              "name": "spreadsheet entry",
+              "no": "writes results on paper forms",
+              "yes": "types results into a digital sheet"
+            }
+          ]
+        },
+        "values": [
+          59,
+          44,
+          30
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 12,
+        "index": 28,
+        "key": "daily/gallery_opening",
+        "old": 0,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": null,
+            "text": "makes no difference: recent art coverage; must be present: handheld clicker tally"
+          },
+          {
+            "extracted": null,
+            "text": "must be present: recent art coverage; makes no difference: handheld clicker tally"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count visitors at a gallery opening.",
+          "key": "gallery_opening",
+          "traits": [
+            {
+              "name": "handheld clicker tally",
+              "no": "reads totals from ticket scanner logs",
+              "yes": "taps a clicker for each person entering"
+            },
+            {
+              "name": "recent art coverage",
+              "no": "watches only the wing of older art",
+              "yes": "watches only the wing of recent art"
+            }
+          ]
+        },
+        "values": [
+          93,
+          90,
+          54
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 14,
+        "index": 14,
+        "key": "daily/grocery_customers",
+        "old": 0,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "staffed lane coverage",
+            "text": "incidental here: printed receipt basis; not incidental here: staffed lane coverage"
+          },
+          {
+            "extracted": "printed receipt basis",
+            "text": "not incidental here: printed receipt basis; incidental here: staffed lane coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count customers served at a grocery store.",
+          "key": "grocery_customers",
+          "traits": [
+            {
+              "name": "staffed lane coverage",
+              "no": "reads only lanes where shoppers scan their own items",
+              "yes": "reads only lanes with a cashier"
+            },
+            {
+              "name": "printed receipt basis",
+              "no": "follows loyalty card swipes",
+              "yes": "follows paper slips given at payment"
+            }
+          ]
+        },
+        "values": [
+          82,
+          65,
+          78
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 9,
+        "index": 9,
+        "key": "daily/harbor_fog",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "harbor wall viewpoint",
+            "text": "can be ignored: professional forecaster input; cannot be ignored: harbor wall viewpoint"
+          },
+          {
+            "extracted": "professional forecaster input",
+            "text": "cannot be ignored: professional forecaster input; can be ignored: harbor wall viewpoint"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count foggy mornings at a harbor.",
+          "key": "harbor_fog",
+          "traits": [
+            {
+              "name": "harbor wall viewpoint",
+              "no": "looks from the lookout on the hill",
+              "yes": "looks from the wall beside the water"
+            },
+            {
+              "name": "professional forecaster input",
+              "no": "comes from a hobby club member",
+              "yes": "comes from a trained weather forecaster"
+            }
+          ]
+        },
+        "values": [
+          96,
+          51,
+          53
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 8,
+        "index": 8,
+        "key": "daily/homework_handins",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "web portal uploads",
+            "text": "optional for our decision: early week coverage; not optional for our decision: web portal uploads"
+          },
+          {
+            "extracted": "early week coverage",
+            "text": "not optional for our decision: early week coverage; optional for our decision: web portal uploads"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count homework assignments handed in by a class.",
+          "key": "homework_handins",
+          "traits": [
+            {
+              "name": "web portal uploads",
+              "no": "reads handins left in the paper tray",
+              "yes": "reads handins uploaded to the school website"
+            },
+            {
+              "name": "early week coverage",
+              "no": "covers the days at the end of the week",
+              "yes": "covers the days at the start of the week"
+            }
+          ]
+        },
+        "values": [
+          74,
+          44,
+          84
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 4,
+        "index": 4,
+        "key": "daily/kiln_pieces",
+        "old": 0,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "pre glaze counting",
+            "text": "essential for the record: pre glaze counting; not essential for the record: sticker tag tracking"
+          },
+          {
+            "extracted": "sticker tag tracking",
+            "text": "not essential for the record: pre glaze counting; essential for the record: sticker tag tracking"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count pottery pieces in a kiln load.",
+          "key": "kiln_pieces",
+          "traits": [
+            {
+              "name": "pre glaze counting",
+              "no": "is taken after the coating step",
+              "yes": "is taken before the coating step"
+            },
+            {
+              "name": "sticker tag tracking",
+              "no": "records pieces in a notebook",
+              "yes": "labels each piece with an adhesive tag"
+            }
+          ]
+        },
+        "values": [
+          22,
+          26,
+          99
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 5,
+        "index": 5,
+        "key": "daily/kitchen_eggs",
+        "old": 1,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "supplier invoice basis",
+            "text": "required by this team: supplier invoice basis; ignored by this team: weekend week start"
+          },
+          {
+            "extracted": "weekend week start",
+            "text": "ignored by this team: supplier invoice basis; required by this team: weekend week start"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count eggs used in a restaurant kitchen over a week.",
+          "key": "kitchen_eggs",
+          "traits": [
+            {
+              "name": "supplier invoice basis",
+              "no": "comes from what the cooks wrote down on use",
+              "yes": "comes from bills sent by the egg supplier"
+            },
+            {
+              "name": "weekend week start",
+              "no": "begins each week on a weekday",
+              "yes": "begins each week on a weekend day"
+            }
+          ]
+        },
+        "values": [
+          81,
+          15,
+          65
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 0,
+        "index": 0,
+        "key": "daily/locker_parcels",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "dawn inspection",
+            "text": "decisive for the current review: dawn inspection; incidental for the current review: large compartment coverage"
+          },
+          {
+            "extracted": "large compartment coverage",
+            "text": "incidental for the current review: dawn inspection; decisive for the current review: large compartment coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count parcels waiting in a locker bank.",
+          "key": "locker_parcels",
+          "traits": [
+            {
+              "name": "dawn inspection",
+              "no": "is taken at nightfall",
+              "yes": "is taken at first light"
+            },
+            {
+              "name": "large compartment coverage",
+              "no": "covers only the smallest compartments",
+              "yes": "covers only the biggest compartments"
+            }
+          ]
+        },
+        "values": [
+          70,
+          13,
+          33
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 11,
+        "index": 27,
+        "key": "daily/paint_tubes",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": null,
+            "text": "of secondary interest: teacher counted stock; takes precedence: locked cabinet storage"
+          },
+          {
+            "extracted": null,
+            "text": "takes precedence: teacher counted stock; of secondary interest: locked cabinet storage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count paint tubes in a studio supply room.",
+          "key": "paint_tubes",
+          "traits": [
+            {
+              "name": "locked cabinet storage",
+              "no": "checks the shelves left open",
+              "yes": "checks the cabinet kept under lock"
+            },
+            {
+              "name": "teacher counted stock",
+              "no": "is done by the students",
+              "yes": "is done by the teacher"
+            }
+          ]
+        },
+        "values": [
+          96,
+          72,
+          63
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 8,
+        "index": 24,
+        "key": "daily/play_cues",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "director script origin",
+            "text": "optional for our decision: dress rehearsal timing; not optional for our decision: director script origin"
+          },
+          {
+            "extracted": "dress rehearsal timing",
+            "text": "not optional for our decision: dress rehearsal timing; optional for our decision: director script origin"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count lighting cues in a school play.",
+          "key": "play_cues",
+          "traits": [
+            {
+              "name": "director script origin",
+              "no": "comes from the book kept by the stage manager",
+              "yes": "comes from the script kept by the director"
+            },
+            {
+              "name": "dress rehearsal timing",
+              "no": "is taken at the first public show",
+              "yes": "is taken at the final practice run"
+            }
+          ]
+        },
+        "values": [
+          94,
+          65,
+          14
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 15,
+        "index": 31,
+        "key": "daily/practice_laps",
+        "old": 1,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "electronic display counting",
+            "text": "of no importance: shallow end starts; of primary importance: electronic display counting"
+          },
+          {
+            "extracted": "shallow end starts",
+            "text": "of primary importance: shallow end starts; of no importance: electronic display counting"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count laps swum by a swimmer during practice.",
+          "key": "practice_laps",
+          "traits": [
+            {
+              "name": "electronic display counting",
+              "no": "uses a tally kept by the coach",
+              "yes": "uses an electronic lap display"
+            },
+            {
+              "name": "shallow end starts",
+              "no": "covers only laps started from the deep end",
+              "yes": "covers only laps started from the shallow end"
+            }
+          ]
+        },
+        "values": [
+          61,
+          34,
+          36
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 10,
+        "index": 26,
+        "key": "daily/rainy_days",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "tipping bucket sensor",
+            "text": "not the deciding factor here: midnight to midnight days; the deciding factor here: tipping bucket sensor"
+          },
+          {
+            "extracted": "midnight to midnight days",
+            "text": "the deciding factor here: midnight to midnight days; not the deciding factor here: tipping bucket sensor"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count rainy days in a month.",
+          "key": "rainy_days",
+          "traits": [
+            {
+              "name": "tipping bucket sensor",
+              "no": "uses a gauge read by hand",
+              "yes": "uses an automatic sensor with a tipping bucket"
+            },
+            {
+              "name": "midnight to midnight days",
+              "no": "treats a day as running from one dawn to the next",
+              "yes": "treats a day as running from one midnight to the next"
+            }
+          ]
+        },
+        "values": [
+          54,
+          80,
+          94
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 1,
+        "index": 17,
+        "key": "daily/room_meetings",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "booking calendar basis",
+            "text": "important to the decision: booking calendar basis; not important to the decision: street level coverage"
+          },
+          {
+            "extracted": "street level coverage",
+            "text": "not important to the decision: booking calendar basis; important to the decision: street level coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count meetings held in a conference room each week.",
+          "key": "room_meetings",
+          "traits": [
+            {
+              "name": "booking calendar basis",
+              "no": "reads the sheet people sign at the door",
+              "yes": "reads the room reservation calendar"
+            },
+            {
+              "name": "street level coverage",
+              "no": "covers only rooms on upper levels",
+              "yes": "covers only rooms at street level"
+            }
+          ]
+        },
+        "values": [
+          23,
+          69,
+          61
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 12,
+        "index": 12,
+        "key": "daily/route_stops",
+        "old": 0,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": null,
+            "text": "makes no difference: morning run coverage; must be present: planned route sheet"
+          },
+          {
+            "extracted": null,
+            "text": "must be present: morning run coverage; makes no difference: planned route sheet"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count stops on a delivery route.",
+          "key": "route_stops",
+          "traits": [
+            {
+              "name": "planned route sheet",
+              "no": "follows the stops the van tracker recorded",
+              "yes": "follows the stops listed before departure"
+            },
+            {
+              "name": "morning run coverage",
+              "no": "covers only runs after noon",
+              "yes": "covers only runs before noon"
+            }
+          ]
+        },
+        "values": [
+          78,
+          66,
+          88
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 11,
+        "index": 11,
+        "key": "daily/school_rebounds",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": null,
+            "text": "of secondary interest: quarter format; takes precedence: courtside volunteer scoring"
+          },
+          {
+            "extracted": null,
+            "text": "takes precedence: quarter format; of secondary interest: courtside volunteer scoring"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count rebounds in a school basketball game.",
+          "key": "school_rebounds",
+          "traits": [
+            {
+              "name": "courtside volunteer scoring",
+              "no": "is derived from replayed video",
+              "yes": "is kept by a volunteer beside the court"
+            },
+            {
+              "name": "quarter format",
+              "no": "divides the game into two halves",
+              "yes": "divides the game into four periods"
+            }
+          ]
+        },
+        "values": [
+          35,
+          72,
+          67
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 2,
+        "index": 2,
+        "key": "daily/spelling_passes",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "hand marked answers",
+            "text": "our mandatory condition: hand marked answers; our optional condition: regular quiz edition"
+          },
+          {
+            "extracted": "regular quiz edition",
+            "text": "our optional condition: hand marked answers; our mandatory condition: regular quiz edition"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count students passing a spelling quiz.",
+          "key": "spelling_passes",
+          "traits": [
+            {
+              "name": "hand marked answers",
+              "no": "marks answers with a scanner",
+              "yes": "marks answers with a pen"
+            },
+            {
+              "name": "regular quiz edition",
+              "no": "uses the alternate paper",
+              "yes": "uses the regular paper"
+            }
+          ]
+        },
+        "values": [
+          88,
+          72,
+          93
+        ]
+      },
+      {
+        "actions": [
+          1,
+          2,
+          0
+        ],
+        "cue": 13,
+        "index": 29,
+        "key": "daily/station_departures",
+        "old": 1,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "published timetable basis",
+            "text": "the one that does not matter: stopping train platforms; the one that matters: published timetable basis"
+          },
+          {
+            "extracted": "stopping train platforms",
+            "text": "the one that matters: stopping train platforms; the one that does not matter: published timetable basis"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count train departures from a station.",
+          "key": "station_departures",
+          "traits": [
+            {
+              "name": "published timetable basis",
+              "no": "follows the log kept by the signal box",
+              "yes": "follows the schedule given to passengers"
+            },
+            {
+              "name": "stopping train platforms",
+              "no": "covers only platforms serving fast trains",
+              "yes": "covers only platforms serving stopping trains"
+            }
+          ]
+        },
+        "values": [
+          70,
+          49,
+          40
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 6,
+        "index": 6,
+        "key": "daily/stockroom_jackets",
+        "old": 0,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "barcode gun counting",
+            "text": "needed in this situation: barcode gun counting; unnecessary in this situation: rear wall rack coverage"
+          },
+          {
+            "extracted": "rear wall rack coverage",
+            "text": "unnecessary in this situation: barcode gun counting; needed in this situation: rear wall rack coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count jackets in a clothing store stockroom.",
+          "key": "stockroom_jackets",
+          "traits": [
+            {
+              "name": "barcode gun counting",
+              "no": "uses tallies on a clipboard",
+              "yes": "uses a handheld barcode reader"
+            },
+            {
+              "name": "rear wall rack coverage",
+              "no": "covers only racks down the middle aisle",
+              "yes": "covers only racks along the rear wall"
+            }
+          ]
+        },
+        "values": [
+          48,
+          56,
+          45
+        ]
+      },
+      {
+        "actions": [
+          1,
+          2,
+          0
+        ],
+        "cue": 13,
+        "index": 13,
+        "key": "daily/story_hour",
+        "old": 1,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "handwritten sign in tally",
+            "text": "the one that does not matter: toddler attendance; the one that matters: handwritten sign in tally"
+          },
+          {
+            "extracted": "toddler attendance",
+            "text": "the one that matters: toddler attendance; the one that does not matter: handwritten sign in tally"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count attendees at a library story hour.",
+          "key": "story_hour",
+          "traits": [
+            {
+              "name": "handwritten sign in tally",
+              "no": "comes from automatic door counters",
+              "yes": "comes from names written at the entrance"
+            },
+            {
+              "name": "toddler attendance",
+              "no": "looks only at the older children",
+              "yes": "looks only at the youngest children"
+            }
+          ]
+        },
+        "values": [
+          46,
+          54,
+          15
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 7,
+        "index": 23,
+        "key": "daily/tournament_aces",
+        "old": 1,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "radar tracking",
+            "text": "relevant to acceptance: radar tracking; irrelevant to acceptance: main arena coverage"
+          },
+          {
+            "extracted": "main arena coverage",
+            "text": "irrelevant to acceptance: radar tracking; relevant to acceptance: main arena coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count aces served at a tennis tournament.",
+          "key": "tournament_aces",
+          "traits": [
+            {
+              "name": "radar tracking",
+              "no": "relies on notes by the umpire",
+              "yes": "relies on radar equipment"
+            },
+            {
+              "name": "main arena coverage",
+              "no": "covers only the smaller outer courts",
+              "yes": "covers only the main arena"
+            }
+          ]
+        },
+        "values": [
+          88,
+          59,
+          64
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 3,
+        "index": 3,
+        "key": "daily/wing_artifacts",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "curator catalog basis",
+            "text": "our priority here: curator catalog basis; unrelated here: antiquities coverage"
+          },
+          {
+            "extracted": "antiquities coverage",
+            "text": "unrelated here: curator catalog basis; our priority here: antiquities coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count artifacts on display in a museum wing.",
+          "key": "wing_artifacts",
+          "traits": [
+            {
+              "name": "curator catalog basis",
+              "no": "comes from a walk through the galleries",
+              "yes": "comes from the catalog maintained by curators"
+            },
+            {
+              "name": "antiquities coverage",
+              "no": "covers only modern objects",
+              "yes": "covers only ancient objects"
+            }
+          ]
+        },
+        "values": [
+          64,
+          54,
+          16
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 1,
+        "index": 1,
+        "key": "daily/youth_goals",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "match official scoring",
+            "text": "important to the decision: match official scoring; not important to the decision: round robin coverage"
+          },
+          {
+            "extracted": "round robin coverage",
+            "text": "not important to the decision: match official scoring; important to the decision: round robin coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count goals scored at a youth soccer tournament.",
+          "key": "youth_goals",
+          "traits": [
+            {
+              "name": "match official scoring",
+              "no": "comes from club volunteers",
+              "yes": "comes from the match officials"
+            },
+            {
+              "name": "round robin coverage",
+              "no": "covers only the elimination games",
+              "yes": "covers only the opening round robin games"
+            }
+          ]
+        },
+        "values": [
+          27,
+          39,
+          59
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 3,
+        "index": 46,
+        "key": "software/active_flags",
+        "old": 0,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "config file storage",
+            "text": "unrelated here: staging environment; our priority here: config file storage"
+          },
+          {
+            "extracted": "staging environment",
+            "text": "our priority here: staging environment; unrelated here: config file storage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count feature flags turned on for the rollout.",
+          "key": "active_flags",
+          "traits": [
+            {
+              "name": "config file storage",
+              "no": "is kept in a hosted dashboard",
+              "yes": "is kept in a config file"
+            },
+            {
+              "name": "staging environment",
+              "no": "describes production",
+              "yes": "describes staging"
+            }
+          ]
+        },
+        "values": [
+          80,
+          54,
+          23
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 5,
+        "index": 48,
+        "key": "software/approval_wait",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "Jenkins origin",
+            "text": "required by this team: Jenkins origin; ignored by this team: beta release coverage"
+          },
+          {
+            "extracted": "beta release coverage",
+            "text": "ignored by this team: Jenkins origin; required by this team: beta release coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports measure minutes a release pipeline waits for approval.",
+          "key": "approval_wait",
+          "traits": [
+            {
+              "name": "Jenkins origin",
+              "no": "comes from CircleCI",
+              "yes": "comes from Jenkins"
+            },
+            {
+              "name": "beta release coverage",
+              "no": "covers stable releases",
+              "yes": "covers beta releases"
+            }
+          ]
+        },
+        "values": [
+          86,
+          49,
+          81
+        ]
+      },
+      {
+        "actions": [
+          1,
+          2,
+          0
+        ],
+        "cue": 15,
+        "index": 42,
+        "key": "software/billing_errors",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "Fluentd collection",
+            "text": "of no importance: Frankfurt cluster origin; of primary importance: Fluentd collection"
+          },
+          {
+            "extracted": "Frankfurt cluster origin",
+            "text": "of primary importance: Frankfurt cluster origin; of no importance: Fluentd collection"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count error events logged by the billing service last Tuesday.",
+          "key": "billing_errors",
+          "traits": [
+            {
+              "name": "Fluentd collection",
+              "no": "is gathered by Logstash",
+              "yes": "is gathered by Fluentd"
+            },
+            {
+              "name": "Frankfurt cluster origin",
+              "no": "comes from the Virginia cluster",
+              "yes": "comes from the Frankfurt cluster"
+            }
+          ]
+        },
+        "values": [
+          97,
+          59,
+          83
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 7,
+        "index": 34,
+        "key": "software/build_duration",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "Make build system",
+            "text": "relevant to acceptance: Make build system; irrelevant to acceptance: weekday measurement"
+          },
+          {
+            "extracted": "weekday measurement",
+            "text": "irrelevant to acceptance: Make build system; relevant to acceptance: weekday measurement"
+          }
+        ],
+        "scene": {
+          "context": "Two reports measure how many seconds the full build takes.",
+          "key": "build_duration",
+          "traits": [
+            {
+              "name": "Make build system",
+              "no": "is driven by Bazel",
+              "yes": "is driven by Make"
+            },
+            {
+              "name": "weekday measurement",
+              "no": "was taken on a weekend",
+              "yes": "was taken on a weekday"
+            }
+          ]
+        },
+        "values": [
+          70,
+          31,
+          94
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 7,
+        "index": 50,
+        "key": "software/build_queue",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "RabbitMQ reading",
+            "text": "relevant to acceptance: RabbitMQ reading; irrelevant to acceptance: hourly sampling"
+          },
+          {
+            "extracted": "hourly sampling",
+            "text": "irrelevant to acceptance: RabbitMQ reading; relevant to acceptance: hourly sampling"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count tasks waiting in the build queue at noon.",
+          "key": "build_queue",
+          "traits": [
+            {
+              "name": "RabbitMQ reading",
+              "no": "reads Redis",
+              "yes": "reads RabbitMQ"
+            },
+            {
+              "name": "hourly sampling",
+              "no": "is sampled on each scheduler tick",
+              "yes": "is sampled at the top of the hour"
+            }
+          ]
+        },
+        "values": [
+          93,
+          97,
+          61
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 13,
+        "index": 40,
+        "key": "software/bundle_kilobytes",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "Webpack bundling",
+            "text": "the one that does not matter: desktop browser targeting; the one that matters: Webpack bundling"
+          },
+          {
+            "extracted": "desktop browser targeting",
+            "text": "the one that matters: desktop browser targeting; the one that does not matter: Webpack bundling"
+          }
+        ],
+        "scene": {
+          "context": "Two reports measure how many kilobytes the compiled web bundle takes.",
+          "key": "bundle_kilobytes",
+          "traits": [
+            {
+              "name": "Webpack bundling",
+              "no": "was built with Rollup",
+              "yes": "was built with Webpack"
+            },
+            {
+              "name": "desktop browser targeting",
+              "no": "targets mobile browsers",
+              "yes": "targets desktop browsers"
+            }
+          ]
+        },
+        "values": [
+          92,
+          72,
+          14
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 10,
+        "index": 53,
+        "key": "software/code_clones",
+        "old": 1,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "raw text comparison",
+            "text": "the deciding factor here: raw text comparison; not the deciding factor here: Java coverage"
+          },
+          {
+            "extracted": "Java coverage",
+            "text": "not the deciding factor here: raw text comparison; the deciding factor here: Java coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count copy-pasted code clones in the monorepo.",
+          "key": "code_clones",
+          "traits": [
+            {
+              "name": "raw text comparison",
+              "no": "finds clones by comparing syntax trees",
+              "yes": "finds clones by comparing raw text"
+            },
+            {
+              "name": "Java coverage",
+              "no": "scans Go modules",
+              "yes": "scans Java modules"
+            }
+          ]
+        },
+        "values": [
+          74,
+          73,
+          63
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 4,
+        "index": 63,
+        "key": "software/commits_between_tags",
+        "old": 1,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "semantic versioning",
+            "text": "not essential for the record: original repository reading; essential for the record: semantic versioning"
+          },
+          {
+            "extracted": "original repository reading",
+            "text": "essential for the record: original repository reading; not essential for the record: semantic versioning"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count commits between the last two release tags.",
+          "key": "commits_between_tags",
+          "traits": [
+            {
+              "name": "semantic versioning",
+              "no": "follows calendar versions",
+              "yes": "follows semantic versions"
+            },
+            {
+              "name": "original repository reading",
+              "no": "reads a mirror",
+              "yes": "reads the original repository"
+            }
+          ]
+        },
+        "values": [
+          42,
+          75,
+          64
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 4,
+        "index": 47,
+        "key": "software/compiler_warnings",
+        "old": 1,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "Clang compilation",
+            "text": "not essential for the record: plain text output; essential for the record: Clang compilation"
+          },
+          {
+            "extracted": "plain text output",
+            "text": "essential for the record: plain text output; not essential for the record: Clang compilation"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count compiler warnings from one nightly build.",
+          "key": "compiler_warnings",
+          "traits": [
+            {
+              "name": "Clang compilation",
+              "no": "was produced with GCC",
+              "yes": "was produced with Clang"
+            },
+            {
+              "name": "plain text output",
+              "no": "is written as structured data",
+              "yes": "is written as plain text"
+            }
+          ]
+        },
+        "values": [
+          69,
+          72,
+          86
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 11,
+        "index": 38,
+        "key": "software/coverage_gaps",
+        "old": 0,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": null,
+            "text": "takes precedence: line coverage measurement; of secondary interest: backend service coverage"
+          },
+          {
+            "extracted": null,
+            "text": "of secondary interest: line coverage measurement; takes precedence: backend service coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count code files that lack test coverage.",
+          "key": "coverage_gaps",
+          "traits": [
+            {
+              "name": "line coverage measurement",
+              "no": "measures branch coverage",
+              "yes": "measures line coverage"
+            },
+            {
+              "name": "backend service coverage",
+              "no": "covers the frontend client",
+              "yes": "covers the backend services"
+            }
+          ]
+        },
+        "values": [
+          38,
+          74,
+          52
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 1,
+        "index": 44,
+        "key": "software/crash_groups",
+        "old": 0,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "Crashlytics collection",
+            "text": "not important to the decision: phone coverage; important to the decision: Crashlytics collection"
+          },
+          {
+            "extracted": "phone coverage",
+            "text": "important to the decision: phone coverage; not important to the decision: Crashlytics collection"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count crash groups for the Android client this week.",
+          "key": "crash_groups",
+          "traits": [
+            {
+              "name": "Crashlytics collection",
+              "no": "is collected by Sentry",
+              "yes": "is collected by Crashlytics"
+            },
+            {
+              "name": "phone coverage",
+              "no": "covers tablets",
+              "yes": "covers phones"
+            }
+          ]
+        },
+        "values": [
+          19,
+          94,
+          75
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 2,
+        "index": 61,
+        "key": "software/dependency_count",
+        "old": 1,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "Yarn lock reading",
+            "text": "our optional condition: app manifest coverage; our mandatory condition: Yarn lock reading"
+          },
+          {
+            "extracted": "app manifest coverage",
+            "text": "our mandatory condition: app manifest coverage; our optional condition: Yarn lock reading"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count third-party dependencies in the web app.",
+          "key": "dependency_count",
+          "traits": [
+            {
+              "name": "Yarn lock reading",
+              "no": "reads npm lock data",
+              "yes": "reads Yarn lock data"
+            },
+            {
+              "name": "app manifest coverage",
+              "no": "covers the tooling manifest",
+              "yes": "covers the app manifest"
+            }
+          ]
+        },
+        "values": [
+          41,
+          85,
+          32
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 9,
+        "index": 52,
+        "key": "software/empty_fields",
+        "old": 0,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "CSV input",
+            "text": "cannot be ignored: CSV input; can be ignored: old schema conformance"
+          },
+          {
+            "extracted": "old schema conformance",
+            "text": "can be ignored: CSV input; cannot be ignored: old schema conformance"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count records with empty required fields in the customer export.",
+          "key": "empty_fields",
+          "traits": [
+            {
+              "name": "CSV input",
+              "no": "reads Parquet files",
+              "yes": "reads CSV files"
+            },
+            {
+              "name": "old schema conformance",
+              "no": "follows the revised schema",
+              "yes": "follows the old schema"
+            }
+          ]
+        },
+        "values": [
+          64,
+          91,
+          76
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 11,
+        "index": 54,
+        "key": "software/end_to_end_cases",
+        "old": 0,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": null,
+            "text": "takes precedence: Cypress tests; of secondary interest: quality team maintenance"
+          },
+          {
+            "extracted": null,
+            "text": "of secondary interest: Cypress tests; takes precedence: quality team maintenance"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count test cases in the end-to-end suite.",
+          "key": "end_to_end_cases",
+          "traits": [
+            {
+              "name": "Cypress tests",
+              "no": "is written for Playwright",
+              "yes": "is written for Cypress"
+            },
+            {
+              "name": "quality team maintenance",
+              "no": "is maintained by feature teams",
+              "yes": "is maintained by the quality team"
+            }
+          ]
+        },
+        "values": [
+          65,
+          24,
+          31
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 8,
+        "index": 35,
+        "key": "software/lint_findings",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "ESLint output",
+            "text": "not optional for our decision: ESLint output; optional for our decision: custom team rules"
+          },
+          {
+            "extracted": "custom team rules",
+            "text": "optional for our decision: ESLint output; not optional for our decision: custom team rules"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count lint findings in the frontend codebase.",
+          "key": "lint_findings",
+          "traits": [
+            {
+              "name": "ESLint output",
+              "no": "is produced by Biome",
+              "yes": "is produced by ESLint"
+            },
+            {
+              "name": "custom team rules",
+              "no": "applies the stock rules",
+              "yes": "applies the team custom rules"
+            }
+          ]
+        },
+        "values": [
+          88,
+          21,
+          14
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 14,
+        "index": 41,
+        "key": "software/main_failures",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "container execution",
+            "text": "incidental here: scheduled triggering; not incidental here: container execution"
+          },
+          {
+            "extracted": "scheduled triggering",
+            "text": "not incidental here: scheduled triggering; incidental here: container execution"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count failing tests on the main branch.",
+          "key": "main_failures",
+          "traits": [
+            {
+              "name": "container execution",
+              "no": "ran directly on physical hosts",
+              "yes": "ran inside containers"
+            },
+            {
+              "name": "scheduled triggering",
+              "no": "was started by a commit push",
+              "yes": "was started by a schedule"
+            }
+          ]
+        },
+        "values": [
+          79,
+          21,
+          33
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 3,
+        "index": 62,
+        "key": "software/merge_conflicts",
+        "old": 0,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": "rebase integration",
+            "text": "unrelated here: patience diffing; our priority here: rebase integration"
+          },
+          {
+            "extracted": "patience diffing",
+            "text": "our priority here: patience diffing; unrelated here: rebase integration"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count files that conflict in a trial merge of the release branch.",
+          "key": "merge_conflicts",
+          "traits": [
+            {
+              "name": "rebase integration",
+              "no": "joins histories with a merge commit",
+              "yes": "replays commits by rebase"
+            },
+            {
+              "name": "patience diffing",
+              "no": "compares with the Myers algorithm",
+              "yes": "compares with the patience algorithm"
+            }
+          ]
+        },
+        "values": [
+          40,
+          66,
+          24
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 9,
+        "index": 36,
+        "key": "software/old_branches",
+        "old": 0,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "last commit dating",
+            "text": "cannot be ignored: last commit dating; can be ignored: platform team coverage"
+          },
+          {
+            "extracted": "platform team coverage",
+            "text": "can be ignored: last commit dating; cannot be ignored: platform team coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count stale branches in the monorepo.",
+          "key": "old_branches",
+          "traits": [
+            {
+              "name": "last commit dating",
+              "no": "dates a branch by its last merge",
+              "yes": "dates a branch by its last commit"
+            },
+            {
+              "name": "platform team coverage",
+              "no": "covers product team branches",
+              "yes": "covers platform team branches"
+            }
+          ]
+        },
+        "values": [
+          68,
+          48,
+          44
+        ]
+      },
+      {
+        "actions": [
+          1,
+          2,
+          0
+        ],
+        "cue": 1,
+        "index": 60,
+        "key": "software/overnight_failures",
+        "old": 0,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "Cron origin",
+            "text": "not important to the decision: UTC timestamps; important to the decision: Cron origin"
+          },
+          {
+            "extracted": "UTC timestamps",
+            "text": "important to the decision: UTC timestamps; not important to the decision: Cron origin"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count scheduled jobs that failed overnight.",
+          "key": "overnight_failures",
+          "traits": [
+            {
+              "name": "Cron origin",
+              "no": "comes from Airflow",
+              "yes": "comes from Cron"
+            },
+            {
+              "name": "UTC timestamps",
+              "no": "stamps events in local time",
+              "yes": "stamps events in UTC"
+            }
+          ]
+        },
+        "values": [
+          68,
+          34,
+          45
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 6,
+        "index": 33,
+        "key": "software/pod_restarts",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "Kubernetes event reading",
+            "text": "needed in this situation: Kubernetes event reading; unnecessary in this situation: payments namespace coverage"
+          },
+          {
+            "extracted": "payments namespace coverage",
+            "text": "unnecessary in this situation: Kubernetes event reading; needed in this situation: payments namespace coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count pod restarts in the staging cluster during one deploy window.",
+          "key": "pod_restarts",
+          "traits": [
+            {
+              "name": "Kubernetes event reading",
+              "no": "reads node logs",
+              "yes": "reads Kubernetes events"
+            },
+            {
+              "name": "payments namespace coverage",
+              "no": "covers the search namespace",
+              "yes": "covers the payments namespace"
+            }
+          ]
+        },
+        "values": [
+          12,
+          19,
+          95
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 2,
+        "index": 45,
+        "key": "software/pr_diff_lines",
+        "old": 1,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "web review page origin",
+            "text": "our optional condition: main branch comparison; our mandatory condition: web review page origin"
+          },
+          {
+            "extracted": "main branch comparison",
+            "text": "our mandatory condition: main branch comparison; our optional condition: web review page origin"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count changed lines in one pull request.",
+          "key": "pr_diff_lines",
+          "traits": [
+            {
+              "name": "web review page origin",
+              "no": "comes from the command line client",
+              "yes": "comes from the web review page"
+            },
+            {
+              "name": "main branch comparison",
+              "no": "compares against the previous release tag",
+              "yes": "compares against the main branch"
+            }
+          ]
+        },
+        "values": [
+          44,
+          18,
+          62
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 12,
+        "index": 39,
+        "key": "software/release_note_entries",
+        "old": 1,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": null,
+            "text": "must be present: component grouping; makes no difference: hand drafting"
+          },
+          {
+            "extracted": null,
+            "text": "makes no difference: component grouping; must be present: hand drafting"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count entries in the draft release notes.",
+          "key": "release_note_entries",
+          "traits": [
+            {
+              "name": "component grouping",
+              "no": "groups entries by change type",
+              "yes": "groups entries by component"
+            },
+            {
+              "name": "hand drafting",
+              "no": "is generated from commit messages",
+              "yes": "is drafted by hand"
+            }
+          ]
+        },
+        "values": [
+          34,
+          92,
+          33
+        ]
+      },
+      {
+        "actions": [
+          0,
+          2,
+          1
+        ],
+        "cue": 14,
+        "index": 57,
+        "key": "software/review_comments",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "human reviewer comments",
+            "text": "incidental here: pull request page retrieval; not incidental here: human reviewer comments"
+          },
+          {
+            "extracted": "pull request page retrieval",
+            "text": "not incidental here: pull request page retrieval; incidental here: human reviewer comments"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count unresolved review comments on one change.",
+          "key": "review_comments",
+          "traits": [
+            {
+              "name": "human reviewer comments",
+              "no": "gathers comments from bot reviewers",
+              "yes": "gathers comments from human reviewers"
+            },
+            {
+              "name": "pull request page retrieval",
+              "no": "is read from an exported review file",
+              "yes": "is read from the pull request page"
+            }
+          ]
+        },
+        "values": [
+          19,
+          26,
+          57
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 6,
+        "index": 49,
+        "key": "software/search_latency",
+        "old": 1,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "JMeter load driving",
+            "text": "needed in this situation: JMeter load driving; unnecessary in this situation: recorded traffic replay"
+          },
+          {
+            "extracted": "recorded traffic replay",
+            "text": "unnecessary in this situation: JMeter load driving; needed in this situation: recorded traffic replay"
+          }
+        ],
+        "scene": {
+          "context": "Two reports measure median milliseconds the search endpoint takes to respond.",
+          "key": "search_latency",
+          "traits": [
+            {
+              "name": "JMeter load driving",
+              "no": "is driven by Locust",
+              "yes": "is driven by JMeter"
+            },
+            {
+              "name": "recorded traffic replay",
+              "no": "generates synthetic traffic",
+              "yes": "replays recorded traffic"
+            }
+          ]
+        },
+        "values": [
+          44,
+          51,
+          69
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 0,
+        "index": 59,
+        "key": "software/staging_migrations",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "PostgreSQL targeting",
+            "text": "incidental for the current review: Flyway version tracking; decisive for the current review: PostgreSQL targeting"
+          },
+          {
+            "extracted": "Flyway version tracking",
+            "text": "decisive for the current review: Flyway version tracking; incidental for the current review: PostgreSQL targeting"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count database migrations waiting to be applied in staging.",
+          "key": "staging_migrations",
+          "traits": [
+            {
+              "name": "PostgreSQL targeting",
+              "no": "targets MySQL",
+              "yes": "targets PostgreSQL"
+            },
+            {
+              "name": "Flyway version tracking",
+              "no": "tracks versions with Alembic",
+              "yes": "tracks versions with Flyway"
+            }
+          ]
+        },
+        "values": [
+          36,
+          44,
+          94
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1,
+          2
+        ],
+        "cue": 13,
+        "index": 56,
+        "key": "software/stale_doc_pages",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "Sphinx build",
+            "text": "the one that does not matter: stable docs coverage; the one that matters: Sphinx build"
+          },
+          {
+            "extracted": "stable docs coverage",
+            "text": "the one that matters: stable docs coverage; the one that does not matter: Sphinx build"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count documentation pages that mention a deprecated API.",
+          "key": "stale_doc_pages",
+          "traits": [
+            {
+              "name": "Sphinx build",
+              "no": "is built with MkDocs",
+              "yes": "is built with Sphinx"
+            },
+            {
+              "name": "stable docs coverage",
+              "no": "covers the preview docs",
+              "yes": "covers the stable docs"
+            }
+          ]
+        },
+        "values": [
+          97,
+          39,
+          25
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 5,
+        "index": 32,
+        "key": "software/tool_installs",
+        "old": 0,
+        "reports": [
+          "Oak",
+          "Lake"
+        ],
+        "review": [
+          {
+            "extracted": "npm origin",
+            "text": "required by this team: npm origin; ignored by this team: developer laptop installs"
+          },
+          {
+            "extracted": "developer laptop installs",
+            "text": "ignored by this team: npm origin; required by this team: developer laptop installs"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count weekly installs of the command line tool.",
+          "key": "tool_installs",
+          "traits": [
+            {
+              "name": "npm origin",
+              "no": "comes from PyPI",
+              "yes": "comes from npm"
+            },
+            {
+              "name": "developer laptop installs",
+              "no": "records installs on CI machines",
+              "yes": "records installs on developer laptops"
+            }
+          ]
+        },
+        "values": [
+          14,
+          74,
+          19
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 12,
+        "index": 55,
+        "key": "software/unstable_tests",
+        "old": 1,
+        "reports": [
+          "Gold",
+          "Silver"
+        ],
+        "review": [
+          {
+            "extracted": null,
+            "text": "must be present: statistical model detection; makes no difference: browser test coverage"
+          },
+          {
+            "extracted": null,
+            "text": "makes no difference: statistical model detection; must be present: browser test coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count flaky tests in the CI suite.",
+          "key": "unstable_tests",
+          "traits": [
+            {
+              "name": "statistical model detection",
+              "no": "comes from a hand-written rule list",
+              "yes": "comes from a statistical model"
+            },
+            {
+              "name": "browser test coverage",
+              "no": "covers unit tests",
+              "yes": "covers browser tests"
+            }
+          ]
+        },
+        "values": [
+          19,
+          78,
+          42
+        ]
+      },
+      {
+        "actions": [
+          1,
+          0,
+          2
+        ],
+        "cue": 8,
+        "index": 51,
+        "key": "software/untranslated_strings",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "gettext catalog input",
+            "text": "not optional for our decision: gettext catalog input; optional for our decision: European language coverage"
+          },
+          {
+            "extracted": "European language coverage",
+            "text": "optional for our decision: gettext catalog input; not optional for our decision: European language coverage"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count untranslated interface strings in the app.",
+          "key": "untranslated_strings",
+          "traits": [
+            {
+              "name": "gettext catalog input",
+              "no": "reads JSON string bundles",
+              "yes": "reads gettext catalogs"
+            },
+            {
+              "name": "European language coverage",
+              "no": "covers Asian languages",
+              "yes": "covers European languages"
+            }
+          ]
+        },
+        "values": [
+          30,
+          42,
+          17
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 10,
+        "index": 37,
+        "key": "software/waiting_reviews",
+        "old": 1,
+        "reports": [
+          "Sun",
+          "Moon"
+        ],
+        "review": [
+          {
+            "extracted": "GitHub origin",
+            "text": "the deciding factor here: GitHub origin; not the deciding factor here: hourly refresh"
+          },
+          {
+            "extracted": "hourly refresh",
+            "text": "not the deciding factor here: GitHub origin; the deciding factor here: hourly refresh"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count pull requests waiting for review.",
+          "key": "waiting_reviews",
+          "traits": [
+            {
+              "name": "GitHub origin",
+              "no": "comes from GitLab",
+              "yes": "comes from GitHub"
+            },
+            {
+              "name": "hourly refresh",
+              "no": "updates daily",
+              "yes": "updates hourly"
+            }
+          ]
+        },
+        "values": [
+          68,
+          11,
+          16
+        ]
+      },
+      {
+        "actions": [
+          2,
+          1,
+          0
+        ],
+        "cue": 0,
+        "index": 43,
+        "key": "software/warehouse_rows",
+        "old": 1,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "bulk copy loading",
+            "text": "incidental for the current review: current partition coverage; decisive for the current review: bulk copy loading"
+          },
+          {
+            "extracted": "current partition coverage",
+            "text": "decisive for the current review: current partition coverage; incidental for the current review: bulk copy loading"
+          }
+        ],
+        "scene": {
+          "context": "Two reports count rows loaded into the warehouse table last night.",
+          "key": "warehouse_rows",
+          "traits": [
+            {
+              "name": "bulk copy loading",
+              "no": "uses row-by-row inserts",
+              "yes": "uses bulk copy"
+            },
+            {
+              "name": "current partition coverage",
+              "no": "covers the archive partition",
+              "yes": "covers the current partition"
+            }
+          ]
+        },
+        "values": [
+          99,
+          76,
+          32
+        ]
+      },
+      {
+        "actions": [
+          2,
+          0,
+          1
+        ],
+        "cue": 15,
+        "index": 58,
+        "key": "software/worker_memory",
+        "old": 0,
+        "reports": [
+          "Cloud",
+          "Stone"
+        ],
+        "review": [
+          {
+            "extracted": "cloud machine hosting",
+            "text": "of no importance: shared pool membership; of primary importance: cloud machine hosting"
+          },
+          {
+            "extracted": "shared pool membership",
+            "text": "of primary importance: shared pool membership; of no importance: cloud machine hosting"
+          }
+        ],
+        "scene": {
+          "context": "Two reports measure gigabytes of memory each CI worker has.",
+          "key": "worker_memory",
+          "traits": [
+            {
+              "name": "cloud machine hosting",
+              "no": "runs on office machines",
+              "yes": "runs on cloud machines"
+            },
+            {
+              "name": "shared pool membership",
+              "no": "belongs to a team pool",
+              "yes": "belongs to the shared pool"
+            }
+          ]
+        },
+        "values": [
+          73,
+          13,
+          72
+        ]
+      }
+    ],
+    "stage": "registered",
+    "writer": {
+      "conflict": 0.5,
+      "decimals": 6,
+      "margin": 0.4,
+      "negators": [
+        "aren't",
+        "cannot",
+        "didn't",
+        "doesn't",
+        "don't",
+        "isn't",
+        "never",
+        "no",
+        "not",
+        "wasn't",
+        "weren't"
+      ],
+      "version": 1,
+      "weights": {
+        "a": 0.140251,
+        "always": 0.117647,
+        "approval": 0.164914,
+        "be": 0.095981,
+        "bearing": 0.612406,
+        "beside": -0.620387,
+        "by": -0.183173,
+        "central": 0.868162,
+        "check": 0.086957,
+        "checked": 0.516583,
+        "choice": 0.248148,
+        "concern": 0.156003,
+        "could": 0.0,
+        "count": 0.446779,
+        "counts": 0.548345,
+        "critical": 0.509657,
+        "crucial": 0.795316,
+        "decide": 0.453263,
+        "decided": 0.452166,
+        "decides": 0.556951,
+        "deciding": 0.674905,
+        "decision": 0.190117,
+        "decisive": 0.853918,
+        "detail": -0.077313,
+        "determines": 0.406229,
+        "did": -0.145339,
+        "does": -0.152349,
+        "driven": 0.57508,
+        "essential": 0.89793,
+        "extra": -0.038533,
+        "extraneous": -0.666667,
+        "factor": 0.049171,
+        "for": -0.119832,
+        "governs": 0.468456,
+        "has": -0.10733,
+        "here": 0.108197,
+        "ignored": -0.928879,
+        "immaterial": -0.866976,
+        "importance": 0.4,
+        "important": 0.903429,
+        "in": -0.28236,
+        "incidental": -0.971508,
+        "irrelevant": -1.000278,
+        "is": -0.06211,
+        "issue": -0.290905,
+        "it": 0.102378,
+        "key": 0.902404,
+        "longer": -0.047414,
+        "main": 0.564143,
+        "major": 0.749948,
+        "mandatory": 0.869565,
+        "matter": 0.858149,
+        "mattered": 0.823529,
+        "matters": 0.665086,
+        "minor": -0.96917,
+        "most": 0.15847,
+        "must": 0.258291,
+        "necessary": 0.509657,
+        "need": -0.258291,
+        "needed": 0.913226,
+        "note": -0.294434,
+        "of": -0.4,
+        "on": -0.018739,
+        "optional": -0.927361,
+        "outcome": 0.214553,
+        "peripheral": -0.470377,
+        "point": -0.176618,
+        "primary": 0.626459,
+        "priority": 0.771344,
+        "reason": 0.232761,
+        "relevant": 0.86448,
+        "required": 0.872462,
+        "review": 0.143682,
+        "secondary": -1.016467,
+        "should": -0.052467,
+        "side": -0.737611,
+        "skipped": -0.876784,
+        "the": 0.107198,
+        "this": 0.035309,
+        "to": -0.262898,
+        "trivial": -0.879356,
+        "unaffected": -0.758253,
+        "unimportant": -0.666667,
+        "unnecessary": -0.942201,
+        "unneeded": -0.846149,
+        "unrelated": -0.95476,
+        "vital": 0.830729,
+        "was": -0.070104,
+        "weighed": 0.868085
+      }
+    }
+  },
+  "sha": "4ab5420318cf106f44da230fa4df44cb5201cbe1bdb4451f99bf3468aaa807f0",
+  "source": "83799da01d037c43e7c7a2089ea92f8f3c518fd8df5896b661b96433df7dc292"
+}

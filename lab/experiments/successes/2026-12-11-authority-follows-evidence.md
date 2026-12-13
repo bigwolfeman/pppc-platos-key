@@ -1,9 +1,9 @@
 # Experiment: Authority follows evidence
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-11
-Owner: PPPC home · next test, not scheduled
+Owner: PPPC home · moving authority
 
 ## Question
 
@@ -40,3 +40,15 @@ Example design, excluded from evaluation: a policy trusts the report that tests 
 ### Method lock · 2026-12-12, before measurement
 
 Use the [independent writer and matched-state protocol](../../authority/PROTOCOL.md). The main comparison is the reviewed criterion vs a matched irrelevant filing detail, with the same past source and incident, on 128 semantic switch/stay pairs across 64 scenario families. A second literal rendering and direct source selection are separate diagnostics. No new model outcome is implied by the CPU writer audit.
+
+## Results
+
+[All arms, paired outcomes and replay](../results/2026-12-11-authority-follows-evidence/summary.md). With identical past source and incident, the governing criterion solved 37/128 semantic switch/stay pairs vs 8/128 with the matched unrelated detail. The independently extracted criterion plus history got 34/128 vs 7/128 for the incident; the opposite criterion got 1/128. Removing the history and retaining the reviewed criterion got 96/128. Selecting just the report from a supplied criterion and executing its lookup in code got 123/128, a separate diagnostic.
+
+## Verdict
+
+supported: +22.66 percentage points [14.84, 31.25] on the registered paired comparison over 64 families, 29 pairs rescued and none lost. The criterion supplies information missing from the control. This does not establish that more explanatory prose is better, that the actor can infer an unstated goal or that training is needed.
+
+## Updated hypothesis
+
+Keep the evidence trace for review but separate the active criterion from the historical report and destination at decision time. Read current evidence under that criterion and verify deterministic actions in code. Test independent criterion extraction, retrieval, changes of policy, and preservation of unrelated skills on a chronological sequence with a process reset before adoption.
