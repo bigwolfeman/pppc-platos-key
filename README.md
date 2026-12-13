@@ -76,3 +76,7 @@ The [matched order audit](lab/experiments/results/2026-12-11-invariant-decision-
 ## Which part of a correction transfers?
 
 [Reasons across actions](lab/experiments/results/2026-12-11-reasons-across-actions/summary.md): old action plus governing source and rationale beat the old action alone (189 vs 144 of 256); naming the source without the rationale got 191. The [mirrored boundary audit](lab/experiments/results/2026-12-11-mirrored-boundary-audit/summary.md) reversed the earlier numeric asymmetry. [Evidence trust](lab/spikes/evidence-trust/NOTES.md) checks how a conflicting intermediate value can override a good decision. The [follow-up](lab/experiments/successes/2026-12-11-authority-follows-evidence.md) moves the evidence that made a source authoritative.
+
+## Detecting a learning need
+
+The [local mistake detector](lab/spikes/mistake-detector/NOTES.md) records expectations before action, checks delayed evidence, and learns which tests to prioritize after recurring misses. Run `python lab/spikes/mistake-detector/demo.py` for a controlled regression with real pytest subprocesses. It is a lab prototype, not an installed agent hook.
