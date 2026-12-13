@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -30,7 +31,7 @@ def select(criterion, prompt):
     return ACTIONS.index(table[max(candidates)[1]])
 
 
-def main(folder):
+def main(folder, check_strata=False):
     mem = restore(folder, False)
     cases, _ = materialize(mem)
     archive = {r["key"]: r for r in mem["records"]}
@@ -52,6 +53,12 @@ def main(folder):
             buckets[r["family"], p].append(ok)
         assert len(buckets) == 128 and all(len(v) == 2 for v in buckets.values())
         both = [all(buckets[key]) for key in sorted(buckets)]
+        if mode == "criterion":
+            strata = [
+                {"family": k, "criterion": p, "word_match_solves_pair": all(buckets[k, p])} for k, p in sorted(buckets)
+            ]
+            if check_strata:
+                assert strata == json.loads(Path(__file__).with_name("strata.json").read_text())
         print(
             mode,
             dict(c),
@@ -61,8 +68,10 @@ def main(folder):
             sum(x and y for x, y in zip(both[::2], both[1::2], strict=True)),
         )
 
+    return strata
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("folder", type=Path)
-    main(parser.parse_args().folder)
+    main(parser.parse_args().folder, check_strata=True)

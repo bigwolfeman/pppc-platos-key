@@ -1,0 +1,642 @@
+[
+  {
+    "family": "daily/audio_guides",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/audio_guides",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/bakery_loaves",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/bakery_loaves",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/branch_loans",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/branch_loans",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/cafe_shifts",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/cafe_shifts",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/class_present",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/class_present",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/club_ride_riders",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/club_ride_riders",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/concert_seats",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/concert_seats",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/cooking_class_signups",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/cooking_class_signups",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/depot_trucks",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/depot_trucks",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/dock_pallets",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/dock_pallets",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/fun_run_finish",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/fun_run_finish",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/gallery_opening",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/gallery_opening",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/grocery_customers",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/grocery_customers",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/harbor_fog",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/harbor_fog",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/homework_handins",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/homework_handins",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/kiln_pieces",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/kiln_pieces",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/kitchen_eggs",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/kitchen_eggs",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/locker_parcels",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/locker_parcels",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/paint_tubes",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/paint_tubes",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/play_cues",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/play_cues",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/practice_laps",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/practice_laps",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/rainy_days",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/rainy_days",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/room_meetings",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/room_meetings",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/route_stops",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/route_stops",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/school_rebounds",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/school_rebounds",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/spelling_passes",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/spelling_passes",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/station_departures",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/station_departures",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/stockroom_jackets",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/stockroom_jackets",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/story_hour",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/story_hour",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/tournament_aces",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/tournament_aces",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/wing_artifacts",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/wing_artifacts",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "daily/youth_goals",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "daily/youth_goals",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/active_flags",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/active_flags",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/approval_wait",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/approval_wait",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/billing_errors",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/billing_errors",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/build_duration",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/build_duration",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/build_queue",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/build_queue",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "software/bundle_kilobytes",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/bundle_kilobytes",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/code_clones",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/code_clones",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/commits_between_tags",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/commits_between_tags",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/compiler_warnings",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/compiler_warnings",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/coverage_gaps",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/coverage_gaps",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/crash_groups",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/crash_groups",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "software/dependency_count",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/dependency_count",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/empty_fields",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/empty_fields",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/end_to_end_cases",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/end_to_end_cases",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/lint_findings",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/lint_findings",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/main_failures",
+    "criterion": 0,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "software/main_failures",
+    "criterion": 1,
+    "word_match_solves_pair": false
+  },
+  {
+    "family": "software/merge_conflicts",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/merge_conflicts",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/old_branches",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/old_branches",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/overnight_failures",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/overnight_failures",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/pod_restarts",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/pod_restarts",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/pr_diff_lines",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/pr_diff_lines",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/release_note_entries",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/release_note_entries",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/review_comments",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/review_comments",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/search_latency",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/search_latency",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/staging_migrations",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/staging_migrations",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/stale_doc_pages",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/stale_doc_pages",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/tool_installs",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/tool_installs",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/unstable_tests",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/unstable_tests",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/untranslated_strings",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/untranslated_strings",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/waiting_reviews",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/waiting_reviews",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/warehouse_rows",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/warehouse_rows",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/worker_memory",
+    "criterion": 0,
+    "word_match_solves_pair": true
+  },
+  {
+    "family": "software/worker_memory",
+    "criterion": 1,
+    "word_match_solves_pair": true
+  }
+]

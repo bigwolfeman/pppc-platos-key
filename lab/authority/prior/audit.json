@@ -1,0 +1,99 @@
+{
+  "registered": {
+    "inventory": "bfb97383988d306ffe08784fb75c4c0842b96d3326b297d010139850d627595c",
+    "memory_sha": "4ab5420318cf106f44da230fa4df44cb5201cbe1bdb4451f99bf3468aaa807f0",
+    "slots": 6144,
+    "source": "83799da01d037c43e7c7a2089ea92f8f3c518fd8df5896b661b96433df7dc292",
+    "unique": 4096,
+    "writer": {
+      "by_cue": {
+        "0": {
+          "correct": 8
+        },
+        "1": {
+          "correct": 8
+        },
+        "10": {
+          "correct": 8
+        },
+        "11": {
+          "abstain": 8
+        },
+        "12": {
+          "abstain": 8
+        },
+        "13": {
+          "correct": 8
+        },
+        "14": {
+          "correct": 8
+        },
+        "15": {
+          "correct": 8
+        },
+        "2": {
+          "correct": 8
+        },
+        "3": {
+          "correct": 8
+        },
+        "4": {
+          "correct": 8
+        },
+        "5": {
+          "correct": 8
+        },
+        "6": {
+          "correct": 8
+        },
+        "7": {
+          "correct": 8
+        },
+        "8": {
+          "correct": 8
+        },
+        "9": {
+          "correct": 8
+        }
+      },
+      "constant_pointer_both": 0,
+      "extracted_tool_both": 112,
+      "pairs": 128,
+      "records": {
+        "abstain": 16,
+        "correct": 112
+      },
+      "verified_both": 128
+    }
+  },
+  "smoke": {
+    "inventory": "de4525453b4f02fb240d1051b783ff5c007b102325eb9915118a64744958f5ff",
+    "memory_sha": "2f44d05476653286ab1c526226781783ea7e70e9f66c910bc6da7df87993dbb5",
+    "slots": 384,
+    "source": "83799da01d037c43e7c7a2089ea92f8f3c518fd8df5896b661b96433df7dc292",
+    "unique": 256,
+    "writer": {
+      "by_cue": {
+        "0": {
+          "correct": 2
+        },
+        "1": {
+          "correct": 2
+        },
+        "2": {
+          "correct": 2
+        },
+        "3": {
+          "correct": 2
+        }
+      },
+      "constant_pointer_both": 0,
+      "extracted_tool_both": 8,
+      "pairs": 8,
+      "records": {
+        "correct": 8
+      },
+      "verified_both": 8
+    }
+  }
+}
