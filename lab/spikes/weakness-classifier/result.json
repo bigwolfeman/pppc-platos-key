@@ -1,0 +1,430 @@
+{
+  "chat": {
+    "n": 1024,
+    "wrong": 655,
+    "after_wrong": 99,
+    "all_r": {
+      "n": 1024,
+      "fix": 568,
+      "harm": 12,
+      "neutral": 444,
+      "net": 556
+    },
+    "available": 128,
+    "size": 8,
+    "one": {
+      "S": {
+        "n": 128,
+        "fix": 62,
+        "harm": 2,
+        "neutral": 64,
+        "net": 60,
+        "errors": 75,
+        "ties": 37
+      },
+      "D": {
+        "n": 128,
+        "fix": 126,
+        "harm": 0,
+        "neutral": 2,
+        "net": 126,
+        "errors": 128,
+        "ties": 2
+      },
+      "first_change": {
+        "n": 128,
+        "fix": 119,
+        "harm": 5,
+        "neutral": 4,
+        "net": 114,
+        "errors": 122,
+        "ties": 126
+      },
+      "readout": {
+        "n": 128,
+        "fix": 127,
+        "harm": 0,
+        "neutral": 1,
+        "net": 127,
+        "errors": 128,
+        "ties": 2
+      }
+    },
+    "readout_minus_drop": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 128,
+      "above_zero": false,
+      "below_zero": false
+    },
+    "mean_random_errors": 81.875,
+    "gate_minus_all": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 128,
+      "above_zero": false,
+      "below_zero": false
+    },
+    "gates": {
+      "all_changes": {
+        "n": 597,
+        "fix": 568,
+        "harm": 12,
+        "neutral": 17,
+        "net": 556
+      },
+      "higher_confidence": {
+        "n": 578,
+        "fix": 551,
+        "harm": 12,
+        "neutral": 15,
+        "net": 539
+      },
+      "positive_readout": {
+        "n": 597,
+        "fix": 568,
+        "harm": 12,
+        "neutral": 17,
+        "net": 556
+      }
+    },
+    "auroc": {
+      "S": {
+        "all": 0.4991497548563272,
+        "disagreements": 0.35007122507122507
+      },
+      "D": {
+        "all": 0.9857258114565879,
+        "disagreements": 0.9431623931623931
+      },
+      "first_change": {
+        "all": 0.9303047228945572,
+        "disagreements": 0.5
+      },
+      "readout": {
+        "all": 0.9864912389581911,
+        "disagreements": 0.9378917378917379
+      }
+    }
+  },
+  "plain": {
+    "n": 1024,
+    "wrong": 649,
+    "after_wrong": 254,
+    "all_r": {
+      "n": 1024,
+      "fix": 403,
+      "harm": 8,
+      "neutral": 613,
+      "net": 395
+    },
+    "available": 128,
+    "size": 8,
+    "one": {
+      "S": {
+        "n": 128,
+        "fix": 57,
+        "harm": 1,
+        "neutral": 70,
+        "net": 56,
+        "errors": 85,
+        "ties": 65
+      },
+      "D": {
+        "n": 128,
+        "fix": 114,
+        "harm": 2,
+        "neutral": 12,
+        "net": 112,
+        "errors": 126,
+        "ties": 2
+      },
+      "first_change": {
+        "n": 128,
+        "fix": 113,
+        "harm": 1,
+        "neutral": 14,
+        "net": 112,
+        "errors": 126,
+        "ties": 114
+      },
+      "readout": {
+        "n": 128,
+        "fix": 113,
+        "harm": 2,
+        "neutral": 13,
+        "net": 111,
+        "errors": 126,
+        "ties": 2
+      }
+    },
+    "readout_minus_drop": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 128,
+      "above_zero": false,
+      "below_zero": false
+    },
+    "mean_random_errors": 81.125,
+    "gate_minus_all": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 128,
+      "above_zero": false,
+      "below_zero": false
+    },
+    "gates": {
+      "all_changes": {
+        "n": 427,
+        "fix": 403,
+        "harm": 8,
+        "neutral": 16,
+        "net": 395
+      },
+      "higher_confidence": {
+        "n": 377,
+        "fix": 355,
+        "harm": 7,
+        "neutral": 15,
+        "net": 348
+      },
+      "positive_readout": {
+        "n": 427,
+        "fix": 403,
+        "harm": 8,
+        "neutral": 16,
+        "net": 395
+      }
+    },
+    "auroc": {
+      "S": {
+        "all": 0.5004437596302003,
+        "disagreements": 0.43973747016706444
+      },
+      "D": {
+        "all": 0.9614196199280945,
+        "disagreements": 0.8215990453460621
+      },
+      "first_change": {
+        "all": 0.8121376476630714,
+        "disagreements": 0.5
+      },
+      "readout": {
+        "all": 0.9607026194144839,
+        "disagreements": 0.8045942720763724
+      }
+    }
+  },
+  "no_new_fact": {
+    "n": 256,
+    "wrong": 92,
+    "after_wrong": 32,
+    "all_r": {
+      "n": 256,
+      "fix": 78,
+      "harm": 18,
+      "neutral": 160,
+      "net": 60
+    },
+    "available": 54,
+    "size": 4,
+    "one": {
+      "S": {
+        "n": 64,
+        "fix": 36,
+        "harm": 3,
+        "neutral": 25,
+        "net": 33,
+        "errors": 41,
+        "ties": 0
+      },
+      "D": {
+        "n": 64,
+        "fix": 48,
+        "harm": 6,
+        "neutral": 10,
+        "net": 42,
+        "errors": 51,
+        "ties": 0
+      },
+      "first_change": {
+        "n": 64,
+        "fix": 49,
+        "harm": 5,
+        "neutral": 10,
+        "net": 44,
+        "errors": 52,
+        "ties": 41
+      },
+      "readout": {
+        "n": 64,
+        "fix": 48,
+        "harm": 6,
+        "neutral": 10,
+        "net": 42,
+        "errors": 51,
+        "ties": 0
+      }
+    },
+    "readout_minus_drop": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 64,
+      "above_zero": false,
+      "below_zero": false
+    },
+    "mean_random_errors": 23.0,
+    "gate_minus_all": {
+      "mean": -0.01171875,
+      "lo": -0.03125,
+      "hi": 0.00390625,
+      "n": 64,
+      "above_zero": false,
+      "below_zero": false
+    },
+    "gates": {
+      "all_changes": {
+        "n": 96,
+        "fix": 78,
+        "harm": 18,
+        "neutral": 0,
+        "net": 60
+      },
+      "higher_confidence": {
+        "n": 49,
+        "fix": 44,
+        "harm": 5,
+        "neutral": 0,
+        "net": 39
+      },
+      "positive_readout": {
+        "n": 91,
+        "fix": 74,
+        "harm": 17,
+        "neutral": 0,
+        "net": 57
+      }
+    },
+    "auroc": {
+      "S": {
+        "all": 0.5592192470837752,
+        "disagreements": 0.4896723646723647
+      },
+      "D": {
+        "all": 0.922653764581124,
+        "disagreements": 0.6994301994301995
+      },
+      "first_change": {
+        "all": 0.869034994697773,
+        "disagreements": 0.5
+      },
+      "readout": {
+        "all": 0.9056203605514316,
+        "disagreements": 0.5349002849002849
+      }
+    }
+  },
+  "true": {
+    "n": 128,
+    "wrong": 6,
+    "after_wrong": 1,
+    "all_r": {
+      "n": 128,
+      "fix": 5,
+      "harm": 0,
+      "neutral": 123,
+      "net": 5
+    },
+    "gates": {
+      "all_changes": {
+        "n": 5,
+        "fix": 5,
+        "harm": 0,
+        "neutral": 0,
+        "net": 5
+      },
+      "higher_confidence": {
+        "n": 4,
+        "fix": 4,
+        "harm": 0,
+        "neutral": 0,
+        "net": 4
+      },
+      "positive_readout": {
+        "n": 5,
+        "fix": 5,
+        "harm": 0,
+        "neutral": 0,
+        "net": 5
+      }
+    },
+    "auroc": {
+      "S": {
+        "all": 0.9084699453551912,
+        "disagreements": null
+      },
+      "D": {
+        "all": 1.0,
+        "disagreements": null
+      },
+      "first_change": {
+        "all": 0.9166666666666666,
+        "disagreements": null
+      }
+    }
+  },
+  "false": {
+    "n": 128,
+    "wrong": 6,
+    "after_wrong": 92,
+    "all_r": {
+      "n": 128,
+      "fix": 0,
+      "harm": 86,
+      "neutral": 42,
+      "net": -86
+    },
+    "gates": {
+      "all_changes": {
+        "n": 86,
+        "fix": 0,
+        "harm": 86,
+        "neutral": 0,
+        "net": -86
+      },
+      "higher_confidence": {
+        "n": 27,
+        "fix": 0,
+        "harm": 27,
+        "neutral": 0,
+        "net": -27
+      },
+      "positive_readout": {
+        "n": 86,
+        "fix": 0,
+        "harm": 86,
+        "neutral": 0,
+        "net": -86
+      }
+    },
+    "auroc": {
+      "S": {
+        "all": 0.9084699453551912,
+        "disagreements": null
+      },
+      "D": {
+        "all": 0.0,
+        "disagreements": null
+      },
+      "first_change": {
+        "all": 0.14754098360655737,
+        "disagreements": null
+      }
+    }
+  }
+}
