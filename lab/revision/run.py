@@ -216,16 +216,37 @@ def ranking(worlds, rows, key, states):
     return selected
 
 
+def require_disjoint(first, later=None):
+    """Seed boundaries are not prompt boundaries. Fail before weights load."""
+    previous = set()
+    stages = {**first, **({"future": later} if later is not None else {})}
+    for stage, worlds in stages.items():
+        seen = {actor(w, o, "prior") for w in worlds for o in w["offers"]}
+        common = previous.intersection(seen)
+        require(not common, f"{stage}: {len(common)} reused prior prompts; retire this grid")
+        previous.update(seen)
+
+
+def checkpoint_actor(out, worlds, rows, states, *, calibration=False):
+    """Retain invalid runs. One repeated input cannot establish that both actions work."""
+    np.save(out / ("bank.npy" if calibration else "states.npy"), states, allow_pickle=False)
+    write_json(out / ("calibration.json" if calibration else "initial.json"), rows)
+    examples = [set(), set()]
+    for w, r in zip(worlds, rows, strict=True):
+        for o, choice in zip(w["offers"], r["choices"], strict=True):
+            examples[choice].add(actor(w, o, "prior"))
+    require(all(examples), "constant actor")
+    require(all(len(s) > 1 for s in examples), "actor becomes constant after removing one distinct offer")
+
+
 def actor_stage(host, mode, first, out):
     train = first["smoke" if mode == "smoke" else "calibrate"]
     audit = first["smoke" if mode == "smoke" else "audit"]
     cal, bank, nt = evaluate(host, train, ("prior",))
+    checkpoint_actor(out, train, cal, bank, calibration=True)
     key, errors = fit(train, cal, bank)
-    require(len({v for r in cal for v in r["choices"]}) == 2, "constant calibration actor")
-    np.save(out / "bank.npy", bank, allow_pickle=False)
-    write_json(out / "calibration.json", cal)
     rows, states, na = evaluate(host, audit, MODES)
-    require(len({v for r in rows for v in r["choices"]}) == 2, "constant actor")
+    checkpoint_actor(out, audit, rows, states)
     direct, nr = names(host, audit, rows, "forced")
     abstain, nz = names(host, audit, rows, "abstain")
     for r, x, y in zip(rows, direct, abstain, strict=True):
@@ -233,7 +254,6 @@ def actor_stage(host, mode, first, out):
     selected = ranking(audit, rows, key, states)
     write_json(out / "memory.json", selected)
     write_json(out / "rows.json", rows)
-    np.save(out / "states.npy", states, allow_pickle=False)
     text, nf, steps = free(host, audit, rows)
     write_json(out / "free.json", text)
     if mode == "smoke":
@@ -283,6 +303,7 @@ def main(cfg):
     root = Path(cfg.root).resolve()
     require(mode in ("check", "smoke", "audit", "future"), "bad mode")
     first = inputs(root / "first.json", "first")
+    require_disjoint(first)
     if mode == "check":
         print("inventory", digest(first), {s: len(v) for s, v in first.items()})
         return
@@ -316,6 +337,7 @@ def main(cfg):
         memory = read(root / "audit/memory.json")
         require(old["memory"] == digest(memory) == os.environ.get("EXPORTED_MEMORY"), "require off-machine seal")
         future = inputs(root / "future.json", "future")
+        require_disjoint(first, future)
     else:
         require(not (root / "future.json").exists(), "premature future input")
     torch.manual_seed(0)

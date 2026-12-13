@@ -84,3 +84,5 @@ The [local mistake detector](lab/spikes/mistake-detector/NOTES.md) records expec
 ## Where should the agent learn?
 
 The [episode localization prototype](lab/introspection/PROTOCOL.md) compares asking the actor directly about a completed trajectory with span surprise and history-conditioned activation keys. [ServeLearnBench Banking L1](lab/experiments/planned/2026-12-12-banking-learning-localization.md) is the primary continual-learning track; [SelfImprove-Bench Farm](lab/experiments/planned/2026-12-12-frozen-refiner-transfer.md) is the secondary adaptation track. The [small Farm diagnostic](lab/spikes/weak-spans/NOTES.md) found a collapsed actor, not a benchmark result.
+
+The [9B Farm attempt](lab/spikes/revision-audit/invalid/README.md) stopped on constant actions. Neither localization nor one-slot transfer received a verdict. A [separate exploratory archive audit](lab/spikes/revision-audit/NOTES.md) distinguishes evidence that reinforces a choice from evidence that undermines it. [Directed support loss](lab/experiments/planned/2026-12-12-directed-support-loss.md) is a fresh proposed test, not a validated detector.

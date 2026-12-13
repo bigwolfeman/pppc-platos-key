@@ -8,7 +8,9 @@
 
 ## Current priority · locating the weak belief
 
-Use [ServeLearnBench Banking L1](lab/experiments/planned/2026-12-12-banking-learning-localization.md) first, [SelfImprove-Bench Farm](lab/experiments/planned/2026-12-12-frozen-refiner-transfer.md) second. [Implementation and offline commands](lab/introspection/PROTOCOL.md). Compare the actor's direct review of an entire visible episode with span scores and pre-action state signals. Test where changing a decision would have helped and whether studying that evidence improves *later* tasks. Do not treat the critique as proof. The [0.8B development diagnostic](lab/spikes/weak-spans/NOTES.md) had a constant policy. No official benchmark result, 9B run or self-improvement claim. Qualify the larger actor's native tool and answer formats and estimate cost on separate fixtures first.
+The [controlled 9B Farm attempt](lab/spikes/revision-audit/invalid/README.md) was **invalid**: the actor made a constant initial choice across 384 audit offers. Neither localization nor future transfer was established. Do not rerun the old lock. The [retrospective diagnostic](lab/spikes/revision-audit/NOTES.md) motivates a [directed support loss test](lab/experiments/planned/2026-12-12-directed-support-loss.md) against a first-change control. First qualify the response format with independent matched examples; insist on causal sensitivity, not a single exceptional action. No paid work without a new go-ahead.
+
+Use [ServeLearnBench Banking L1](lab/experiments/planned/2026-12-12-banking-learning-localization.md) first for continual learning, [SelfImprove-Bench Farm](lab/experiments/planned/2026-12-12-frozen-refiner-transfer.md) second for refinement. [Implementation and offline commands](lab/introspection/PROTOCOL.md). Both official scores are still unmeasured. Do not equate checked per-item evidence with Banking's scalar-only feedback. The small and large Farm diagnostic actors both exhibited collapse under their respective constrained interfaces.
 
 ## Separate internal experiment
 

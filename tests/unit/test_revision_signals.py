@@ -70,3 +70,36 @@ def test_one_slot_only_and_no_future_input_to_rank():
         compose(mem, future, [w])
     with pytest.raises(ValueError):
         fit([w], [{"choices": [0, 1, 1]}], v)
+
+
+def test_failure_saved_and_one_exception_not_enough(tmp_path):
+    from lab.revision.run import checkpoint_actor, read, require_disjoint
+
+    w = example()
+    z = np.zeros((3, 5))
+    r = {"choices": [0, 0, 0]}
+    with pytest.raises(ValueError, match="constant actor"):
+        checkpoint_actor(tmp_path, [w], [r], z)
+    assert read(tmp_path / "initial.json") == [r] and np.array_equal(np.load(tmp_path / "states.npy"), z)
+    r["choices"] = [0, 1, 0]
+    with pytest.raises(ValueError, match="one distinct offer"):
+        checkpoint_actor(tmp_path, [w, w], [r, r], z, calibration=True)
+    assert read(tmp_path / "calibration.json") == [r, r]
+    with pytest.raises(ValueError, match="reused prior prompts"):
+        require_disjoint({"smoke": [w], "audit": [{**w, "seed": 12}]})
+    with pytest.raises(ValueError, match="reused prior prompts"):
+        require_disjoint({"audit": [w]}, [w])
+
+
+def test_archived_practice_would_stop_before_audit(tmp_path):
+    from dataclasses import asdict
+    from pathlib import Path
+
+    from lab.revision import world
+    from lab.revision.run import checkpoint_actor, read
+
+    if not world.planner_path().exists():
+        pytest.skip("pinned simulator unavailable")
+    prior = read(Path("lab/spikes/revision-audit/invalid/practice.json"))
+    with pytest.raises(ValueError, match="one distinct offer"):
+        checkpoint_actor(tmp_path, [asdict(w) for w in world.worlds("smoke")], prior, np.zeros(1))
