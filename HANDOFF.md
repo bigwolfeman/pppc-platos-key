@@ -1,26 +1,22 @@
 # PPPC home research handoff · 2026-12-12
 
-**Resume on `pppc/home-decision-replay`, not `main`.** This branch contains the home studies and the correction to the H100 evaluation. The [CPU writer and checker](lab/authority/CPU.md) are implemented and sealed. The 9B authority test needs separate compute approval. The original H100 instructions and earlier budget estimates are historical, not authorization.
+**Resume on `pppc/home-decision-replay`, not `main`.** This branch contains the home studies and the correction to the H100 evaluation. The [CPU writer and checker](lab/authority/CPU.md) are implemented and sealed. The [9B authority result](lab/experiments/results/2026-12-11-authority-follows-evidence/summary.md) is filed. No new run is approved. The original H100 instructions and earlier budget estimates are historical, not authorization.
 
 ## Paste this into the next session
 
-> Continue PPPC toward continual learning on a home DGX Spark. Read `HANDOFF.md`, `AGENTS.md`, `docs/constitution.md`, `lab/experiments/AGENTS.md` and the planned `authority-follows-evidence` experiment. Treat the prediction as fixed. Verify the frozen authority fixture and CPU writer outputs before any model run. Keep the 30 lexical ties as a separate diagnostic, never a replacement for the full trial. Do not launch jobs, rent hardware, train, push, or use private data without a new go-ahead. Report which decisions were fixed **and** broken, with denominators and family-level uncertainty. Separate tests of a model's tendency to fail from explanations written after a failure.
+> Continue PPPC toward continual learning on a home DGX Spark. Read `HANDOFF.md`, `AGENTS.md`, `docs/constitution.md`, `lab/experiments/AGENTS.md` and the planned `versioned-criterion-replay` experiment. Treat the prediction as fixed. Verify the frozen authority fixture and CPU writer outputs before any model run. Keep the 30 lexical ties as a separate diagnostic, never a replacement for the full trial. Do not launch jobs, rent hardware, train, push, or use private data without a new go-ahead. Report which decisions were fixed **and** broken, with denominators and family-level uncertainty. Separate tests of a model's tendency to fail from explanations written after a failure.
 
 ## The decision to make next
 
-Read [Authority follows evidence](lab/experiments/planned/2026-12-11-authority-follows-evidence.md). **Implemented; CPU checks complete, 9B verdict pending.** Does the lesson need to retain the reason for trusting a source, or just the source's identity?
+Read [Versioned criterion replay](lab/experiments/planned/2026-12-12-versioned-criterion-replay.md). The old source stopped being a reliable pointer when evidence moved. Now separate changes in evidence from changes in the user's criterion. After reset, can a short active criterion outperform showing the full incident under identical version and retrieval decisions? Require successful switches **and** preservation of still-valid behavior. Do not leak a gold criterion to the end-to-end reader.
 
-Example: previously runner A held the shipping image. Trust A because it tested that image. Later the image moves to B. Correct trust should move to B. In a matched control only runtime or a label changes; correct trust must stay with A. A source pointer alone could pass the previous study because authority never moved.
-
-1. The [CPU fixture](lab/authority/world.py) builds fresh project twins where identical earlier observations and corrections are compatible with different criteria. The user's reason, not a hidden test label, distinguishes them. Separate the evidence, selected source, observed value and action. Include stable, changed and misleading cases.
-2. Require both members of each switch/stay pair correct. A policy that just changes more often fails. Control for copied words, source order, stale roles, answer labels and extra text. Compare full equally informed feedback, a short rule, an extracted criterion, an explicit source, an unrelated detail and the opposite criterion. Use deterministic tools where possible. Record abstentions and collateral damage.
-3. Keep the writer blind to future inputs and labels. Seal its record, reset the process, then draw independent tests. The [sealed record](lab/authority/prior/audit.json) uses separate writer and test processes. Prespecify counts, power assumptions, gates, prompts, model, compute ceiling and halt conditions **before** measurement. Use subagents for independent implementation and checking if available.
-4. A later dreamer should predict host mistakes **before** the outcome. Generate both causally meaningful changes and equivalent views. Test whether a proposed belief correction restores the right behavior without erasing valid exceptions. A model contradicting itself is a lead, not independent evidence. Never treat an imagined outcome as verified history.
+Keep both the immutable history and the replaceable compiled record. Test lexical traps, reversals, retired rules, competing scopes and unrelated updates. Keep a deterministic executor and short text as serious controls. The learned writer, source selection and tool composition has only been reconstructed retrospectively; it needs a forward test. Use subagents for independent implementation and checking where available. A later dreamer should anticipate the host's failures **before** seeing the outcome. Imagined contradictions can nominate counterexamples; they are not independent evidence.
 
 ## Evidence and limits
 
 | Study | Decision-relevant finding |
 |---|---|
+| [Moving authority](lab/experiments/results/2026-12-11-authority-follows-evidence/summary.md) | 37 vs 8 of 128 pairs with a criterion vs unrelated detail. Criterion alone 96; direct report selection plus lookup 123. [Composed writer + model + tool](lab/spikes/compiled-authority/NOTES.md) solved 108 retrospectively, 16 abstentions. |
 | [Project decisions and storage](lab/decision_replay/PILOT.md) | Supplying a scoped rule after reset improved ordinary choices from 9 to 18 of 24. Replay selection scored 13/24 vs recency 12/24: inconclusive. Keep the ledger; limit what is shown first. |
 | [Self-model rehearsal](lab/experiments/results/2026-12-11-self-model-rehearsal/summary.md) and [opposed motion](lab/experiments/results/2026-12-11-opposed-motion-rehearsal/summary.md) | Largest personal discrepancies alone performed poorly. Four discrepancies plus their opposites gave 43,251 vs 34,128 goals out of 65,536. Full-data fitting was stronger. Toy dynamics, not an LLM or sleep result. |
 | [Scope projection](lab/experiments/results/2026-12-11-latent-scope-transfer/summary.md) and [self-cues](lab/experiments/results/2026-12-11-self-cued-rule-application/summary.md) | A readable branch bit was not a reliable control knob. The projected arm solved 204/288 vs 203 baseline; true text cue 270. Automatic text improved 85 but broke 58 of 576; inconclusive. |
@@ -50,6 +46,8 @@ export PYTHONPATH="$PWD:$PWD/src${PYTHONPATH:+:$PYTHONPATH}" OMP_NUM_THREADS=2 H
 python scripts/verify_template.py
 python -m pytest tests -q -m 'not gpu'
 D="$PWD/lab/experiments/results"
+python -m lab.authority.run mode=verify root="$D/2026-12-11-authority-follows-evidence"
+python lab/spikes/compiled-authority/check.py
 python -m lab.why.run mode=verify root="$D/2026-12-11-reasons-across-actions"
 python -m lab.local_reference.run mode=verify root="$D/2026-12-11-local-reference-transfer"
 python -m scripts.verify_local_reference "$D/2026-12-11-local-reference-transfer"
@@ -57,6 +55,6 @@ python lab/spikes/evidence-trust/compile_source.py
 python lab/spikes/evidence-trust/check.py
 ```
 
-The archive verifiers reconstruct decisions and summaries; they do not regenerate model logits. Tested in the original Python 3.12 environment: 784 tests plus 18 subtests. Measurement commits: `9f9f690` (pilot), `b67f037` (scope), `d23f707` (self-cues), `862cc61` (orders), `fcb7fa2` (independent history), `284c0ba` (reasons + mirrors). Predictions predate the runs. Use the per-run manifests for exact versions. Latest runs used Qwen/Qwen3.5-9B BF16 `c202236235762e1c871ad0ccb60c8ee5ba337b9a`, Transformers 5.27.0, torch 2.15.0, Hydra 1.3.8 and NumPy 2.5.5. Native chat and raw completion token boundaries differ.
+The archive verifiers reconstruct decisions and summaries; they do not regenerate model logits. Tested in the original Python 3.12 environment: 784 tests plus 18 subtests. Measurement commits: `9f9f690` (pilot), `b67f037` (scope), `d23f707` (self-cues), `862cc61` (orders), `fcb7fa2` (independent history), `284c0ba` (reasons + mirrors), `33e744c` (moving authority). Predictions predate the runs. Use the per-run manifests for exact versions. Latest runs used Qwen/Qwen3.5-9B BF16 `c202236235762e1c871ad0ccb60c8ee5ba337b9a`, Transformers 5.27.0, torch 2.15.0, Hydra 1.3.8 and NumPy 2.5.5. Native chat and raw completion token boundaries differ.
 
 **Preservation:** compact synthetic rows, manifests, reports, tests and source are tracked. Full per-prompt caches under `ignored/experiment-artifacts/`, original VM logs and downloaded weights are not required for the commands above and do not travel with Git. Some verifiers hash every Python sibling and the protocol. Put new work in a separate package and Hydra config rather than changing a measured module. Avoid editable installs in a measurement checkout: legacy tracked egg-info can become dirty. The prior W&B waiver applied to these pilots. Never assume funds, logins or approval carry to another platform.
