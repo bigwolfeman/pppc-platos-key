@@ -97,7 +97,7 @@ def freeze(smoke, weights, extract):
         reports = NAMES[(idx // 2) % 4]
         order = idx // 8 % 2
         cue = idx % 16 if idx // 32 == 0 else (idx + 5) % 16
-        values = rng("past", key).sample(range(10, 50), 3)
+        values = rng("past", key).sample(range(10, 100), 3)
         actions = rng("past map", key).sample(range(3), 3)
         reviews = []
         for c in (0, 1):
