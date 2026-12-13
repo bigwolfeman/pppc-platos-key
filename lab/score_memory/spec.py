@@ -1,6 +1,7 @@
 """Domain-independent observed labels and normalized case contract for the simulated actor."""
 
 from __future__ import annotations
+
 from dataclasses import dataclass
 
 
