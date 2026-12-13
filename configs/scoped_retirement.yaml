@@ -1,0 +1,9 @@
+mode: check
+root: ignored/scoped-retirement
+worlds: 256
+seed: 0
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/scoped_retirement/${now:%Y-%m-%d_%H-%M-%S}
