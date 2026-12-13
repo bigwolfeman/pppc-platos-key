@@ -4,9 +4,13 @@
 
 ## Paste this into the next session
 
-> Continue PPPC toward continual learning on a home DGX Spark. Read `HANDOFF.md`, `AGENTS.md`, `docs/constitution.md`, `lab/experiments/AGENTS.md` and the planned `versioned-criterion-replay` experiment. Treat the prediction as fixed. Verify the frozen authority fixture and CPU writer outputs before any model run. Keep the 30 lexical ties as a separate diagnostic, never a replacement for the full trial. Do not launch jobs, rent hardware, train, push, or use private data without a new go-ahead. Report which decisions were fixed **and** broken, with denominators and family-level uncertainty. Separate tests of a model's tendency to fail from explanations written after a failure.
+> Continue PPPC toward continual learning on a home DGX Spark. Read `HANDOFF.md`, `AGENTS.md`, `docs/constitution.md`, `lab/experiments/AGENTS.md` and the [episode localization protocol](lab/introspection/PROTOCOL.md). Treat the prediction as fixed. Verify the frozen authority fixture and CPU writer outputs before any model run. Keep the 30 lexical ties as a separate diagnostic, never a replacement for the full trial. Do not launch jobs, rent hardware, train, push, or use private data without a new go-ahead. Report which decisions were fixed **and** broken, with denominators and family-level uncertainty. Separate tests of a model's tendency to fail from explanations written after a failure.
 
-## The decision to make next
+## Current priority · locating the weak belief
+
+Use [ServeLearnBench Banking L1](lab/experiments/planned/2026-12-12-banking-learning-localization.md) first, [SelfImprove-Bench Farm](lab/experiments/planned/2026-12-12-frozen-refiner-transfer.md) second. [Implementation and offline commands](lab/introspection/PROTOCOL.md). Compare the actor's direct review of an entire visible episode with span scores and pre-action state signals. Test where changing a decision would have helped and whether studying that evidence improves *later* tasks. Do not treat the critique as proof. The [0.8B development diagnostic](lab/spikes/weak-spans/NOTES.md) had a constant policy. No official benchmark result, 9B run or self-improvement claim. Qualify the larger actor's native tool and answer formats and estimate cost on separate fixtures first.
+
+## Separate internal experiment
 
 Read [Versioned criterion replay](lab/experiments/planned/2026-12-12-versioned-criterion-replay.md). The old source stopped being a reliable pointer when evidence moved. Now separate changes in evidence from changes in the user's criterion. After reset, can a short active criterion outperform showing the full incident under identical version and retrieval decisions? Require successful switches **and** preservation of still-valid behavior. Do not leak a gold criterion to the end-to-end reader.
 
