@@ -1,0 +1,17 @@
+{
+  "commit": "e225832da601e3a36076ff3777e92567b3213ded",
+  "source": {
+    "run.py": "573a0818162e8c4adc3ec34aee6262e64dfc1149a5f50754dd41cfd06e223e60",
+    "replacement.py": "9a2fc61cf07fea56c8cd64c7f8c0d0a0ed8e7d55ae3938fa8c305e5400b3a82e"
+  },
+  "worlds": "19f708dbf64faa41d3edd7bc9aef86be5ee4057575bec1e6643db4cdc271ca5e",
+  "result": "3f1e048cebd2a3152028e049815a14421c005ce1eab927961f81a442fea6dd15",
+  "policies": [
+    "global",
+    "local",
+    "static",
+    "filter",
+    "sticky"
+  ],
+  "numpy": "2.5.5"
+}

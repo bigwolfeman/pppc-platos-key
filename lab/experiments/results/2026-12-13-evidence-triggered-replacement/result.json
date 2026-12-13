@@ -1,0 +1,290 @@
+{
+  "primary": {
+    "n": 1179648,
+    "correct": {
+      "global": 1117045,
+      "local": 1109250,
+      "static": 842934,
+      "filter": 1114923,
+      "sticky": 1104560
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 24550,
+    "broken": 26672,
+    "effect": [
+      -0.0017988416883680555,
+      -0.0034383349948459204,
+      -0.00013391706678602463
+    ],
+    "worlds": [
+      113,
+      1,
+      142
+    ]
+  },
+  "changed_vs_static": {
+    "n": 528666,
+    "correct": {
+      "global": 482547,
+      "local": 461849,
+      "static": 191996,
+      "filter": 469943,
+      "sticky": 457078
+    },
+    "base": "static",
+    "proposed": "filter",
+    "fixed": 280476,
+    "broken": 2529,
+    "effect": [
+      0.5257516087662153,
+      0.518758511279824,
+      0.5325389494503568
+    ],
+    "worlds": [
+      256,
+      0,
+      0
+    ]
+  },
+  "stable_sticky_vs_filter": {
+    "n": 589824,
+    "correct": {
+      "global": 577298,
+      "local": 586426,
+      "static": 589824,
+      "filter": 584038,
+      "sticky": 586474
+    },
+    "base": "filter",
+    "proposed": "sticky",
+    "fixed": 3108,
+    "broken": 672,
+    "effect": [
+      0.004130045572916667,
+      0.0035230000813802082,
+      0.004801432291666667
+    ],
+    "worlds": [
+      213,
+      27,
+      16
+    ]
+  },
+  "changed": {
+    "n": 528666,
+    "correct": {
+      "global": 482547,
+      "local": 461849,
+      "static": 191996,
+      "filter": 469943,
+      "sticky": 457078
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 10204,
+    "broken": 22808,
+    "effect": [
+      -0.023841139774451167,
+      -0.026705408871844073,
+      -0.021029626902512134
+    ],
+    "worlds": [
+      32,
+      1,
+      223
+    ]
+  },
+  "stable": {
+    "n": 589824,
+    "correct": {
+      "global": 577298,
+      "local": 586426,
+      "static": 589824,
+      "filter": 584038,
+      "sticky": 586474
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 10586,
+    "broken": 3846,
+    "effect": [
+      0.011427137586805556,
+      0.009677463107638888,
+      0.013258277045355902
+    ],
+    "worlds": [
+      203,
+      5,
+      48
+    ]
+  },
+  "pending": {
+    "n": 61158,
+    "correct": {
+      "global": 57200,
+      "local": 60975,
+      "static": 61114,
+      "filter": 60942,
+      "sticky": 61008
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 3760,
+    "broken": 18,
+    "effect": [
+      0.061185781091598807,
+      0.05474412475223299,
+      0.0680764197142035
+    ],
+    "worlds": [
+      198,
+      56,
+      2
+    ]
+  },
+  "calendar_clean": {
+    "n": 196608,
+    "correct": {
+      "global": 187854,
+      "local": 182219,
+      "static": 108123,
+      "filter": 185491,
+      "sticky": 181640
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 1995,
+    "broken": 4358,
+    "effect": [
+      -0.012018839518229166,
+      -0.01409912109375,
+      -0.009923299153645834
+    ],
+    "worlds": [
+      58,
+      4,
+      194
+    ]
+  },
+  "calendar_independent": {
+    "n": 196608,
+    "correct": {
+      "global": 182032,
+      "local": 181039,
+      "static": 110167,
+      "filter": 182594,
+      "sticky": 179309
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 5833,
+    "broken": 5271,
+    "effect": [
+      0.0028584798177083335,
+      -0.0004528045654296874,
+      0.006174850463867186
+    ],
+    "worlds": [
+      136,
+      4,
+      116
+    ]
+  },
+  "calendar_bursts": {
+    "n": 196608,
+    "correct": {
+      "global": 180125,
+      "local": 178157,
+      "static": 110422,
+      "filter": 178169,
+      "sticky": 176376
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 6093,
+    "broken": 8049,
+    "effect": [
+      -0.00994873046875,
+      -0.013087081909179687,
+      -0.006749343872070314
+    ],
+    "worlds": [
+      83,
+      1,
+      172
+    ]
+  },
+  "local_clean": {
+    "n": 196608,
+    "correct": {
+      "global": 193497,
+      "local": 190707,
+      "static": 171593,
+      "filter": 192051,
+      "sticky": 190862
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 36,
+    "broken": 1482,
+    "effect": [
+      -0.007354736328125,
+      -0.00851453145345052,
+      -0.006245930989583333
+    ],
+    "worlds": [
+      6,
+      59,
+      191
+    ]
+  },
+  "local_independent": {
+    "n": 196608,
+    "correct": {
+      "global": 187661,
+      "local": 189957,
+      "static": 171485,
+      "filter": 190606,
+      "sticky": 189681
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 4969,
+    "broken": 2024,
+    "effect": [
+      0.014979044596354166,
+      0.012471516927083334,
+      0.017481486002604168
+    ],
+    "worlds": [
+      198,
+      3,
+      55
+    ]
+  },
+  "local_bursts": {
+    "n": 196608,
+    "correct": {
+      "global": 185876,
+      "local": 187171,
+      "static": 171144,
+      "filter": 186012,
+      "sticky": 186692
+    },
+    "base": "global",
+    "proposed": "filter",
+    "fixed": 5624,
+    "broken": 5488,
+    "effect": [
+      0.0006917317708333334,
+      -0.001861572265625,
+      0.0033620198567708335
+    ],
+    "worlds": [
+      109,
+      10,
+      137
+    ]
+  }
+}
