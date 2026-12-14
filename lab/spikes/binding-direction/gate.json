@@ -1,0 +1,465 @@
+{
+  "warm_ce": {
+    "choice": {
+      "correction": 32
+    },
+    "counts": {
+      "actual": {
+        "agree0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 26,
+          "singles": 122
+        },
+        "conflict0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 16,
+          "singles": 109
+        },
+        "conflict1": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 0,
+          "singles": 69
+        },
+        "unrelated0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 32,
+          "singles": 128
+        }
+      },
+      "branch": {
+        "agree0": {
+          "break": 48,
+          "fix": 1,
+          "quartets": 5,
+          "singles": 75
+        },
+        "conflict0": {
+          "break": 7,
+          "fix": 14,
+          "quartets": 23,
+          "singles": 116
+        },
+        "conflict1": {
+          "break": 20,
+          "fix": 26,
+          "quartets": 7,
+          "singles": 75
+        },
+        "unrelated0": {
+          "break": 66,
+          "fix": 0,
+          "quartets": 1,
+          "singles": 62
+        }
+      },
+      "gate": {
+        "agree0": {
+          "break": 16,
+          "fix": 3,
+          "quartets": 19,
+          "singles": 109
+        },
+        "conflict0": {
+          "break": 9,
+          "fix": 12,
+          "quartets": 18,
+          "singles": 112
+        },
+        "conflict1": {
+          "break": 11,
+          "fix": 10,
+          "quartets": 3,
+          "singles": 68
+        },
+        "unrelated0": {
+          "break": 4,
+          "fix": 0,
+          "quartets": 28,
+          "singles": 124
+        }
+      },
+      "parent": {
+        "agree0": {
+          "break": 3,
+          "fix": 5,
+          "quartets": 30,
+          "singles": 124
+        },
+        "conflict0": {
+          "break": 48,
+          "fix": 3,
+          "quartets": 0,
+          "singles": 64
+        },
+        "conflict1": {
+          "break": 16,
+          "fix": 9,
+          "quartets": 0,
+          "singles": 62
+        },
+        "unrelated0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 32,
+          "singles": 128
+        }
+      },
+      "scale": {
+        "agree0": {
+          "break": 0,
+          "fix": 1,
+          "quartets": 27,
+          "singles": 123
+        },
+        "conflict0": {
+          "break": 0,
+          "fix": 2,
+          "quartets": 17,
+          "singles": 111
+        },
+        "conflict1": {
+          "break": 1,
+          "fix": 2,
+          "quartets": 1,
+          "singles": 70
+        },
+        "unrelated0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 32,
+          "singles": 128
+        }
+      },
+      "sum": {
+        "agree0": {
+          "break": 0,
+          "fix": 1,
+          "quartets": 27,
+          "singles": 123
+        },
+        "conflict0": {
+          "break": 0,
+          "fix": 2,
+          "quartets": 17,
+          "singles": 111
+        },
+        "conflict1": {
+          "break": 1,
+          "fix": 2,
+          "quartets": 1,
+          "singles": 70
+        },
+        "unrelated0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 32,
+          "singles": 128
+        }
+      }
+    },
+    "cutoffs": [
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.6438822746276855,
+      2.669078826904297,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.675557851791382,
+      2.770631790161133,
+      2.675557851791382,
+      2.675557851791382,
+      2.770631790161133,
+      2.675557851791382
+    ],
+    "scales": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "warm_diff": {
+    "choice": {
+      "correction": 30,
+      "host": 2
+    },
+    "counts": {
+      "actual": {
+        "agree0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 31,
+          "singles": 127
+        },
+        "conflict0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 10,
+          "singles": 101
+        },
+        "conflict1": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 0,
+          "singles": 72
+        },
+        "unrelated0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 32,
+          "singles": 128
+        }
+      },
+      "branch": {
+        "agree0": {
+          "break": 45,
+          "fix": 0,
+          "quartets": 5,
+          "singles": 82
+        },
+        "conflict0": {
+          "break": 0,
+          "fix": 24,
+          "quartets": 29,
+          "singles": 125
+        },
+        "conflict1": {
+          "break": 22,
+          "fix": 25,
+          "quartets": 10,
+          "singles": 75
+        },
+        "unrelated0": {
+          "break": 72,
+          "fix": 0,
+          "quartets": 0,
+          "singles": 56
+        }
+      },
+      "gate": {
+        "agree0": {
+          "break": 17,
+          "fix": 1,
+          "quartets": 20,
+          "singles": 111
+        },
+        "conflict0": {
+          "break": 1,
+          "fix": 17,
+          "quartets": 23,
+          "singles": 117
+        },
+        "conflict1": {
+          "break": 11,
+          "fix": 6,
+          "quartets": 2,
+          "singles": 67
+        },
+        "unrelated0": {
+          "break": 9,
+          "fix": 0,
+          "quartets": 24,
+          "singles": 119
+        }
+      },
+      "parent": {
+        "agree0": {
+          "break": 4,
+          "fix": 1,
+          "quartets": 30,
+          "singles": 124
+        },
+        "conflict0": {
+          "break": 37,
+          "fix": 0,
+          "quartets": 0,
+          "singles": 64
+        },
+        "conflict1": {
+          "break": 14,
+          "fix": 4,
+          "quartets": 0,
+          "singles": 62
+        },
+        "unrelated0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 32,
+          "singles": 128
+        }
+      },
+      "scale": {
+        "agree0": {
+          "break": 13,
+          "fix": 0,
+          "quartets": 21,
+          "singles": 114
+        },
+        "conflict0": {
+          "break": 0,
+          "fix": 20,
+          "quartets": 26,
+          "singles": 121
+        },
+        "conflict1": {
+          "break": 12,
+          "fix": 14,
+          "quartets": 6,
+          "singles": 74
+        },
+        "unrelated0": {
+          "break": 3,
+          "fix": 0,
+          "quartets": 30,
+          "singles": 125
+        }
+      },
+      "sum": {
+        "agree0": {
+          "break": 1,
+          "fix": 0,
+          "quartets": 30,
+          "singles": 126
+        },
+        "conflict0": {
+          "break": 0,
+          "fix": 1,
+          "quartets": 11,
+          "singles": 102
+        },
+        "conflict1": {
+          "break": 2,
+          "fix": 0,
+          "quartets": 0,
+          "singles": 70
+        },
+        "unrelated0": {
+          "break": 0,
+          "fix": 0,
+          "quartets": 32,
+          "singles": 128
+        }
+      }
+    },
+    "cutoffs": [
+      1.4335966110229492,
+      -5.625,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4903939962387085,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4335966110229492,
+      1.4903939962387085,
+      -5.625
+    ],
+    "scales": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ]
+  }
+}

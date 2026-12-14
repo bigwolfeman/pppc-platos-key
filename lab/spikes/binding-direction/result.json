@@ -1,0 +1,1172 @@
+{
+  "cold_ce": {
+    "agree0": {
+      "actual": [
+        122,
+        58,
+        26
+      ],
+      "correct_sign": 67,
+      "correction": [
+        67,
+        14,
+        0
+      ],
+      "ideal": {
+        "0.5": [
+          123,
+          59,
+          27
+        ],
+        "1": [
+          122,
+          58,
+          26
+        ],
+        "16": [
+          75,
+          17,
+          2
+        ],
+        "2": [
+          117,
+          53,
+          21
+        ],
+        "4": [
+          101,
+          39,
+          12
+        ],
+        "8": [
+          88,
+          28,
+          5
+        ]
+      },
+      "median_correction": 1.5579853057861328,
+      "median_parent": 5.6875,
+      "native": [
+        124,
+        62,
+        30
+      ],
+      "wrong_sign": 61
+    },
+    "conflict0": {
+      "actual": [
+        95,
+        32,
+        9
+      ],
+      "actual_direction": 57,
+      "actual_direction_ties": 1,
+      "correct_sign": 101,
+      "correction": [
+        101,
+        40,
+        13
+      ],
+      "direction": 59,
+      "direction_both_variants": 27,
+      "direction_ci": [
+        0.859375,
+        0.984375
+      ],
+      "ideal": {
+        "0.5": [
+          78,
+          15,
+          2
+        ],
+        "1": [
+          94,
+          31,
+          8
+        ],
+        "16": [
+          104,
+          43,
+          16
+        ],
+        "2": [
+          106,
+          44,
+          14
+        ],
+        "4": [
+          107,
+          45,
+          14
+        ],
+        "8": [
+          104,
+          43,
+          15
+        ]
+      },
+      "median_correction": 2.43851900100708,
+      "median_parent": 2.3125,
+      "native": [
+        64,
+        0,
+        0
+      ],
+      "oracle_single_gain": 22,
+      "strict_both_signs": 40,
+      "wrong_sign": 27
+    },
+    "conflict1": {
+      "actual": [
+        66,
+        9,
+        0
+      ],
+      "actual_direction": 30,
+      "actual_direction_ties": 0,
+      "correct_sign": 63,
+      "correction": [
+        63,
+        21,
+        2
+      ],
+      "direction": 30,
+      "direction_both_variants": 4,
+      "direction_ci": [
+        0.375,
+        0.5625
+      ],
+      "ideal": {
+        "0.5": [
+          63,
+          5,
+          0
+        ],
+        "1": [
+          64,
+          8,
+          0
+        ],
+        "16": [
+          63,
+          22,
+          3
+        ],
+        "2": [
+          65,
+          17,
+          2
+        ],
+        "4": [
+          65,
+          22,
+          2
+        ],
+        "8": [
+          66,
+          24,
+          2
+        ]
+      },
+      "median_correction": 1.3086391687393188,
+      "median_parent": 2.3125,
+      "native": [
+        62,
+        1,
+        0
+      ],
+      "oracle_single_gain": 4,
+      "strict_both_signs": 21,
+      "wrong_sign": 65
+    },
+    "unrelated0": {
+      "actual": [
+        125,
+        61,
+        29
+      ],
+      "correct_sign": 64,
+      "correction": [
+        64,
+        9,
+        0
+      ],
+      "ideal": {
+        "0.5": [
+          128,
+          64,
+          32
+        ],
+        "1": [
+          125,
+          61,
+          29
+        ],
+        "16": [
+          81,
+          23,
+          1
+        ],
+        "2": [
+          118,
+          55,
+          23
+        ],
+        "4": [
+          110,
+          47,
+          15
+        ],
+        "8": [
+          94,
+          33,
+          6
+        ]
+      },
+      "median_correction": 0.982305645942688,
+      "median_parent": 8.4375,
+      "native": [
+        128,
+        64,
+        32
+      ],
+      "wrong_sign": 64
+    }
+  },
+  "cold_diff": {
+    "agree0": {
+      "actual": [
+        125,
+        61,
+        29
+      ],
+      "correct_sign": 76,
+      "correction": [
+        76,
+        16,
+        1
+      ],
+      "ideal": {
+        "0.5": [
+          127,
+          63,
+          31
+        ],
+        "1": [
+          125,
+          61,
+          29
+        ],
+        "16": [
+          86,
+          24,
+          3
+        ],
+        "2": [
+          121,
+          57,
+          25
+        ],
+        "4": [
+          110,
+          47,
+          16
+        ],
+        "8": [
+          99,
+          36,
+          9
+        ]
+      },
+      "median_correction": 1.1559439897537231,
+      "median_parent": 5.6875,
+      "native": [
+        124,
+        62,
+        30
+      ],
+      "wrong_sign": 52
+    },
+    "conflict0": {
+      "actual": [
+        91,
+        27,
+        5
+      ],
+      "actual_direction": 63,
+      "actual_direction_ties": 0,
+      "correct_sign": 119,
+      "correction": [
+        119,
+        55,
+        24
+      ],
+      "direction": 62,
+      "direction_both_variants": 30,
+      "direction_ci": [
+        0.921875,
+        1.0
+      ],
+      "ideal": {
+        "0.5": [
+          80,
+          16,
+          0
+        ],
+        "1": [
+          91,
+          27,
+          5
+        ],
+        "16": [
+          120,
+          56,
+          25
+        ],
+        "2": [
+          106,
+          42,
+          15
+        ],
+        "4": [
+          112,
+          48,
+          20
+        ],
+        "8": [
+          118,
+          55,
+          24
+        ]
+      },
+      "median_correction": 1.7744613885879517,
+      "median_parent": 2.3125,
+      "native": [
+        64,
+        0,
+        0
+      ],
+      "oracle_single_gain": 26,
+      "strict_both_signs": 55,
+      "wrong_sign": 9
+    },
+    "conflict1": {
+      "actual": [
+        62,
+        6,
+        0
+      ],
+      "actual_direction": 29,
+      "actual_direction_ties": 2,
+      "correct_sign": 69,
+      "correction": [
+        69,
+        24,
+        5
+      ],
+      "direction": 31,
+      "direction_both_variants": 7,
+      "direction_ci": [
+        0.375,
+        0.59375
+      ],
+      "ideal": {
+        "0.5": [
+          63,
+          4,
+          0
+        ],
+        "1": [
+          61,
+          6,
+          0
+        ],
+        "16": [
+          69,
+          21,
+          4
+        ],
+        "2": [
+          63,
+          11,
+          1
+        ],
+        "4": [
+          65,
+          17,
+          1
+        ],
+        "8": [
+          65,
+          20,
+          3
+        ]
+      },
+      "median_correction": 0.8894795477390289,
+      "median_parent": 2.3125,
+      "native": [
+        62,
+        1,
+        0
+      ],
+      "oracle_single_gain": 5,
+      "strict_both_signs": 24,
+      "wrong_sign": 59
+    },
+    "unrelated0": {
+      "actual": [
+        128,
+        64,
+        32
+      ],
+      "correct_sign": 60,
+      "correction": [
+        60,
+        8,
+        0
+      ],
+      "ideal": {
+        "0.5": [
+          128,
+          64,
+          32
+        ],
+        "1": [
+          128,
+          64,
+          32
+        ],
+        "16": [
+          88,
+          28,
+          5
+        ],
+        "2": [
+          127,
+          63,
+          31
+        ],
+        "4": [
+          118,
+          55,
+          24
+        ],
+        "8": [
+          104,
+          42,
+          13
+        ]
+      },
+      "median_correction": 0.7125473022460938,
+      "median_parent": 8.4375,
+      "native": [
+        128,
+        64,
+        32
+      ],
+      "wrong_sign": 68
+    }
+  },
+  "warm_ce": {
+    "agree0": {
+      "actual": [
+        122,
+        58,
+        26
+      ],
+      "correct_sign": 75,
+      "correction": [
+        75,
+        16,
+        5
+      ],
+      "ideal": {
+        "0.5": [
+          123,
+          60,
+          28
+        ],
+        "1": [
+          123,
+          59,
+          27
+        ],
+        "16": [
+          82,
+          23,
+          6
+        ],
+        "2": [
+          116,
+          52,
+          20
+        ],
+        "4": [
+          100,
+          36,
+          11
+        ],
+        "8": [
+          86,
+          24,
+          6
+        ]
+      },
+      "median_correction": 1.616779088973999,
+      "median_parent": 5.6875,
+      "native": [
+        124,
+        62,
+        30
+      ],
+      "wrong_sign": 53
+    },
+    "conflict0": {
+      "actual": [
+        109,
+        45,
+        16
+      ],
+      "actual_direction": 64,
+      "actual_direction_ties": 0,
+      "correct_sign": 116,
+      "correction": [
+        116,
+        52,
+        23
+      ],
+      "direction": 64,
+      "direction_both_variants": 32,
+      "direction_ci": [
+        1.0,
+        1.0
+      ],
+      "ideal": {
+        "0.5": [
+          89,
+          25,
+          5
+        ],
+        "1": [
+          111,
+          47,
+          17
+        ],
+        "16": [
+          119,
+          55,
+          24
+        ],
+        "2": [
+          117,
+          53,
+          23
+        ],
+        "4": [
+          121,
+          57,
+          26
+        ],
+        "8": [
+          120,
+          56,
+          25
+        ]
+      },
+      "median_correction": 3.5079976320266724,
+      "median_parent": 2.3125,
+      "native": [
+        64,
+        0,
+        0
+      ],
+      "oracle_single_gain": 27,
+      "strict_both_signs": 52,
+      "wrong_sign": 12
+    },
+    "conflict1": {
+      "actual": [
+        69,
+        11,
+        0
+      ],
+      "actual_direction": 38,
+      "actual_direction_ties": 2,
+      "correct_sign": 75,
+      "correction": [
+        75,
+        26,
+        7
+      ],
+      "direction": 38,
+      "direction_both_variants": 14,
+      "direction_ci": [
+        0.453125,
+        0.734375
+      ],
+      "ideal": {
+        "0.5": [
+          68,
+          7,
+          1
+        ],
+        "1": [
+          70,
+          13,
+          1
+        ],
+        "16": [
+          73,
+          25,
+          8
+        ],
+        "2": [
+          71,
+          17,
+          2
+        ],
+        "4": [
+          73,
+          21,
+          5
+        ],
+        "8": [
+          74,
+          25,
+          8
+        ]
+      },
+      "median_correction": 1.0227974653244019,
+      "median_parent": 2.3125,
+      "native": [
+        62,
+        1,
+        0
+      ],
+      "oracle_single_gain": 12,
+      "strict_both_signs": 26,
+      "wrong_sign": 53
+    },
+    "unrelated0": {
+      "actual": [
+        128,
+        64,
+        32
+      ],
+      "correct_sign": 62,
+      "correction": [
+        62,
+        11,
+        1
+      ],
+      "ideal": {
+        "0.5": [
+          128,
+          64,
+          32
+        ],
+        "1": [
+          128,
+          64,
+          32
+        ],
+        "16": [
+          82,
+          24,
+          4
+        ],
+        "2": [
+          125,
+          62,
+          30
+        ],
+        "4": [
+          117,
+          54,
+          22
+        ],
+        "8": [
+          105,
+          44,
+          14
+        ]
+      },
+      "median_correction": 0.6840653419494629,
+      "median_parent": 8.4375,
+      "native": [
+        128,
+        64,
+        32
+      ],
+      "wrong_sign": 66
+    }
+  },
+  "warm_diff": {
+    "agree0": {
+      "actual": [
+        127,
+        63,
+        31
+      ],
+      "correct_sign": 82,
+      "correction": [
+        82,
+        18,
+        5
+      ],
+      "ideal": {
+        "0.5": [
+          127,
+          63,
+          31
+        ],
+        "1": [
+          126,
+          62,
+          30
+        ],
+        "16": [
+          85,
+          21,
+          6
+        ],
+        "2": [
+          120,
+          56,
+          24
+        ],
+        "4": [
+          114,
+          50,
+          21
+        ],
+        "8": [
+          98,
+          34,
+          11
+        ]
+      },
+      "median_correction": 1.4022002816200256,
+      "median_parent": 5.6875,
+      "native": [
+        124,
+        62,
+        30
+      ],
+      "wrong_sign": 46
+    },
+    "conflict0": {
+      "actual": [
+        101,
+        37,
+        10
+      ],
+      "actual_direction": 64,
+      "actual_direction_ties": 0,
+      "correct_sign": 125,
+      "correction": [
+        125,
+        61,
+        29
+      ],
+      "direction": 64,
+      "direction_both_variants": 32,
+      "direction_ci": [
+        1.0,
+        1.0
+      ],
+      "ideal": {
+        "0.5": [
+          83,
+          19,
+          2
+        ],
+        "1": [
+          102,
+          38,
+          11
+        ],
+        "16": [
+          125,
+          61,
+          29
+        ],
+        "2": [
+          110,
+          46,
+          18
+        ],
+        "4": [
+          121,
+          57,
+          26
+        ],
+        "8": [
+          123,
+          59,
+          27
+        ]
+      },
+      "median_correction": 2.5614302158355713,
+      "median_parent": 2.3125,
+      "native": [
+        64,
+        0,
+        0
+      ],
+      "oracle_single_gain": 29,
+      "strict_both_signs": 61,
+      "wrong_sign": 3
+    },
+    "conflict1": {
+      "actual": [
+        72,
+        12,
+        0
+      ],
+      "actual_direction": 36,
+      "actual_direction_ties": 2,
+      "correct_sign": 75,
+      "correction": [
+        75,
+        30,
+        10
+      ],
+      "direction": 38,
+      "direction_both_variants": 14,
+      "direction_ci": [
+        0.453125,
+        0.734375
+      ],
+      "ideal": {
+        "0.5": [
+          65,
+          4,
+          0
+        ],
+        "1": [
+          70,
+          11,
+          0
+        ],
+        "16": [
+          74,
+          28,
+          9
+        ],
+        "2": [
+          70,
+          15,
+          2
+        ],
+        "4": [
+          74,
+          23,
+          6
+        ],
+        "8": [
+          74,
+          25,
+          7
+        ]
+      },
+      "median_correction": 0.6593567728996277,
+      "median_parent": 2.3125,
+      "native": [
+        62,
+        1,
+        0
+      ],
+      "oracle_single_gain": 12,
+      "strict_both_signs": 30,
+      "wrong_sign": 53
+    },
+    "unrelated0": {
+      "actual": [
+        128,
+        64,
+        32
+      ],
+      "correct_sign": 56,
+      "correction": [
+        56,
+        3,
+        0
+      ],
+      "ideal": {
+        "0.5": [
+          128,
+          64,
+          32
+        ],
+        "1": [
+          128,
+          64,
+          32
+        ],
+        "16": [
+          89,
+          28,
+          5
+        ],
+        "2": [
+          127,
+          63,
+          31
+        ],
+        "4": [
+          125,
+          62,
+          30
+        ],
+        "8": [
+          111,
+          49,
+          20
+        ]
+      },
+      "median_correction": 0.49854621291160583,
+      "median_parent": 8.4375,
+      "native": [
+        128,
+        64,
+        32
+      ],
+      "wrong_sign": 72
+    }
+  },
+  "warm_swap": {
+    "agree0": {
+      "actual": [
+        126,
+        62,
+        30
+      ],
+      "correct_sign": 82,
+      "correction": [
+        82,
+        18,
+        4
+      ],
+      "ideal": {
+        "0.5": [
+          127,
+          63,
+          31
+        ],
+        "1": [
+          126,
+          62,
+          30
+        ],
+        "16": [
+          87,
+          23,
+          6
+        ],
+        "2": [
+          124,
+          60,
+          28
+        ],
+        "4": [
+          114,
+          50,
+          20
+        ],
+        "8": [
+          107,
+          43,
+          14
+        ]
+      },
+      "median_correction": 1.2087122201919556,
+      "median_parent": 5.6875,
+      "native": [
+        124,
+        62,
+        30
+      ],
+      "wrong_sign": 46
+    },
+    "conflict0": {
+      "actual": [
+        29,
+        0,
+        0
+      ],
+      "actual_direction": 0,
+      "actual_direction_ties": 0,
+      "correct_sign": 4,
+      "correction": [
+        4,
+        0,
+        0
+      ],
+      "direction": 0,
+      "direction_both_variants": 0,
+      "direction_ci": [
+        0.0,
+        0.0
+      ],
+      "ideal": {
+        "0.5": [
+          39,
+          0,
+          0
+        ],
+        "1": [
+          29,
+          0,
+          0
+        ],
+        "16": [
+          4,
+          0,
+          0
+        ],
+        "2": [
+          17,
+          0,
+          0
+        ],
+        "4": [
+          7,
+          0,
+          0
+        ],
+        "8": [
+          5,
+          0,
+          0
+        ]
+      },
+      "median_correction": 2.455277442932129,
+      "median_parent": 2.3125,
+      "native": [
+        64,
+        0,
+        0
+      ],
+      "oracle_single_gain": 0,
+      "strict_both_signs": 0,
+      "wrong_sign": 124
+    },
+    "conflict1": {
+      "actual": [
+        62,
+        7,
+        1
+      ],
+      "actual_direction": 22,
+      "actual_direction_ties": 2,
+      "correct_sign": 47,
+      "correction": [
+        47,
+        17,
+        4
+      ],
+      "direction": 23,
+      "direction_both_variants": 7,
+      "direction_ci": [
+        0.21875,
+        0.5
+      ],
+      "ideal": {
+        "0.5": [
+          62,
+          2,
+          0
+        ],
+        "1": [
+          61,
+          6,
+          1
+        ],
+        "16": [
+          51,
+          17,
+          5
+        ],
+        "2": [
+          57,
+          9,
+          1
+        ],
+        "4": [
+          54,
+          12,
+          2
+        ],
+        "8": [
+          53,
+          14,
+          4
+        ]
+      },
+      "median_correction": 0.7038626968860626,
+      "median_parent": 2.3125,
+      "native": [
+        62,
+        1,
+        0
+      ],
+      "oracle_single_gain": 5,
+      "strict_both_signs": 17,
+      "wrong_sign": 81
+    },
+    "unrelated0": {
+      "actual": [
+        128,
+        64,
+        32
+      ],
+      "correct_sign": 62,
+      "correction": [
+        62,
+        8,
+        0
+      ],
+      "ideal": {
+        "0.5": [
+          128,
+          64,
+          32
+        ],
+        "1": [
+          128,
+          64,
+          32
+        ],
+        "16": [
+          98,
+          37,
+          10
+        ],
+        "2": [
+          128,
+          64,
+          32
+        ],
+        "4": [
+          125,
+          61,
+          29
+        ],
+        "8": [
+          112,
+          49,
+          20
+        ]
+      },
+      "median_correction": 0.4689685106277466,
+      "median_parent": 8.4375,
+      "native": [
+        128,
+        64,
+        32
+      ],
+      "wrong_sign": 66
+    }
+  }
+}

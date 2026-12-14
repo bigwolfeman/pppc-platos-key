@@ -1,0 +1,37 @@
+# Experiment: New wording consolidation
+
+Status: planned
+
+Date proposed: 2026-12-14
+Owner: PPPC home · proposed follow-up, no rental scheduled
+
+## Question
+
+Can rehearsal transfer a convention across new wording when the model acts as its own source of *proposals* but an external checker verifies that each rehearsal preserves the relation?
+
+## Hypothesis
+
+The [warmed bridge](../successes/2026-12-14-warming-the-interface.md) learned useful distinctions in familiar words. Its correction itself weakened on reworded cases, independent of the size of the host's existing preference. Contrasting independently verified alternative descriptions might bind the project to the property rather than to the exact phrase. Merely making the voice louder risks overriding the parent on unrelated tasks.
+
+## Predictions
+
+Main prediction: verified rewording rehearsal beats equally many same-wording rehearsals on complete conflict groups using a third, unseen description, paired family interval above zero.
+
+Other predictions: opposing-evidence rehearsal beats a lexical control on this unseen wording; a reader calibrated on separate *future* development outcomes breaks fewer unrelated choices than global amplification.
+
+If supported, move to variable-format prompts and a changed action vocabulary. If not, test explicitly reading a learned property before acting, not further tuning gain. If inconclusive, power an independent test from the measured family discordance.
+
+## Method
+
+```
+seal independent applications, three disjoint surface descriptions per property and unrelated task vocabulary
+freeze a common learned interface and disjoint calibration stream before opening any scored family
+observe one confirmed two-project practice set; generate same-cost secondary descriptions in both arms
+for one arm change incidental details and order; for the other also change surface descriptions, preserving verified meaning
+exclude invalid paraphrases by a blinded checker, never by future performance; log generation and rejections
+train with identical step budgets on matched conflicting and concordant cases; discard histories and restart
+measure all four answers on fresh evidence phrased a third way, and report exceptions, agreement, unrelated and old tasks
+separate direction of raw correction, decision threshold, and final native action; resample complete families
+```
+
+Use no gold criterion at inference. Keep the [lexical fallback](../refuted/2026-12-14-lexical-binding-control.md), a compact privileged note and no-update baseline. An activity detector must be calibrated on out-of-practice tasks, not re-fitted practice scores. A gain of four came from a retrospective diagnostic and is a control, not a deployment recommendation. No parent updates. Before data collection lock vocabulary, split, matched examples and costs, generator, independent verification, directions, controls, sample size, seeds and budget. A claim that dreaming helped requires a no-dream control with the same access to verified facts.
