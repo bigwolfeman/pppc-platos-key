@@ -34,3 +34,7 @@ require all four decisions; separately count regressions in agreement, unrelated
 ```
 
 Keep lexical and explicit-rule references. Use the [third wording results](../refuted/2026-12-14-new-wording-consolidation.md) to design the controls, not to tune the test. Width changes capacity as well as geometry; no claim of compression causality from a width win alone. Lock the fresh cohort, noise model, optimizer, independent solver, prompts, budget, host and seals before inference. Stop on leakage, failed reset or fixed-answer shortcuts. No deployment from this proposal.
+
+### Method lock · 2026-12-14 before measurement
+
+Use the [width and views protocol](../../evidence_width/PROTOCOL.md), frozen 9B parent and the archived name projection, seed 0, 32 new independent streams, 8 calibration and 4 disjoint smoke streams. The primary compares the same single contextual input, full vs previously learned evidence projection, on 64 complete novel conflict quartets at fixed gain two. Both secondary tests are also single-view: directed discrimination over 128 twins and complete groups versus the random width-32 projection. This pilot is user-requested continuation under a single $2.35 rental ceiling; no additional seed, parent update or retry.
