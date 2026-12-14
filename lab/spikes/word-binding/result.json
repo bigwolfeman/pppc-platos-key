@@ -1,0 +1,30 @@
+{
+  "diff": {
+    "agree0_quartets": 0,
+    "agree0_singles": 64,
+    "agree0_ties": 16,
+    "conflict0_quartets": 32,
+    "conflict0_singles": 128,
+    "conflict0_ties": 0,
+    "conflict1_quartets": 6,
+    "conflict1_singles": 72,
+    "conflict1_ties": 8,
+    "unrelated0_quartets": 0,
+    "unrelated0_singles": 64,
+    "unrelated0_ties": 32
+  },
+  "ordinary": {
+    "agree0_quartets": 0,
+    "agree0_singles": 64,
+    "agree0_ties": 12,
+    "conflict0_quartets": 32,
+    "conflict0_singles": 128,
+    "conflict0_ties": 0,
+    "conflict1_quartets": 6,
+    "conflict1_singles": 72,
+    "conflict1_ties": 12,
+    "unrelated0_quartets": 0,
+    "unrelated0_singles": 64,
+    "unrelated0_ties": 24
+  }
+}
