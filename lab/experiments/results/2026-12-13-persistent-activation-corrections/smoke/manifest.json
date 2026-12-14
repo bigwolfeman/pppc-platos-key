@@ -1,0 +1,107 @@
+{
+  "calls": 256,
+  "checkpoints": {
+    "32-after_a.pt": "62120ff084daad2714b85b2f2ec616f6c787571e4b7bd47aafa5011d60151f62",
+    "32-plain.pt": "c75865f4c2d4664bac18b49a02e87500c544f8c42def4a9ccd9bea29e653cead",
+    "32-protected.pt": "6a3b85be9b5c71c78a15bff3b33a3be667451f8253be126af1b76dc641779d3b",
+    "32-shuffled.pt": "c2af05365bde0c5d575f65f37307e0b24b44b5a70fab6e525bca67ea30f36548",
+    "33-after_a.pt": "692367bf114362e20783bd46042c5bf1e5c2814732ebd91a8cecf1bc81fbfb97",
+    "33-plain.pt": "b01b555358a62c6e821816ff35fe274aca0ec7bd435e99eab7e4e9781edd54a2",
+    "33-protected.pt": "da09c841119cf274c4119ca0ce42ca03b3e60090f85d8fc4fd07abf57e5e85a2",
+    "33-shuffled.pt": "0d8757a067295605ae3af12d96f6834d1d2d7f293695795d9a0b85af8b25e6aa",
+    "34-after_a.pt": "79e9c5fefbcca32c1cee29a9363358a62e19794ed1331115a2285c91b2bd75b7",
+    "34-plain.pt": "f0879927731db38639977201c11d4f170d7afa30878835782c0666ad4998ed7e",
+    "34-protected.pt": "51fe58081619902eecbf18cd8fd52bccfb43620257ea06c49c81ca030a0e8c6e",
+    "34-shuffled.pt": "1baa4a3876703e5f303456f13a6415dda529dc29d84241094329728f0bd95cb1",
+    "35-after_a.pt": "3f504f234d0246b3746db5f8bfa62e1d1f430a15c0ef0b665bbc29f950ae693e",
+    "35-plain.pt": "4f5dc45952a256f41949d3fa21f488bbf0f03e4a7d652aed1e6cd966adb33728",
+    "35-protected.pt": "2353965ef4936f8b57f7c15a3d4f847af4d624c96e820c7d7fc4133b8e2f3a5d",
+    "35-shuffled.pt": "4bf22644e85295010588592823f6732085a47aef8eed2093c57986ac8ddffb87"
+  },
+  "checks": {
+    "32-after_a": "d8720b90b0235760a818c9f86ef87063c63b2e4329a967d405d17e0292f5424d",
+    "32-plain": "1c8ace45e7fd28f43a5558a23f97e2d3857bca4dce2f3ff0f9f05ff945a18165",
+    "32-protected": "0cf80d732f39a90d907c682a2e4a8df5ffacb4c344a3646230fc8a76bdb1e1ca",
+    "32-shuffled": "ffca4abda22a581900c6a2e529457920b8d1da2860921beab776f0f81cf9e833"
+  },
+  "config": {
+    "attempts": 6,
+    "batch": 4,
+    "layer": 23,
+    "max_tokens": 2048,
+    "mode": "smoke",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "protect": 8,
+    "radius": 0.1,
+    "root": "ignored/voice-transfer",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    },
+    "width": 32
+  },
+  "estimate": 438.8,
+  "files": {
+    "gates.json": "47a6b0f509bf6fd09f85de0f4a67af836a3ad8fc171d77136a36ff821a38edd3",
+    "groups.json": "74678f0c1f7c59aebea534aa52c871d0b1148fadacdbe50d0d2890252925ba5b",
+    "probes.json": "1528eeeb99769dde518b2ee125e2cb3ddfa505cb0c3bcc2df5c137359b76269e",
+    "result.json": "62ecafea010a6979f83fa2a8b4595e72a1cfc94c171b0139827409950076b5b4",
+    "start.json": "89799a130054e6d3a0ca5b8d7805e664c523b87cc1d14f49fccc21811c59a01e",
+    "training.json": "c65fbe7ef35404ae86837755260925623b28212e20b9ac923494787a8470b382"
+  },
+  "gates": {
+    "final_loss_lower": 52,
+    "labels": [
+      0,
+      1
+    ],
+    "max_step": 0.1,
+    "of": 32,
+    "resumed": true,
+    "steps": 52,
+    "verified_note": 28
+  },
+  "git": "a0fedb12446bcb47a50fedc4245647999ca3f51d",
+  "gpu": "NVIDIA L40S",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "mode": "smoke",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "passed": true,
+  "peak_allocated": 18656932864,
+  "seconds": 17.34600167100001,
+  "setup_seconds": 139.148310622,
+  "source": "ac508ac9f9a81caca20959e6953f6b7141232208d7a1d3ec146d8da90ea69f73",
+  "token_check": {
+    "distinct": 216,
+    "labels": [
+      24420,
+      35139
+    ],
+    "maximum": 519,
+    "tokens": 26726
+  },
+  "tokens": 69422,
+  "total_memory": 47719186432,
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}

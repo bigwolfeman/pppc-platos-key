@@ -1,0 +1,848 @@
+{
+  "arms": {
+    "after_a": {
+      "both_projects": {
+        "k": 0,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 2,
+        "singles": 20,
+        "unrelated": 1
+      },
+      "harms_vs_native": {
+        "pairs": 10,
+        "singles": 23,
+        "unrelated": 1
+      },
+      "pairs": {
+        "k": 45,
+        "n": 128,
+        "rate": 0.3515625
+      },
+      "pairs_A": {
+        "k": 18,
+        "n": 64,
+        "rate": 0.28125
+      },
+      "pairs_B": {
+        "k": 27,
+        "n": 64,
+        "rate": 0.421875
+      },
+      "project_A": {
+        "k": 53,
+        "n": 128,
+        "rate": 0.4140625
+      },
+      "project_B": {
+        "k": 73,
+        "n": 128,
+        "rate": 0.5703125
+      },
+      "singles": {
+        "k": 126,
+        "n": 256,
+        "rate": 0.4921875
+      },
+      "stay": {
+        "k": 61,
+        "n": 128,
+        "rate": 0.4765625
+      },
+      "switch": {
+        "k": 65,
+        "n": 128,
+        "rate": 0.5078125
+      },
+      "unrelated": {
+        "k": 63,
+        "n": 64,
+        "rate": 0.984375
+      },
+      "unrelated_changed_vs_native": {
+        "k": 2,
+        "n": 64,
+        "rate": 0.03125
+      },
+      "unrelated_regressions": {
+        "k": 1,
+        "n": 63,
+        "rate": 0.015873015873015872
+      }
+    },
+    "disabled": {
+      "both_projects": {
+        "k": 0,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 0,
+        "singles": 0,
+        "unrelated": 0
+      },
+      "harms_vs_native": {
+        "pairs": 0,
+        "singles": 0,
+        "unrelated": 0
+      },
+      "pairs": {
+        "k": 53,
+        "n": 128,
+        "rate": 0.4140625
+      },
+      "pairs_A": {
+        "k": 17,
+        "n": 64,
+        "rate": 0.265625
+      },
+      "pairs_B": {
+        "k": 36,
+        "n": 64,
+        "rate": 0.5625
+      },
+      "project_A": {
+        "k": 45,
+        "n": 128,
+        "rate": 0.3515625
+      },
+      "project_B": {
+        "k": 84,
+        "n": 128,
+        "rate": 0.65625
+      },
+      "singles": {
+        "k": 129,
+        "n": 256,
+        "rate": 0.50390625
+      },
+      "stay": {
+        "k": 60,
+        "n": 128,
+        "rate": 0.46875
+      },
+      "switch": {
+        "k": 69,
+        "n": 128,
+        "rate": 0.5390625
+      },
+      "unrelated": {
+        "k": 63,
+        "n": 64,
+        "rate": 0.984375
+      },
+      "unrelated_changed_vs_native": {
+        "k": 0,
+        "n": 64,
+        "rate": 0.0
+      },
+      "unrelated_regressions": {
+        "k": 0,
+        "n": 63,
+        "rate": 0.0
+      }
+    },
+    "history": {
+      "both_projects": {
+        "k": 61,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 72,
+        "singles": 125,
+        "unrelated": 0
+      },
+      "harms_vs_native": {
+        "pairs": 0,
+        "singles": 1,
+        "unrelated": 0
+      },
+      "pairs": {
+        "k": 125,
+        "n": 128,
+        "rate": 0.9765625
+      },
+      "pairs_A": {
+        "k": 63,
+        "n": 64,
+        "rate": 0.984375
+      },
+      "pairs_B": {
+        "k": 62,
+        "n": 64,
+        "rate": 0.96875
+      },
+      "project_A": {
+        "k": 127,
+        "n": 128,
+        "rate": 0.9921875
+      },
+      "project_B": {
+        "k": 126,
+        "n": 128,
+        "rate": 0.984375
+      },
+      "singles": {
+        "k": 253,
+        "n": 256,
+        "rate": 0.98828125
+      },
+      "stay": {
+        "k": 126,
+        "n": 128,
+        "rate": 0.984375
+      },
+      "switch": {
+        "k": 127,
+        "n": 128,
+        "rate": 0.9921875
+      },
+      "unrelated": {
+        "k": 63,
+        "n": 64,
+        "rate": 0.984375
+      },
+      "unrelated_changed_vs_native": {
+        "k": 0,
+        "n": 64,
+        "rate": 0.0
+      },
+      "unrelated_regressions": {
+        "k": 0,
+        "n": 63,
+        "rate": 0.0
+      }
+    },
+    "native": {
+      "both_projects": {
+        "k": 0,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 0,
+        "singles": 0,
+        "unrelated": 0
+      },
+      "harms_vs_native": {
+        "pairs": 0,
+        "singles": 0,
+        "unrelated": 0
+      },
+      "pairs": {
+        "k": 53,
+        "n": 128,
+        "rate": 0.4140625
+      },
+      "pairs_A": {
+        "k": 17,
+        "n": 64,
+        "rate": 0.265625
+      },
+      "pairs_B": {
+        "k": 36,
+        "n": 64,
+        "rate": 0.5625
+      },
+      "project_A": {
+        "k": 45,
+        "n": 128,
+        "rate": 0.3515625
+      },
+      "project_B": {
+        "k": 84,
+        "n": 128,
+        "rate": 0.65625
+      },
+      "singles": {
+        "k": 129,
+        "n": 256,
+        "rate": 0.50390625
+      },
+      "stay": {
+        "k": 60,
+        "n": 128,
+        "rate": 0.46875
+      },
+      "switch": {
+        "k": 69,
+        "n": 128,
+        "rate": 0.5390625
+      },
+      "unrelated": {
+        "k": 63,
+        "n": 64,
+        "rate": 0.984375
+      },
+      "unrelated_changed_vs_native": {
+        "k": 0,
+        "n": 64,
+        "rate": 0.0
+      },
+      "unrelated_regressions": {
+        "k": 0,
+        "n": 63,
+        "rate": 0.0
+      }
+    },
+    "note": {
+      "both_projects": {
+        "k": 37,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 47,
+        "singles": 99,
+        "unrelated": 0
+      },
+      "harms_vs_native": {
+        "pairs": 0,
+        "singles": 0,
+        "unrelated": 1
+      },
+      "pairs": {
+        "k": 100,
+        "n": 128,
+        "rate": 0.78125
+      },
+      "pairs_A": {
+        "k": 46,
+        "n": 64,
+        "rate": 0.71875
+      },
+      "pairs_B": {
+        "k": 54,
+        "n": 64,
+        "rate": 0.84375
+      },
+      "project_A": {
+        "k": 110,
+        "n": 128,
+        "rate": 0.859375
+      },
+      "project_B": {
+        "k": 118,
+        "n": 128,
+        "rate": 0.921875
+      },
+      "singles": {
+        "k": 228,
+        "n": 256,
+        "rate": 0.890625
+      },
+      "stay": {
+        "k": 112,
+        "n": 128,
+        "rate": 0.875
+      },
+      "switch": {
+        "k": 116,
+        "n": 128,
+        "rate": 0.90625
+      },
+      "unrelated": {
+        "k": 62,
+        "n": 64,
+        "rate": 0.96875
+      },
+      "unrelated_changed_vs_native": {
+        "k": 1,
+        "n": 64,
+        "rate": 0.015625
+      },
+      "unrelated_regressions": {
+        "k": 1,
+        "n": 63,
+        "rate": 0.015873015873015872
+      }
+    },
+    "plain": {
+      "both_projects": {
+        "k": 0,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 2,
+        "singles": 31,
+        "unrelated": 0
+      },
+      "harms_vs_native": {
+        "pairs": 19,
+        "singles": 33,
+        "unrelated": 5
+      },
+      "pairs": {
+        "k": 36,
+        "n": 128,
+        "rate": 0.28125
+      },
+      "pairs_A": {
+        "k": 11,
+        "n": 64,
+        "rate": 0.171875
+      },
+      "pairs_B": {
+        "k": 25,
+        "n": 64,
+        "rate": 0.390625
+      },
+      "project_A": {
+        "k": 50,
+        "n": 128,
+        "rate": 0.390625
+      },
+      "project_B": {
+        "k": 77,
+        "n": 128,
+        "rate": 0.6015625
+      },
+      "singles": {
+        "k": 127,
+        "n": 256,
+        "rate": 0.49609375
+      },
+      "stay": {
+        "k": 57,
+        "n": 128,
+        "rate": 0.4453125
+      },
+      "switch": {
+        "k": 70,
+        "n": 128,
+        "rate": 0.546875
+      },
+      "unrelated": {
+        "k": 58,
+        "n": 64,
+        "rate": 0.90625
+      },
+      "unrelated_changed_vs_native": {
+        "k": 5,
+        "n": 64,
+        "rate": 0.078125
+      },
+      "unrelated_regressions": {
+        "k": 5,
+        "n": 63,
+        "rate": 0.07936507936507936
+      }
+    },
+    "protected": {
+      "both_projects": {
+        "k": 0,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 2,
+        "singles": 25,
+        "unrelated": 1
+      },
+      "harms_vs_native": {
+        "pairs": 13,
+        "singles": 27,
+        "unrelated": 3
+      },
+      "pairs": {
+        "k": 42,
+        "n": 128,
+        "rate": 0.328125
+      },
+      "pairs_A": {
+        "k": 15,
+        "n": 64,
+        "rate": 0.234375
+      },
+      "pairs_B": {
+        "k": 27,
+        "n": 64,
+        "rate": 0.421875
+      },
+      "project_A": {
+        "k": 51,
+        "n": 128,
+        "rate": 0.3984375
+      },
+      "project_B": {
+        "k": 76,
+        "n": 128,
+        "rate": 0.59375
+      },
+      "singles": {
+        "k": 127,
+        "n": 256,
+        "rate": 0.49609375
+      },
+      "stay": {
+        "k": 60,
+        "n": 128,
+        "rate": 0.46875
+      },
+      "switch": {
+        "k": 67,
+        "n": 128,
+        "rate": 0.5234375
+      },
+      "unrelated": {
+        "k": 61,
+        "n": 64,
+        "rate": 0.953125
+      },
+      "unrelated_changed_vs_native": {
+        "k": 4,
+        "n": 64,
+        "rate": 0.0625
+      },
+      "unrelated_regressions": {
+        "k": 3,
+        "n": 63,
+        "rate": 0.047619047619047616
+      }
+    },
+    "shuffled": {
+      "both_projects": {
+        "k": 0,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 2,
+        "singles": 26,
+        "unrelated": 0
+      },
+      "harms_vs_native": {
+        "pairs": 14,
+        "singles": 25,
+        "unrelated": 3
+      },
+      "pairs": {
+        "k": 41,
+        "n": 128,
+        "rate": 0.3203125
+      },
+      "pairs_A": {
+        "k": 15,
+        "n": 64,
+        "rate": 0.234375
+      },
+      "pairs_B": {
+        "k": 26,
+        "n": 64,
+        "rate": 0.40625
+      },
+      "project_A": {
+        "k": 55,
+        "n": 128,
+        "rate": 0.4296875
+      },
+      "project_B": {
+        "k": 75,
+        "n": 128,
+        "rate": 0.5859375
+      },
+      "singles": {
+        "k": 130,
+        "n": 256,
+        "rate": 0.5078125
+      },
+      "stay": {
+        "k": 60,
+        "n": 128,
+        "rate": 0.46875
+      },
+      "switch": {
+        "k": 70,
+        "n": 128,
+        "rate": 0.546875
+      },
+      "unrelated": {
+        "k": 60,
+        "n": 64,
+        "rate": 0.9375
+      },
+      "unrelated_changed_vs_native": {
+        "k": 3,
+        "n": 64,
+        "rate": 0.046875
+      },
+      "unrelated_regressions": {
+        "k": 3,
+        "n": 63,
+        "rate": 0.047619047619047616
+      }
+    },
+    "swap": {
+      "both_projects": {
+        "k": 0,
+        "n": 64
+      },
+      "gains_vs_native": {
+        "pairs": 2,
+        "singles": 26,
+        "unrelated": 1
+      },
+      "harms_vs_native": {
+        "pairs": 13,
+        "singles": 27,
+        "unrelated": 3
+      },
+      "pairs": {
+        "k": 42,
+        "n": 128,
+        "rate": 0.328125
+      },
+      "pairs_A": {
+        "k": 15,
+        "n": 64,
+        "rate": 0.234375
+      },
+      "pairs_B": {
+        "k": 27,
+        "n": 64,
+        "rate": 0.421875
+      },
+      "project_A": {
+        "k": 52,
+        "n": 128,
+        "rate": 0.40625
+      },
+      "project_B": {
+        "k": 76,
+        "n": 128,
+        "rate": 0.59375
+      },
+      "singles": {
+        "k": 128,
+        "n": 256,
+        "rate": 0.5
+      },
+      "stay": {
+        "k": 61,
+        "n": 128,
+        "rate": 0.4765625
+      },
+      "switch": {
+        "k": 67,
+        "n": 128,
+        "rate": 0.5234375
+      },
+      "unrelated": {
+        "k": 61,
+        "n": 64,
+        "rate": 0.953125
+      },
+      "unrelated_changed_vs_native": {
+        "k": 4,
+        "n": 64,
+        "rate": 0.0625
+      },
+      "unrelated_regressions": {
+        "k": 3,
+        "n": 63,
+        "rate": 0.047619047619047616
+      }
+    }
+  },
+  "association_claim_allowed": false,
+  "checkpoints_on_disk": 128,
+  "diagnostic_swap": {
+    "pairs_protected_minus_swap": {
+      "arm": "protected",
+      "baseline": "swap",
+      "broken": 1,
+      "draws": 10000,
+      "draws_used": 10000,
+      "estimate": 0.0,
+      "fixed": 1,
+      "hi": 0.0234375,
+      "lo": -0.0234375,
+      "n_pairs": 128,
+      "verdict": "inconclusive"
+    },
+    "singles_flipped_by_swap": {
+      "k": 5,
+      "n": 256,
+      "rate": 0.01953125
+    },
+    "singles_flipped_to_right": {
+      "k": 3,
+      "n": 129,
+      "rate": 0.023255813953488372
+    },
+    "singles_flipped_to_wrong": {
+      "k": 2,
+      "n": 127,
+      "rate": 0.015748031496062992
+    },
+    "unrelated_flipped": {
+      "k": 0,
+      "n": 64,
+      "rate": 0.0
+    }
+  },
+  "exploratory": {
+    "protected_vs_after_a": {
+      "arm": "protected",
+      "baseline": "after_a",
+      "broken": 6,
+      "draws": 10000,
+      "draws_used": 10000,
+      "estimate": -0.0234375,
+      "fixed": 3,
+      "hi": 0.015625,
+      "lo": -0.0703125,
+      "n_pairs": 128,
+      "verdict": "inconclusive"
+    },
+    "protected_vs_history": {
+      "arm": "protected",
+      "baseline": "history",
+      "broken": 83,
+      "draws": 10000,
+      "draws_used": 10000,
+      "estimate": -0.6484375,
+      "fixed": 0,
+      "hi": -0.578125,
+      "lo": -0.7265625,
+      "n_pairs": 128,
+      "verdict": "negative"
+    },
+    "protected_vs_note": {
+      "arm": "protected",
+      "baseline": "note",
+      "broken": 58,
+      "draws": 10000,
+      "draws_used": 10000,
+      "estimate": -0.453125,
+      "fixed": 0,
+      "hi": -0.34375,
+      "lo": -0.5625,
+      "n_pairs": 128,
+      "verdict": "negative"
+    },
+    "protected_vs_plain": {
+      "arm": "protected",
+      "baseline": "plain",
+      "broken": 1,
+      "draws": 10000,
+      "draws_used": 10000,
+      "estimate": 0.046875,
+      "fixed": 7,
+      "hi": 0.1015625,
+      "lo": 0.0,
+      "n_pairs": 128,
+      "verdict": "inconclusive"
+    }
+  },
+  "practice": {
+    "0": {
+      "correct": {
+        "after_a": 122,
+        "native": 100,
+        "plain": 131,
+        "protected": 126,
+        "shuffled": 121
+      },
+      "n": 256,
+      "writes": {
+        "shared": {
+          "accepted": 144,
+          "loss_decrease_sum": 292.14120784401894,
+          "opportunities": 156
+        },
+        "shuffled": {
+          "accepted": 145,
+          "loss_decrease_sum": 292.6893937885761,
+          "opportunities": 156
+        }
+      }
+    },
+    "1": {
+      "correct": {
+        "after_a": 146,
+        "native": 153,
+        "plain": 165,
+        "protected": 156,
+        "shuffled": 152
+      },
+      "n": 256,
+      "writes": {
+        "plain": {
+          "accepted": 77,
+          "loss_decrease_sum": 118.28085114061832,
+          "opportunities": 103
+        },
+        "protected": {
+          "accepted": 82,
+          "loss_decrease_sum": 94.91055363416672,
+          "opportunities": 103
+        },
+        "shuffled": {
+          "accepted": 83,
+          "loss_decrease_sum": 93.49957501888275,
+          "opportunities": 103
+        }
+      }
+    }
+  },
+  "primary": {
+    "arm": "protected",
+    "baseline": "native",
+    "broken": 13,
+    "claim": "protected beats native on both-correct pairs",
+    "draws": 10000,
+    "draws_used": 10000,
+    "estimate": -0.0859375,
+    "fixed": 2,
+    "hi": -0.0234375,
+    "lo": -0.1484375,
+    "n_pairs": 128,
+    "verdict": "contrary"
+  },
+  "protocol": {
+    "families": 32,
+    "gates": "passed",
+    "interval": "95% nonparametric percentile, whole-family bootstrap",
+    "n_boot": 10000,
+    "pairs": 128,
+    "rows": 320,
+    "seed": 0,
+    "singles": 256,
+    "smoke": false,
+    "unrelated": 64
+  },
+  "secondary": {
+    "protected_vs_shuffled": {
+      "arm": "protected",
+      "baseline": "shuffled",
+      "broken": 1,
+      "draws": 10000,
+      "draws_used": 10000,
+      "estimate": 0.0078125,
+      "fixed": 2,
+      "hi": 0.0234375,
+      "lo": 0.0,
+      "n_pairs": 128,
+      "verdict": "inconclusive"
+    },
+    "retention_loss_protected_vs_plain": {
+      "arm": "protected",
+      "baseline": "plain",
+      "denominator_initially_correct": 53,
+      "draws": 10000,
+      "draws_used": 10000,
+      "estimate": -0.07547169811320754,
+      "hi": 0.02,
+      "lo": -0.1724137931034483,
+      "lost_plain": {
+        "k": 9,
+        "n": 53,
+        "rate": 0.16981132075471697
+      },
+      "lost_protected": {
+        "k": 5,
+        "n": 53,
+        "rate": 0.09433962264150944
+      },
+      "metric": "A-single loss rate after B among after_a-correct (protected minus plain; negative favors protected)",
+      "verdict": "inconclusive"
+    }
+  }
+}

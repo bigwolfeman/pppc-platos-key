@@ -1,0 +1,12 @@
+{
+  "final_loss_lower": 52,
+  "labels": [
+    0,
+    1
+  ],
+  "max_step": 0.1,
+  "of": 32,
+  "resumed": true,
+  "steps": 52,
+  "verified_note": 28
+}

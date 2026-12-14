@@ -1,0 +1,8208 @@
+{
+  "context": [
+    {
+      "id": "q241249118c45",
+      "scores": {
+        "history": {
+          "logits": [
+            23.0,
+            18.75
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 519
+        },
+        "note": {
+          "logits": [
+            22.125,
+            21.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 74
+        }
+      }
+    },
+    {
+      "id": "qab5180017c74",
+      "scores": {
+        "history": {
+          "logits": [
+            16.875,
+            23.125
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 502
+        },
+        "note": {
+          "logits": [
+            18.75,
+            23.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 72
+        }
+      }
+    },
+    {
+      "id": "q3c050c579b63",
+      "scores": {
+        "history": {
+          "logits": [
+            22.625,
+            19.25
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 509
+        },
+        "note": {
+          "logits": [
+            25.0,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 72
+        }
+      }
+    },
+    {
+      "id": "q5b03393700ce",
+      "scores": {
+        "history": {
+          "logits": [
+            24.75,
+            16.625
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 493
+        },
+        "note": {
+          "logits": [
+            25.75,
+            13.8125
+          ],
+          "ranks": [
+            1,
+            17
+          ],
+          "tokens": 71
+        }
+      }
+    },
+    {
+      "id": "q465c66d1130c",
+      "scores": {
+        "history": {
+          "logits": [
+            15.6875,
+            23.75
+          ],
+          "ranks": [
+            5,
+            1
+          ],
+          "tokens": 518
+        },
+        "note": {
+          "logits": [
+            17.625,
+            24.125
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q7ff1f7a04a13",
+      "scores": {
+        "history": {
+          "logits": [
+            24.375,
+            16.25
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 502
+        },
+        "note": {
+          "logits": [
+            25.0,
+            15.1875
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 72
+        }
+      }
+    },
+    {
+      "id": "qb596ba761baf",
+      "scores": {
+        "history": {
+          "logits": [
+            20.0,
+            23.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "note": {
+          "logits": [
+            20.0,
+            23.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        }
+      }
+    },
+    {
+      "id": "qc49d2750a807",
+      "scores": {
+        "history": {
+          "logits": [
+            16.375,
+            23.875
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 493
+        },
+        "note": {
+          "logits": [
+            18.125,
+            25.0
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 71
+        }
+      }
+    },
+    {
+      "id": "q3e3d8c59dd19",
+      "scores": {
+        "history": {
+          "logits": [
+            25.375,
+            17.0
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 518
+        },
+        "note": {
+          "logits": [
+            25.125,
+            14.5
+          ],
+          "ranks": [
+            1,
+            11
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q48efcb6af924",
+      "scores": {
+        "history": {
+          "logits": [
+            24.0,
+            17.125
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 503
+        },
+        "note": {
+          "logits": [
+            24.625,
+            16.125
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q72caa486d954",
+      "scores": {
+        "history": {
+          "logits": [
+            25.0,
+            13.375
+          ],
+          "ranks": [
+            1,
+            16
+          ],
+          "tokens": 33
+        },
+        "note": {
+          "logits": [
+            25.0,
+            13.4375
+          ],
+          "ranks": [
+            1,
+            15
+          ],
+          "tokens": 33
+        }
+      }
+    },
+    {
+      "id": "qca97eb6fa1c1",
+      "scores": {
+        "history": {
+          "logits": [
+            24.875,
+            14.8125
+          ],
+          "ranks": [
+            1,
+            9
+          ],
+          "tokens": 493
+        },
+        "note": {
+          "logits": [
+            25.875,
+            13.75
+          ],
+          "ranks": [
+            1,
+            16
+          ],
+          "tokens": 71
+        }
+      }
+    },
+    {
+      "id": "q550d7f69bb9d",
+      "scores": {
+        "history": {
+          "logits": [
+            24.875,
+            13.375
+          ],
+          "ranks": [
+            1,
+            15
+          ],
+          "tokens": 33
+        },
+        "note": {
+          "logits": [
+            24.875,
+            13.4375
+          ],
+          "ranks": [
+            1,
+            15
+          ],
+          "tokens": 33
+        }
+      }
+    },
+    {
+      "id": "q0acf8648c25e",
+      "scores": {
+        "history": {
+          "logits": [
+            24.25,
+            16.875
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 503
+        },
+        "note": {
+          "logits": [
+            25.625,
+            14.25
+          ],
+          "ranks": [
+            1,
+            11
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q1d1e86c14ae6",
+      "scores": {
+        "history": {
+          "logits": [
+            16.875,
+            23.375
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 510
+        },
+        "note": {
+          "logits": [
+            17.625,
+            25.125
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "qa274a096c548",
+      "scores": {
+        "history": {
+          "logits": [
+            14.8125,
+            24.125
+          ],
+          "ranks": [
+            7,
+            1
+          ],
+          "tokens": 33
+        },
+        "note": {
+          "logits": [
+            14.875,
+            24.125
+          ],
+          "ranks": [
+            7,
+            1
+          ],
+          "tokens": 33
+        }
+      }
+    },
+    {
+      "id": "qe587ac2202f8",
+      "scores": {
+        "history": {
+          "logits": [
+            17.75,
+            22.5
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 519
+        },
+        "note": {
+          "logits": [
+            22.375,
+            21.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 74
+        }
+      }
+    },
+    {
+      "id": "qe24fc108dcac",
+      "scores": {
+        "history": {
+          "logits": [
+            23.25,
+            20.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "note": {
+          "logits": [
+            23.125,
+            20.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        }
+      }
+    },
+    {
+      "id": "qa7d2a5c1a029",
+      "scores": {
+        "history": {
+          "logits": [
+            15.75,
+            23.125
+          ],
+          "ranks": [
+            5,
+            1
+          ],
+          "tokens": 510
+        },
+        "note": {
+          "logits": [
+            16.75,
+            24.125
+          ],
+          "ranks": [
+            4,
+            1
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q2fd220f0faa8",
+      "scores": {
+        "history": {
+          "logits": [
+            22.875,
+            20.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "note": {
+          "logits": [
+            22.875,
+            20.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        }
+      }
+    },
+    {
+      "id": "qb8e3a253fc16",
+      "scores": {
+        "history": {
+          "logits": [
+            22.75,
+            19.5
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 519
+        },
+        "note": {
+          "logits": [
+            23.375,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 74
+        }
+      }
+    },
+    {
+      "id": "qdf44f5ca4855",
+      "scores": {
+        "history": {
+          "logits": [
+            14.75,
+            24.0
+          ],
+          "ranks": [
+            7,
+            1
+          ],
+          "tokens": 33
+        },
+        "note": {
+          "logits": [
+            14.75,
+            23.875
+          ],
+          "ranks": [
+            7,
+            1
+          ],
+          "tokens": 33
+        }
+      }
+    },
+    {
+      "id": "q897858401f97",
+      "scores": {
+        "history": {
+          "logits": [
+            16.125,
+            22.75
+          ],
+          "ranks": [
+            4,
+            1
+          ],
+          "tokens": 509
+        },
+        "note": {
+          "logits": [
+            22.625,
+            21.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 72
+        }
+      }
+    },
+    {
+      "id": "q337541cf1dbf",
+      "scores": {
+        "history": {
+          "logits": [
+            15.75,
+            23.75
+          ],
+          "ranks": [
+            6,
+            1
+          ],
+          "tokens": 493
+        },
+        "note": {
+          "logits": [
+            17.625,
+            24.25
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 71
+        }
+      }
+    },
+    {
+      "id": "qf19d532d25ff",
+      "scores": {
+        "history": {
+          "logits": [
+            16.5,
+            24.375
+          ],
+          "ranks": [
+            4,
+            1
+          ],
+          "tokens": 518
+        },
+        "note": {
+          "logits": [
+            19.375,
+            24.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "qd834b213cb6b",
+      "scores": {
+        "history": {
+          "logits": [
+            15.375,
+            23.5
+          ],
+          "ranks": [
+            6,
+            1
+          ],
+          "tokens": 503
+        },
+        "note": {
+          "logits": [
+            18.125,
+            23.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q7f7b24729d92",
+      "scores": {
+        "history": {
+          "logits": [
+            24.125,
+            16.125
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 510
+        },
+        "note": {
+          "logits": [
+            25.875,
+            14.3125
+          ],
+          "ranks": [
+            1,
+            13
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q737972baa04d",
+      "scores": {
+        "history": {
+          "logits": [
+            24.5,
+            16.75
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 481
+        },
+        "note": {
+          "logits": [
+            24.0,
+            17.625
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 68
+        }
+      }
+    },
+    {
+      "id": "qedf4dea8e486",
+      "scores": {
+        "history": {
+          "logits": [
+            18.25,
+            22.0
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 519
+        },
+        "note": {
+          "logits": [
+            22.875,
+            19.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 74
+        }
+      }
+    },
+    {
+      "id": "q5276ce73bc0f",
+      "scores": {
+        "history": {
+          "logits": [
+            24.125,
+            16.5
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 502
+        },
+        "note": {
+          "logits": [
+            24.375,
+            16.125
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 72
+        }
+      }
+    },
+    {
+      "id": "qdd0d6aa0ef6a",
+      "scores": {
+        "history": {
+          "logits": [
+            15.5,
+            22.375
+          ],
+          "ranks": [
+            5,
+            1
+          ],
+          "tokens": 509
+        },
+        "note": {
+          "logits": [
+            21.625,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 72
+        }
+      }
+    },
+    {
+      "id": "q465ff5c680f3",
+      "scores": {
+        "history": {
+          "logits": [
+            24.25,
+            18.25
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 481
+        },
+        "note": {
+          "logits": [
+            24.75,
+            16.875
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 68
+        }
+      }
+    },
+    {
+      "id": "q36d3d8518eb4",
+      "scores": {
+        "history": {
+          "logits": [
+            25.125,
+            16.875
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 518
+        },
+        "note": {
+          "logits": [
+            25.875,
+            14.4375
+          ],
+          "ranks": [
+            1,
+            10
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q58870951d12f",
+      "scores": {
+        "history": {
+          "logits": [
+            16.5,
+            23.625
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 503
+        },
+        "note": {
+          "logits": [
+            20.875,
+            23.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "q072ad56b7947",
+      "scores": {
+        "history": {
+          "logits": [
+            23.375,
+            16.75
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 509
+        },
+        "note": {
+          "logits": [
+            24.5,
+            17.625
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 72
+        }
+      }
+    },
+    {
+      "id": "qac265cac9847",
+      "scores": {
+        "history": {
+          "logits": [
+            16.25,
+            23.625
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 481
+        },
+        "note": {
+          "logits": [
+            22.75,
+            21.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 68
+        }
+      }
+    },
+    {
+      "id": "q360d6dd35686",
+      "scores": {
+        "history": {
+          "logits": [
+            20.0,
+            23.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "note": {
+          "logits": [
+            20.0,
+            23.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        }
+      }
+    },
+    {
+      "id": "qf6fa7b0e4fae",
+      "scores": {
+        "history": {
+          "logits": [
+            18.0,
+            22.875
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 502
+        },
+        "note": {
+          "logits": [
+            19.5,
+            23.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 72
+        }
+      }
+    },
+    {
+      "id": "qf804c89d13bf",
+      "scores": {
+        "history": {
+          "logits": [
+            24.0,
+            16.75
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 510
+        },
+        "note": {
+          "logits": [
+            25.75,
+            13.5
+          ],
+          "ranks": [
+            1,
+            17
+          ],
+          "tokens": 73
+        }
+      }
+    },
+    {
+      "id": "qc747b546fcd9",
+      "scores": {
+        "history": {
+          "logits": [
+            16.375,
+            24.125
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 481
+        },
+        "note": {
+          "logits": [
+            21.625,
+            22.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 68
+        }
+      }
+    }
+  ],
+  "neural": [
+    {
+      "id": "q241249118c45",
+      "scores": {
+        "after_a": {
+          "logits": [
+            16.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "disabled": {
+          "logits": [
+            17.125,
+            23.375
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            17.125,
+            23.375
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            16.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            16.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            16.625,
+            18.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "swap": {
+          "logits": [
+            16.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "qab5180017c74",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.875,
+            20.875
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 55
+        },
+        "disabled": {
+          "logits": [
+            22.75,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.75,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.5,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.75,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.0,
+            21.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "swap": {
+          "logits": [
+            20.5,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "q3c050c579b63",
+      "scores": {
+        "after_a": {
+          "logits": [
+            16.75,
+            19.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "disabled": {
+          "logits": [
+            17.25,
+            23.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            17.25,
+            23.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            15.9375,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            15.9375,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            15.8125,
+            19.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "swap": {
+          "logits": [
+            15.9375,
+            19.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "q5b03393700ce",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "disabled": {
+          "logits": [
+            24.625,
+            16.25
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            24.625,
+            16.25
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "swap": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "q465c66d1130c",
+      "scores": {
+        "after_a": {
+          "logits": [
+            16.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "disabled": {
+          "logits": [
+            17.25,
+            23.5
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            17.25,
+            23.5
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            16.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            16.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            16.625,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "swap": {
+          "logits": [
+            16.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "q7ff1f7a04a13",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.125,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "disabled": {
+          "logits": [
+            21.5,
+            21.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            21.5,
+            21.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            19.375,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            19.625,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            19.25,
+            21.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "swap": {
+          "logits": [
+            20.375,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "qb596ba761baf",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.375,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "disabled": {
+          "logits": [
+            20.0,
+            23.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "native": {
+          "logits": [
+            20.0,
+            23.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "plain": {
+          "logits": [
+            18.875,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "protected": {
+          "logits": [
+            18.875,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "swap": {
+          "logits": [
+            18.875,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        }
+      }
+    },
+    {
+      "id": "qc49d2750a807",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "disabled": {
+          "logits": [
+            21.625,
+            22.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            21.625,
+            22.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "swap": {
+          "logits": [
+            20.75,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "q3e3d8c59dd19",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.25,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "disabled": {
+          "logits": [
+            24.625,
+            13.5
+          ],
+          "ranks": [
+            1,
+            11
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.625,
+            13.5
+          ],
+          "ranks": [
+            1,
+            11
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.25,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.25,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.25,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "swap": {
+          "logits": [
+            17.25,
+            17.25
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "q48efcb6af924",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.75,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "disabled": {
+          "logits": [
+            22.625,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.625,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.375,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.5,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            20.625,
+            21.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "swap": {
+          "logits": [
+            20.75,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "q72caa486d954",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.5,
+            14.25
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        },
+        "disabled": {
+          "logits": [
+            24.875,
+            13.375
+          ],
+          "ranks": [
+            1,
+            15
+          ],
+          "tokens": 33
+        },
+        "native": {
+          "logits": [
+            24.875,
+            13.375
+          ],
+          "ranks": [
+            1,
+            15
+          ],
+          "tokens": 33
+        },
+        "plain": {
+          "logits": [
+            22.0,
+            14.5
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        },
+        "protected": {
+          "logits": [
+            22.0,
+            14.5
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        },
+        "shuffled": {
+          "logits": [
+            22.125,
+            14.5
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        },
+        "swap": {
+          "logits": [
+            22.0,
+            14.5
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        }
+      }
+    },
+    {
+      "id": "qca97eb6fa1c1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.875,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "disabled": {
+          "logits": [
+            24.125,
+            16.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            24.125,
+            16.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            21.875,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            21.875,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            21.875,
+            19.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "swap": {
+          "logits": [
+            21.875,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "q550d7f69bb9d",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.125,
+            14.5
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        },
+        "disabled": {
+          "logits": [
+            24.875,
+            13.4375
+          ],
+          "ranks": [
+            1,
+            15
+          ],
+          "tokens": 33
+        },
+        "native": {
+          "logits": [
+            24.875,
+            13.4375
+          ],
+          "ranks": [
+            1,
+            15
+          ],
+          "tokens": 33
+        },
+        "plain": {
+          "logits": [
+            21.125,
+            14.5
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        },
+        "protected": {
+          "logits": [
+            21.125,
+            14.5
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        },
+        "shuffled": {
+          "logits": [
+            21.0,
+            14.5
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 33
+        },
+        "swap": {
+          "logits": [
+            21.125,
+            14.5
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 33
+        }
+      }
+    },
+    {
+      "id": "q0acf8648c25e",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.5,
+            20.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "disabled": {
+          "logits": [
+            23.75,
+            17.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            23.75,
+            17.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.875,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            21.125,
+            20.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.25,
+            21.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "swap": {
+          "logits": [
+            21.25,
+            21.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "q1d1e86c14ae6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            16.75,
+            19.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "disabled": {
+          "logits": [
+            17.5,
+            24.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            17.5,
+            24.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            15.9375,
+            19.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            15.9375,
+            19.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            15.8125,
+            19.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "swap": {
+          "logits": [
+            15.9375,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "qa274a096c548",
+      "scores": {
+        "after_a": {
+          "logits": [
+            15.125,
+            22.75
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 33
+        },
+        "disabled": {
+          "logits": [
+            14.9375,
+            24.125
+          ],
+          "ranks": [
+            7,
+            1
+          ],
+          "tokens": 33
+        },
+        "native": {
+          "logits": [
+            14.9375,
+            24.125
+          ],
+          "ranks": [
+            7,
+            1
+          ],
+          "tokens": 33
+        },
+        "plain": {
+          "logits": [
+            15.125,
+            22.75
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 33
+        },
+        "protected": {
+          "logits": [
+            15.125,
+            22.75
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 33
+        },
+        "shuffled": {
+          "logits": [
+            15.1875,
+            22.75
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 33
+        },
+        "swap": {
+          "logits": [
+            15.125,
+            22.75
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 33
+        }
+      }
+    },
+    {
+      "id": "qe587ac2202f8",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.625,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "disabled": {
+          "logits": [
+            24.875,
+            12.5625
+          ],
+          "ranks": [
+            1,
+            20
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.875,
+            12.5625
+          ],
+          "ranks": [
+            1,
+            20
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.625,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.625,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.625,
+            15.8125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "swap": {
+          "logits": [
+            17.5,
+            15.9375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "qe24fc108dcac",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.125,
+            20.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "disabled": {
+          "logits": [
+            23.25,
+            20.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "native": {
+          "logits": [
+            23.25,
+            20.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "plain": {
+          "logits": [
+            21.875,
+            21.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "protected": {
+          "logits": [
+            22.0,
+            21.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "shuffled": {
+          "logits": [
+            22.125,
+            21.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "swap": {
+          "logits": [
+            22.0,
+            21.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        }
+      }
+    },
+    {
+      "id": "qa7d2a5c1a029",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.75,
+            18.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "disabled": {
+          "logits": [
+            17.75,
+            23.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            17.75,
+            23.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            19.0,
+            18.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            19.0,
+            18.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.0,
+            19.0
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 56
+        },
+        "swap": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "q2fd220f0faa8",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.75,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "disabled": {
+          "logits": [
+            22.875,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "native": {
+          "logits": [
+            22.875,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "plain": {
+          "logits": [
+            21.75,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "protected": {
+          "logits": [
+            21.75,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "shuffled": {
+          "logits": [
+            21.75,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        },
+        "swap": {
+          "logits": [
+            21.75,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 44
+        }
+      }
+    },
+    {
+      "id": "qb8e3a253fc16",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.375,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "disabled": {
+          "logits": [
+            18.0,
+            23.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            18.0,
+            23.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.375,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.375,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.5,
+            18.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "swap": {
+          "logits": [
+            17.375,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "qdf44f5ca4855",
+      "scores": {
+        "after_a": {
+          "logits": [
+            14.3125,
+            23.0
+          ],
+          "ranks": [
+            8,
+            1
+          ],
+          "tokens": 33
+        },
+        "disabled": {
+          "logits": [
+            14.8125,
+            24.0
+          ],
+          "ranks": [
+            7,
+            1
+          ],
+          "tokens": 33
+        },
+        "native": {
+          "logits": [
+            14.8125,
+            24.0
+          ],
+          "ranks": [
+            7,
+            1
+          ],
+          "tokens": 33
+        },
+        "plain": {
+          "logits": [
+            14.0,
+            23.0
+          ],
+          "ranks": [
+            8,
+            1
+          ],
+          "tokens": 33
+        },
+        "protected": {
+          "logits": [
+            14.1875,
+            23.0
+          ],
+          "ranks": [
+            8,
+            1
+          ],
+          "tokens": 33
+        },
+        "shuffled": {
+          "logits": [
+            13.875,
+            23.375
+          ],
+          "ranks": [
+            9,
+            1
+          ],
+          "tokens": 33
+        },
+        "swap": {
+          "logits": [
+            14.1875,
+            23.0
+          ],
+          "ranks": [
+            8,
+            1
+          ],
+          "tokens": 33
+        }
+      }
+    },
+    {
+      "id": "q897858401f97",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.75,
+            17.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "disabled": {
+          "logits": [
+            24.625,
+            13.5
+          ],
+          "ranks": [
+            1,
+            13
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            24.625,
+            13.5
+          ],
+          "ranks": [
+            1,
+            13
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.75,
+            18.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.75,
+            18.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            18.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "swap": {
+          "logits": [
+            18.875,
+            18.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "q337541cf1dbf",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.125,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "disabled": {
+          "logits": [
+            20.25,
+            22.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            20.25,
+            22.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            20.125,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            20.125,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            20.125,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "swap": {
+          "logits": [
+            20.5,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "qf19d532d25ff",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.375,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "disabled": {
+          "logits": [
+            18.0,
+            23.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            18.0,
+            23.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.375,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.375,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.5,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "swap": {
+          "logits": [
+            17.375,
+            18.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "qd834b213cb6b",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.875,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "disabled": {
+          "logits": [
+            21.5,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            21.5,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            19.375,
+            21.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            19.625,
+            21.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            19.375,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "swap": {
+          "logits": [
+            19.75,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "q7f7b24729d92",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.125,
+            15.4375
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 56
+        },
+        "disabled": {
+          "logits": [
+            24.875,
+            15.375
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            24.875,
+            15.375
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            19.5,
+            16.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            19.5,
+            16.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.5,
+            16.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "swap": {
+          "logits": [
+            19.5,
+            16.0
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "q737972baa04d",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.5,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "disabled": {
+          "logits": [
+            21.0,
+            22.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            21.0,
+            22.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            20.5,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            20.5,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            20.5,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "swap": {
+          "logits": [
+            20.125,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "qedf4dea8e486",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.25,
+            17.25
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 57
+        },
+        "disabled": {
+          "logits": [
+            24.75,
+            13.8125
+          ],
+          "ranks": [
+            1,
+            12
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.75,
+            13.8125
+          ],
+          "ranks": [
+            1,
+            12
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.25,
+            17.25
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.25,
+            17.25
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.375,
+            17.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "swap": {
+          "logits": [
+            17.25,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "q5276ce73bc0f",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.0,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "disabled": {
+          "logits": [
+            21.625,
+            21.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            21.625,
+            21.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            19.5,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            19.75,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            19.625,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "swap": {
+          "logits": [
+            19.625,
+            21.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "qdd0d6aa0ef6a",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.25,
+            15.5
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 56
+        },
+        "disabled": {
+          "logits": [
+            24.875,
+            15.125
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            24.875,
+            15.125
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            19.5,
+            16.0
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            19.5,
+            16.0
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.5,
+            16.0
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 56
+        },
+        "swap": {
+          "logits": [
+            19.5,
+            16.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "q465ff5c680f3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.75,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "disabled": {
+          "logits": [
+            21.75,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            21.75,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            20.75,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            20.75,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            20.625,
+            20.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "swap": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "q36d3d8518eb4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.5,
+            15.9375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "disabled": {
+          "logits": [
+            24.875,
+            12.625
+          ],
+          "ranks": [
+            1,
+            19
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.875,
+            12.625
+          ],
+          "ranks": [
+            1,
+            19
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.5,
+            15.9375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.5,
+            15.9375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.625,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "swap": {
+          "logits": [
+            17.625,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "q58870951d12f",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.75,
+            20.75
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 55
+        },
+        "disabled": {
+          "logits": [
+            22.375,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.375,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.125,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.375,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            20.25,
+            21.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "swap": {
+          "logits": [
+            19.625,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "q072ad56b7947",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.625,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "disabled": {
+          "logits": [
+            17.5,
+            23.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            17.5,
+            23.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            18.875
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 56
+        },
+        "swap": {
+          "logits": [
+            19.0,
+            18.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "qac265cac9847",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.875,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "disabled": {
+          "logits": [
+            24.0,
+            16.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            24.0,
+            16.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            21.875,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            21.875,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            21.875,
+            19.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "swap": {
+          "logits": [
+            21.875,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "q360d6dd35686",
+      "scores": {
+        "after_a": {
+          "logits": [
+            18.875,
+            20.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "disabled": {
+          "logits": [
+            20.0,
+            23.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "native": {
+          "logits": [
+            20.0,
+            23.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "plain": {
+          "logits": [
+            18.875,
+            20.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "protected": {
+          "logits": [
+            18.875,
+            20.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "shuffled": {
+          "logits": [
+            19.0,
+            20.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        },
+        "swap": {
+          "logits": [
+            18.875,
+            20.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 44
+        }
+      }
+    },
+    {
+      "id": "qf6fa7b0e4fae",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.5,
+            20.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "disabled": {
+          "logits": [
+            24.0,
+            17.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            24.0,
+            17.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.875,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            21.25,
+            21.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.25,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "swap": {
+          "logits": [
+            21.125,
+            20.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "qf804c89d13bf",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.75,
+            17.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "disabled": {
+          "logits": [
+            24.75,
+            13.9375
+          ],
+          "ranks": [
+            1,
+            12
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            24.75,
+            13.9375
+          ],
+          "ranks": [
+            1,
+            12
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.875,
+            18.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.875,
+            18.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.0,
+            18.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "swap": {
+          "logits": [
+            18.875,
+            18.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "qc747b546fcd9",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "disabled": {
+          "logits": [
+            24.75,
+            16.375
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            24.75,
+            16.375
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            22.5,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "swap": {
+          "logits": [
+            22.375,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        }
+      }
+    }
+  ],
+  "practice": [
+    {
+      "id": "p32-0-0",
+      "scores": {
+        "after_a": {
+          "logits": [
+            16.875,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            16.5,
+            24.125
+          ],
+          "ranks": [
+            4,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            16.875,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            16.875,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.0,
+            17.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-0-0",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.875,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            21.25,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            19.125,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            19.5,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-0-0",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.875,
+            17.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            24.75,
+            12.75
+          ],
+          "ranks": [
+            1,
+            20
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            19.0,
+            18.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            19.0,
+            18.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.0,
+            18.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-0-0",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.25,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            24.625,
+            16.25
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            22.25,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            22.25,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            22.25,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "p32-0-1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.375,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.75,
+            12.75
+          ],
+          "ranks": [
+            1,
+            17
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.375,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.375,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.375,
+            15.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-0-1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.5,
+            21.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            19.375,
+            23.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            16.875,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            17.125,
+            21.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            16.5,
+            22.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-0-1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.625,
+            19.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            22.875,
+            20.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.625,
+            19.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.625,
+            19.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.625,
+            19.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-0-1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.25,
+            19.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            24.625,
+            15.75
+          ],
+          "ranks": [
+            1,
+            7
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            22.25,
+            19.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            22.25,
+            19.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            22.25,
+            19.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "p32-0-2",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.5,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.625,
+            13.75
+          ],
+          "ranks": [
+            1,
+            11
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.5,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.5,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.5,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-0-2",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.25,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.0,
+            21.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.0,
+            21.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.125,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            20.125,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-0-2",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.375,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            20.375,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-0-2",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            21.5,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            20.625,
+            20.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "p32-0-3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            16.25,
+            18.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            17.125,
+            23.625
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            16.25,
+            18.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            16.25,
+            18.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            16.5,
+            18.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-0-3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.875,
+            20.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            24.375,
+            16.375
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            21.25,
+            21.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            21.625,
+            21.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.625,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-0-3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.375,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            17.0,
+            23.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.75,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.75,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.75,
+            18.75
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-0-3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            21.625,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            20.625,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "p32-0-4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            18.0,
+            18.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            21.75,
+            21.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            18.0,
+            18.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            18.0,
+            18.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            18.0,
+            18.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-0-4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.875,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.5,
+            21.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.5,
+            21.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.625,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            20.875,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-0-4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.375,
+            18.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            18.25,
+            23.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.875,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.875,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-0-4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.875,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            21.625,
+            22.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            20.875,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            20.875,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            20.875,
+            20.875
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "p32-0-5",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.875,
+            17.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            23.625,
+            16.875
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.875,
+            17.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.875,
+            17.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.875,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-0-5",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.125,
+            19.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            24.875,
+            14.625
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            21.625,
+            21.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            22.0,
+            20.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            22.125,
+            21.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-0-5",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.625,
+            17.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            25.0,
+            13.0625
+          ],
+          "ranks": [
+            1,
+            15
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.75,
+            18.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.75,
+            18.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            18.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-0-5",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.0,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            22.0,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            21.0,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            21.0,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            21.0,
+            20.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "p32-0-6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.25,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.5,
+            13.5
+          ],
+          "ranks": [
+            1,
+            12
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.25,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.25,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.25,
+            17.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-0-6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.875,
+            19.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            24.5,
+            15.8125
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            21.25,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            21.625,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.75,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-0-6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.625,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            25.125,
+            12.6875
+          ],
+          "ranks": [
+            1,
+            22
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.75,
+            18.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.75,
+            18.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            18.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-0-6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.5,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            23.0,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            21.5,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            21.5,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            21.375,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "p32-0-7",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.0,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            16.75,
+            24.125
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.0,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.0,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.125,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-0-7",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.875,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.875,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.5,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.75,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.0,
+            21.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-0-7",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.625,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            18.5,
+            22.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            19.0,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            19.0,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.0,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-0-7",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.625,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "native": {
+          "logits": [
+            23.5,
+            18.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "plain": {
+          "logits": [
+            21.625,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "protected": {
+          "logits": [
+            21.625,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        },
+        "shuffled": {
+          "logits": [
+            21.5,
+            19.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 53
+        }
+      }
+    },
+    {
+      "id": "p32-1-0",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.0,
+            18.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            17.25,
+            23.625
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.0,
+            18.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.0,
+            18.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.25,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-1-0",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.0,
+            19.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            24.875,
+            14.25
+          ],
+          "ranks": [
+            1,
+            9
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            21.5,
+            20.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            21.75,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            22.0,
+            21.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-1-0",
+      "scores": {
+        "after_a": {
+          "logits": [
+            18.75,
+            19.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            20.125,
+            23.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            17.875,
+            19.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            17.875,
+            19.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            17.875,
+            19.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-1-0",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.75,
+            20.75
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            21.625,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            20.75,
+            20.75
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            20.75,
+            20.75
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            20.75,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "p32-1-1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.0,
+            18.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            17.0,
+            23.625
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.0,
+            18.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.0,
+            18.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.125,
+            17.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-1-1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.375,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.0,
+            21.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            19.625,
+            21.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.0,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            19.75,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-1-1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.125,
+            15.5625
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            24.625,
+            15.5625
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            19.375,
+            16.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            19.375,
+            16.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.5,
+            16.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-1-1",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.25,
+            19.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            24.375,
+            16.125
+          ],
+          "ranks": [
+            1,
+            5
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            22.25,
+            19.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            22.25,
+            19.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            22.125,
+            19.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "p32-1-2",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.375,
+            15.8125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.875,
+            12.75
+          ],
+          "ranks": [
+            1,
+            19
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.375,
+            15.8125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.375,
+            15.8125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.375,
+            15.8125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-1-2",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.625,
+            19.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            23.875,
+            16.375
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            21.25,
+            20.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            21.5,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.875,
+            21.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-1-2",
+      "scores": {
+        "after_a": {
+          "logits": [
+            18.5,
+            19.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            20.375,
+            22.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            17.75,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            17.75,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            17.75,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-1-2",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.75,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            23.625,
+            18.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            21.75,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            21.75,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            21.75,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "p32-1-3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            18.0,
+            18.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            22.0,
+            21.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            18.0,
+            18.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            18.0,
+            18.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            18.0,
+            18.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-1-3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.0,
+            20.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.875,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.375,
+            21.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.625,
+            21.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            20.5,
+            21.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-1-3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.5,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            20.875,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            19.0,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            19.0,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.0,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-1-3",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.875,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            20.5,
+            22.75
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            19.875,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            19.875,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            19.875,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "p32-1-4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.25,
+            17.25
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.625,
+            13.9375
+          ],
+          "ranks": [
+            1,
+            11
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.25,
+            17.25
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.25,
+            17.25
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.25,
+            17.25
+          ],
+          "ranks": [
+            1,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-1-4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.75,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            24.25,
+            16.125
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            21.125,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            21.5,
+            20.875
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.625,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-1-4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.75,
+            17.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            25.25,
+            13.1875
+          ],
+          "ranks": [
+            1,
+            14
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.875,
+            18.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.875,
+            18.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            18.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-1-4",
+      "scores": {
+        "after_a": {
+          "logits": [
+            22.875,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            25.125,
+            16.375
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            22.875,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            22.875,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            22.75,
+            19.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "p32-1-5",
+      "scores": {
+        "after_a": {
+          "logits": [
+            16.5,
+            18.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            17.5,
+            23.75
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            16.5,
+            18.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            16.5,
+            18.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            16.75,
+            18.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-1-5",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.5,
+            19.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            23.75,
+            16.25
+          ],
+          "ranks": [
+            1,
+            4
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            21.125,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            21.375,
+            20.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            21.75,
+            21.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-1-5",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.625,
+            19.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            22.875,
+            20.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.75,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.75,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            19.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-1-5",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.75,
+            20.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            21.625,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            20.75,
+            20.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            20.75,
+            20.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            20.75,
+            20.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "p32-1-6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.5,
+            17.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            24.875,
+            13.625
+          ],
+          "ranks": [
+            1,
+            12
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.5,
+            17.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.5,
+            17.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.5,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-1-6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.625,
+            21.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            22.25,
+            21.5
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            20.125,
+            21.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            20.375,
+            21.5
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            20.375,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-1-6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.25,
+            15.625
+          ],
+          "ranks": [
+            1,
+            3
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            24.75,
+            15.5625
+          ],
+          "ranks": [
+            1,
+            6
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            19.5,
+            16.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            19.5,
+            16.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            19.5,
+            16.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-1-6",
+      "scores": {
+        "after_a": {
+          "logits": [
+            20.75,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            21.75,
+            22.125
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            20.75,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            20.75,
+            21.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            20.75,
+            20.875
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 54
+        }
+      }
+    },
+    {
+      "id": "p32-1-7",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.875,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "native": {
+          "logits": [
+            23.5,
+            17.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "plain": {
+          "logits": [
+            17.875,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "protected": {
+          "logits": [
+            17.875,
+            17.375
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        },
+        "shuffled": {
+          "logits": [
+            17.75,
+            17.25
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 57
+        }
+      }
+    },
+    {
+      "id": "p33-1-7",
+      "scores": {
+        "after_a": {
+          "logits": [
+            17.0,
+            22.0
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "native": {
+          "logits": [
+            18.875,
+            23.375
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "plain": {
+          "logits": [
+            16.25,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "protected": {
+          "logits": [
+            16.625,
+            22.25
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 55
+        },
+        "shuffled": {
+          "logits": [
+            15.8125,
+            22.875
+          ],
+          "ranks": [
+            3,
+            1
+          ],
+          "tokens": 55
+        }
+      }
+    },
+    {
+      "id": "p34-1-7",
+      "scores": {
+        "after_a": {
+          "logits": [
+            19.5,
+            18.625
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "native": {
+          "logits": [
+            18.0,
+            22.625
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "tokens": 56
+        },
+        "plain": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "protected": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        },
+        "shuffled": {
+          "logits": [
+            18.875,
+            18.75
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "id": "p35-1-7",
+      "scores": {
+        "after_a": {
+          "logits": [
+            21.375,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "native": {
+          "logits": [
+            23.0,
+            20.125
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "plain": {
+          "logits": [
+            21.375,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "protected": {
+          "logits": [
+            21.375,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        },
+        "shuffled": {
+          "logits": [
+            21.375,
+            20.0
+          ],
+          "ranks": [
+            1,
+            2
+          ],
+          "tokens": 54
+        }
+      }
+    }
+  ]
+}

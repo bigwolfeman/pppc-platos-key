@@ -1,6 +1,6 @@
 # Experiment: Persistent activation corrections
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-13
 Owner: PPPC home · post-reset neural transfer
@@ -48,3 +48,15 @@ One frozen `Qwen/Qwen3.5-9B` revision `c202236235762e1c871ad0ccb60c8ee5ba337b9a`
 Hold out two switch/stay pairs per project (128 pairs, 256 decisions), plus 64 unrelated queries with explicit instructions. Compare protected after B versus native on complete pairs; both answers must be right. Retention measures losses on A between the common A checkpoint and each final branch. Preserve all streams and report corrections, losses, abstentions, time and memory. Paired percentile intervals across 32 whole families, 10,000 draws at seed 0. A positive lower endpoint supports the registered main prediction, an upper endpoint below zero contradicts it, otherwise inconclusive. Require additional separation from shuffled training for a claim of correct project association. No deployment on any observed retention harm.
 
 Engineering gates: independent checker, prompts and single-token continuations disjoint where required, no truncation. A dry run on tiny random dense and hybrid models. On the single authorized L40S run first exercise four disjoint smoke streams. Explicit-rule smoke must produce both labels and beat always-first on the balanced paired-task decisions scored singly. Require actual loss reduction, finite bounded updates, checkpoint save/resume, matching reload and native rollback, frozen parent, memory and time headroom. Quarantine a broken run. Freeze writer output before sending test prompts. Separate processes for the neural reader and reference text. No test rewards in either process. No additional seeds, no retries, no model API, no W&B; one machine for at most 60 minutes and $2.35. This is a pilot, not a deployment or a full benchmark.
+
+## Results
+
+[Registered scores, retention counts, controls and reproducibility](../results/2026-12-13-persistent-activation-corrections/summary.md). Protected final 42/128 pairs vs native 53/128, 2 gained and 13 lost. Plain 36, shuffled 41, compact verified rule 100, full practice plus rule 125. The A-only checkpoint solved 18/64 A pairs vs native 17. Following B, protected lost 5/53 initially correct A singles, plain lost 9/53. The frozen parent and all diagnostic outputs survived the restart gates. There is no deployment.
+
+## Verdict
+
+not supported: −8.59 percentage points [−14.84, −2.34] for protected vs native, paired over 32 independent streams. The registered comparison goes the wrong way. Neither secondary resolves: vs shuffled +0.78 [0.00, 2.34], and protection minus plain A-loss rate −7.55 [−17.24, 2.00]. This is one configuration, seed and synthetic two-project grammar, not a rejection of all neural sidecars or evidence that parent weights must change.
+
+## Updated hypothesis
+
+Changing a shared answer preference may be easier than binding an observed property to a project identity. The first project's practice fit already failed to transfer reliably before B, so better protection alone is insufficient. Inspect paired score changes under a name exchange, then test project-sensitive updates on fresh held-out conflicts against an equal-budget ordinary gradient. Do not deploy or retune on this cohort.

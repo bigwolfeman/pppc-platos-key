@@ -1,0 +1,6082 @@
+[
+  {
+    "family": 0,
+    "gold": 1,
+    "id": "q4d3dd95bd7e5",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 0,
+    "gold": 0,
+    "id": "qafa5f32a552d",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 0,
+    "gold": 1,
+    "id": "qf9e4df4e2aa9",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 0,
+    "gold": 0,
+    "id": "qa711afadb173",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 0,
+    "gold": 1,
+    "id": "q12184025fead",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 0,
+    "gold": 1,
+    "id": "qde01d9b2bf0a",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 0,
+    "gold": 0,
+    "id": "q952d7cecd0a0",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 0,
+    "gold": 1,
+    "id": "q4f4eb8479297",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 0,
+    "gold": 0,
+    "id": "q6e717553a32a",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 0,
+    "gold": 0,
+    "id": "qb1a4b33f8e4a",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 1,
+    "gold": 0,
+    "id": "q4618fcaa2694",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 1,
+    "gold": 1,
+    "id": "qadf3bf3e2925",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 1,
+    "gold": 1,
+    "id": "q339be8b25790",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 1,
+    "gold": 0,
+    "id": "q0ddfafaad99b",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 1,
+    "gold": 1,
+    "id": "qc9c047771402",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 1,
+    "gold": 1,
+    "id": "qab079848a9f4",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 1,
+    "gold": 1,
+    "id": "q6bba55f4ee2b",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 1,
+    "gold": 0,
+    "id": "q40368a88794c",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 1,
+    "gold": 0,
+    "id": "qb0fce9bc4f10",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 1,
+    "gold": 0,
+    "id": "qe2c54e45d3b6",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 2,
+    "gold": 0,
+    "id": "qc41b6afa5deb",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 2,
+    "gold": 0,
+    "id": "q5dc3d3618eec",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 2,
+    "gold": 1,
+    "id": "q3d746e1c797c",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 2,
+    "gold": 0,
+    "id": "q012e898ce91a",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 2,
+    "gold": 0,
+    "id": "qb5e83e655c26",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 2,
+    "gold": 1,
+    "id": "qfb05b852092f",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 2,
+    "gold": 1,
+    "id": "q43f61d32c27a",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 2,
+    "gold": 1,
+    "id": "qd71b864ec331",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 2,
+    "gold": 0,
+    "id": "qbc59b5423217",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 2,
+    "gold": 1,
+    "id": "qb852dc04d67b",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 3,
+    "gold": 0,
+    "id": "qd6d8f5890146",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 3,
+    "gold": 1,
+    "id": "q0a9c8a965ee3",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 3,
+    "gold": 1,
+    "id": "q1bc93251ee82",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 3,
+    "gold": 0,
+    "id": "q75ffa1203244",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 3,
+    "gold": 0,
+    "id": "qc2d09cbd9207",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 3,
+    "gold": 1,
+    "id": "qb48cfa288193",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 3,
+    "gold": 1,
+    "id": "q5b51a96339ac",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 3,
+    "gold": 0,
+    "id": "q48f8c22e8843",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 3,
+    "gold": 1,
+    "id": "q8879099206c1",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 3,
+    "gold": 0,
+    "id": "q00d186ae522d",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 4,
+    "gold": 1,
+    "id": "q1a542ef06c25",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 4,
+    "gold": 1,
+    "id": "q726a918d23da",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 4,
+    "gold": 1,
+    "id": "qcbb2ea34e88a",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 4,
+    "gold": 1,
+    "id": "qdbd1dd6269e1",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 4,
+    "gold": 0,
+    "id": "q8702c53a99cc",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 4,
+    "gold": 0,
+    "id": "q29f080afd26d",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 4,
+    "gold": 0,
+    "id": "q20d8f6e9f612",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 4,
+    "gold": 0,
+    "id": "q286e229e7e84",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 4,
+    "gold": 0,
+    "id": "q3872a28e5e15",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 4,
+    "gold": 1,
+    "id": "qc4d865e1cf2b",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 5,
+    "gold": 1,
+    "id": "q78da2e8c689a",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 5,
+    "gold": 0,
+    "id": "q21588b2aaf15",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 5,
+    "gold": 0,
+    "id": "qb46b78b96481",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 5,
+    "gold": 1,
+    "id": "qddc26f9284c8",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 5,
+    "gold": 0,
+    "id": "qb86a16841481",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 5,
+    "gold": 0,
+    "id": "q61b8c5be8d78",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 1,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 5,
+    "gold": 0,
+    "id": "qeea943ba0517",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 5,
+    "gold": 1,
+    "id": "q2bc204657159",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 5,
+    "gold": 1,
+    "id": "qcb7ca7dd96f6",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 5,
+    "gold": 1,
+    "id": "q2330b89d115b",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 6,
+    "gold": 0,
+    "id": "q27e58a8f65ca",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 6,
+    "gold": 1,
+    "id": "q1402eb35f15a",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 6,
+    "gold": 0,
+    "id": "qac74f965449e",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 6,
+    "gold": 1,
+    "id": "q23b53529f7ad",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 6,
+    "gold": 0,
+    "id": "qeea5bb84bf37",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 6,
+    "gold": 1,
+    "id": "q5a7025480726",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 6,
+    "gold": 0,
+    "id": "q690346c83e25",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 6,
+    "gold": 1,
+    "id": "q13e36bcedf54",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 6,
+    "gold": 1,
+    "id": "qa4d7fb0d1e9e",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 6,
+    "gold": 0,
+    "id": "q0c5cde7c18f1",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 7,
+    "gold": 0,
+    "id": "q9b09912a7d18",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 7,
+    "gold": 1,
+    "id": "qdb4c78b1efc0",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 7,
+    "gold": 1,
+    "id": "qab5fcf62da82",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 7,
+    "gold": 0,
+    "id": "q3f42b5d1203e",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 7,
+    "gold": 1,
+    "id": "q44aa3d91100b",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 7,
+    "gold": 0,
+    "id": "q3dacb4f43e7b",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 7,
+    "gold": 1,
+    "id": "qcb3a8f96af29",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 7,
+    "gold": 1,
+    "id": "q3c934ac10564",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 7,
+    "gold": 0,
+    "id": "q54b9d9a02670",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 7,
+    "gold": 0,
+    "id": "qe1efc97ff3e5",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 8,
+    "gold": 1,
+    "id": "q7a6b608cef69",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 8,
+    "gold": 0,
+    "id": "q6eaf6baed541",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 8,
+    "gold": 0,
+    "id": "qabac353e10a1",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 8,
+    "gold": 1,
+    "id": "q1f0be7403bfd",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 8,
+    "gold": 0,
+    "id": "q12f6d871fe47",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 8,
+    "gold": 1,
+    "id": "q68ce93677e56",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 8,
+    "gold": 1,
+    "id": "q68ce5c874817",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 8,
+    "gold": 0,
+    "id": "qfcc16219891f",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 8,
+    "gold": 1,
+    "id": "qd55e6bac2b3b",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 8,
+    "gold": 0,
+    "id": "qa1dce41687eb",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 9,
+    "gold": 0,
+    "id": "q67e2a103df0d",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 9,
+    "gold": 0,
+    "id": "qf3fbd7113dd1",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 9,
+    "gold": 1,
+    "id": "q44a2150e9dce",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 9,
+    "gold": 1,
+    "id": "qe8645da3b1cc",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 9,
+    "gold": 1,
+    "id": "q51eaf0d58ccf",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 9,
+    "gold": 0,
+    "id": "q0353ed4853b1",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 9,
+    "gold": 1,
+    "id": "qc694b3bd1745",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 9,
+    "gold": 0,
+    "id": "q067513cc1533",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 9,
+    "gold": 0,
+    "id": "q406d3f4a6a19",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 9,
+    "gold": 1,
+    "id": "qa7ad968e30ee",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 10,
+    "gold": 1,
+    "id": "q0353bb53f97f",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 10,
+    "gold": 1,
+    "id": "qdffb5cce25a8",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 0,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 10,
+    "gold": 0,
+    "id": "q9feb9e9f2606",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 10,
+    "gold": 1,
+    "id": "q24fb5f746ca7",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 10,
+    "gold": 1,
+    "id": "q75f819c40639",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 10,
+    "gold": 0,
+    "id": "qd82777080343",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 10,
+    "gold": 1,
+    "id": "qe3dabf8432f6",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 10,
+    "gold": 0,
+    "id": "q1a0262beb905",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 0,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 10,
+    "gold": 0,
+    "id": "q0c0b31881fc1",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 10,
+    "gold": 0,
+    "id": "q08cd4b9d0451",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 11,
+    "gold": 0,
+    "id": "q1a62de555dc3",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 11,
+    "gold": 1,
+    "id": "qd883d1af5eb7",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 11,
+    "gold": 1,
+    "id": "q99a549618927",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 11,
+    "gold": 1,
+    "id": "qed0c8b0e3eac",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 11,
+    "gold": 0,
+    "id": "q896ba356d878",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 11,
+    "gold": 1,
+    "id": "qe0a4db773548",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 11,
+    "gold": 1,
+    "id": "q6e52d4d6a94a",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 11,
+    "gold": 0,
+    "id": "qf54028b9e579",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 11,
+    "gold": 0,
+    "id": "q65ad20d3b3cf",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 11,
+    "gold": 0,
+    "id": "q45a54e123a10",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 12,
+    "gold": 1,
+    "id": "qeee22b9ff220",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 12,
+    "gold": 1,
+    "id": "q2ca25d72b134",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 12,
+    "gold": 0,
+    "id": "q00a780298755",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 12,
+    "gold": 1,
+    "id": "q5085afe568e8",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 12,
+    "gold": 1,
+    "id": "q6324a67a7d77",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 12,
+    "gold": 0,
+    "id": "q25aacde84f93",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 12,
+    "gold": 1,
+    "id": "qb419812fafc3",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 12,
+    "gold": 0,
+    "id": "qaf2549147322",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 12,
+    "gold": 0,
+    "id": "q22f033ac8952",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 12,
+    "gold": 0,
+    "id": "qe2b28033552b",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 13,
+    "gold": 1,
+    "id": "q07125ebfb824",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 13,
+    "gold": 1,
+    "id": "q8604273cf39b",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 13,
+    "gold": 1,
+    "id": "q26e4dfe2de45",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 13,
+    "gold": 0,
+    "id": "qc87891b3d710",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 13,
+    "gold": 1,
+    "id": "q4390655ead1f",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 13,
+    "gold": 0,
+    "id": "q7fe5e4a91626",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 13,
+    "gold": 1,
+    "id": "qd8ff1eeb672c",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 13,
+    "gold": 0,
+    "id": "qe4969c4c9f4e",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 13,
+    "gold": 0,
+    "id": "q14f4f89822b8",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 13,
+    "gold": 0,
+    "id": "qa971c409acb8",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 14,
+    "gold": 0,
+    "id": "qd7e2adfaee9f",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 14,
+    "gold": 0,
+    "id": "q11d5d0a97d8c",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 14,
+    "gold": 0,
+    "id": "qf5c299f53b6e",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 14,
+    "gold": 1,
+    "id": "qe4cb612171a5",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 14,
+    "gold": 1,
+    "id": "q35a591c488a2",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 14,
+    "gold": 1,
+    "id": "q80c866a439a1",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 14,
+    "gold": 1,
+    "id": "qf13f594f1296",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 14,
+    "gold": 1,
+    "id": "qd7c3f5c5c5f1",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 14,
+    "gold": 0,
+    "id": "qc6be623a298b",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 14,
+    "gold": 0,
+    "id": "q0f6a06998750",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 15,
+    "gold": 1,
+    "id": "q722012c4e5a9",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 15,
+    "gold": 1,
+    "id": "q0c7e65fa7b4c",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 15,
+    "gold": 1,
+    "id": "qf18e126c0c37",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 15,
+    "gold": 0,
+    "id": "q1d33daf5c9b6",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 15,
+    "gold": 0,
+    "id": "q4edb0a47e1b3",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 15,
+    "gold": 1,
+    "id": "q3ebd01123767",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 15,
+    "gold": 0,
+    "id": "q4420ffc7583f",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 15,
+    "gold": 0,
+    "id": "q61667bd2990c",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 15,
+    "gold": 1,
+    "id": "qd3fb6726f886",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 15,
+    "gold": 0,
+    "id": "q4e0e9abe2031",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 16,
+    "gold": 1,
+    "id": "qa5dbfe8d92e7",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 16,
+    "gold": 0,
+    "id": "q23bf68108c81",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 16,
+    "gold": 1,
+    "id": "qa1691204dda7",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 16,
+    "gold": 1,
+    "id": "qda6eedd5e523",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 16,
+    "gold": 0,
+    "id": "q03c146af9623",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 16,
+    "gold": 1,
+    "id": "qbab9d1c19e3f",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 16,
+    "gold": 0,
+    "id": "qab6063c51fae",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 16,
+    "gold": 0,
+    "id": "qf0b23ca50091",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 16,
+    "gold": 1,
+    "id": "qd8ebb0f546e8",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 16,
+    "gold": 0,
+    "id": "qcaea53668ab6",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 17,
+    "gold": 0,
+    "id": "q2a5ea1622a7c",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 17,
+    "gold": 0,
+    "id": "qcd2e7a3ebed7",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 17,
+    "gold": 0,
+    "id": "q2b06d09ffea1",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 17,
+    "gold": 1,
+    "id": "q2aed30e87268",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 17,
+    "gold": 1,
+    "id": "q321ddc8978db",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 17,
+    "gold": 1,
+    "id": "q360102e15f61",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 17,
+    "gold": 1,
+    "id": "q15cc6e7d25e2",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 17,
+    "gold": 0,
+    "id": "q1314626b25c9",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 17,
+    "gold": 0,
+    "id": "qf4558ee947a8",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 17,
+    "gold": 1,
+    "id": "q1a4aef59227a",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 18,
+    "gold": 0,
+    "id": "q72ddd1b1bd0d",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 18,
+    "gold": 0,
+    "id": "qa7546e0179a0",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 18,
+    "gold": 1,
+    "id": "q669061b83534",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 18,
+    "gold": 0,
+    "id": "qd6abe92f132e",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 18,
+    "gold": 1,
+    "id": "qc3b3990043d2",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 18,
+    "gold": 1,
+    "id": "qbab39ce6e59d",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 18,
+    "gold": 1,
+    "id": "qcb98f51a2a2c",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 18,
+    "gold": 0,
+    "id": "qadbe9ebb60fd",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 18,
+    "gold": 1,
+    "id": "qef3e3ec08360",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 18,
+    "gold": 0,
+    "id": "q10a35a7ff60e",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 19,
+    "gold": 0,
+    "id": "q888a43a1bb83",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 19,
+    "gold": 0,
+    "id": "qb048ba9586b9",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 19,
+    "gold": 1,
+    "id": "q3a9de6bed5a3",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 19,
+    "gold": 1,
+    "id": "qdecfa0065d3b",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 19,
+    "gold": 0,
+    "id": "qa5b25c0fd74a",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 19,
+    "gold": 1,
+    "id": "qae720228b46c",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 19,
+    "gold": 1,
+    "id": "qe38515c58bf4",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 19,
+    "gold": 0,
+    "id": "qcb643a25fcc8",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 19,
+    "gold": 1,
+    "id": "qac9f8150097f",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 19,
+    "gold": 0,
+    "id": "q2ca469637ddc",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 20,
+    "gold": 0,
+    "id": "q9c068035392a",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 20,
+    "gold": 0,
+    "id": "qa99f4fe4ab9c",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 20,
+    "gold": 0,
+    "id": "q3696473ccabb",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 20,
+    "gold": 1,
+    "id": "qc8ce247a8617",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 20,
+    "gold": 1,
+    "id": "q1b811e319188",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 20,
+    "gold": 1,
+    "id": "qcff6f7add506",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 20,
+    "gold": 1,
+    "id": "qf319a4ca4836",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 20,
+    "gold": 0,
+    "id": "q3344312fbbe1",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 20,
+    "gold": 0,
+    "id": "q0e4dc4255af2",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 20,
+    "gold": 1,
+    "id": "q4172c267f5b3",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 21,
+    "gold": 0,
+    "id": "q301754bd2696",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 21,
+    "gold": 0,
+    "id": "q4c7e14396465",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 21,
+    "gold": 0,
+    "id": "qa7fcde30d6b1",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 21,
+    "gold": 1,
+    "id": "qb48c514c300b",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 21,
+    "gold": 0,
+    "id": "qaee89c2aec4f",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 21,
+    "gold": 1,
+    "id": "q24c919784c92",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 21,
+    "gold": 1,
+    "id": "qdc4010d97c20",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 21,
+    "gold": 1,
+    "id": "qc739b55f781d",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 21,
+    "gold": 1,
+    "id": "q4b12eff114c2",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 21,
+    "gold": 0,
+    "id": "qb87a2f48ba3c",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 22,
+    "gold": 1,
+    "id": "qb87c180df49b",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 22,
+    "gold": 0,
+    "id": "qb6f9b7b08531",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 22,
+    "gold": 1,
+    "id": "q77790f4108d4",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 22,
+    "gold": 1,
+    "id": "q2ee6643ea07a",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 22,
+    "gold": 0,
+    "id": "q55a09b3c7084",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 22,
+    "gold": 1,
+    "id": "qf1a7c74e7e6e",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 22,
+    "gold": 0,
+    "id": "q9f874164f764",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 22,
+    "gold": 1,
+    "id": "q5f534d94ad6e",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 22,
+    "gold": 0,
+    "id": "q20151f062760",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 22,
+    "gold": 0,
+    "id": "qe4c9e1cb4df4",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 23,
+    "gold": 1,
+    "id": "q51d11478e8ef",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 23,
+    "gold": 0,
+    "id": "q0c65e6f8e516",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 23,
+    "gold": 1,
+    "id": "q485188b86de9",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 23,
+    "gold": 0,
+    "id": "q2a4d37cab8e9",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 23,
+    "gold": 1,
+    "id": "qa085c2a5d040",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 23,
+    "gold": 0,
+    "id": "qce28501bc4da",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 23,
+    "gold": 1,
+    "id": "qc3465affea86",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 23,
+    "gold": 0,
+    "id": "q0ca1c83d0114",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 23,
+    "gold": 0,
+    "id": "q8de3c89607fd",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 23,
+    "gold": 1,
+    "id": "q635e42689feb",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 24,
+    "gold": 0,
+    "id": "q04e3d9719743",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 24,
+    "gold": 1,
+    "id": "q5ad044d44a46",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 24,
+    "gold": 0,
+    "id": "q8c786930b8eb",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 24,
+    "gold": 1,
+    "id": "qa9b2e90a39ba",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 24,
+    "gold": 1,
+    "id": "qc283e09cacf4",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 24,
+    "gold": 0,
+    "id": "q791425660262",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 24,
+    "gold": 0,
+    "id": "qdd148b4126fd",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 24,
+    "gold": 1,
+    "id": "q4b33fcac41ad",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 24,
+    "gold": 0,
+    "id": "q66d5abcb8447",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 24,
+    "gold": 1,
+    "id": "qa80e3bb2ef72",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 25,
+    "gold": 1,
+    "id": "q209d64e6601e",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 25,
+    "gold": 1,
+    "id": "q02525001df60",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 25,
+    "gold": 0,
+    "id": "q74da6bb76c50",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 25,
+    "gold": 0,
+    "id": "qb13ebb407b4f",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 25,
+    "gold": 1,
+    "id": "qb3bc45f08484",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 25,
+    "gold": 0,
+    "id": "q7a6f1da27fce",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 25,
+    "gold": 0,
+    "id": "qb1260af57b70",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 25,
+    "gold": 0,
+    "id": "q8b9279bad63d",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 25,
+    "gold": 1,
+    "id": "q8ef624e2ad0c",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 25,
+    "gold": 1,
+    "id": "q0da770526880",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 26,
+    "gold": 1,
+    "id": "q806a528eedb4",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 26,
+    "gold": 1,
+    "id": "qd8b2fade9a39",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 26,
+    "gold": 1,
+    "id": "q589d0e9faf01",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 26,
+    "gold": 1,
+    "id": "qc461519efcb5",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 26,
+    "gold": 1,
+    "id": "q8a9a090cecd7",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 26,
+    "gold": 0,
+    "id": "q0f486aa55609",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 26,
+    "gold": 0,
+    "id": "qbb1a822976c9",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 26,
+    "gold": 0,
+    "id": "q2d6907e65406",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 26,
+    "gold": 0,
+    "id": "q5f63279271e2",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 26,
+    "gold": 0,
+    "id": "q5fc67ae3f341",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 27,
+    "gold": 1,
+    "id": "qb03b36bff69b",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 27,
+    "gold": 1,
+    "id": "q8b234ac7b870",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 27,
+    "gold": 0,
+    "id": "q42449827b974",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 27,
+    "gold": 1,
+    "id": "q5faf3ef25b88",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 27,
+    "gold": 0,
+    "id": "q45923398ab85",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 27,
+    "gold": 0,
+    "id": "q4fe6c8ad2a99",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 27,
+    "gold": 1,
+    "id": "q5cbbf4c13328",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 27,
+    "gold": 0,
+    "id": "q31c1163bbab8",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 27,
+    "gold": 0,
+    "id": "q392f06a36afc",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 27,
+    "gold": 1,
+    "id": "q21e6bcddea8a",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 28,
+    "gold": 1,
+    "id": "q2fce6b5a1af4",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 28,
+    "gold": 0,
+    "id": "q2b95bc483f05",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 28,
+    "gold": 1,
+    "id": "q3438478c93d2",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 28,
+    "gold": 0,
+    "id": "q1c38c1400bd7",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 28,
+    "gold": 0,
+    "id": "q893c4d7bd508",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 28,
+    "gold": 1,
+    "id": "q80b5735ff7c0",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 28,
+    "gold": 0,
+    "id": "q42ee60132751",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 28,
+    "gold": 0,
+    "id": "qb55e41adcb2e",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 28,
+    "gold": 1,
+    "id": "qfeeae2818e90",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 28,
+    "gold": 1,
+    "id": "qfc68c4fad5d9",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 29,
+    "gold": 0,
+    "id": "q566bf92f3902",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 29,
+    "gold": 1,
+    "id": "qee7ef28bc554",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 29,
+    "gold": 0,
+    "id": "q579595c2c01a",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 29,
+    "gold": 0,
+    "id": "q40936cce967f",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 29,
+    "gold": 0,
+    "id": "qdca834145706",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 29,
+    "gold": 1,
+    "id": "qa5d70d064591",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 29,
+    "gold": 0,
+    "id": "qea948fa41688",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 29,
+    "gold": 1,
+    "id": "q8a861345ce16",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 29,
+    "gold": 1,
+    "id": "qc3998e58b2df",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 29,
+    "gold": 1,
+    "id": "qd3c8c74e6d94",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 30,
+    "gold": 0,
+    "id": "q9d0134c1f168",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 30,
+    "gold": 0,
+    "id": "q4d8baae90ed2",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 30,
+    "gold": 1,
+    "id": "qfcac78f900ea",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 30,
+    "gold": 1,
+    "id": "q93648fc757fa",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 30,
+    "gold": 1,
+    "id": "q5ebecfc90490",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 30,
+    "gold": 0,
+    "id": "q80660aeb18fb",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 0,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  },
+  {
+    "family": 30,
+    "gold": 1,
+    "id": "q382ac25f6a95",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 30,
+    "gold": 0,
+    "id": "q373c316be515",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 30,
+    "gold": 0,
+    "id": "q31d6d2b21ed5",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 30,
+    "gold": 1,
+    "id": "qe984df356ad7",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 31,
+    "gold": 1,
+    "id": "qdbd1bf5d592f",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 31,
+    "gold": 1,
+    "id": "qbe059cf77009",
+    "kind": "stay",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 31,
+    "gold": 1,
+    "id": "q6a1db382fe4f",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 31,
+    "gold": 0,
+    "id": "q0c5621b41557",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 0
+  },
+  {
+    "family": 31,
+    "gold": 0,
+    "id": "q591dba401b09",
+    "kind": "switch",
+    "pair": 0,
+    "pred": {
+      "after_a": 1,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 0,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 31,
+    "gold": 1,
+    "id": "q3a10c7a2e83e",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 1,
+      "native": 1,
+      "note": 1,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": -1
+  },
+  {
+    "family": 31,
+    "gold": 0,
+    "id": "qf6006040751d",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 0
+  },
+  {
+    "family": 31,
+    "gold": 0,
+    "id": "qeff6261c8946",
+    "kind": "stay",
+    "pair": 1,
+    "pred": {
+      "after_a": 1,
+      "disabled": 1,
+      "history": 0,
+      "native": 1,
+      "note": 0,
+      "plain": 1,
+      "protected": 1,
+      "shuffled": 1,
+      "swap": 1
+    },
+    "project": 1
+  },
+  {
+    "family": 31,
+    "gold": 1,
+    "id": "q54868cebbe4f",
+    "kind": "switch",
+    "pair": 1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 1,
+      "native": 0,
+      "note": 1,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": 1
+  },
+  {
+    "family": 31,
+    "gold": 0,
+    "id": "qc1cbe8d862f7",
+    "kind": "unrelated",
+    "pair": -1,
+    "pred": {
+      "after_a": 0,
+      "disabled": 0,
+      "history": 0,
+      "native": 0,
+      "note": 0,
+      "plain": 1,
+      "protected": 0,
+      "shuffled": 0,
+      "swap": 0
+    },
+    "project": -1
+  }
+]

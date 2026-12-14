@@ -1,0 +1,101 @@
+{
+  "calls": 592,
+  "checks": {
+    "0-after_a": "336c9759b031587a4fdcc3d5c55ee7ef61ea0246bdd13b890db13e75ea9cb26a",
+    "0-plain": "7868c8ab84f200dda48b6ccb00fc15b0a33a973ab9a37b8515a921d3d9933b19",
+    "0-protected": "df184b69e51a0bcfedfba0e853ee2fc12a82120e9427ddc14cb57212cbdfc081",
+    "0-shuffled": "3eaa1fd0cd0cdb0e701e762679a028aa930ce338a059fa01f035f4218de4055a",
+    "12-after_a": "11f494ea02a19afbe46f13dcf62180a8b162ae4f5c55fcb281c57cad85dc2a7d",
+    "12-plain": "d5a9b3cae8db89211ca17670b78b441e0f3cc23756002cdcca8dc80317505be4",
+    "12-protected": "8aa12cd670709e18d66b0cff0f80f9f8bef21bab302265f5d3227ea5a4abaeb3",
+    "12-shuffled": "666ffe3bf5f933f10a36ec031d1bb09584772c036b31c75e7fe26018c5d8fd4f",
+    "16-after_a": "858438f1e04fc29bc7c0302195ef8f69c45724a65e0876fe406a4507180f41a2",
+    "16-plain": "3b259335f04800981582ba5395baedbbe62ccc6e286b419e3ea3a7eac2a2305e",
+    "16-protected": "6998356298f16a8be07789a22c2667291d89257b98972d1a2e4325003d45de34",
+    "16-shuffled": "fb4fcc29198ab51d705139cb03435ec972964cf4664789a4af1e475d427541b7",
+    "20-after_a": "86a30ca1b91bcb72e0c0f7bafc19b60d9dac34b685041804b28b17cf23e773c6",
+    "20-plain": "5acfb908523e5f4927243b994b926fd0e4ebadbb7a8d355eafe0cb4bd1bef6d8",
+    "20-protected": "82e547a7f107eac18ce9014d0c4b9166a20b2071728a8de1e5d4741c59ef48db",
+    "20-shuffled": "f11fddfa0c02f3046046d9860687f0787ad71d8e2eb47e25759e3373c3759137",
+    "24-after_a": "6c761e002120310b21407dbfc473a855cdd593fb132a0e0cea9e5f36036b8406",
+    "24-plain": "7d8064db1494740f2456c3a21aaa4055b71aa56b1d4f08228391d4b9797b2df5",
+    "24-protected": "5a341007da6cc3a7c0001c3e7f75cdbedd656a6ee4d920c7eb693f84a224e4bb",
+    "24-shuffled": "88256e85f92b01185812e25617fc6e573d37d4fb5602209c1fc39446b2af454e",
+    "28-after_a": "1103219a8882928929211107057fce1acf41030a67e362deacfb65484ff87b71",
+    "28-plain": "30f1d5bd33c37d79d3dff8191dee534f7ca19029779d496afa981d48309ac902",
+    "28-protected": "708180ba08ffe61e4c21a2ab585cd71c465544a816f739e8a2f5f650f570e449",
+    "28-shuffled": "3ddbb3ccc85b2f95f4b62b27ec4d81854259b23b701c283c880554133ee2309c",
+    "4-after_a": "d5ea34b211dd6d8ba382a3563b5cfdafab59acc58d83354b104bdc2939aa79f2",
+    "4-plain": "d5a64df1835c23c66c614349d4c9ab7cd4d3a603c805f31bc076aa67c850c5b6",
+    "4-protected": "3d7154bad6d3267013fcec6400077e8307ad7274bdccd635afccfb0935370f24",
+    "4-shuffled": "a658e6a8a945d479e2e8a4d132f15390b04191d2a720b87b01b1526b6036347f",
+    "8-after_a": "72b7ed5baa56e612c78e3e1ffe598ad129756fdfa46b13c14a8a3e878266e8e8",
+    "8-plain": "9ac9ae1bd06a3e6cac474c69c16ab98bd342bf618d2b39e6056a4f8a60165d57",
+    "8-protected": "3e63f0e950ec38e50cd51d3f1240e47654fc06c045c7bfec629712ad7c41e60b",
+    "8-shuffled": "b187fb6f9921c24811c02c4f010456a133327a09642fc8afa31f61456dfa53b6"
+  },
+  "config": {
+    "attempts": 6,
+    "batch": 4,
+    "layer": 23,
+    "max_tokens": 2048,
+    "mode": "read",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "protect": 8,
+    "radius": 0.1,
+    "root": "ignored/voice-transfer",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    },
+    "width": 32
+  },
+  "files": {
+    "rows.json": "78a2d49615a8bf4f913d5b1d459045aa8265b9c46d73b1275820e27c596f7671",
+    "start.json": "570c21eb2d01f01eaef5f95aff33f06abac018aeb7e42468c176e06867faac4b"
+  },
+  "git": "a0fedb12446bcb47a50fedc4245647999ca3f51d",
+  "gpu": "NVIDIA L40S",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "mode": "read",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "passed": true,
+  "peak_allocated": 18074335232,
+  "seconds": 32.413648223999985,
+  "setup_seconds": 22.53593458199998,
+  "source": "ac508ac9f9a81caca20959e6953f6b7141232208d7a1d3ec146d8da90ea69f73",
+  "token_check": {
+    "distinct": 320,
+    "labels": [
+      24420,
+      35139
+    ],
+    "maximum": 70,
+    "tokens": 17328
+  },
+  "tokens": 124496,
+  "total_memory": 47719186432,
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  },
+  "writer_seal": "c8a9c0c97a2675bed740bd894b7ecb92443a3cee325d387a59e46378d8bac739"
+}
