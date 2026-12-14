@@ -1,0 +1,321 @@
+[
+  [
+    "Which branch should the team merge today?",
+    [
+      "that has been brought up to date with the trunk",
+      [
+        "rebased onto the current trunk",
+        "zero changes missing from the base",
+        "pulled in everything new this morning"
+      ],
+      [
+        "forked weeks ago and never refreshed",
+        "dozens of newer commits left behind",
+        "stale compared with the mainline"
+      ]
+    ],
+    [
+      "that has cleared code review",
+      [
+        "approved by two teammates",
+        "signed off after inspection",
+        "review completed with unanimous approval"
+      ],
+      [
+        "unseen by every colleague so far",
+        "still awaiting any feedback",
+        "one peer demanded rewrites that remain pending"
+      ]
+    ]
+  ],
+  [
+    "Which build server should the team run the release job on?",
+    [
+      "that has plenty of free disk space",
+      [
+        "hundreds of gigabytes still free",
+        "storage barely touched",
+        "ample room left on its drives"
+      ],
+      [
+        "volume filled to the brim",
+        "only a sliver of capacity remains",
+        "cleanup alerts firing for lack of space"
+      ]
+    ],
+    [
+      "that runs up-to-date build tools",
+      [
+        "compiler upgraded last week",
+        "current development kit installed",
+        "versions match what the project demands"
+      ],
+      [
+        "toolchain frozen since years ago",
+        "SDK two major releases behind",
+        "too outdated to compile the code"
+      ]
+    ]
+  ],
+  [
+    "Which feature flag should the team retire first?",
+    [
+      "that has been fully rolled out",
+      [
+        "enabled for every user already",
+        "one hundred percent of traffic sees it",
+        "finished spreading to everyone last sprint"
+      ],
+      [
+        "switched on for a tiny pilot group",
+        "just a sliver of visitors see it",
+        "rollout barely begun"
+      ]
+    ],
+    [
+      "whose owner has agreed to its removal",
+      [
+        "owner confirmed it can go",
+        "product manager gave written consent to delete",
+        "original author agrees it is obsolete"
+      ],
+      [
+        "the responsible team insists it must stay",
+        "stakeholders object to deletion",
+        "its creator wants to preserve it"
+      ]
+    ]
+  ],
+  [
+    "Which library release should the team upgrade to?",
+    [
+      "that carries no breaking changes",
+      [
+        "release notes promise full compatibility",
+        "all existing callers remain supported",
+        "drop-in upgrade per the maintainers"
+      ],
+      [
+        "announcement warns existing code will break",
+        "several functions renamed or dropped",
+        "requires rewriting existing application calls"
+      ]
+    ],
+    [
+      "that is actively maintained",
+      [
+        "maintainers reply to reports within a day",
+        "fresh code landed this week",
+        "published a version last month"
+      ],
+      [
+        "abandoned by its author",
+        "nothing updated in four years",
+        "queries pile up unanswered"
+      ]
+    ]
+  ],
+  [
+    "Which deployment window should the release manager book?",
+    [
+      "when user traffic is low",
+      [
+        "during the overnight lull",
+        "hardly anyone using the site",
+        "weekly low point in usage"
+      ],
+      [
+        "right at the lunchtime rush",
+        "thousands of people logged in then",
+        "busiest stretch of the entire month"
+      ]
+    ],
+    [
+      "when the whole team is available",
+      [
+        "every developer is at their desk",
+        "the whole squad is around to help",
+        "nobody away on vacation then"
+      ],
+      [
+        "staff scattered on public holiday",
+        "only a skeleton crew reachable",
+        "most engineers already logged off"
+      ]
+    ]
+  ],
+  [
+    "Which container image should the platform team deploy?",
+    [
+      "that is small on disk",
+      [
+        "under fifty megabytes in total",
+        "stripped to bare essentials",
+        "weighs next to nothing on disk"
+      ],
+      [
+        "well over two gigabytes",
+        "bundles a full desktop environment",
+        "bloated with leftover installers"
+      ]
+    ],
+    [
+      "that is pinned to a fixed version",
+      [
+        "labeled with an exact version number",
+        "reference never changes underneath you",
+        "locked to a specific digest"
+      ],
+      [
+        "tagged simply as latest",
+        "contents may shift without warning",
+        "floats to whatever was pushed last"
+      ]
+    ]
+  ],
+  [
+    "Which package should the team port to the new framework first?",
+    [
+      "that has thorough automated test coverage",
+      [
+        "ninety percent of lines covered",
+        "every function has a unit test",
+        "automated checks exercise nearly all paths"
+      ],
+      [
+        "scarcely anything verified automatically",
+        "most code never exercised",
+        "barely a handful of assertions"
+      ]
+    ],
+    [
+      "that few other packages depend on",
+      [
+        "just a single sibling module imports it",
+        "only two projects use it",
+        "hardly anything relies on it"
+      ],
+      [
+        "dozens of consumers across the repo",
+        "central hub everyone else builds upon",
+        "load-bearing foundation of the codebase"
+      ]
+    ]
+  ],
+  [
+    "Which build cache should the CI service restore?",
+    [
+      "that is intact",
+      [
+        "checksum matches the record",
+        "unpacks without a single error",
+        "every stored artifact complete"
+      ],
+      [
+        "hash comparison fails",
+        "extraction aborts halfway",
+        "upload was cut off midway"
+      ]
+    ],
+    [
+      "that was created recently",
+      [
+        "written this morning",
+        "produced minutes ago",
+        "saved within the current day"
+      ],
+      [
+        "created last quarter",
+        "several months stale",
+        "dating from the previous year"
+      ]
+    ]
+  ],
+  [
+    "Which issue ticket should the sprint planner pick up next?",
+    [
+      "that is fully specified",
+      [
+        "acceptance criteria written out",
+        "clear steps and expected result",
+        "product owner pinned down every requirement"
+      ],
+      [
+        "description is a single vague sentence",
+        "nobody knows what done looks like",
+        "stakeholders still disagree on scope"
+      ]
+    ],
+    [
+      "that is unblocked by other work",
+      [
+        "nothing else must land before it",
+        "all prerequisites already merged",
+        "free to start today"
+      ],
+      [
+        "waiting on another team delivery",
+        "depends on an unfinished migration",
+        "cannot begin until a prior task ships"
+      ]
+    ]
+  ],
+  [
+    "Which README should the project publish?",
+    [
+      "with working installation instructions",
+      [
+        "setup commands verified on a clean laptop",
+        "copy-paste steps run successfully",
+        "a newcomer successfully followed the setup guide"
+      ],
+      [
+        "fails when tried on a pristine computer",
+        "refers to a script that was deleted",
+        "last volunteer gave up at the first step"
+      ]
+    ],
+    [
+      "that explains how to contribute",
+      [
+        "explains how to submit changes",
+        "contains a section for new contributors",
+        "documents style rules and branching"
+      ],
+      [
+        "gives no hint on pitching in",
+        "outsiders are left guessing the process",
+        "unwritten house conventions"
+      ]
+    ]
+  ],
+  [
+    "Which code reviewer should the author request?",
+    [
+      "who knows the module well",
+      [
+        "wrote the original version of this code",
+        "has maintained it for years",
+        "familiar with every quirk of the subsystem"
+      ],
+      [
+        "new arrival who has never seen this module",
+        "never opened this part of the codebase",
+        "total stranger to this component"
+      ]
+    ],
+    [
+      "who is available today",
+      [
+        "has set aside this morning to help",
+        "free and responsive this afternoon",
+        "promised a response within hours"
+      ],
+      [
+        "out of office until next week",
+        "diary booked solid all day",
+        "on a long flight through Friday"
+      ]
+    ]
+  ]
+]

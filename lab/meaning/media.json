@@ -1,0 +1,321 @@
+[
+  [
+    "Which podcast episode should the network publish tomorrow?",
+    [
+      "with clear audio",
+      [
+        "free of hiss and hum",
+        "every voice crisp and easy to hear",
+        "mastered to spotless studio quality"
+      ],
+      [
+        "constant buzzing under the speech",
+        "words muffled and hard to catch",
+        "ruined by wind rattling the microphone"
+      ]
+    ],
+    [
+      "that fits its time slot",
+      [
+        "fits its half hour window with room to spare",
+        "finishes before the next show starts",
+        "short enough for its allotted block"
+      ],
+      [
+        "an hour long for a half hour window",
+        "would spill into the following program",
+        "twice as long as the gap allows"
+      ]
+    ]
+  ],
+  [
+    "Which vinyl record should the shop put on the front rack?",
+    [
+      "in playable condition",
+      [
+        "scratchless surface plays flawlessly",
+        "plays through without any skipping",
+        "pristine grooves allow clean playback"
+      ],
+      [
+        "deep gouges across side one",
+        "jumps and crackles on every track",
+        "badly warped like a potato chip"
+      ]
+    ],
+    [
+      "that is a first pressing",
+      [
+        "from the very first batch",
+        "matrix code marks the initial run",
+        "original pressing before any reissue"
+      ],
+      [
+        "a reissue made last year",
+        "later reprint with new sleeve art",
+        "stamped as the fifth run"
+      ]
+    ]
+  ],
+  [
+    "Which poster print should the gallery shop hang in the window?",
+    [
+      "with accurate colors",
+      [
+        "reds and blues match the artwork",
+        "paint tones reproduced exactly",
+        "hues faithful to the original canvas"
+      ],
+      [
+        "greens turned muddy brown",
+        "shades drifted far from the source image",
+        "magenta cast over everything"
+      ]
+    ],
+    [
+      "printed on sturdy paper",
+      [
+        "300 gsm cardstock",
+        "heavy sheet that resists creasing",
+        "rigid stock that resists tearing"
+      ],
+      [
+        "80 gsm like newsprint",
+        "thin sheet that curls at the corners",
+        "flimsy tissue-like material"
+      ]
+    ]
+  ],
+  [
+    "Which hardcover should the library lend out first?",
+    [
+      "with a sound binding",
+      [
+        "spine firmly stitched",
+        "pages stay put when opened wide",
+        "cover boards tight and square"
+      ],
+      [
+        "pages falling out in handfuls",
+        "spine split down the middle",
+        "loose signatures rattling inside"
+      ]
+    ],
+    [
+      "that is the latest edition",
+      [
+        "latest revision issued this year",
+        "carries the eighth edition label as the newest",
+        "the most recent printing with all updates"
+      ],
+      [
+        "superseded by two newer editions",
+        "replaced by a newer volume",
+        "the first edition from decades back"
+      ]
+    ]
+  ],
+  [
+    "Which documentary cut should the festival screen on opening night?",
+    [
+      "that includes captions",
+      [
+        "English text appears under every speaker",
+        "viewers can read each spoken line",
+        "subtitle track burned into the picture"
+      ],
+      [
+        "spoken lines have nothing to read",
+        "dialogue plays with a bare screen",
+        "speech only with no text overlay"
+      ]
+    ],
+    [
+      "in high resolution",
+      [
+        "shot in 4K",
+        "fine detail visible in every frame",
+        "pixel count well above full HD"
+      ],
+      [
+        "480p standard definition",
+        "blocky and pixelated on large screens",
+        "fuzzy low-quality image"
+      ]
+    ]
+  ],
+  [
+    "Which comic issue should the bookstore display at the front?",
+    [
+      "with all its pages",
+      [
+        "every page present through the final panel",
+        "numbering runs one to thirty-two without gaps",
+        "complete from first splash to last"
+      ],
+      [
+        "pages torn out near the middle",
+        "missing the last eight leaves",
+        "numbering skips from ten to nineteen"
+      ]
+    ],
+    [
+      "autographed by its illustrator",
+      [
+        "illustrator signed the cover in ink",
+        "inscribed with a handwritten dedication from the penciler",
+        "bears the artist own flourish in marker"
+      ],
+      [
+        "printed credits only with no signature",
+        "never touched by the creator pen",
+        "unsigned mass market copy"
+      ]
+    ]
+  ],
+  [
+    "Which video clip should the website embed on its homepage?",
+    [
+      "with synchronized sound",
+      [
+        "lips match the voice",
+        "audio lines up with the picture",
+        "dialogue lands exactly on each mouth movement"
+      ],
+      [
+        "voices arrive a second after lips move",
+        "soundtrack drifts behind the action",
+        "speech lags the speaker mouth"
+      ]
+    ],
+    [
+      "that is a small file",
+      [
+        "under five megabytes",
+        "just three megabytes to download",
+        "squeezed down to a tiny size"
+      ],
+      [
+        "weighs two gigabytes",
+        "bulky download that stalls constantly",
+        "enormous payload for any connection"
+      ]
+    ]
+  ],
+  [
+    "Which mural design should the town council commission?",
+    [
+      "that fits the wall",
+      [
+        "dimensions match the brick face",
+        "sized for the available facade",
+        "scaled to the exact surface area"
+      ],
+      [
+        "twice as tall as the building",
+        "too wide for the gable",
+        "overflows the space available"
+      ]
+    ],
+    [
+      "with paint built for outdoors",
+      [
+        "exterior grade acrylic",
+        "coatings rated for rain and sun",
+        "UV resistant outdoor pigments"
+      ],
+      [
+        "indoor watercolor that runs when wet",
+        "chalk pastel that washes away",
+        "cheap tempera on bare paper"
+      ]
+    ]
+  ],
+  [
+    "Which audiobook recording should the publisher release this month?",
+    [
+      "with a single narrator",
+      [
+        "a lone reader performs every part",
+        "the whole book voiced by the same actor",
+        "identical speaker from start to finish"
+      ],
+      [
+        "a different performer takes each chapter",
+        "full cast shares the roles",
+        "several narrators trade off"
+      ]
+    ],
+    [
+      "in lossless audio format",
+      [
+        "stored as FLAC files",
+        "uncompressed studio masters",
+        "no data discarded during encoding"
+      ],
+      [
+        "low bitrate MP3",
+        "lossy compression to save space",
+        "encoded at low fidelity with data discarded"
+      ]
+    ]
+  ],
+  [
+    "Which flyer batch should the print shop deliver first?",
+    [
+      "that is fully dry",
+      [
+        "ink set hard",
+        "no smudge when rubbed",
+        "cured overnight on the rack"
+      ],
+      [
+        "tacky surface that smears",
+        "still wet to the touch",
+        "fingerprints leave marks all over"
+      ]
+    ],
+    [
+      "trimmed to the right size",
+      [
+        "cut exactly to the requested A5",
+        "width and height match the specification",
+        "measures the ordered dimensions"
+      ],
+      [
+        "left oversized with ragged margins",
+        "too narrow for the agreed format",
+        "an inch too tall for the order"
+      ]
+    ]
+  ],
+  [
+    "Which short story should the anthology include?",
+    [
+      "with a complete ending",
+      [
+        "plot resolves on the final page",
+        "last paragraph wraps up every thread",
+        "reaches a definite conclusion"
+      ],
+      [
+        "breaks off mid-scene",
+        "draft stops halfway through a sentence",
+        "trails away leaving threads dangling"
+      ]
+    ],
+    [
+      "that is previously unpublished",
+      [
+        "first appearance anywhere",
+        "brand new to readers",
+        "debuting in this volume"
+      ],
+      [
+        "reprinted from a 2015 magazine",
+        "previously ran in a quarterly review",
+        "already collected in the author earlier book"
+      ]
+    ]
+  ]
+]

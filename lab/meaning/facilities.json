@@ -1,0 +1,321 @@
+[
+  [
+    "Which sofa should the hotel buy for its lobby?",
+    [
+      "with a sturdy frame",
+      [
+        "solid timber frame with glued joints",
+        "carries heavy sitters without creaking",
+        "reinforced corners held by long screws"
+      ],
+      [
+        "thin particleboard shell fixed with staples",
+        "flexes and groans under weight",
+        "joints already working loose"
+      ]
+    ],
+    [
+      "that fits through the entrance doors",
+      [
+        "clears the doorframe with room to spare",
+        "slimmer than the opening by a handspan",
+        "passes through both lobby doors without tilting"
+      ],
+      [
+        "too bulky to squeeze inside",
+        "would need hoisting through an upstairs window",
+        "broader than the opening by ten centimeters"
+      ]
+    ]
+  ],
+  [
+    "Which window should the homeowner install in the bedroom?",
+    [
+      "that keeps warmth indoors",
+      [
+        "triple-glazed with argon between panes",
+        "keeps the room warm all winter",
+        "label shows an excellent insulation score"
+      ],
+      [
+        "single thin pane of glass",
+        "ice crusts on the inside each January",
+        "drafts whistle around the sash"
+      ]
+    ],
+    [
+      "that can be opened",
+      [
+        "hinged sash swings wide",
+        "crank handle lets fresh air in",
+        "slides along its track"
+      ],
+      [
+        "sealed permanently into the frame",
+        "fixed pane with no moving parts",
+        "painted shut years ago"
+      ]
+    ]
+  ],
+  [
+    "Which kitchen worktop should the renovator fit?",
+    [
+      "that shrugs off hot cookware",
+      [
+        "granite unmarked after a hot skillet",
+        "maker rates it safe to 250 degrees",
+        "no scorch ring beneath a boiling pot"
+      ],
+      [
+        "melts under a hot saucepan",
+        "brown burn mark left by a kettle",
+        "maker warns against anything over 70 degrees"
+      ]
+    ],
+    [
+      "that can be delivered this month",
+      [
+        "guaranteed arrival before the month ends",
+        "reaches this site within the current month",
+        "delivery date falls within this month"
+      ],
+      [
+        "backordered until next quarter",
+        "twelve-week lead time",
+        "import requires at least two months"
+      ]
+    ]
+  ],
+  [
+    "Which lock should the landlord fit on the front entrance?",
+    [
+      "built to withstand the weather",
+      [
+        "corrosion-proof steel casing",
+        "sealed against rain and frost",
+        "rated for exterior mounting"
+      ],
+      [
+        "rusts after one damp season",
+        "meant for dry indoor doors",
+        "casing swells whenever it gets wet"
+      ]
+    ],
+    [
+      "that records who comes in",
+      [
+        "logs each entrant by name and time",
+        "stores a history of visitors",
+        "audit trail can be downloaded"
+      ],
+      [
+        "cannot tell you who came through",
+        "no memory of past openings",
+        "no event history at all"
+      ]
+    ]
+  ],
+  [
+    "Which ceiling light should the cafe hang above the counter?",
+    [
+      "that gives off strong light",
+      [
+        "outputs two thousand lumens",
+        "bright enough to read small print",
+        "no gloomy corners beneath it"
+      ],
+      [
+        "only two hundred lumens",
+        "menu text hard to make out",
+        "barely lights the room at full power"
+      ]
+    ],
+    [
+      "that can be dimmed",
+      [
+        "dial lowers the glow smoothly",
+        "works with a standard dimmer switch",
+        "remote sets any level from low to full"
+      ],
+      [
+        "just two settings, on or off",
+        "instructions warn against use with dimmers",
+        "fixed output with no adjustment"
+      ]
+    ]
+  ],
+  [
+    "Which refrigerator should the family buy for the new flat?",
+    [
+      "that makes little noise",
+      [
+        "barely audible from the next room",
+        "rated at thirty decibels",
+        "silent through the night"
+      ],
+      [
+        "hum loud enough to wake sleepers",
+        "rated at fifty decibels",
+        "rattles and drones constantly"
+      ]
+    ],
+    [
+      "with a freezer that stays free of ice buildup",
+      [
+        "never needs defrosting",
+        "automatic cycle clears the compartment walls",
+        "shelves remain clear of frost"
+      ],
+      [
+        "ice thickens until thawed by hand",
+        "must be emptied and switched off to defrost",
+        "white crust coats the drawers"
+      ]
+    ]
+  ],
+  [
+    "Which staircase design should the architect choose for the house?",
+    [
+      "that meets the local building code",
+      [
+        "approved by the planning office",
+        "inspector signed off the drawings",
+        "complies with municipal rules"
+      ],
+      [
+        "rejected by the city inspector",
+        "violates the limit on riser height",
+        "permit was refused"
+      ]
+    ],
+    [
+      "that is lit after sunset",
+      [
+        "lamps along the stair edge",
+        "motion lights switch on at dusk",
+        "night lighting on every landing"
+      ],
+      [
+        "pitch black after dark",
+        "no fixtures anywhere on the flight",
+        "windowless with no lamp"
+      ]
+    ]
+  ],
+  [
+    "Which curtains should the hotel hang in the guest rooms?",
+    [
+      "that block daylight",
+      [
+        "blackout lining sewn in",
+        "room stays dark at noon",
+        "no sunbeams slip through"
+      ],
+      [
+        "sheer voile lets the sun pour in",
+        "morning glare floods the room",
+        "thin gauze passes most brightness"
+      ]
+    ],
+    [
+      "that can be machine washed",
+      [
+        "tag allows a forty degree cycle",
+        "goes in an ordinary washer",
+        "survives the spin without shrinking"
+      ],
+      [
+        "dry clean only",
+        "needs hand washing in cold water",
+        "label forbids any home laundering"
+      ]
+    ]
+  ],
+  [
+    "Which wall paint should the decorator use in the hallway?",
+    [
+      "that can be scrubbed clean",
+      [
+        "resists vigorous washing with a brush",
+        "scuffs lift without damage after hard rubbing",
+        "washable finish rated for scrubbing"
+      ],
+      [
+        "smudges when touched with a wet rag",
+        "stains soak into the chalky surface",
+        "label says never to wipe"
+      ]
+    ],
+    [
+      "that covers in one coat",
+      [
+        "opaque after a single pass",
+        "one layer hides the old color",
+        "tin promises full coverage first time"
+      ],
+      [
+        "needs three coats to hide",
+        "earlier shade shows through twice",
+        "watery and translucent"
+      ]
+    ]
+  ],
+  [
+    "Which garden shed should the council buy for the allotment site?",
+    [
+      "with a waterproof roof",
+      [
+        "felt sealed at every join",
+        "stays dry inside during downpours",
+        "roof tested against driving rain without leaking"
+      ],
+      [
+        "rain leaks through gaps along the ridge",
+        "puddles on the floor after rain",
+        "rotten planks overhead"
+      ]
+    ],
+    [
+      "big enough for a ride-on mower",
+      [
+        "fits the tractor and its cutting deck",
+        "mower drives straight in with room around",
+        "wide bay easily accommodates the riding mower"
+      ],
+      [
+        "interior only a meter across",
+        "holds a few hand tools at most",
+        "the doorway blocks any wheeled machine"
+      ]
+    ]
+  ],
+  [
+    "Which water heater should the landlord install in the apartment block?",
+    [
+      "that is cheap to run",
+      [
+        "heat pump keeps bills low",
+        "annual electricity cost under two hundred dollars",
+        "efficient design keeps utility costs minimal"
+      ],
+      [
+        "old elements that waste power",
+        "running cost over eight hundred dollars a year",
+        "poor efficiency drives up monthly bills"
+      ]
+    ],
+    [
+      "with capacity for the whole block",
+      [
+        "supplies twenty flats at once",
+        "sized for every apartment in the building",
+        "never runs cold in the morning rush"
+      ],
+      [
+        "runs cold after two showers",
+        "holds only fifty liters",
+        "sized for a single studio"
+      ]
+    ]
+  ]
+]

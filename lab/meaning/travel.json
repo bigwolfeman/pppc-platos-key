@@ -1,0 +1,321 @@
+[
+  [
+    "Which hotel should the tour organizer reserve for the conference group?",
+    [
+      "with a free airport shuttle",
+      [
+        "free shuttle meets every arriving flight",
+        "complimentary van ride from the terminal",
+        "guests collected from arrivals at no charge"
+      ],
+      [
+        "visitors cover their own cab from the terminal",
+        "only paid taxis serve the airport",
+        "guests must arrange and fund their own ride in"
+      ]
+    ],
+    [
+      "with a meeting room for hundreds",
+      [
+        "ballroom seats three hundred delegates",
+        "hall big enough for two hundred",
+        "auditorium seats four hundred attendees"
+      ],
+      [
+        "only a cramped lounge for twenty",
+        "biggest function space holds thirty people",
+        "meetings limited to fifteen chairs"
+      ]
+    ]
+  ],
+  [
+    "Which suitcase should the traveler buy for the long trip?",
+    [
+      "that is lightweight",
+      [
+        "tips the scale at two kilos empty",
+        "feels featherlight when lifted",
+        "ultralight shell that is easy to hoist"
+      ],
+      [
+        "heavy steel frame before any packing",
+        "seven kilos with nothing inside",
+        "a struggle to raise even when empty"
+      ]
+    ],
+    [
+      "that rolls on four swivel wheels",
+      [
+        "four spinning casters underneath",
+        "glides in any direction on four pivots",
+        "four wheels turn a full circle"
+      ],
+      [
+        "two fixed wheels that only tilt and drag",
+        "two rollers require tilting the case",
+        "rolls forward in a single direction only"
+      ]
+    ]
+  ],
+  [
+    "Which city tour should the visitors join on Sunday?",
+    [
+      "that includes lunch",
+      [
+        "midday meal is covered in the price",
+        "a sit-down noon banquet comes with the ticket",
+        "fare pays for a restaurant meal at one"
+      ],
+      [
+        "travelers buy their own midday food",
+        "stops at a market with nothing arranged to eat",
+        "price covers transport and entry fees only"
+      ]
+    ],
+    [
+      "that departs after nine in the morning",
+      [
+        "coach leaves at quarter to ten",
+        "group assembles at eleven sharp",
+        "ten thirty pickup at the hotel"
+      ],
+      [
+        "coach leaves at half past six",
+        "pickup at five forty-five outside the lobby",
+        "boarding closes at seven"
+      ]
+    ]
+  ],
+  [
+    "Which bus route should the commuter ride to the airport?",
+    [
+      "that runs all night",
+      [
+        "service continues through the small hours",
+        "buses depart hourly until dawn",
+        "overnight trips operate around the clock"
+      ],
+      [
+        "last bus leaves at half past nine",
+        "service stops at midnight",
+        "nothing departs once the evening rush ends"
+      ]
+    ],
+    [
+      "that stops at the terminal entrance",
+      [
+        "drops riders outside the check-in hall",
+        "final stop right beside the glass doors",
+        "kerb at the entrance of the airport building"
+      ],
+      [
+        "leaves riders at a car park far away",
+        "requires a second shuttle to reach departures",
+        "long walk across fields to departures"
+      ]
+    ]
+  ],
+  [
+    "Which train carriage should the family board for the overnight journey?",
+    [
+      "with sleeping berths",
+      [
+        "fold-down bunks for lying flat",
+        "beds made up with fresh sheets",
+        "couchettes where everyone can stretch out"
+      ],
+      [
+        "rows of fixed upright chairs",
+        "benches too short to lie along",
+        "only seated travel with no beds"
+      ]
+    ],
+    [
+      "in a silent zone",
+      [
+        "phones and loud talk are banned",
+        "staff enforce a hush rule",
+        "library rules for readers and sleepers"
+      ],
+      [
+        "music and chatter are allowed freely",
+        "party carriage with a speaker system",
+        "volume is unregulated"
+      ]
+    ]
+  ],
+  [
+    "Which rental car should the couple pick up at the airport?",
+    [
+      "with unlimited mileage",
+      [
+        "drive as far as you like at one price",
+        "flat rate regardless of distance driven",
+        "odometer never affects the bill"
+      ],
+      [
+        "charged per kilometer after the first hundred",
+        "two hundred kilometer daily allowance",
+        "extra fees once a distance limit is passed"
+      ]
+    ],
+    [
+      "with an automatic gearbox",
+      [
+        "drive selector with park and reverse",
+        "changes gears by itself",
+        "transmission shifts up and down automatically"
+      ],
+      [
+        "driver works a gear stick by hand",
+        "three pedals on the floor",
+        "five forward ratios chosen manually"
+      ]
+    ]
+  ],
+  [
+    "Which hostel should the backpackers stay in for two nights?",
+    [
+      "with free breakfast",
+      [
+        "eggs and coffee served each morning at no cost",
+        "price covers a first meal of the day",
+        "cereal and toast come with the bed"
+      ],
+      [
+        "coffee and rolls billed separately",
+        "guests must buy morning food elsewhere",
+        "menu items priced one by one"
+      ]
+    ],
+    [
+      "that offers a private room",
+      [
+        "own door and key for the pair",
+        "bedroom reserved for two guests alone",
+        "sleeps two with no strangers"
+      ],
+      [
+        "bed in a twelve-bunk dormitory",
+        "bunks shared with other travelers",
+        "bed in a room of eight"
+      ]
+    ]
+  ],
+  [
+    "Which tram line should the tourists ride to the old town?",
+    [
+      "that comes every few minutes",
+      [
+        "trams arrive every five minutes",
+        "never a long gap between departures",
+        "departures every four minutes at peak"
+      ],
+      [
+        "one tram an hour",
+        "sixty-minute gaps between cars",
+        "timetable lists three trips per day"
+      ]
+    ],
+    [
+      "that follows the river",
+      [
+        "runs beside the river all the way",
+        "windows face the flowing water along the riverbank",
+        "tracks hug the bank of the stream"
+      ],
+      [
+        "tunnels beneath streets for the entire ride",
+        "underground from the first stop to the last",
+        "runs inland away from water"
+      ]
+    ]
+  ],
+  [
+    "Which carry-on bag should the passenger take aboard?",
+    [
+      "that is waterproof",
+      [
+        "impervious to heavy rain",
+        "sealed seams keep contents dry",
+        "survives a downpour with a dry interior"
+      ],
+      [
+        "soaks through in a drizzle",
+        "plain cotton canvas absorbs water",
+        "contents get damp in light rain"
+      ]
+    ],
+    [
+      "with a padded laptop pocket",
+      [
+        "padded pouch sized for a fifteen inch computer",
+        "shock absorbing slot for a portable computer",
+        "cushioned compartment for a notebook machine"
+      ],
+      [
+        "one big open sack inside",
+        "only a flat pocket for papers",
+        "single space with loose contents"
+      ]
+    ]
+  ],
+  [
+    "Which cruise cabin should the couple book?",
+    [
+      "with a balcony",
+      [
+        "private deck outside the sliding door",
+        "step onto a private outside platform",
+        "open-air terrace attached to the room"
+      ],
+      [
+        "sealed round window",
+        "windowless interior room",
+        "just a tiny porthole and no deck"
+      ]
+    ],
+    [
+      "that sleeps four",
+      [
+        "two bunks plus a double sofa bed",
+        "berths for a family of four",
+        "room for four guests"
+      ],
+      [
+        "double bed only",
+        "berths for just two guests",
+        "twin beds and nothing else"
+      ]
+    ]
+  ],
+  [
+    "Which airline should the tour company use for the group trip?",
+    [
+      "that includes a checked bag",
+      [
+        "a hold suitcase is covered by the fare",
+        "first bag in the belly goes free",
+        "ticket price includes twenty kilos of baggage"
+      ],
+      [
+        "every hold bag costs extra",
+        "bags are charged at the airport desk",
+        "fare only covers a small cabin item"
+      ]
+    ],
+    [
+      "that lands at the central airport",
+      [
+        "arrives at the city's main airport",
+        "touches down at the primary city airport",
+        "serves the central metropolitan airfield"
+      ],
+      [
+        "uses a distant regional field two hours away",
+        "lands at a remote strip far from town",
+        "arrives at a secondary airport out of town"
+      ]
+    ]
+  ]
+]
