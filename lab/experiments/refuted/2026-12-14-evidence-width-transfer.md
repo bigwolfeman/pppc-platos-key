@@ -1,9 +1,9 @@
 # Experiment: Evidence width transfer
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-14
-Owner: PPPC home · prospective, no rental scheduled
+Owner: PPPC home · signed evidence study
 
 ## Question
 
@@ -38,3 +38,15 @@ Keep lexical and explicit-rule references. Use the [third wording results](../re
 ### Method lock · 2026-12-14 before measurement
 
 Use the [width and views protocol](../../evidence_width/PROTOCOL.md), frozen 9B parent and the archived name projection, seed 0, 32 new independent streams, 8 calibration and 4 disjoint smoke streams. The primary compares the same single contextual input, full vs previously learned evidence projection, on 64 complete novel conflict quartets at fixed gain two. Both secondary tests are also single-view: directed discrimination over 128 twins and complete groups versus the random width-32 projection. This pilot is user-requested continuation under a single $2.35 rental ceiling; no additional seed, parent update or retry.
+
+## Results
+
+[Complete study and controls](../results/2026-12-14-evidence-width-transfer/summary.md). Full 4,096-dimensional evidence solved 6/64 new-wording conflict groups vs 16/64 after learned compression and 9/64 after random compression. Directed preference improved on 14 twins and worsened on five vs learned compression, 113 vs 104 of 128, but that comparison includes zero. The independent raw-width diagnostic from the preceding experiment was not a fair predictor of actual post-reset performance.
+
+## Verdict
+
+not supported: −15.63 percentage points [−28.13, −4.69] for full vs learned, one gained and eleven lost. One of 32 streams improved, 23 tied, eight declined. Under a shared gain and identical practice, larger evidence width was worse on the action test. Full vs random was −4.69 [−12.50, +3.13], inconclusive.
+
+## Updated hypothesis
+
+A trained projection changes the evidence metric as well as its width. Retaining more dimensions is not sufficient, particularly if they include presentation-dependent variance. Test view alignment separately from readout calibration. Compare lossless or nearly lossless factorization *after* writing with a narrow fixed representation *before* writing. Do not claim this single fixed learning rate and gain optimize either width.

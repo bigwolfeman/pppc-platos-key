@@ -1,0 +1,52 @@
+{
+  "calls": 20,
+  "config": {
+    "mode": "reference",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/evidence_width",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "reference.json": "d89899457083eb806eb178e30736bc90babf1cd91e32505e945ec1bf54dc7cb5",
+    "start.json": "08d59cfdf9a0f6ed40854665e9c01f87cbc80d15da94ebe3fbc0a18dd60d50fb"
+  },
+  "git": "446aaa04549f84ca1fa152e01c8de1301d628a44",
+  "gpu": "NVIDIA L40S",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "interface": "3c02689b34c5ce5f234a16413adac4e449aa9d906866f918d31dbf0248e98df9",
+  "mode": "reference",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "passed": true,
+  "peak": 19612400640,
+  "previous": "03dd7af3313e95732fc6c0514a736a4e324c29f0de2373dc7f52ae580f9a6ca9",
+  "seconds": 19.695723720999922,
+  "setup_seconds": 25.27106358700007,
+  "source": "fa7c7ce38877cdbae44752a4cfb1b2ef7503e998b166e20e546c6eefcddd9d70",
+  "tokens": 56578,
+  "total": 47719186432,
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}
