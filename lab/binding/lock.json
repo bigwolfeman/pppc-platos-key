@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "context": "8ac05dc20bdd7747966c124516f65c0319a250dafb318f0cc91b2ef85328a133",
+    "practice": "047362b04a5e172a4851b42a9baaa77d23a07b85cf88ba49a5d91f86e33b1a9e",
+    "questions": "84d2a23a8ea5d93d44025a505e18f24556f2bf9892382af8229eba5f2caf530e",
+    "smoke": "c4e6149f05d3e3c301d5aac57cfdef2243cefdec434879dda253a3d06f49b587",
+    "truth": "8275dc0476fd452d8663d39ff96f5e78d5d5de9eb314d1ce64dc63045ccb49d7",
+    "warm": "d4df60b39beb0def11ea64c35b16fb1306bc623c386a43ac40d0b2af18246522"
+  },
+  "offsets": "43353614158039777fae0332d92ad3749f503f2de19f196e5ebd1f95aef2ff7d",
+  "tokenizer": {
+    "distinct": 1888,
+    "labels": [
+      24420,
+      35139
+    ],
+    "maximum": 97,
+    "tokens": 134812
+  }
+}
