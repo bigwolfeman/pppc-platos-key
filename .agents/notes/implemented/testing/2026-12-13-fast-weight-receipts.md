@@ -16,4 +16,4 @@ The [existing scoped adapter](../../../../lab/decision_replay/adaptation.py) che
 
 ## Consequences
 
-Only the tiny CPU mechanism has been verified. Correction provenance is the trusted harness's responsibility. Exact shielding of prior features can consume all write capacity, and a static branch can cross-talk. Do not silently remove protected directions after saturation. A missing observable distinction between two tasks cannot be learned away. See the [prospective post-reset test](../../../../lab/experiments/planned/2026-12-13-persistent-activation-corrections.md).
+Only the tiny CPU mechanism has been verified. Correction provenance is the trusted harness's responsibility. Exact shielding of prior features can consume all write capacity, and a static branch can cross-talk. Do not silently remove protected directions after saturation. A missing observable distinction between two tasks cannot be learned away. See the [prospective post-reset test](../../../../lab/experiments/refuted/2026-12-13-persistent-activation-corrections.md).

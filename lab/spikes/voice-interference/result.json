@@ -1,0 +1,154 @@
+{
+  "both_opposed_inputs_neither_one_both": {
+    "after_a": [
+      3,
+      124,
+      1
+    ],
+    "history": [
+      0,
+      3,
+      125
+    ],
+    "native": [
+      0,
+      127,
+      1
+    ],
+    "note": [
+      0,
+      28,
+      100
+    ],
+    "plain": [
+      3,
+      123,
+      2
+    ],
+    "protected": [
+      2,
+      125,
+      1
+    ],
+    "shuffled": [
+      0,
+      126,
+      2
+    ]
+  },
+  "matched_replay": {
+    "different_choices": 1,
+    "different_margins": 30,
+    "n": 256
+  },
+  "shift_from_native": {
+    "after_a": {
+      "common_square_share": 0.9981606192212918,
+      "correct_tie_wrong": [
+        48,
+        24,
+        56
+      ],
+      "median_abs_common": 2.5,
+      "median_abs_opposed": 0.0625,
+      "opposite_direction": 0,
+      "same_direction": 125
+    },
+    "plain": {
+      "common_square_share": 0.9985805313421445,
+      "correct_tie_wrong": [
+        46,
+        29,
+        53
+      ],
+      "median_abs_common": 3.8125,
+      "median_abs_opposed": 0.0625,
+      "opposite_direction": 2,
+      "same_direction": 124
+    },
+    "protected": {
+      "common_square_share": 0.998479128237306,
+      "correct_tie_wrong": [
+        50,
+        29,
+        49
+      ],
+      "median_abs_common": 3.46875,
+      "median_abs_opposed": 0.0625,
+      "opposite_direction": 0,
+      "same_direction": 125
+    },
+    "shuffled": {
+      "common_square_share": 0.9983800840186088,
+      "correct_tie_wrong": [
+        41,
+        29,
+        58
+      ],
+      "median_abs_common": 3.46875,
+      "median_abs_opposed": 0.078125,
+      "opposite_direction": 0,
+      "same_direction": 124
+    }
+  },
+  "transitions": {
+    "0": {
+      "after_a->plain": {
+        "after": 50,
+        "before": 53,
+        "broken": 9,
+        "fixed": 6,
+        "n": 128
+      },
+      "after_a->protected": {
+        "after": 51,
+        "before": 53,
+        "broken": 5,
+        "fixed": 3,
+        "n": 128
+      },
+      "native->after_a": {
+        "after": 53,
+        "before": 45,
+        "broken": 7,
+        "fixed": 15,
+        "n": 128
+      }
+    },
+    "1": {
+      "after_a->plain": {
+        "after": 77,
+        "before": 73,
+        "broken": 5,
+        "fixed": 9,
+        "n": 128
+      },
+      "after_a->protected": {
+        "after": 76,
+        "before": 73,
+        "broken": 3,
+        "fixed": 6,
+        "n": 128
+      },
+      "native->after_a": {
+        "after": 73,
+        "before": 84,
+        "broken": 16,
+        "fixed": 5,
+        "n": 128
+      }
+    }
+  },
+  "unchanged_text": {
+    "history": {
+      "different_choices": 0,
+      "different_margins": 36,
+      "n": 64
+    },
+    "note": {
+      "different_choices": 1,
+      "different_margins": 31,
+      "n": 64
+    }
+  }
+}
