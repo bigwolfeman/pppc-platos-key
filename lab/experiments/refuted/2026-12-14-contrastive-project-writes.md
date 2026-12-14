@@ -1,9 +1,9 @@
 # Experiment: Contrastive project writes
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-14
-Owner: PPPC home · next decision, not authorized for inference
+Owner: PPPC home · paired neural pilot
 
 ## Question
 
@@ -41,3 +41,15 @@ This is a new paired consolidation schedule, not a rerun of the previous sequent
 ### Method lock · 2026-12-14, before inference
 
 The owner requested continuing experiments after the earlier pilot. Use [the binding protocol](../../binding/PROTOCOL.md). The primary test is `linear_diff` vs `linear_ce` on 64 complete four-answer groups in 32 fresh paired streams. Keep the original internal branch, equal practice evidence, optimization schedule and fixed site in both arms. Swapped association and squared common change are secondary, not replacements for the primary. A separate paired-writer study of a structured neural interface shares the task data and references. Do not pool the two studies or tune on either.
+
+## Results
+
+[All matched streams and controls](../results/2026-12-14-contrastive-project-writes/summary.md). The original linear fast branch solved zero of 64 conflict quartets under ordinary training and zero under the difference objective. Their individual scores were 126/256 and 123/256. The swapped arm also solved zero. The common component of squared margin movement fell from 99.62% to 98.32%; that small change did not produce successful binding.
+
+## Verdict
+
+can't tell: 0.00 percentage points [0.00, 0.00] paired change in all-four success, all 32 streams tied at the floor. This degenerate bootstrap cannot bound the population effect. No evidence of a benefit here. This is not a rejection of all contrastive training or equivalence between the two update rules.
+
+## Updated hypothesis
+
+Ordinary correction of an internal linear projection may lack the interaction needed to distinguish projects. Change the interface, not just the objective. See the separate [warmed-interface test](../successes/2026-12-14-warming-the-interface.md) and prospective [new-wording consolidation](../planned/2026-12-14-new-wording-consolidation.md) comparison. More copies of the same floor cases would not identify the transfer failure.
