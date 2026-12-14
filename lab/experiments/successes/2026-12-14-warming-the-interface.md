@@ -1,6 +1,6 @@
 # Experiment: Warming the interface
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-14
 Owner: PPPC home · frozen-host alignment
@@ -34,3 +34,15 @@ also test unrelated and same-answer controls and swapped project associations
 ```
 
 [Method lock](../../binding/PROTOCOL.md). The parent remains frozen. This tests one way of training an interface alongside Qwen, not simultaneous updates to the foundation model. The bridge is a structured two-label neural readout, not general open-ended learning. Only the within-architecture warm vs cold difference identifies the effect of warming.
+
+## Results
+
+[Counts and limits](../results/2026-12-14-warming-the-interface/summary.md). With contrastive fast adaptation, warm vs cold scored 10/64 vs 5/64, gaining five and losing none. The ordinary comparison was 16 vs 9. Shuffling the warmed contrastive branch's project associations solved 1/64. All improvements on complete groups occurred with familiar property wording. Correctly trained warm readers solved no complete paraphrase groups.
+
+## Verdict
+
+supported: +7.81 percentage points [1.56, 14.06] for warming under the locked contrastive objective, five families improved, 27 tied. This was a structured two-label readout of frozen Qwen features. It is not proof that joint parent training is needed or that the conventions transferred semantically.
+
+## Updated hypothesis
+
+The frozen host permits partial project-specific readout calibration without editing its weights. Distinguish a better representation of the criterion under paraphrases from a better decision about whether to override the host. Test new wording during rehearsal with fixed fresh outcomes, not additional passes over this test cohort.
