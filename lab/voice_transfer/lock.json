@@ -1,0 +1,18 @@
+{
+  "digests": {
+    "context": "124f78e4a289f43a37617ed3e658ae176b5f28e75d9087fb468a565fd2a5cf46",
+    "practice": "7bd59ea2a57dca33df18777f66c0ee08f85a4e2185024232576ba007bc2ba508",
+    "questions": "11e7b90d6f656cd910124c6904008f8b2219a86eb800af383db8c5aa727d2134",
+    "smoke": "7818d06ce500d690c52c165a3a7deb8b32d97d1b65972d5c29e01a7982f63906",
+    "truth": "8eb8b6417f018ac9186c1285d8668b5b6d4e3fa8e27be416b5d0941eb6dc948c"
+  },
+  "tokenization": {
+    "distinct": 1944,
+    "labels": [
+      24420,
+      35139
+    ],
+    "maximum": 640,
+    "tokens": 250782
+  }
+}
