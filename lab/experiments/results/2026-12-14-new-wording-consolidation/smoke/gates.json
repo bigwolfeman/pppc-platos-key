@@ -1,0 +1,14 @@
+{
+  "diagnostic": "9bf9e43310f05e1c2ee61566eb7bb14bf2908aad5d288491abc65bb54f41a34c",
+  "labels": [
+    0,
+    1
+  ],
+  "loss": [
+    1.2690658867359161,
+    0.18224070966243744
+  ],
+  "note": 23,
+  "of": 32,
+  "resume": true
+}

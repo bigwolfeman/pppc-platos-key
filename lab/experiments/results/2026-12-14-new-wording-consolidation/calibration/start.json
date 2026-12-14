@@ -1,0 +1,30 @@
+{
+  "config": {
+    "mode": "calibration",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/meaning",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "git": "b2cf9848490973a59a6f525d226c766c9224a23a",
+  "mode": "calibration",
+  "previous": "3370552fb147376d800f050c883676a3dcfd71b1617f4a75524915868bdf40b4",
+  "source": "3a474a148e566514480933d47a2755ebcb885696008cf3963cdceb424fcf45ba",
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}
