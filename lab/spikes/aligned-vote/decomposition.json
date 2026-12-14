@@ -1,0 +1,271 @@
+{
+  "effects": {
+    "depth": {
+      "alone": {
+        "agree": 67,
+        "all": 418,
+        "familiar": 116,
+        "novel": 173,
+        "quartets": 15,
+        "unrelated": 62
+      },
+      "common_share": 0.6085640177295081,
+      "opposite_signs": 46,
+      "with_vote": {
+        "agree": 104,
+        "all": 513,
+        "familiar": 120,
+        "novel": 162,
+        "quartets": 7,
+        "unrelated": 127
+      }
+    },
+    "full": {
+      "alone": {
+        "agree": 68,
+        "all": 413,
+        "familiar": 109,
+        "novel": 173,
+        "quartets": 11,
+        "unrelated": 63
+      },
+      "common_share": 0.6459579254045394,
+      "opposite_signs": 40,
+      "with_vote": {
+        "agree": 103,
+        "all": 511,
+        "familiar": 115,
+        "novel": 167,
+        "quartets": 7,
+        "unrelated": 126
+      }
+    },
+    "learned": {
+      "alone": {
+        "agree": 73,
+        "all": 442,
+        "familiar": 119,
+        "novel": 187,
+        "quartets": 24,
+        "unrelated": 63
+      },
+      "common_share": 0.35325256700704244,
+      "opposite_signs": 75,
+      "with_vote": {
+        "agree": 101,
+        "all": 531,
+        "familiar": 120,
+        "novel": 183,
+        "quartets": 21,
+        "unrelated": 127
+      }
+    },
+    "random": {
+      "alone": {
+        "agree": 69,
+        "all": 398,
+        "familiar": 109,
+        "novel": 157,
+        "quartets": 7,
+        "unrelated": 63
+      },
+      "common_share": 0.5822097873706945,
+      "opposite_signs": 43,
+      "with_vote": {
+        "agree": 97,
+        "all": 488,
+        "familiar": 110,
+        "novel": 154,
+        "quartets": 7,
+        "unrelated": 127
+      }
+    },
+    "sham": {
+      "alone": {
+        "agree": 68,
+        "all": 411,
+        "familiar": 110,
+        "novel": 171,
+        "quartets": 10,
+        "unrelated": 62
+      },
+      "common_share": 0.630145712314737,
+      "opposite_signs": 43,
+      "with_vote": {
+        "agree": 104,
+        "all": 515,
+        "familiar": 116,
+        "novel": 168,
+        "quartets": 8,
+        "unrelated": 127
+      }
+    },
+    "swapped": {
+      "alone": {
+        "agree": 88,
+        "all": 191,
+        "familiar": 3,
+        "novel": 35,
+        "quartets": 2,
+        "unrelated": 65
+      },
+      "common_share": 0.19574273473933712,
+      "opposite_signs": 99,
+      "with_vote": {
+        "agree": 122,
+        "all": 294,
+        "familiar": 0,
+        "novel": 45,
+        "quartets": 2,
+        "unrelated": 127
+      }
+    },
+    "views": {
+      "alone": {
+        "agree": 89,
+        "all": 498,
+        "familiar": 125,
+        "novel": 221,
+        "quartets": 44,
+        "unrelated": 63
+      },
+      "common_share": 0.19831371577954493,
+      "opposite_signs": 99,
+      "with_vote": {
+        "agree": 121,
+        "all": 582,
+        "familiar": 128,
+        "novel": 206,
+        "quartets": 32,
+        "unrelated": 127
+      }
+    },
+    "views32": {
+      "alone": {
+        "agree": 79,
+        "all": 467,
+        "familiar": 126,
+        "novel": 198,
+        "quartets": 36,
+        "unrelated": 64
+      },
+      "common_share": 0.2909746846273041,
+      "opposite_signs": 88,
+      "with_vote": {
+        "agree": 107,
+        "all": 556,
+        "familiar": 128,
+        "novel": 195,
+        "quartets": 32,
+        "unrelated": 126
+      }
+    }
+  },
+  "held_delta": {
+    "both": {
+      "agree": 115,
+      "all": 569,
+      "familiar": 128,
+      "novel": 199,
+      "quartets": 24,
+      "unrelated": 127
+    },
+    "mean": {
+      "agree": 121,
+      "all": 582,
+      "familiar": 128,
+      "novel": 206,
+      "quartets": 32,
+      "unrelated": 127
+    },
+    "original": {
+      "agree": 110,
+      "all": 546,
+      "familiar": 125,
+      "novel": 186,
+      "quartets": 15,
+      "unrelated": 125
+    },
+    "relist": {
+      "agree": 109,
+      "all": 552,
+      "familiar": 128,
+      "novel": 190,
+      "quartets": 12,
+      "unrelated": 125
+    },
+    "scalar_fit": {
+      "agree": 109,
+      "all": 553,
+      "familiar": 126,
+      "novel": 195,
+      "quartets": 21,
+      "unrelated": 123
+    },
+    "swap": {
+      "agree": 123,
+      "all": 586,
+      "familiar": 128,
+      "novel": 208,
+      "quartets": 34,
+      "unrelated": 127
+    }
+  },
+  "novel_energy_fraction": [
+    0.47625796891006195,
+    0.008026395615980586,
+    0.39930689130456404,
+    0.11640874416939342
+  ],
+  "prior_only": {
+    "both": {
+      "agree": 105,
+      "all": 424,
+      "familiar": 65,
+      "novel": 126,
+      "quartets": 0,
+      "unrelated": 128
+    },
+    "mean": {
+      "agree": 115,
+      "all": 439,
+      "familiar": 67,
+      "novel": 129,
+      "quartets": 0,
+      "unrelated": 128
+    },
+    "original": {
+      "agree": 102,
+      "all": 418,
+      "familiar": 64,
+      "novel": 125,
+      "quartets": 0,
+      "unrelated": 127
+    },
+    "relist": {
+      "agree": 95,
+      "all": 419,
+      "familiar": 66,
+      "novel": 130,
+      "quartets": 0,
+      "unrelated": 128
+    },
+    "scalar_fit": {
+      "agree": 102,
+      "all": 418,
+      "familiar": 64,
+      "novel": 125,
+      "quartets": 0,
+      "unrelated": 127
+    },
+    "swap": {
+      "agree": 117,
+      "all": 438,
+      "familiar": 65,
+      "novel": 128,
+      "quartets": 0,
+      "unrelated": 128
+    }
+  },
+  "slope": 0.7915624178464699
+}

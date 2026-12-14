@@ -1,0 +1,552 @@
+{
+  "depth": {
+    "alone": {
+      "agree": 66,
+      "familiar": 115,
+      "groups": 15,
+      "novel": 173,
+      "other": 63,
+      "ties": 0,
+      "total": 417
+    },
+    "median_abs_increment": 0.8841787576675415,
+    "original1": {
+      "agree": 100,
+      "familiar": 101,
+      "groups": 7,
+      "novel": 155,
+      "other": 128,
+      "ties": 0,
+      "total": 484
+    },
+    "original2": {
+      "agree": 98,
+      "familiar": 118,
+      "groups": 6,
+      "novel": 162,
+      "other": 126,
+      "ties": 0,
+      "total": 504
+    },
+    "original4": {
+      "agree": 87,
+      "familiar": 125,
+      "groups": 17,
+      "novel": 181,
+      "other": 120,
+      "ties": 0,
+      "total": 513
+    },
+    "vote1": {
+      "agree": 111,
+      "familiar": 111,
+      "groups": 7,
+      "novel": 158,
+      "other": 128,
+      "ties": 0,
+      "total": 508
+    },
+    "vote2": {
+      "agree": 103,
+      "familiar": 120,
+      "groups": 7,
+      "novel": 162,
+      "other": 127,
+      "ties": 0,
+      "total": 512
+    },
+    "vote4": {
+      "agree": 92,
+      "familiar": 119,
+      "groups": 12,
+      "novel": 173,
+      "other": 121,
+      "ties": 0,
+      "total": 505
+    }
+  },
+  "full": {
+    "alone": {
+      "agree": 69,
+      "familiar": 109,
+      "groups": 10,
+      "novel": 171,
+      "other": 64,
+      "ties": 0,
+      "total": 413
+    },
+    "median_abs_increment": 0.9609082043170929,
+    "original1": {
+      "agree": 103,
+      "familiar": 99,
+      "groups": 5,
+      "novel": 152,
+      "other": 128,
+      "ties": 0,
+      "total": 482
+    },
+    "original2": {
+      "agree": 98,
+      "familiar": 116,
+      "groups": 6,
+      "novel": 159,
+      "other": 125,
+      "ties": 0,
+      "total": 498
+    },
+    "original4": {
+      "agree": 90,
+      "familiar": 122,
+      "groups": 17,
+      "novel": 177,
+      "other": 122,
+      "ties": 0,
+      "total": 511
+    },
+    "vote1": {
+      "agree": 112,
+      "familiar": 106,
+      "groups": 7,
+      "novel": 157,
+      "other": 128,
+      "ties": 0,
+      "total": 503
+    },
+    "vote2": {
+      "agree": 102,
+      "familiar": 114,
+      "groups": 7,
+      "novel": 167,
+      "other": 126,
+      "ties": 0,
+      "total": 509
+    },
+    "vote4": {
+      "agree": 95,
+      "familiar": 115,
+      "groups": 10,
+      "novel": 170,
+      "other": 120,
+      "ties": 0,
+      "total": 500
+    }
+  },
+  "learned": {
+    "alone": {
+      "agree": 73,
+      "familiar": 119,
+      "groups": 27,
+      "novel": 192,
+      "other": 65,
+      "ties": 0,
+      "total": 449
+    },
+    "median_abs_increment": 1.1431396007537842,
+    "original1": {
+      "agree": 98,
+      "familiar": 99,
+      "groups": 9,
+      "novel": 158,
+      "other": 127,
+      "ties": 0,
+      "total": 482
+    },
+    "original2": {
+      "agree": 102,
+      "familiar": 120,
+      "groups": 15,
+      "novel": 174,
+      "other": 124,
+      "ties": 0,
+      "total": 520
+    },
+    "original4": {
+      "agree": 91,
+      "familiar": 125,
+      "groups": 28,
+      "novel": 191,
+      "other": 114,
+      "ties": 0,
+      "total": 521
+    },
+    "vote1": {
+      "agree": 112,
+      "familiar": 114,
+      "groups": 9,
+      "novel": 161,
+      "other": 128,
+      "ties": 0,
+      "total": 515
+    },
+    "vote2": {
+      "agree": 102,
+      "familiar": 120,
+      "groups": 23,
+      "novel": 187,
+      "other": 127,
+      "ties": 0,
+      "total": 536
+    },
+    "vote4": {
+      "agree": 91,
+      "familiar": 122,
+      "groups": 27,
+      "novel": 190,
+      "other": 115,
+      "ties": 0,
+      "total": 518
+    }
+  },
+  "median_abs_parent": 1.5,
+  "median_abs_vote": 0.9375,
+  "original": {
+    "agree": 102,
+    "familiar": 64,
+    "groups": 0,
+    "novel": 125,
+    "other": 127,
+    "ties": 13,
+    "total": 418
+  },
+  "random": {
+    "alone": {
+      "agree": 68,
+      "familiar": 111,
+      "groups": 6,
+      "novel": 157,
+      "other": 63,
+      "ties": 0,
+      "total": 399
+    },
+    "median_abs_increment": 0.9772620797157288,
+    "original1": {
+      "agree": 96,
+      "familiar": 91,
+      "groups": 4,
+      "novel": 146,
+      "other": 128,
+      "ties": 0,
+      "total": 461
+    },
+    "original2": {
+      "agree": 92,
+      "familiar": 111,
+      "groups": 9,
+      "novel": 158,
+      "other": 125,
+      "ties": 0,
+      "total": 486
+    },
+    "original4": {
+      "agree": 84,
+      "familiar": 116,
+      "groups": 14,
+      "novel": 167,
+      "other": 116,
+      "ties": 0,
+      "total": 483
+    },
+    "vote1": {
+      "agree": 109,
+      "familiar": 99,
+      "groups": 6,
+      "novel": 150,
+      "other": 128,
+      "ties": 0,
+      "total": 486
+    },
+    "vote2": {
+      "agree": 98,
+      "familiar": 111,
+      "groups": 7,
+      "novel": 153,
+      "other": 127,
+      "ties": 0,
+      "total": 489
+    },
+    "vote4": {
+      "agree": 86,
+      "familiar": 113,
+      "groups": 10,
+      "novel": 162,
+      "other": 117,
+      "ties": 0,
+      "total": 478
+    }
+  },
+  "sham": {
+    "alone": {
+      "agree": 68,
+      "familiar": 111,
+      "groups": 10,
+      "novel": 172,
+      "other": 63,
+      "ties": 0,
+      "total": 414
+    },
+    "median_abs_increment": 0.9869565963745117,
+    "original1": {
+      "agree": 101,
+      "familiar": 101,
+      "groups": 7,
+      "novel": 153,
+      "other": 128,
+      "ties": 0,
+      "total": 483
+    },
+    "original2": {
+      "agree": 98,
+      "familiar": 117,
+      "groups": 8,
+      "novel": 163,
+      "other": 125,
+      "ties": 0,
+      "total": 503
+    },
+    "original4": {
+      "agree": 90,
+      "familiar": 123,
+      "groups": 18,
+      "novel": 178,
+      "other": 121,
+      "ties": 0,
+      "total": 512
+    },
+    "vote1": {
+      "agree": 110,
+      "familiar": 108,
+      "groups": 8,
+      "novel": 159,
+      "other": 128,
+      "ties": 0,
+      "total": 505
+    },
+    "vote2": {
+      "agree": 104,
+      "familiar": 115,
+      "groups": 8,
+      "novel": 168,
+      "other": 127,
+      "ties": 0,
+      "total": 514
+    },
+    "vote4": {
+      "agree": 93,
+      "familiar": 115,
+      "groups": 14,
+      "novel": 176,
+      "other": 121,
+      "ties": 0,
+      "total": 505
+    }
+  },
+  "swapped": {
+    "alone": {
+      "agree": 90,
+      "familiar": 3,
+      "groups": 3,
+      "novel": 39,
+      "other": 67,
+      "ties": 0,
+      "total": 199
+    },
+    "median_abs_increment": 0.9969619512557983,
+    "original1": {
+      "agree": 109,
+      "familiar": 24,
+      "groups": 0,
+      "novel": 91,
+      "other": 128,
+      "ties": 0,
+      "total": 352
+    },
+    "original2": {
+      "agree": 110,
+      "familiar": 6,
+      "groups": 0,
+      "novel": 68,
+      "other": 125,
+      "ties": 0,
+      "total": 309
+    },
+    "original4": {
+      "agree": 111,
+      "familiar": 0,
+      "groups": 0,
+      "novel": 43,
+      "other": 116,
+      "ties": 0,
+      "total": 270
+    },
+    "vote1": {
+      "agree": 123,
+      "familiar": 2,
+      "groups": 0,
+      "novel": 76,
+      "other": 128,
+      "ties": 0,
+      "total": 329
+    },
+    "vote2": {
+      "agree": 122,
+      "familiar": 0,
+      "groups": 2,
+      "novel": 44,
+      "other": 127,
+      "ties": 0,
+      "total": 293
+    },
+    "vote4": {
+      "agree": 113,
+      "familiar": 0,
+      "groups": 2,
+      "novel": 33,
+      "other": 123,
+      "ties": 0,
+      "total": 269
+    }
+  },
+  "unanimous_correct": 20,
+  "unanimous_novel": 43,
+  "views": {
+    "alone": {
+      "agree": 88,
+      "familiar": 124,
+      "groups": 44,
+      "novel": 218,
+      "other": 65,
+      "ties": 0,
+      "total": 495
+    },
+    "median_abs_increment": 1.0648181438446045,
+    "original1": {
+      "agree": 110,
+      "familiar": 106,
+      "groups": 8,
+      "novel": 167,
+      "other": 127,
+      "ties": 0,
+      "total": 510
+    },
+    "original2": {
+      "agree": 111,
+      "familiar": 125,
+      "groups": 16,
+      "novel": 188,
+      "other": 125,
+      "ties": 0,
+      "total": 549
+    },
+    "original4": {
+      "agree": 110,
+      "familiar": 128,
+      "groups": 36,
+      "novel": 216,
+      "other": 118,
+      "ties": 0,
+      "total": 572
+    },
+    "vote1": {
+      "agree": 124,
+      "familiar": 127,
+      "groups": 21,
+      "novel": 178,
+      "other": 128,
+      "ties": 0,
+      "total": 557
+    },
+    "vote2": {
+      "agree": 121,
+      "familiar": 128,
+      "groups": 33,
+      "novel": 206,
+      "other": 127,
+      "ties": 0,
+      "total": 582
+    },
+    "vote4": {
+      "agree": 114,
+      "familiar": 128,
+      "groups": 45,
+      "novel": 219,
+      "other": 123,
+      "ties": 0,
+      "total": 584
+    }
+  },
+  "views32": {
+    "alone": {
+      "agree": 84,
+      "familiar": 126,
+      "groups": 36,
+      "novel": 198,
+      "other": 64,
+      "ties": 0,
+      "total": 472
+    },
+    "median_abs_increment": 1.5363911986351013,
+    "original1": {
+      "agree": 105,
+      "familiar": 105,
+      "groups": 9,
+      "novel": 166,
+      "other": 126,
+      "ties": 0,
+      "total": 502
+    },
+    "original2": {
+      "agree": 104,
+      "familiar": 124,
+      "groups": 17,
+      "novel": 181,
+      "other": 121,
+      "ties": 0,
+      "total": 530
+    },
+    "original4": {
+      "agree": 100,
+      "familiar": 127,
+      "groups": 32,
+      "novel": 197,
+      "other": 111,
+      "ties": 0,
+      "total": 535
+    },
+    "vote1": {
+      "agree": 118,
+      "familiar": 126,
+      "groups": 18,
+      "novel": 172,
+      "other": 127,
+      "ties": 0,
+      "total": 543
+    },
+    "vote2": {
+      "agree": 106,
+      "familiar": 128,
+      "groups": 33,
+      "novel": 195,
+      "other": 126,
+      "ties": 0,
+      "total": 555
+    },
+    "vote4": {
+      "agree": 101,
+      "familiar": 128,
+      "groups": 34,
+      "novel": 194,
+      "other": 116,
+      "ties": 0,
+      "total": 539
+    }
+  },
+  "vote": {
+    "agree": 115,
+    "familiar": 67,
+    "groups": 0,
+    "novel": 129,
+    "other": 128,
+    "ties": 2,
+    "total": 439
+  }
+}
