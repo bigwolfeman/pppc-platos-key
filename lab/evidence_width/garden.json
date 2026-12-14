@@ -1,0 +1,321 @@
+[
+  [
+    "Which tomato crate should the farm stand display at the front?",
+    [
+      "that was picked today",
+      [
+        "harvested this morning",
+        "gathered at dawn today",
+        "off the vine since sunrise"
+      ],
+      [
+        "picked a week ago",
+        "harvested ten days earlier",
+        "gathered eight days back"
+      ]
+    ],
+    [
+      "that holds at least ten kilograms",
+      [
+        "twelve kilograms inside",
+        "net weight of twenty kilos",
+        "a twenty five pound box"
+      ],
+      [
+        "just four kilograms inside",
+        "net weight of three kilos",
+        "a small eight pound box"
+      ]
+    ]
+  ],
+  [
+    "Which rose bush should the botanical garden plant by the entrance?",
+    [
+      "that is already in bloom",
+      [
+        "covered in open flowers",
+        "petals unfurled on every stem",
+        "blossoming right now"
+      ],
+      [
+        "buds still tightly shut",
+        "bare stems without flowers",
+        "no blooms have appeared yet"
+      ]
+    ],
+    [
+      "that stands taller than one meter",
+      [
+        "stands 150 centimeters tall",
+        "measures two meters from soil to tip",
+        "five feet high"
+      ],
+      [
+        "just 40 centimeters tall",
+        "measures half a meter from soil to tip",
+        "two feet high"
+      ]
+    ]
+  ],
+  [
+    "Which park bench should the city install beside the pond?",
+    [
+      "that is made of recycled plastic",
+      [
+        "molded from reclaimed plastic bottles",
+        "built from recycled polymer lumber",
+        "constructed of repurposed plastic waste"
+      ],
+      [
+        "cut from virgin oak planks",
+        "forged from newly smelted steel",
+        "cast in fresh concrete"
+      ]
+    ],
+    [
+      "that seats at least three people",
+      [
+        "built for four sitters",
+        "room for three adults",
+        "a seat for five"
+      ],
+      [
+        "a one person perch",
+        "only two people fit",
+        "just a double seat"
+      ]
+    ]
+  ],
+  [
+    "Which stall should the market manager approve for the new vendor row?",
+    [
+      "that sells only locally grown produce",
+      [
+        "everything grown within thirty kilometers",
+        "all goods raised on nearby farms",
+        "stock comes from the surrounding county"
+      ],
+      [
+        "crates shipped in from other continents",
+        "fruit flown in from overseas",
+        "goods trucked in from distant states"
+      ]
+    ],
+    [
+      "that holds a current license",
+      [
+        "license valid through next year",
+        "permit stamped for this season",
+        "registration renewed last month"
+      ],
+      [
+        "license expired two years ago",
+        "permit lapsed last winter",
+        "no registration was ever filed"
+      ]
+    ]
+  ],
+  [
+    "Which lawn mower should the landscaping crew buy?",
+    [
+      "that runs on electricity",
+      [
+        "powered by a lithium battery pack",
+        "plugs into a wall outlet",
+        "driven by an electric motor"
+      ],
+      [
+        "burns gasoline in a small engine",
+        "needs a mix of petrol and oil",
+        "fueled by diesel"
+      ]
+    ],
+    [
+      "with a cutting width of at least 50 centimeters",
+      [
+        "cuts a 60 centimeter swath",
+        "deck 53 centimeters wide",
+        "cutting path of two feet"
+      ],
+      [
+        "cuts a 30 centimeter swath",
+        "deck only 35 centimeters wide",
+        "cutting path of one foot"
+      ]
+    ]
+  ],
+  [
+    "Which tree should the parks department plant along the avenue?",
+    [
+      "that is evergreen",
+      [
+        "keeps its needles all winter",
+        "foliage stays green through every season",
+        "never drops its leaves in autumn"
+      ],
+      [
+        "sheds every leaf in November",
+        "bare branches all winter",
+        "foliage turns gold and falls"
+      ]
+    ],
+    [
+      "that grows taller than 20 meters at maturity",
+      [
+        "full grown height near 25 meters",
+        "towers over ninety feet when mature",
+        "mature height of thirty meters"
+      ],
+      [
+        "tops out at six meters",
+        "mature height of eight meters",
+        "never exceeds twenty feet"
+      ]
+    ]
+  ],
+  [
+    "Which display bed should the botanical garden build near the main gate?",
+    [
+      "that uses only native species",
+      [
+        "every plant originates in this region",
+        "all species are indigenous to the county",
+        "locally evolved wildflowers throughout"
+      ],
+      [
+        "species brought over from other continents",
+        "exotic imports from the Amazon",
+        "plants originating across the ocean"
+      ]
+    ],
+    [
+      "that has a name sign for each plant",
+      [
+        "a placard beside every species",
+        "identifying tags on all specimens",
+        "each plant carries a name marker"
+      ],
+      [
+        "no signs anywhere in the bed",
+        "plants stand unmarked",
+        "visitors find zero labels"
+      ]
+    ]
+  ],
+  [
+    "Which hedge shipment should the landscaper accept from the nursery?",
+    [
+      "that tolerates shade",
+      [
+        "thrives under dense tree cover",
+        "grows happily with little sunlight",
+        "flourishes in deep shade"
+      ],
+      [
+        "needs full sun all day",
+        "withers without direct rays",
+        "demands six hours of bright light"
+      ]
+    ],
+    [
+      "with at least 20 plants in the order",
+      [
+        "forty plants per delivery",
+        "a crate of thirty hedge plants",
+        "fifty plants ready to set"
+      ],
+      [
+        "just six plants in the shipment",
+        "a tray of eight",
+        "four plants arrive"
+      ]
+    ]
+  ],
+  [
+    "Which pavilion should the parks office offer for the reunion?",
+    [
+      "that has a roof",
+      [
+        "covered by a tiled canopy",
+        "shelters guests from rain",
+        "overhead cover across the whole floor"
+      ],
+      [
+        "open sky above",
+        "no overhead cover whatsoever",
+        "guests get soaked when it pours"
+      ]
+    ],
+    [
+      "that has electrical outlets",
+      [
+        "power sockets along every wall",
+        "plug points built into each pillar",
+        "an outlet beside each table"
+      ],
+      [
+        "no power supply anywhere",
+        "bring a generator for any electricity",
+        "wiring was never installed"
+      ]
+    ]
+  ],
+  [
+    "Which potted herb should the garden center put on the sale table?",
+    [
+      "that is a perennial",
+      [
+        "returns again every spring",
+        "lives for many years",
+        "regrows from the roots after each winter"
+      ],
+      [
+        "dies after a single season",
+        "lives one year and is done",
+        "must be sown anew every spring"
+      ]
+    ],
+    [
+      "in a pot at least 15 centimeters wide",
+      [
+        "pot spans 20 centimeters",
+        "a ten inch container",
+        "container 18 centimeters across"
+      ],
+      [
+        "pot only 8 centimeters wide",
+        "a three inch container",
+        "container 10 centimeters across"
+      ]
+    ]
+  ],
+  [
+    "Which honey jar should the food market vendor feature on the counter?",
+    [
+      "with an unbroken seal",
+      [
+        "foil liner still intact",
+        "band around the cap unbroken",
+        "factory wrap untouched"
+      ],
+      [
+        "foil torn and lid loose",
+        "seal already broken open",
+        "cap twisted off before display"
+      ]
+    ],
+    [
+      "that holds at least 500 grams",
+      [
+        "a full kilogram",
+        "750 grams net",
+        "holds twenty ounces"
+      ],
+      [
+        "250 grams net",
+        "a small eight ounce jar",
+        "just 100 grams"
+      ]
+    ]
+  ]
+]

@@ -1,0 +1,321 @@
+[
+  [
+    "Which swimming pool should the club book for the Saturday gala?",
+    [
+      "with at least eight lanes",
+      [
+        "ten lanes across its width",
+        "lane ropes split it into eight strips",
+        "twelve parallel swimming lanes"
+      ],
+      [
+        "only four lanes in total",
+        "six racing strips at most",
+        "a small basin of three lanes"
+      ]
+    ],
+    [
+      "that is an outdoor pool",
+      [
+        "water open to the sky",
+        "rain falls straight into it",
+        "pool built outdoors on an open lawn"
+      ],
+      [
+        "housed inside a sports centre building",
+        "a ceiling shields it from rain",
+        "walls and a roof surround the water"
+      ]
+    ]
+  ],
+  [
+    "Which ski slope should the club book for the Sunday outing?",
+    [
+      "with an incline below ten degrees",
+      [
+        "tilts only five degrees",
+        "drops one metre for every twenty",
+        "barely three degrees of tilt"
+      ],
+      [
+        "pitched at twenty five degrees",
+        "falls one metre for every three",
+        "a thirty degree pitch"
+      ]
+    ],
+    [
+      "that has a chairlift",
+      [
+        "a chairlift carries riders to the top",
+        "cable seats haul people uphill",
+        "skiers ride suspended chairs to the summit"
+      ],
+      [
+        "reached only by climbing on foot",
+        "everyone trudges up with skis on their shoulders",
+        "uphill access means a long walk"
+      ]
+    ]
+  ],
+  [
+    "Which marathon course should the organizers choose for the city race?",
+    [
+      "with under one hundred metres of total climb",
+      [
+        "only fifty metres of total ascent",
+        "gains barely sixty metres overall",
+        "climbs a mere forty metres in total"
+      ],
+      [
+        "gains six hundred metres of total ascent",
+        "three hundred metres of climbing overall",
+        "rises steadily for over four hundred metres"
+      ]
+    ],
+    [
+      "that finishes where it starts",
+      [
+        "ends at the same gate it begins at",
+        "runners return to the start line at the end",
+        "begins and ends inside the stadium"
+      ],
+      [
+        "finishes in a different town from the start",
+        "the finish line lies fifteen kilometres from the start",
+        "start and finish sit on opposite sides of the city"
+      ]
+    ]
+  ],
+  [
+    "Which climbing wall should the university club book for the Friday session?",
+    [
+      "taller than twelve metres",
+      [
+        "rises fifteen metres",
+        "a twenty metre face",
+        "stands eighteen metres high"
+      ],
+      [
+        "reaches only six metres",
+        "just eight metres tall",
+        "a ceiling at seven metres"
+      ]
+    ],
+    [
+      "that opens before seven in the morning",
+      [
+        "doors unlock at six thirty",
+        "first climbers enter at six",
+        "gates open at half past five"
+      ],
+      [
+        "doors open at nine",
+        "first entry at ten",
+        "closed until noon"
+      ]
+    ]
+  ],
+  [
+    "Which campsite should the family reserve for the holiday weekend?",
+    [
+      "on the bank of a river",
+      [
+        "pitches line the water edge",
+        "the current runs past the tent pads",
+        "a riverbank forms one edge of the field"
+      ],
+      [
+        "the nearest water is a tap in the car park",
+        "the closest stream is five kilometres away",
+        "a dry plateau far from any stream"
+      ]
+    ],
+    [
+      "with at least forty pitches",
+      [
+        "sixty marked pitches",
+        "room for fifty tents",
+        "seventy numbered plots"
+      ],
+      [
+        "twelve pitches in all",
+        "space for eight tents",
+        "just fifteen plots"
+      ]
+    ]
+  ],
+  [
+    "Which skateboard park should the youth league use for the competition?",
+    [
+      "with a bowl",
+      [
+        "a deep concrete bowl in the middle",
+        "a kidney shaped pit with curved walls",
+        "a round basin to carve around"
+      ],
+      [
+        "only flat rails and ledges",
+        "level ground without any curved pits",
+        "flat street plaza with no basin"
+      ]
+    ],
+    [
+      "that is free to enter",
+      [
+        "admission costs nothing",
+        "anyone can come in free of charge",
+        "the entrance fee is zero dollars"
+      ],
+      [
+        "ten dollar entry fee per skater",
+        "a day pass costs fifteen dollars",
+        "pay at the gate to get in"
+      ]
+    ]
+  ],
+  [
+    "Which tennis court should the league book for the final?",
+    [
+      "with a clay surface",
+      [
+        "red crushed brick underfoot",
+        "players slide on packed terracotta powder",
+        "a floor of crushed clay"
+      ],
+      [
+        "smooth acrylic over asphalt",
+        "freshly mown grass",
+        "indoor carpet surface"
+      ]
+    ],
+    [
+      "that has floodlights",
+      [
+        "tall lamp towers ring the court",
+        "powerful lamps allow play after dusk",
+        "lit by pole mounted lights"
+      ],
+      [
+        "sunset ends play since nothing lights it",
+        "darkness stops matches each evening",
+        "nothing lights it so matches end at dusk"
+      ]
+    ]
+  ],
+  [
+    "Which chess tournament should the school team enter in spring?",
+    [
+      "with at least sixty minutes per player",
+      [
+        "two hours on each clock",
+        "ninety minutes for each side",
+        "clocks start at one hour fifteen per player"
+      ],
+      [
+        "ten minutes per player",
+        "blitz games with three minutes each",
+        "each side gets twenty minutes"
+      ]
+    ],
+    [
+      "that is played in person",
+      [
+        "players sit across a physical board",
+        "held in a hotel ballroom",
+        "participants travel to the venue"
+      ],
+      [
+        "games take place online",
+        "everyone logs in from home",
+        "moves are typed into a web browser"
+      ]
+    ]
+  ],
+  [
+    "Which sailing regatta should the yacht club join this summer?",
+    [
+      "that lasts three days or longer",
+      [
+        "runs from Friday through Sunday",
+        "spans four days of racing",
+        "a five day event"
+      ],
+      [
+        "finishes in a single afternoon",
+        "a one day affair",
+        "ends the same morning it begins"
+      ]
+    ],
+    [
+      "held on salt water",
+      [
+        "sea waves roll across the course",
+        "staged on the open ocean",
+        "tides and brine shape the racing"
+      ],
+      [
+        "on an inland freshwater reservoir",
+        "held on a freshwater mountain lake",
+        "rivers feed the sweet water course"
+      ]
+    ]
+  ],
+  [
+    "Which board game should the club play at Friday game night?",
+    [
+      "that supports six or more players",
+      [
+        "seats up to eight players",
+        "ten people can play at once",
+        "accommodates a dozen participants"
+      ],
+      [
+        "limited to four players",
+        "only two can take part",
+        "supports at most three participants"
+      ]
+    ],
+    [
+      "that finishes within an hour",
+      [
+        "a typical game ends in forty minutes",
+        "wraps up in half an hour",
+        "rounds are done in under fifty minutes"
+      ],
+      [
+        "a full game takes three hours",
+        "plays across an entire four hour evening",
+        "sessions run two and a half hours"
+      ]
+    ]
+  ],
+  [
+    "Which cycle path should the touring club ride on Sunday?",
+    [
+      "with a paved surface",
+      [
+        "smooth asphalt all the way",
+        "surfaced with tarmac throughout",
+        "a ribbon of sealed blacktop"
+      ],
+      [
+        "loose gravel and mud",
+        "a rutted dirt track",
+        "sand and tree roots"
+      ]
+    ],
+    [
+      "longer than fifty kilometres",
+      [
+        "seventy kilometres end to end",
+        "stretches sixty five kilometres",
+        "a hundred kilometre ride"
+      ],
+      [
+        "twelve kilometres in total",
+        "just eight kilometres long",
+        "a short fifteen kilometre spur"
+      ]
+    ]
+  ]
+]

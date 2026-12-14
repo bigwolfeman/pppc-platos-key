@@ -1,0 +1,321 @@
+[
+  [
+    "Which band should the club book for Friday night?",
+    [
+      "that charges under 500 dollars",
+      [
+        "fee comes to 450 dollars",
+        "quote of 350 covers the full set",
+        "takes just 280 for the night"
+      ],
+      [
+        "fee comes to 900 dollars",
+        "quote of 650 covers the full set",
+        "wants 1500 for the night"
+      ]
+    ],
+    [
+      "with a set shorter than 90 minutes",
+      [
+        "plays for 70 minutes",
+        "full show lasts an hour and ten",
+        "set runs 80 minutes"
+      ],
+      [
+        "plays for two hours",
+        "full show lasts 110 minutes",
+        "band plays for two and a half hours"
+      ]
+    ]
+  ],
+  [
+    "Which stage play should the community theater put on this spring?",
+    [
+      "with a cast of six or fewer",
+      [
+        "four actors share all the roles",
+        "only five performers are needed",
+        "cast list names six people"
+      ],
+      [
+        "needs twelve actors",
+        "cast list runs to nine names",
+        "calls for fifteen performers"
+      ]
+    ],
+    [
+      "that is in the public domain",
+      [
+        "rights have expired in this country",
+        "copyright lapsed decades back",
+        "officially released into the public domain"
+      ],
+      [
+        "playwright is alive and holds the rights",
+        "copyright runs until 2060",
+        "estate charges a royalty per performance"
+      ]
+    ]
+  ],
+  [
+    "Which watercolor course should the community center offer this fall?",
+    [
+      "that meets on weekday evenings",
+      [
+        "Tuesday and Thursday at 7 pm",
+        "held on Wednesday nights",
+        "Monday sessions from 6 to 8 pm"
+      ],
+      [
+        "Tuesday mornings at 9",
+        "Saturday mornings only",
+        "Sunday afternoons at 2 pm"
+      ]
+    ],
+    [
+      "with ten students or fewer",
+      [
+        "eight places in the room",
+        "enrollment capped at ten",
+        "seats just six learners"
+      ],
+      [
+        "thirty students per session",
+        "enrollment capped at 25",
+        "places for forty learners"
+      ]
+    ]
+  ],
+  [
+    "Which festival site should the organizers lease for the summer weekend?",
+    [
+      "with room for 5000 guests",
+      [
+        "licensed capacity of 8000",
+        "grounds hold up to 6000 people",
+        "space for 10000 attendees"
+      ],
+      [
+        "licensed capacity of 1500",
+        "grounds hold only 2000 people",
+        "space for 900 attendees"
+      ]
+    ],
+    [
+      "within 20 miles of the city",
+      [
+        "12 miles from downtown",
+        "15 miles from city hall",
+        "eight miles outside town"
+      ],
+      [
+        "40 miles from downtown",
+        "90 miles outside town",
+        "55 miles from city hall"
+      ]
+    ]
+  ],
+  [
+    "Which dance piece should the company premiere this fall?",
+    [
+      "with a running time under 40 minutes",
+      [
+        "runs 25 minutes",
+        "lasts barely half an hour",
+        "ends at the 35 minute mark"
+      ],
+      [
+        "runs 55 minutes",
+        "lasts a full hour",
+        "ends after 75 minutes"
+      ]
+    ],
+    [
+      "that uses recorded music",
+      [
+        "soundtrack played from a studio recording",
+        "accompanied by prebuilt audio tracks",
+        "sound comes from a playback file"
+      ],
+      [
+        "a live quartet plays the score",
+        "musicians perform in the pit",
+        "a drummer accompanies on stage"
+      ]
+    ]
+  ],
+  [
+    "Which visitor event should the museum host in March?",
+    [
+      "that is free to attend",
+      [
+        "no admission charge",
+        "tickets cost nothing",
+        "entry fee waived for everyone"
+      ],
+      [
+        "tickets cost 15 dollars each",
+        "admission fee of 20 per person",
+        "entry costs 12 dollars"
+      ]
+    ],
+    [
+      "that is conducted in Spanish",
+      [
+        "all narration delivered in Spanish",
+        "guides speak Spanish throughout",
+        "hosts present everything in Spanish"
+      ],
+      [
+        "all narration delivered in German",
+        "guides speak French throughout",
+        "hosts present everything in Mandarin"
+      ]
+    ]
+  ],
+  [
+    "Which open mic night should the singer sign up for?",
+    [
+      "that begins before 8 pm",
+      [
+        "first act goes on at 6",
+        "music starts at 7",
+        "opening slot at half past five"
+      ],
+      [
+        "first act goes on at 9",
+        "music starts at 10 pm",
+        "opening slot at half past eleven"
+      ]
+    ],
+    [
+      "with a drum kit supplied",
+      [
+        "full kit already set up on stage",
+        "drummers can use the house set",
+        "backline includes a complete drum set"
+      ],
+      [
+        "every drummer carries in a personal kit",
+        "performers haul their own percussion",
+        "musicians must bring all drums themselves"
+      ]
+    ]
+  ],
+  [
+    "Which ticket package should the school buy for its playhouse trip?",
+    [
+      "with ground floor seats",
+      [
+        "seats on the ground floor",
+        "rows on the lowest level",
+        "chairs on the building entrance level"
+      ],
+      [
+        "seats up in the balcony",
+        "upper circle benches",
+        "third tier gallery seats"
+      ]
+    ],
+    [
+      "that includes a backstage tour",
+      [
+        "guided walk through the wings is included",
+        "cast shows visitors behind the curtain",
+        "a visit to the dressing rooms comes with it"
+      ],
+      [
+        "audience stays out front the whole time",
+        "the wings are closed to guests",
+        "no access beyond the auditorium"
+      ]
+    ]
+  ],
+  [
+    "Which sculpture workshop should the art school list in its brochure?",
+    [
+      "with materials included in the fee",
+      [
+        "clay and tools come with enrollment",
+        "supplies provided at no extra charge",
+        "fee covers every material"
+      ],
+      [
+        "students buy their own clay",
+        "a supply list must be purchased separately",
+        "materials are billed as an extra"
+      ]
+    ],
+    [
+      "lasting at least 8 weeks",
+      [
+        "meets weekly for 10 weeks",
+        "stretches across 16 weeks",
+        "twelve weekly sessions"
+      ],
+      [
+        "one weekend intensive",
+        "finishes after 4 weeks",
+        "wraps up within 5 days"
+      ]
+    ]
+  ],
+  [
+    "Which stage should the festival committee assign to the headline act?",
+    [
+      "with a solid roof overhead",
+      [
+        "covered by a permanent canopy",
+        "rain cannot reach the performers",
+        "fully enclosed beneath a roof"
+      ],
+      [
+        "open to the sky",
+        "just a platform on the lawn",
+        "exposed to every kind of weather"
+      ]
+    ],
+    [
+      "powered by the electric grid",
+      [
+        "wired into the mains",
+        "powered by the regional electricity network",
+        "connected to utility electricity"
+      ],
+      [
+        "runs off diesel generators",
+        "fed by a petrol generator",
+        "driven by portable batteries"
+      ]
+    ]
+  ],
+  [
+    "Which street performer should the town hire for market day?",
+    [
+      "who holds a city permit",
+      [
+        "license number on file with the city",
+        "permit approved by the council",
+        "carries a valid municipal permit"
+      ],
+      [
+        "never applied for a permit",
+        "permit expired last year",
+        "license request still unfiled"
+      ]
+    ],
+    [
+      "whose act fits in a 10 foot space",
+      [
+        "performs inside a 6 foot circle",
+        "act fits within an 8 foot square",
+        "small enough for a 4 foot patch"
+      ],
+      [
+        "needs a 30 foot clearing",
+        "act spans 25 feet",
+        "routine requires a 40 foot lane"
+      ]
+    ]
+  ]
+]

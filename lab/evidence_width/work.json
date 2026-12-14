@@ -1,0 +1,321 @@
+[
+  [
+    "Which hand plane should the woodworking school buy for its bench room?",
+    [
+      "with a razor sharp blade",
+      [
+        "freshly sharpened iron",
+        "cutting edge honed to razor sharpness",
+        "blade exceptionally sharp from grinding"
+      ],
+      [
+        "iron dull and chipped along the edge",
+        "blunt edge with several nicks",
+        "blade worn round from neglect"
+      ]
+    ],
+    [
+      "with a sole longer than 18 inches",
+      [
+        "sole measures 24 inches end to end",
+        "two full feet from toe to heel",
+        "stretches past 22 inches"
+      ],
+      [
+        "sole only 6 inches long",
+        "twelve inches from toe to heel",
+        "one foot in total length"
+      ]
+    ]
+  ],
+  [
+    "Which drawer slide set should the cabinetmaker fit in the sideboard?",
+    [
+      "that carries heavy loads",
+      [
+        "rated for 100 pounds per pair",
+        "handles a full stack of dinnerware",
+        "heavy gauge steel built for loaded drawers"
+      ],
+      [
+        "rated for just 10 pounds",
+        "buckles under a few plates",
+        "flimsy plastic meant for pencil trays"
+      ]
+    ],
+    [
+      "that lets the drawer pull out fully",
+      [
+        "drawer slides out to its entire depth",
+        "back panel comes completely into view",
+        "full extension travel"
+      ],
+      [
+        "drawer stops halfway out",
+        "rear half stays hidden inside the cabinet",
+        "only opens to a third of its depth"
+      ]
+    ]
+  ],
+  [
+    "Which workbench should the makerspace install in its woodworking corner?",
+    [
+      "with a perfectly flat top",
+      [
+        "surface true within a hair across its width",
+        "ground level with no twist",
+        "straightedge sits flush everywhere"
+      ],
+      [
+        "top bowed like a shallow dish",
+        "visible twist from corner to corner",
+        "dips a quarter inch in the middle"
+      ]
+    ],
+    [
+      "that has a vise mounted on it",
+      [
+        "front jaw clamps stock at the edge",
+        "screw clamp bolted to one end",
+        "comes with a fitted vise"
+      ],
+      [
+        "bare slab with zero clamping hardware",
+        "nothing fastened to grip workpieces",
+        "vise bracket holes left empty"
+      ]
+    ]
+  ],
+  [
+    "Which drill press should the school workshop purchase?",
+    [
+      "that runs quieter than 70 decibels",
+      [
+        "measures 62 decibels at idle",
+        "motor purrs at 55 decibels",
+        "hum no louder than a normal conversation"
+      ],
+      [
+        "roars at 95 decibels",
+        "measures 88 decibels under load",
+        "as loud as a passing motorcycle"
+      ]
+    ],
+    [
+      "with a chuck that grips bits wider than 10 millimeters",
+      [
+        "chuck opens to 13 millimeters",
+        "takes five eighths inch bits",
+        "accepts bits up to half an inch"
+      ],
+      [
+        "chuck tops out at 6 millimeters",
+        "capacity of only a quarter inch",
+        "three sixteenths inch maximum"
+      ]
+    ]
+  ],
+  [
+    "Which tapestry should the museum hang in its main hall?",
+    [
+      "woven entirely from wool",
+      [
+        "spun from sheep fleece throughout",
+        "merino threads in warp and weft",
+        "all yarn carded from lamb fleece"
+      ],
+      [
+        "polyester fibers throughout",
+        "mercerized cotton thread",
+        "acrylic strands from edge to edge"
+      ]
+    ],
+    [
+      "made before the year 1800",
+      [
+        "dated 1652 in the border",
+        "woven under Louis XIV",
+        "over three centuries old"
+      ],
+      [
+        "dated 1954 in the border",
+        "finished within the last decade",
+        "less than a century old"
+      ]
+    ]
+  ],
+  [
+    "Which loom should the craft school set up for its weaving class?",
+    [
+      "with at least eight shafts",
+      [
+        "eight harnesses lift the warp",
+        "twelve shafts for complex twills",
+        "ten heddle frames available"
+      ],
+      [
+        "two harnesses only",
+        "plain weave frame with a single heddle",
+        "just four shafts"
+      ]
+    ],
+    [
+      "that weaves cloth wider than 40 inches",
+      [
+        "weaving width of 60 inches",
+        "cloth comes off five feet wide",
+        "reed spans 45 inches"
+      ],
+      [
+        "weaving width of 16 inches",
+        "table top width of 20 inches",
+        "cloth only a foot wide"
+      ]
+    ]
+  ],
+  [
+    "Which quilt should the guild raffle at the county fair?",
+    [
+      "that was stitched by hand",
+      [
+        "sewn entirely by hand",
+        "each seam pulled through with a needle",
+        "made without any machine"
+      ],
+      [
+        "sewn on a long arm machine",
+        "stitched by a computerized quilting rig",
+        "machine pieced and machine quilted"
+      ]
+    ],
+    [
+      "that measures over 90 inches across",
+      [
+        "measures 108 inches across",
+        "width exceeds a hundred inches",
+        "nine and a half feet wide"
+      ],
+      [
+        "measures 40 inches across",
+        "a throw just 50 inches wide",
+        "crib sized at three feet wide"
+      ]
+    ]
+  ],
+  [
+    "Which sewing machine should the tailor shop buy for its back room?",
+    [
+      "that sews faster than 1000 stitches per minute",
+      [
+        "runs 1200 stitches per minute",
+        "top speed of 1500 stitches a minute",
+        "industrial pace of 20 stitches every second"
+      ],
+      [
+        "tops out at 400 stitches per minute",
+        "slow hobby pace of six stitches a second",
+        "maxes out at 300 stitches a minute"
+      ]
+    ],
+    [
+      "with a metal frame",
+      [
+        "cast aluminum body",
+        "frame of heavy cast iron",
+        "all steel housing"
+      ],
+      [
+        "molded plastic shell",
+        "frame made of polymer",
+        "lightweight resin casing"
+      ]
+    ]
+  ],
+  [
+    "Which teapot should the pottery store feature in its front window?",
+    [
+      "that holds more than a liter",
+      [
+        "capacity of one and a half liters",
+        "holds half a gallon",
+        "brims with two full quarts"
+      ],
+      [
+        "holds 300 milliliters",
+        "single serving of one small cup",
+        "capacity of half a pint"
+      ]
+    ],
+    [
+      "covered in blue glaze",
+      [
+        "cobalt coating over the whole body",
+        "finished in deep azure",
+        "sapphire colored glaze"
+      ],
+      [
+        "covered in glossy crimson glaze",
+        "lemon yellow coating",
+        "bare unglazed tan clay"
+      ]
+    ]
+  ],
+  [
+    "Which clay body should the studio order for its wheel classes?",
+    [
+      "that matures above 1200 degrees Celsius",
+      [
+        "stoneware maturing at 1280 degrees",
+        "fired to cone 10",
+        "vitrifies near 1300 degrees"
+      ],
+      [
+        "maturing at 1050 degrees",
+        "low fire clay for cone 06",
+        "fired around 1000 degrees"
+      ]
+    ],
+    [
+      "that fires to a white color",
+      [
+        "turns paper white once fired",
+        "bone white finish after the kiln",
+        "comes out snowy after firing"
+      ],
+      [
+        "fires to a deep red brown",
+        "burns to a dark chocolate shade",
+        "ends up charcoal black after firing"
+      ]
+    ]
+  ],
+  [
+    "Which carved bowl should the craft fair judges award first prize?",
+    [
+      "made from one solid piece of wood",
+      [
+        "carved from a single block",
+        "no glue joints anywhere",
+        "turned from one log section"
+      ],
+      [
+        "staves glued around a ring",
+        "laminated from many strips",
+        "assembled from segments with adhesive"
+      ]
+    ],
+    [
+      "finished with penetrating oil",
+      [
+        "rubbed with linseed oil",
+        "soaked in tung oil",
+        "hand rubbed with Danish oil"
+      ],
+      [
+        "sealed under glossy polyurethane",
+        "brushed with thick lacquer",
+        "left bare and unfinished"
+      ]
+    ]
+  ]
+]
