@@ -1,0 +1,198 @@
+{
+  "e_compressed_opposed": {
+    "agree": [
+      65,
+      0
+    ],
+    "novel": [
+      165,
+      32
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "e_compressed_own": {
+    "agree": [
+      63,
+      0
+    ],
+    "novel": [
+      167,
+      33
+    ],
+    "other": [
+      63,
+      0
+    ]
+  },
+  "e_raw_opposed": {
+    "agree": [
+      63,
+      0
+    ],
+    "novel": [
+      189,
+      42
+    ],
+    "other": [
+      62,
+      0
+    ]
+  },
+  "e_raw_own": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      188,
+      40
+    ],
+    "other": [
+      62,
+      0
+    ]
+  },
+  "lexical_opposed": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      112,
+      24
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "lexical_own": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      112,
+      24
+    ],
+    "other": [
+      63,
+      0
+    ]
+  },
+  "literal_compressed_opposed": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      146,
+      31
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "literal_compressed_own": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      146,
+      31
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "literal_raw_opposed": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      142,
+      32
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "literal_raw_own": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      142,
+      32
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "meaning_compressed_opposed": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      128,
+      23
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "meaning_compressed_own": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      128,
+      23
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "meaning_raw_opposed": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      150,
+      31
+    ],
+    "other": [
+      64,
+      0
+    ]
+  },
+  "meaning_raw_own": {
+    "agree": [
+      64,
+      0
+    ],
+    "novel": [
+      150,
+      31
+    ],
+    "other": [
+      64,
+      0
+    ]
+  }
+}

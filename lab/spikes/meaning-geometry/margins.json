@@ -1,0 +1,351 @@
+{
+  "literal": {
+    "directed": 72,
+    "four": {
+      "agree": 93,
+      "familiar": 125,
+      "novel": 129,
+      "novel_groups": 7,
+      "other": 116
+    },
+    "gate": {
+      "agree": 110,
+      "familiar": 125,
+      "novel": 129,
+      "novel_groups": 3,
+      "other": 119
+    },
+    "median_abs_base": 2.125,
+    "median_abs_increment": 0.8209246397018433,
+    "oracle_gain_groups": 18,
+    "signal": {
+      "agree": 62,
+      "familiar": 123,
+      "novel": 134,
+      "novel_groups": 14,
+      "other": 74
+    },
+    "signed_mean": 0.054716511112928856,
+    "sum": {
+      "agree": 120,
+      "familiar": 118,
+      "novel": 127,
+      "novel_groups": 1,
+      "other": 126
+    }
+  },
+  "meaning": {
+    "directed": 59,
+    "four": {
+      "agree": 92,
+      "familiar": 124,
+      "novel": 122,
+      "novel_groups": 5,
+      "other": 117
+    },
+    "gate": {
+      "agree": 109,
+      "familiar": 126,
+      "novel": 127,
+      "novel_groups": 4,
+      "other": 123
+    },
+    "median_abs_base": 2.125,
+    "median_abs_increment": 0.8221040070056915,
+    "oracle_gain_groups": 12,
+    "signal": {
+      "agree": 66,
+      "familiar": 122,
+      "novel": 118,
+      "novel_groups": 10,
+      "other": 56
+    },
+    "signed_mean": -0.014425005647353828,
+    "sum": {
+      "agree": 119,
+      "familiar": 118,
+      "novel": 132,
+      "novel_groups": 2,
+      "other": 124
+    }
+  },
+  "oracle": {
+    "directed": 96,
+    "four": {
+      "agree": 98,
+      "familiar": 124,
+      "novel": 169,
+      "novel_groups": 20,
+      "other": 112
+    },
+    "gate": {
+      "agree": 107,
+      "familiar": 126,
+      "novel": 161,
+      "novel_groups": 13,
+      "other": 121
+    },
+    "median_abs_base": 2.125,
+    "median_abs_increment": 0.877317488193512,
+    "oracle_gain_groups": 28,
+    "signal": {
+      "agree": 69,
+      "familiar": 120,
+      "novel": 174,
+      "novel_groups": 23,
+      "other": 54
+    },
+    "signed_mean": 1.662704376540205,
+    "sum": {
+      "agree": 117,
+      "familiar": 113,
+      "novel": 153,
+      "novel_groups": 5,
+      "other": 123
+    }
+  },
+  "oracle_vs_sham": {
+    "directed": [
+      0.09375,
+      -0.0078125,
+      0.203125
+    ],
+    "four": [
+      0.09375,
+      0.015625,
+      0.171875
+    ],
+    "four_single": [
+      0.06640625,
+      0.01171875,
+      0.12109375
+    ],
+    "gate": [
+      -0.015625,
+      -0.125,
+      0.09375
+    ],
+    "gate_single": [
+      0.0078125,
+      -0.04296875,
+      0.06640625
+    ],
+    "separation": [
+      0.5127350554757868,
+      0.043023493196596985,
+      0.9919294619425272
+    ],
+    "signal": [
+      0.09375,
+      -0.03125,
+      0.234375
+    ],
+    "signal_single": [
+      0.0859375,
+      0.00390625,
+      0.17578125
+    ],
+    "sum": [
+      -0.015625,
+      -0.078125,
+      0.03125
+    ],
+    "sum_single": [
+      0.0234375,
+      -0.015625,
+      0.0625
+    ]
+  },
+  "rewrite": {
+    "directed": 87,
+    "four": {
+      "agree": 99,
+      "familiar": 123,
+      "novel": 162,
+      "novel_groups": 18,
+      "other": 113
+    },
+    "gate": {
+      "agree": 113,
+      "familiar": 126,
+      "novel": 156,
+      "novel_groups": 14,
+      "other": 123
+    },
+    "median_abs_base": 2.125,
+    "median_abs_increment": 1.0284462571144104,
+    "oracle_gain_groups": 23,
+    "signal": {
+      "agree": 67,
+      "familiar": 121,
+      "novel": 158,
+      "novel_groups": 16,
+      "other": 53
+    },
+    "signed_mean": 1.488144984585233,
+    "sum": {
+      "agree": 120,
+      "familiar": 115,
+      "novel": 148,
+      "novel_groups": 4,
+      "other": 125
+    }
+  },
+  "rewrite_vs_sham": {
+    "directed": [
+      0.0234375,
+      -0.0625,
+      0.109375
+    ],
+    "four": [
+      0.0625,
+      -0.03125,
+      0.171875
+    ],
+    "four_single": [
+      0.0390625,
+      -0.015625,
+      0.09375
+    ],
+    "gate": [
+      0.0,
+      -0.078125,
+      0.09375
+    ],
+    "gate_single": [
+      -0.01171875,
+      -0.06640625,
+      0.046875
+    ],
+    "separation": [
+      0.33817566352081485,
+      -0.10457801799748268,
+      0.799218954479238
+    ],
+    "signal": [
+      -0.015625,
+      -0.140625,
+      0.109375
+    ],
+    "signal_single": [
+      0.0234375,
+      -0.046875,
+      0.09375
+    ],
+    "sum": [
+      -0.03125,
+      -0.09375,
+      0.03125
+    ],
+    "sum_single": [
+      0.00390625,
+      -0.03125,
+      0.04296875
+    ]
+  },
+  "sham": {
+    "directed": 84,
+    "four": {
+      "agree": 96,
+      "familiar": 126,
+      "novel": 152,
+      "novel_groups": 14,
+      "other": 119
+    },
+    "gate": {
+      "agree": 111,
+      "familiar": 128,
+      "novel": 159,
+      "novel_groups": 14,
+      "other": 123
+    },
+    "median_abs_base": 2.125,
+    "median_abs_increment": 1.035300076007843,
+    "oracle_gain_groups": 20,
+    "signal": {
+      "agree": 72,
+      "familiar": 122,
+      "novel": 152,
+      "novel_groups": 17,
+      "other": 60
+    },
+    "signed_mean": 1.1499693210644182,
+    "sum": {
+      "agree": 117,
+      "familiar": 127,
+      "novel": 147,
+      "novel_groups": 6,
+      "other": 125
+    }
+  },
+  "swapped": {
+    "directed": 37,
+    "four": {
+      "agree": 94,
+      "familiar": 4,
+      "novel": 90,
+      "novel_groups": 0,
+      "other": 114
+    },
+    "gate": {
+      "agree": 112,
+      "familiar": 4,
+      "novel": 94,
+      "novel_groups": 0,
+      "other": 123
+    },
+    "median_abs_base": 2.125,
+    "median_abs_increment": 0.9980089068412781,
+    "oracle_gain_groups": 5,
+    "signal": {
+      "agree": 70,
+      "familiar": 9,
+      "novel": 92,
+      "novel_groups": 4,
+      "other": 59
+    },
+    "signed_mean": -1.6029497038689442,
+    "sum": {
+      "agree": 118,
+      "familiar": 11,
+      "novel": 104,
+      "novel_groups": 0,
+      "other": 126
+    }
+  },
+  "wake": {
+    "directed": 84,
+    "four": {
+      "agree": 103,
+      "familiar": 125,
+      "novel": 152,
+      "novel_groups": 15,
+      "other": 115
+    },
+    "gate": {
+      "agree": 113,
+      "familiar": 125,
+      "novel": 148,
+      "novel_groups": 10,
+      "other": 120
+    },
+    "median_abs_base": 2.125,
+    "median_abs_increment": 0.9328317046165466,
+    "oracle_gain_groups": 19,
+    "signal": {
+      "agree": 73,
+      "familiar": 122,
+      "novel": 149,
+      "novel_groups": 15,
+      "other": 56
+    },
+    "signed_mean": 1.0174017345852917,
+    "sum": {
+      "agree": 119,
+      "familiar": 120,
+      "novel": 144,
+      "novel_groups": 4,
+      "other": 125
+    }
+  }
+}

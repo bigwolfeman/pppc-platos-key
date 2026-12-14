@@ -1,0 +1,30 @@
+{
+  "agree": {
+    "choices_changed": 0,
+    "different_from_live": 0,
+    "fixed_low_correct": 113,
+    "gate_correct": 113,
+    "high_bin": 16
+  },
+  "familiar": {
+    "choices_changed": 0,
+    "different_from_live": 0,
+    "fixed_low_correct": 126,
+    "gate_correct": 126,
+    "high_bin": 0
+  },
+  "novel": {
+    "choices_changed": 0,
+    "different_from_live": 2,
+    "fixed_low_correct": 156,
+    "gate_correct": 156,
+    "high_bin": 0
+  },
+  "other": {
+    "choices_changed": 0,
+    "different_from_live": 0,
+    "fixed_low_correct": 123,
+    "gate_correct": 123,
+    "high_bin": 60
+  }
+}
