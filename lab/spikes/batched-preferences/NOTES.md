@@ -14,3 +14,9 @@ measure elapsed writer, disk and solve time separately, without grading or chang
 ```
 
 Use a default scratch block of 256 FP64 rows (8 MiB at 4,096 dimensions). Thread limits as in the original run. Include disk checks and reload, no performance threshold or choice of size on audit outcomes. Never call this constant transient memory in the activation width: multiple full matrices can coexist. The original commits and timings remain unchanged.
+
+## Observed
+
+[Results](result.json): `Store.observe` with 256-difference blocks took 10.10 s total for four batches of 16 farms each (171 practice decisions in all), including writer load and disk replacement, versus 88.61 s for the earlier one-event moment updates alone. Four `Store.stage` publications added another 8.46 s. This engineering comparison used one CPU thread on the same host but different wall-clock runs and overhead; not a controlled throughput guarantee or a measurement on a Spark. Batching trades publication latency for fewer matrix passes.
+
+Loading each staged candidate from disk reproduced **768/768** original selections (192 repeated tasks × 4 checkpoints, not independent cases). Max absolute score discrepancy 7.82e−14. Activating the 64-world reader and rolling back restored the 48-world reader while retaining the updated writer. The reference solutions are the single-event 16/32/48/64 readers, not the crop-only control. No new exposure to held-out rewards or simulation. To repeat against the original local operator workspace, set `PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1` and run `python lab/spikes/batched-preferences/check.py /path/to/workspace` in a disposable checkout.
