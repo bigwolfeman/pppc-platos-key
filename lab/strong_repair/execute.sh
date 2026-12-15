@@ -12,7 +12,7 @@ for stage in train prepare read grade; do
 import sys
 from lab.decision_replay.scorer import digest
 from lab.voice_transfer.prepare import read
-x = read(sys.argv[1]); assert x['passed']
+x = read(__import__("pathlib").Path(sys.argv[1])); assert x['passed']
 print(digest(x))
 PYX
  )
