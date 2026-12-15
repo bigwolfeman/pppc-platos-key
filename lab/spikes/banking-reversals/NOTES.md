@@ -13,3 +13,17 @@ also compare sign-only neural pushes in the parent coordinates, never infer a ze
 ```
 
 This conditions on outcomes after decisions were sealed; it cannot be a selection rule. Action numbers such as line or leg are relative to the situation. Even success on a pair need not identify a general rule. No new inference, no relabeling or model fitting. A zero or small opportunity count is itself a constraint on the benchmark. No search across pairing orders.
+
+## Follow-up before computing the ablation
+
+The four-view writer pushes the same action on both sides of every exact pair. This alone does **not** establish the update is useless. A shared offset can compensate for a common prior error, and different magnitudes with the same sign can still be informative. A first pair also showed a BF16 tie. Check all 19 in ideal score space, separately from the original frozen-head decisions:
+
+```
+for the same exact pairs, and separately the same presentation restricted to Hidden cases:
+    read the original parent margin m and each gain-applied ideal shift d
+    compare thresholding m, m+d, m+pair_mean(d), m+partner_d and d alone at zero
+    count both correct, single decisions, same-action rate, changed decisions versus m+d
+    compare the realized frozen-head outputs to ideal scores
+```
+
+No access to the partner in the actual learner; the pair mean and exchange are privileged post-hoc tests of local specificity, not proposed policies. No gain tuning or new inference. Correcting a systematic bias can be useful without identifying a new decision boundary. Pairs were selected by outcome and are not generalization estimates.

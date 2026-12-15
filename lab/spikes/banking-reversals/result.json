@@ -1,0 +1,854 @@
+{
+  "all_exact": {
+    "complete_singles_same": {
+      "baseline": [
+        7,
+        26,
+        12
+      ],
+      "combined": [
+        2,
+        21,
+        17
+      ],
+      "double_gain": [
+        1,
+        20,
+        18
+      ],
+      "exchange": [
+        1,
+        20,
+        18
+      ],
+      "four_four": [
+        1,
+        20,
+        18
+      ],
+      "four_one": [
+        3,
+        21,
+        15
+      ],
+      "lexical": [
+        2,
+        21,
+        17
+      ],
+      "native": [
+        1,
+        18,
+        16
+      ],
+      "one_four": [
+        1,
+        19,
+        17
+      ],
+      "one_one": [
+        2,
+        21,
+        17
+      ],
+      "rank2": [
+        3,
+        21,
+        15
+      ],
+      "relist": [
+        1,
+        20,
+        18
+      ],
+      "sign_four_four": [
+        0,
+        19,
+        19
+      ],
+      "sign_four_one": [
+        0,
+        19,
+        19
+      ],
+      "sign_one_one": [
+        1,
+        20,
+        18
+      ],
+      "swap": [
+        0,
+        17,
+        17
+      ],
+      "vote": [
+        2,
+        19,
+        15
+      ]
+    },
+    "n": 19,
+    "pairs": [
+      [
+        "8c18647c90a2211afe06eb86bb9c2edfea34a20e1a45beff2a79cccdff0a585e",
+        "d530cbb1224ac6a3f737f2fcd61fa8c8146e284b508079f6503ad1d06e58501a"
+      ],
+      [
+        "f38ca1f7940b8cd18356166c0edd09bd355d04c78ff1fac056431f508265656d",
+        "745ad98753513c5aa5ba4667876409a7a322c1b7c88473d96d0732a61594bad1"
+      ],
+      [
+        "7c21fa3b65be0892a99cd895680960e8ae8c856495bcd85d6a4da556cbc13806",
+        "6dcb112046ff259d73295fe72b1cc4f9d3727c0c5d51ee26ffae8e7f4c5049e4"
+      ],
+      [
+        "ba4afbefe85058626408b7d4a8b073534789a58e99ab6f613b3e362cab58f936",
+        "5265888d4e2b622bc70ad27eee25cf882abe2bb6f1f8bc42d745474a78c7ced9"
+      ],
+      [
+        "3ebdd90b43d7f276eaffaf80ed672a093d60c2e9b80d9cd67a8f85d93f574dac",
+        "9e1ccf7010a6c8816e600ede91e735a611f886ca60d94285d5a1e0e803d8a5a9"
+      ],
+      [
+        "c9a2e0abff5e24ecd4731ceaf040f1181fe710a6ad3cb8fe467fda20347a169f",
+        "632963d7194f20e1a0d397c2a5fb6b7bc6bb44fc44c576d45243a2f7fdbfdd7d"
+      ],
+      [
+        "b361031d2b740aae14e7861bb4d30ed9830de22722cd3886dbf448784e2aa27f",
+        "57d0713a55ad64edd4c3f27f6180b60344df6750817a0c8933ff3b71b0247b1a"
+      ],
+      [
+        "42cea20ed1ddaeb316746def4989617d9f34c1abdec0d5c558633b11c400225b",
+        "795c980dcfc089f9b0a049da8236c13181ffa01a45d6536d3756a0a251904300"
+      ],
+      [
+        "7c3f93b1c904446b6270c4c63ae930f1ea2fe0513b903fa7b6430c26986a2af1",
+        "8d7dab070e91447686a31b7aafc238a1e96648aacec792d52e68c2a7f8601c43"
+      ],
+      [
+        "fdf2acf932d6659d46b8d79bafed3bc8f514d0c0cafcbc7f49be8341e56cd5f0",
+        "98d50c0e765ab4faad182ae4c1f1f4fc987f4de709331e77fca6f92b49b827ab"
+      ],
+      [
+        "209918979533410c70bfb985175a3400fcc108063420f83d57006db73f7e5406",
+        "888088437a55cdc097dc2a7d00127bc2d7a693d65c7ed189fb9106cb8863078e"
+      ],
+      [
+        "60483d60e5e1161567dbf5788212a7b6e83570736ed718afadfe8a57f0e8f5a3",
+        "2b69bf2e6101814559e198c2066fd154977e2687ce3541e78e0605d1faf5048f"
+      ],
+      [
+        "290d985be8fb5b73ca90cd172beeca47b95b38afb32bba68dac5f03f8d418570",
+        "f63bd9c7caaec85321a11621c32705a1e743d950c768765a82ee53475dba87c9"
+      ],
+      [
+        "2e82b89e8fa586d8ede3807977a6298ea551ff224b62105296d946162e45a810",
+        "69997f935ffea9b60ae897d29918e90321f45d7670d178766bf84c5bac1be0d8"
+      ],
+      [
+        "ed017c85fe30094b0fb567a35caf566f4e0c6c996e3499539ccd2612812ee38b",
+        "9c167616abec6b464929d8d8368bd8e245f6ea0a258f3b6cfae5d71f68afaed7"
+      ],
+      [
+        "b9e1cc825acb7f25105844bc223113ee577db44a51c9475e735e99c7de88eaf4",
+        "c0f86ee5e9581dd29bdc127b10435f1c6de3002ef034e8964b6879a4eae7d02f"
+      ],
+      [
+        "b5ac7e5244567f5155f32a87320fb957d08d06c0ccea85d536f35394ff194b74",
+        "d83f8502ac664669f887a4aab881a12a1d6be9722977da78daed487a1a8925c5"
+      ],
+      [
+        "266badfe64178af52b20e80e3e0c36e39c361ed2e96e628eed0b9daedd0acf46",
+        "f1dace43d275ae17357b7ec98ea5d121590fddd5ab5612968493cfce512f14b1"
+      ],
+      [
+        "f0214a4c23a69d122e208bf17876762157d9440f77162541e643578ec666fa0b",
+        "ab4413f7c7d432a766574e355cbbc30f01c80199664cb9ecf7294a0fb6088ef2"
+      ]
+    ]
+  },
+  "all_unordered": {
+    "complete_singles_same": {
+      "baseline": [
+        14,
+        41,
+        13
+      ],
+      "combined": [
+        2,
+        31,
+        27
+      ],
+      "double_gain": [
+        3,
+        31,
+        25
+      ],
+      "exchange": [
+        5,
+        29,
+        19
+      ],
+      "four_four": [
+        5,
+        30,
+        20
+      ],
+      "four_one": [
+        8,
+        31,
+        15
+      ],
+      "lexical": [
+        3,
+        31,
+        25
+      ],
+      "native": [
+        7,
+        30,
+        16
+      ],
+      "one_four": [
+        6,
+        29,
+        17
+      ],
+      "one_one": [
+        8,
+        33,
+        17
+      ],
+      "rank2": [
+        8,
+        31,
+        15
+      ],
+      "relist": [
+        5,
+        30,
+        20
+      ],
+      "sign_four_four": [
+        1,
+        30,
+        28
+      ],
+      "sign_four_one": [
+        3,
+        31,
+        25
+      ],
+      "sign_one_one": [
+        5,
+        31,
+        21
+      ],
+      "swap": [
+        6,
+        27,
+        15
+      ],
+      "vote": [
+        3,
+        31,
+        25
+      ]
+    },
+    "n": 29,
+    "pairs": [
+      [
+        "8c18647c90a2211afe06eb86bb9c2edfea34a20e1a45beff2a79cccdff0a585e",
+        "745ad98753513c5aa5ba4667876409a7a322c1b7c88473d96d0732a61594bad1"
+      ],
+      [
+        "f38ca1f7940b8cd18356166c0edd09bd355d04c78ff1fac056431f508265656d",
+        "d530cbb1224ac6a3f737f2fcd61fa8c8146e284b508079f6503ad1d06e58501a"
+      ],
+      [
+        "7c21fa3b65be0892a99cd895680960e8ae8c856495bcd85d6a4da556cbc13806",
+        "6dcb112046ff259d73295fe72b1cc4f9d3727c0c5d51ee26ffae8e7f4c5049e4"
+      ],
+      [
+        "02f5d45b7e0a63ab05f19855e0686735e150d33f5629d2366b2c4bdf16da5622",
+        "4ee934276c59610a822f1a2fd25f1f897b6d5e09c7857b22bd1b30bf0492a1a5"
+      ],
+      [
+        "591e6c16714cbdcf904521eb98cd54f1b834d18569a4c37e5991d2b584036309",
+        "5265888d4e2b622bc70ad27eee25cf882abe2bb6f1f8bc42d745474a78c7ced9"
+      ],
+      [
+        "ba4afbefe85058626408b7d4a8b073534789a58e99ab6f613b3e362cab58f936",
+        "df775145a2e02428309020efd58a11539d0b3a8f052b9e4cba7ee93d3c0ee838"
+      ],
+      [
+        "0c3a965ad536899ae8fd093e47393ffeedf87b1d6a09bd16cb4d6585e55ba94a",
+        "632963d7194f20e1a0d397c2a5fb6b7bc6bb44fc44c576d45243a2f7fdbfdd7d"
+      ],
+      [
+        "3ebdd90b43d7f276eaffaf80ed672a093d60c2e9b80d9cd67a8f85d93f574dac",
+        "9e1ccf7010a6c8816e600ede91e735a611f886ca60d94285d5a1e0e803d8a5a9"
+      ],
+      [
+        "4f260c768cc2ac93ef8821ce3d5e2d966e023d5d38473052ed1c90afe5eba499",
+        "220465c44682232c451d54c2f9aa54389b2f856e0e8e37bf0d5acb2299cab78c"
+      ],
+      [
+        "9c9854a479137de75ba3bc19672438909e5e2feaf233f8c4ffe23bdd9f846337",
+        "57d0713a55ad64edd4c3f27f6180b60344df6750817a0c8933ff3b71b0247b1a"
+      ],
+      [
+        "42cea20ed1ddaeb316746def4989617d9f34c1abdec0d5c558633b11c400225b",
+        "77dc72da3e322b22c739f22037161f84f9dcf359fa7adecff794329ab6c5ea24"
+      ],
+      [
+        "63a75343b7f21582ecd5641795063f2c6bd24b89fde141138f79aba35ca24167",
+        "795c980dcfc089f9b0a049da8236c13181ffa01a45d6536d3756a0a251904300"
+      ],
+      [
+        "7c3f93b1c904446b6270c4c63ae930f1ea2fe0513b903fa7b6430c26986a2af1",
+        "8d7dab070e91447686a31b7aafc238a1e96648aacec792d52e68c2a7f8601c43"
+      ],
+      [
+        "6b33ec54e5c67eedd15cb715199c79b97b51fe890cb331b8b71ec8e510c377fa",
+        "98d50c0e765ab4faad182ae4c1f1f4fc987f4de709331e77fca6f92b49b827ab"
+      ],
+      [
+        "209918979533410c70bfb985175a3400fcc108063420f83d57006db73f7e5406",
+        "80a21ba4811aa21e8ded810c20cf1931b5643f63828d1ad45a0cec2ae1447897"
+      ],
+      [
+        "60483d60e5e1161567dbf5788212a7b6e83570736ed718afadfe8a57f0e8f5a3",
+        "2b69bf2e6101814559e198c2066fd154977e2687ce3541e78e0605d1faf5048f"
+      ],
+      [
+        "6f6a1f393153dba162d4ac0b08d391933732ba06b3c7e650bd45aca6c0b7c2ce",
+        "57b8fb813614972346634d6d88e387115903f742706a9ce4cc9bbeb5e54ae582"
+      ],
+      [
+        "1395380b66cc27195c25892a284b555f434816a511740fb93ef0956369ff3c2e",
+        "69997f935ffea9b60ae897d29918e90321f45d7670d178766bf84c5bac1be0d8"
+      ],
+      [
+        "13e2ed3e0cd05850e16563c9d03c1b7658b345dd5d691f825487ef5202586869",
+        "9c167616abec6b464929d8d8368bd8e245f6ea0a258f3b6cfae5d71f68afaed7"
+      ],
+      [
+        "2e82b89e8fa586d8ede3807977a6298ea551ff224b62105296d946162e45a810",
+        "a64074517622a2497cffec5a120b2f5ae33ea1a64af1693b9cb0443bff6d8642"
+      ],
+      [
+        "290d985be8fb5b73ca90cd172beeca47b95b38afb32bba68dac5f03f8d418570",
+        "f63bd9c7caaec85321a11621c32705a1e743d950c768765a82ee53475dba87c9"
+      ],
+      [
+        "64940bd79ffc57ad1a80ecd07daab239db192f23b125dbf24029458ad2e6684e",
+        "80957eab94577ed7213864ddd1e7e9801b6c1042a8d944d2cb18e3c4049bfe93"
+      ],
+      [
+        "2cfa9b95669aa49a53b1a1a6d189c0896bf0f230d654cc870e336be800d7dfcc",
+        "1eda60ea127e9e77f7831d99a441d86601d64772d580fc40f624118b8905b2c7"
+      ],
+      [
+        "16c5537220171d40468d1e48799ef3492150c78bb5568eec9925b4a4acfd744b",
+        "d83f8502ac664669f887a4aab881a12a1d6be9722977da78daed487a1a8925c5"
+      ],
+      [
+        "a9b99b8bb50d501902c4e9f2ff0d4d638ac2f360a4e7078625edf5308f0ca743",
+        "fd9e93c90918c23c4936e15ddac5895421fdf131d2562b44f3d1018492720e64"
+      ],
+      [
+        "6fbe2bb261de28be9592f0bbdb8d961f49406168faa213109f1dd843b490cda2",
+        "c0f86ee5e9581dd29bdc127b10435f1c6de3002ef034e8964b6879a4eae7d02f"
+      ],
+      [
+        "266badfe64178af52b20e80e3e0c36e39c361ed2e96e628eed0b9daedd0acf46",
+        "370194ac53dd7345bd0b5ca70042320569be9bd962338de2a665bb4c0734df52"
+      ],
+      [
+        "4fa74a749504cc757e6a93c97ee3d23f26984372f9195494000e8e66e31138c5",
+        "f1dace43d275ae17357b7ec98ea5d121590fddd5ab5612968493cfce512f14b1"
+      ],
+      [
+        "5f584106d6ceb319e4b26b9a5869dea29a18b83836a091be7984dff570770ec8",
+        "ab4413f7c7d432a766574e355cbbc30f01c80199664cb9ecf7294a0fb6088ef2"
+      ]
+    ]
+  },
+  "fully_specified_exact": {
+    "complete_singles_same": {
+      "baseline": [
+        3,
+        6,
+        0
+      ],
+      "combined": [
+        1,
+        4,
+        2
+      ],
+      "double_gain": [
+        1,
+        4,
+        2
+      ],
+      "exchange": [
+        1,
+        4,
+        2
+      ],
+      "four_four": [
+        1,
+        4,
+        2
+      ],
+      "four_one": [
+        1,
+        4,
+        2
+      ],
+      "lexical": [
+        1,
+        4,
+        2
+      ],
+      "native": [
+        1,
+        3,
+        1
+      ],
+      "one_four": [
+        1,
+        4,
+        2
+      ],
+      "one_one": [
+        1,
+        4,
+        2
+      ],
+      "rank2": [
+        1,
+        4,
+        2
+      ],
+      "relist": [
+        1,
+        4,
+        2
+      ],
+      "sign_four_four": [
+        0,
+        3,
+        3
+      ],
+      "sign_four_one": [
+        0,
+        3,
+        3
+      ],
+      "sign_one_one": [
+        1,
+        4,
+        2
+      ],
+      "swap": [
+        0,
+        2,
+        2
+      ],
+      "vote": [
+        1,
+        3,
+        1
+      ]
+    },
+    "n": 3,
+    "pairs": [
+      [
+        "f38ca1f7940b8cd18356166c0edd09bd355d04c78ff1fac056431f508265656d",
+        "745ad98753513c5aa5ba4667876409a7a322c1b7c88473d96d0732a61594bad1"
+      ],
+      [
+        "7c21fa3b65be0892a99cd895680960e8ae8c856495bcd85d6a4da556cbc13806",
+        "6dcb112046ff259d73295fe72b1cc4f9d3727c0c5d51ee26ffae8e7f4c5049e4"
+      ],
+      [
+        "b361031d2b740aae14e7861bb4d30ed9830de22722cd3886dbf448784e2aa27f",
+        "57d0713a55ad64edd4c3f27f6180b60344df6750817a0c8933ff3b71b0247b1a"
+      ]
+    ]
+  },
+  "fully_specified_unordered": {
+    "complete_singles_same": {
+      "baseline": [
+        5,
+        10,
+        0
+      ],
+      "combined": [
+        2,
+        7,
+        3
+      ],
+      "double_gain": [
+        2,
+        7,
+        3
+      ],
+      "exchange": [
+        2,
+        7,
+        3
+      ],
+      "four_four": [
+        2,
+        7,
+        3
+      ],
+      "four_one": [
+        2,
+        7,
+        3
+      ],
+      "lexical": [
+        2,
+        7,
+        3
+      ],
+      "native": [
+        3,
+        7,
+        1
+      ],
+      "one_four": [
+        2,
+        7,
+        3
+      ],
+      "one_one": [
+        2,
+        7,
+        3
+      ],
+      "rank2": [
+        2,
+        7,
+        3
+      ],
+      "relist": [
+        2,
+        7,
+        3
+      ],
+      "sign_four_four": [
+        0,
+        5,
+        5
+      ],
+      "sign_four_one": [
+        0,
+        5,
+        5
+      ],
+      "sign_one_one": [
+        1,
+        6,
+        4
+      ],
+      "swap": [
+        1,
+        5,
+        3
+      ],
+      "vote": [
+        1,
+        5,
+        3
+      ]
+    },
+    "n": 5,
+    "pairs": [
+      [
+        "f38ca1f7940b8cd18356166c0edd09bd355d04c78ff1fac056431f508265656d",
+        "745ad98753513c5aa5ba4667876409a7a322c1b7c88473d96d0732a61594bad1"
+      ],
+      [
+        "7c21fa3b65be0892a99cd895680960e8ae8c856495bcd85d6a4da556cbc13806",
+        "6dcb112046ff259d73295fe72b1cc4f9d3727c0c5d51ee26ffae8e7f4c5049e4"
+      ],
+      [
+        "591e6c16714cbdcf904521eb98cd54f1b834d18569a4c37e5991d2b584036309",
+        "5265888d4e2b622bc70ad27eee25cf882abe2bb6f1f8bc42d745474a78c7ced9"
+      ],
+      [
+        "b361031d2b740aae14e7861bb4d30ed9830de22722cd3886dbf448784e2aa27f",
+        "57d0713a55ad64edd4c3f27f6180b60344df6750817a0c8933ff3b71b0247b1a"
+      ],
+      [
+        "42cea20ed1ddaeb316746def4989617d9f34c1abdec0d5c558633b11c400225b",
+        "77dc72da3e322b22c739f22037161f84f9dcf359fa7adecff794329ab6c5ea24"
+      ]
+    ]
+  },
+  "hidden_exact": {
+    "complete_singles_same": {
+      "baseline": [
+        3,
+        10,
+        4
+      ],
+      "combined": [
+        1,
+        8,
+        6
+      ],
+      "double_gain": [
+        1,
+        8,
+        6
+      ],
+      "exchange": [
+        1,
+        8,
+        6
+      ],
+      "four_four": [
+        1,
+        8,
+        6
+      ],
+      "four_one": [
+        2,
+        9,
+        5
+      ],
+      "lexical": [
+        1,
+        8,
+        6
+      ],
+      "native": [
+        1,
+        8,
+        6
+      ],
+      "one_four": [
+        1,
+        8,
+        6
+      ],
+      "one_one": [
+        0,
+        7,
+        7
+      ],
+      "rank2": [
+        2,
+        9,
+        5
+      ],
+      "relist": [
+        1,
+        8,
+        6
+      ],
+      "sign_four_four": [
+        0,
+        7,
+        7
+      ],
+      "sign_four_one": [
+        0,
+        7,
+        7
+      ],
+      "sign_one_one": [
+        0,
+        7,
+        7
+      ],
+      "swap": [
+        1,
+        8,
+        6
+      ],
+      "vote": [
+        2,
+        9,
+        5
+      ]
+    },
+    "n": 7,
+    "pairs": [
+      [
+        "3ebdd90b43d7f276eaffaf80ed672a093d60c2e9b80d9cd67a8f85d93f574dac",
+        "9e1ccf7010a6c8816e600ede91e735a611f886ca60d94285d5a1e0e803d8a5a9"
+      ],
+      [
+        "c9a2e0abff5e24ecd4731ceaf040f1181fe710a6ad3cb8fe467fda20347a169f",
+        "632963d7194f20e1a0d397c2a5fb6b7bc6bb44fc44c576d45243a2f7fdbfdd7d"
+      ],
+      [
+        "fdf2acf932d6659d46b8d79bafed3bc8f514d0c0cafcbc7f49be8341e56cd5f0",
+        "98d50c0e765ab4faad182ae4c1f1f4fc987f4de709331e77fca6f92b49b827ab"
+      ],
+      [
+        "60483d60e5e1161567dbf5788212a7b6e83570736ed718afadfe8a57f0e8f5a3",
+        "2b69bf2e6101814559e198c2066fd154977e2687ce3541e78e0605d1faf5048f"
+      ],
+      [
+        "d563b1e1a3d345a01052a8afd19370df2b4d8a0de929fa578488cb858776cd9d",
+        "f63bd9c7caaec85321a11621c32705a1e743d950c768765a82ee53475dba87c9"
+      ],
+      [
+        "2e82b89e8fa586d8ede3807977a6298ea551ff224b62105296d946162e45a810",
+        "69997f935ffea9b60ae897d29918e90321f45d7670d178766bf84c5bac1be0d8"
+      ],
+      [
+        "f0214a4c23a69d122e208bf17876762157d9440f77162541e643578ec666fa0b",
+        "ab4413f7c7d432a766574e355cbbc30f01c80199664cb9ecf7294a0fb6088ef2"
+      ]
+    ]
+  },
+  "hidden_unordered": {
+    "complete_singles_same": {
+      "baseline": [
+        5,
+        15,
+        5
+      ],
+      "combined": [
+        1,
+        13,
+        11
+      ],
+      "double_gain": [
+        1,
+        13,
+        11
+      ],
+      "exchange": [
+        1,
+        11,
+        9
+      ],
+      "four_four": [
+        1,
+        11,
+        9
+      ],
+      "four_one": [
+        2,
+        12,
+        8
+      ],
+      "lexical": [
+        1,
+        13,
+        11
+      ],
+      "native": [
+        2,
+        13,
+        9
+      ],
+      "one_four": [
+        1,
+        11,
+        9
+      ],
+      "one_one": [
+        2,
+        14,
+        10
+      ],
+      "rank2": [
+        2,
+        12,
+        8
+      ],
+      "relist": [
+        1,
+        11,
+        9
+      ],
+      "sign_four_four": [
+        0,
+        12,
+        12
+      ],
+      "sign_four_one": [
+        0,
+        11,
+        11
+      ],
+      "sign_one_one": [
+        1,
+        12,
+        10
+      ],
+      "swap": [
+        3,
+        13,
+        7
+      ],
+      "vote": [
+        2,
+        14,
+        10
+      ]
+    },
+    "n": 12,
+    "pairs": [
+      [
+        "02f5d45b7e0a63ab05f19855e0686735e150d33f5629d2366b2c4bdf16da5622",
+        "4ee934276c59610a822f1a2fd25f1f897b6d5e09c7857b22bd1b30bf0492a1a5"
+      ],
+      [
+        "0c3a965ad536899ae8fd093e47393ffeedf87b1d6a09bd16cb4d6585e55ba94a",
+        "632963d7194f20e1a0d397c2a5fb6b7bc6bb44fc44c576d45243a2f7fdbfdd7d"
+      ],
+      [
+        "3ebdd90b43d7f276eaffaf80ed672a093d60c2e9b80d9cd67a8f85d93f574dac",
+        "9e1ccf7010a6c8816e600ede91e735a611f886ca60d94285d5a1e0e803d8a5a9"
+      ],
+      [
+        "6b33ec54e5c67eedd15cb715199c79b97b51fe890cb331b8b71ec8e510c377fa",
+        "98d50c0e765ab4faad182ae4c1f1f4fc987f4de709331e77fca6f92b49b827ab"
+      ],
+      [
+        "60483d60e5e1161567dbf5788212a7b6e83570736ed718afadfe8a57f0e8f5a3",
+        "2b69bf2e6101814559e198c2066fd154977e2687ce3541e78e0605d1faf5048f"
+      ],
+      [
+        "1395380b66cc27195c25892a284b555f434816a511740fb93ef0956369ff3c2e",
+        "69997f935ffea9b60ae897d29918e90321f45d7670d178766bf84c5bac1be0d8"
+      ],
+      [
+        "13e2ed3e0cd05850e16563c9d03c1b7658b345dd5d691f825487ef5202586869",
+        "9c167616abec6b464929d8d8368bd8e245f6ea0a258f3b6cfae5d71f68afaed7"
+      ],
+      [
+        "2e82b89e8fa586d8ede3807977a6298ea551ff224b62105296d946162e45a810",
+        "a64074517622a2497cffec5a120b2f5ae33ea1a64af1693b9cb0443bff6d8642"
+      ],
+      [
+        "d563b1e1a3d345a01052a8afd19370df2b4d8a0de929fa578488cb858776cd9d",
+        "f63bd9c7caaec85321a11621c32705a1e743d950c768765a82ee53475dba87c9"
+      ],
+      [
+        "64940bd79ffc57ad1a80ecd07daab239db192f23b125dbf24029458ad2e6684e",
+        "80957eab94577ed7213864ddd1e7e9801b6c1042a8d944d2cb18e3c4049bfe93"
+      ],
+      [
+        "16c5537220171d40468d1e48799ef3492150c78bb5568eec9925b4a4acfd744b",
+        "d83f8502ac664669f887a4aab881a12a1d6be9722977da78daed487a1a8925c5"
+      ],
+      [
+        "f0214a4c23a69d122e208bf17876762157d9440f77162541e643578ec666fa0b",
+        "ab4413f7c7d432a766574e355cbbc30f01c80199664cb9ecf7294a0fb6088ef2"
+      ]
+    ]
+  }
+}
