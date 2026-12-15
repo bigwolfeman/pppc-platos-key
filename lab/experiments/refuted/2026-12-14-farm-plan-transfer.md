@@ -1,6 +1,6 @@
 # Experiment: Farm plan transfer
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-14
 Owner: PPPC home · external decision pilot
@@ -33,3 +33,15 @@ join recorded choices to exact upstream profit, success and relative score, boot
 ```
 
 [Protocol and budget](../../field_views/PROTOCOL.md). This is an adaptation with paired trajectories and a two-proposal selector, not an official RSI submission, not unconstrained planning, and not a relaxed rerun of the retired one-offer tasks. Report both fixed alternatives and the ceiling among them. Tests on both difficulty groups remain untouched by fitting. No cross-game or recursive improvement claim.
+
+## Results
+
+[Complete plan returns](../results/2026-12-14-farm-plan-transfer/summary.md). Both writers at one read picked the better schedule on all 20 hard tasks, compared with 7/20 for the unassisted parent. Always using the return-rate planner or the word-count learner also got 20/20. Only two of those better schedules reached the reference. With four-view writing the d3 difference was +0.00662 [0, +0.01985], one gain and zero losses. The d5 comparison with the plot-day planner was +0.35418 [+0.24913, +0.46822], but that was the weaker planner.
+
+## Verdict
+
+can't tell: four-write versus one-write paired relative score difference 0.00000 [0.00000, 0.00000] at one read, all 20 d5 tasks tied. Zero empirical dispersion because both methods already chose the better available plan every time. This is a measured tie without headroom, not a population equivalence result or evidence for rehearsal.
+
+## Updated hypothesis
+
+These decisions reward identifying a reliable strategy; they do not require learning when to switch. The next experiment, **Farm proposal construction**, should change the plans an agent can produce and measure whether practice expands their attainable profit. Use a fresh schedule separate from the published test cases, and compare against accurate execution and arithmetic before crediting learned planning.

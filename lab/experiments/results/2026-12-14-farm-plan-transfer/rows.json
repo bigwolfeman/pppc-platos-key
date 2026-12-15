@@ -1,0 +1,1482 @@
+[
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-8ba57a065d5f69be",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 0
+    },
+    "profit": [
+      1040,
+      550
+    ],
+    "reward": [
+      0.8,
+      0.4230769230769231
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-78b648c02e2d3ce6",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      540,
+      720
+    ],
+    "reward": [
+      0.4595744680851064,
+      0.6127659574468085
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-878a8255af3142d2",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      720,
+      670
+    ],
+    "reward": [
+      0.5294117647058824,
+      0.49264705882352944
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-f43d984f4553a046",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 1,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      620,
+      1100
+    ],
+    "reward": [
+      0.7294117647058823,
+      1.2941176470588236
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      true
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-372f96d0d1a18875",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 1
+    },
+    "profit": [
+      720,
+      960
+    ],
+    "reward": [
+      0.75,
+      1.0
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      true
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-d12269921a529df7",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 0
+    },
+    "profit": [
+      720,
+      300
+    ],
+    "reward": [
+      0.5975103734439834,
+      0.24896265560165975
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-7d9613391ecde8f2",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      720,
+      345
+    ],
+    "reward": [
+      0.6486486486486487,
+      0.3108108108108108
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-14042059586d3c0f",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      720,
+      585
+    ],
+    "reward": [
+      0.6127659574468085,
+      0.4978723404255319
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-7012d813b8cbab1e",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      1040,
+      340
+    ],
+    "reward": [
+      0.8813559322033898,
+      0.288135593220339
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-7b517e93714a9479",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      720,
+      670
+    ],
+    "reward": [
+      0.72,
+      0.67
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-1eb4fe6dc41dcc80",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 1
+    },
+    "profit": [
+      670,
+      1100
+    ],
+    "reward": [
+      0.67,
+      1.1
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      true
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-0987cd9811b9f4df",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 0
+    },
+    "profit": [
+      800,
+      490
+    ],
+    "reward": [
+      0.8743169398907104,
+      0.5355191256830601
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-5f4782398c1fe9e7",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 0,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      860,
+      1040
+    ],
+    "reward": [
+      0.6323529411764706,
+      0.7647058823529411
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-530ae406eabbb67d",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      720,
+      340
+    ],
+    "reward": [
+      0.6428571428571429,
+      0.30357142857142855
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-2a4761f01321459f",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 0
+    },
+    "profit": [
+      720,
+      240
+    ],
+    "reward": [
+      0.5538461538461539,
+      0.18461538461538463
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-d5e556529c339593",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      1040,
+      860
+    ],
+    "reward": [
+      1.0833333333333333,
+      0.8958333333333334
+    ],
+    "stream": "farm",
+    "success": [
+      true,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-a69dbd85696c78b8",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 1,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      970,
+      1040
+    ],
+    "reward": [
+      1.0,
+      1.0721649484536082
+    ],
+    "stream": "farm",
+    "success": [
+      true,
+      true
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-58f2b76893e433a7",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 0
+    },
+    "profit": [
+      720,
+      395
+    ],
+    "reward": [
+      0.6233766233766234,
+      0.341991341991342
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-607baf4d45dae4d0",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      800,
+      490
+    ],
+    "reward": [
+      1.0,
+      0.6125
+    ],
+    "stream": "farm",
+    "success": [
+      true,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d3",
+    "id": "farm-6b318bfce7cb00c7",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      670,
+      800
+    ],
+    "reward": [
+      0.7127659574468085,
+      0.851063829787234
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-9630b5fc552ef410",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 1,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      1130,
+      1740
+    ],
+    "reward": [
+      0.28391959798994976,
+      0.4371859296482412
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-70078ff2cbe4c3cf",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 1
+    },
+    "profit": [
+      970,
+      2480
+    ],
+    "reward": [
+      0.48258706467661694,
+      1.2338308457711442
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      true
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-a111d379335589ff",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 1,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 1
+    },
+    "profit": [
+      600,
+      2680
+    ],
+    "reward": [
+      0.19736842105263158,
+      0.881578947368421
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-ad8a1bd9d31c0604",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 1
+    },
+    "profit": [
+      600,
+      2680
+    ],
+    "reward": [
+      0.19736842105263158,
+      0.881578947368421
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-30434de74b9d930e",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 1
+    },
+    "profit": [
+      600,
+      2360
+    ],
+    "reward": [
+      0.3287671232876712,
+      1.2931506849315069
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      true
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-95d9c005143b398b",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      1570,
+      2680
+    ],
+    "reward": [
+      0.39103362391033625,
+      0.6674968866749689
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-8bd7412e084af5a9",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      1520,
+      1740
+    ],
+    "reward": [
+      0.3547257876312719,
+      0.40606767794632437
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-9d39bb041bcdb2e6",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 1
+    },
+    "profit": [
+      600,
+      1740
+    ],
+    "reward": [
+      0.13392857142857142,
+      0.38839285714285715
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-5e4f4089e6dc43d5",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      1740,
+      1145
+    ],
+    "reward": [
+      0.5550239234449761,
+      0.3652312599681021
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-1590be23792bb0e0",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 0
+    },
+    "profit": [
+      1740,
+      600
+    ],
+    "reward": [
+      0.5723684210526315,
+      0.19736842105263158
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-62cab2ab83389833",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      1740,
+      1705
+    ],
+    "reward": [
+      0.42284325637910086,
+      0.41433778857837184
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-c9fa818173e4e9bd",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 0
+    },
+    "profit": [
+      2800,
+      1080
+    ],
+    "reward": [
+      0.7070707070707071,
+      0.2727272727272727
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-d689b3c330092ca9",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 0
+    },
+    "profit": [
+      2680,
+      1155
+    ],
+    "reward": [
+      0.6674968866749689,
+      0.2876712328767123
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-25a16821c519922a",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 0,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      1740,
+      1180
+    ],
+    "reward": [
+      0.38839285714285715,
+      0.26339285714285715
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-db4d2eeedd763480",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      1740,
+      1570
+    ],
+    "reward": [
+      0.3923337091319053,
+      0.35400225479143177
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-b9c6d7ed9b74cf16",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 1,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 1
+    },
+    "profit": [
+      600,
+      1740
+    ],
+    "reward": [
+      0.20134228187919462,
+      0.5838926174496645
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 1,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-b796dfc89baf2189",
+    "pred": {
+      "combined": 0,
+      "double_gain": 0,
+      "exchange": 0,
+      "four_four": 0,
+      "four_one": 0,
+      "lexical": 0,
+      "native": 1,
+      "one_four": 0,
+      "one_one": 0,
+      "rank2": 0,
+      "relist": 0,
+      "swap": 1,
+      "vote": 1
+    },
+    "profit": [
+      2680,
+      1095
+    ],
+    "reward": [
+      0.6674968866749689,
+      0.2727272727272727
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-891df31ec9d0111f",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      1095,
+      2680
+    ],
+    "reward": [
+      0.32981927710843373,
+      0.8072289156626506
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-3888ea3fa9b44a9c",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 0,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      1490,
+      2680
+    ],
+    "reward": [
+      0.3880208333333333,
+      0.6979166666666666
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  },
+  {
+    "baseline": 0,
+    "category": "farm",
+    "distinct": true,
+    "form": "plan",
+    "group": "d5",
+    "id": "farm-ccf4ebfc633c082d",
+    "pred": {
+      "combined": 1,
+      "double_gain": 1,
+      "exchange": 1,
+      "four_four": 1,
+      "four_one": 1,
+      "lexical": 1,
+      "native": 1,
+      "one_four": 1,
+      "one_one": 1,
+      "rank2": 1,
+      "relist": 1,
+      "swap": 0,
+      "vote": 0
+    },
+    "profit": [
+      1160,
+      1740
+    ],
+    "reward": [
+      0.2970550576184379,
+      0.44558258642765686
+    ],
+    "stream": "farm",
+    "success": [
+      false,
+      false
+    ],
+    "t": 20
+  }
+]
