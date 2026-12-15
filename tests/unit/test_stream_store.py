@@ -121,3 +121,30 @@ def test_no_cross_event_comparisons():
     with pytest.raises(ValueError):
         m.observe_batch([(X * 1e300, [1, 2])], verified=True)
     assert m.count == 1
+
+
+def test_gap_units_ties_restart_and_isolation(tmp_path):
+    from lab.one_dream.learn import ridge
+    from lab.stream_voice.memory import GapMemory, Memory
+    from lab.stream_voice.store import GapStore
+
+    x = np.random.default_rng(0).normal(size=(260, 11))
+    pay = np.arange(130) * 0.5
+    events = [(x[2 * i : 2 * i + 2], [5, 5 + p]) for i, p in enumerate(pay)]
+    store = GapStore(tmp_path, "x")
+    assert store.observe(1, events[:20], verified=True) == 20
+    again = GapStore(tmp_path, "x")
+    again.observe(2, events[20:], verified=True)
+    again.promote(again.stage())
+    r = Reader.load(again.reader_path(), "x")
+    assert r.count == 130
+    np.testing.assert_allclose(r.w, ridge(x, np.arange(0, 260, 2), np.arange(1, 260, 2), pay / 1000), atol=1e-12)
+    with pytest.raises(ValueError):
+        Store(tmp_path, "x").status()
+    m = GapMemory(2, "x")
+    assert m.observe(X, [0, 0], verified=True) == 1 and not m.reader().w.any()
+    m.save(tmp_path / "gap.npz")
+    with pytest.raises(ValueError):
+        Memory.load(tmp_path / "gap.npz", "x")
+    with pytest.raises(ValueError):
+        m.observe(np.zeros((3, 2)), [1, 2, 3], verified=True)

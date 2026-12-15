@@ -34,3 +34,24 @@ Use `plan(public_dict, reader, encode)` in a long-running process to reuse `loca
 Run `python -m lab.stream_voice.replay` from the project or the unpacked small demo. This uses NumPy only; no model download, engine, GPU or upstream benchmark checkout. It multiplies FP64 checkpoint vectors by archived BF16 activation values and checks that each choice matches the recorded prediction. Only then does it display the already graded profit for that choice. This is a playback test of the reader, not a fresh inference or a generic score on text you enter. The two illustrations are selected after scoring; see the study's full paired results before drawing conclusions.
 
 `Store.observe` now calls `Memory.observe_batch` (256 signed differences per scratch block). This preserves per-event comparisons. On the archived public activation stream, four batches of 16 farms each took [10.10 s including saves](../spikes/batched-preferences/NOTES.md), plus 8.46 s to solve and stage four readers; the earlier single-event timing includes only updates. Batched and single-event readers chose the same action for all 192 held-out tasks at all four shared checkpoints.
+
+## Choosing your feedback contract
+
+`Store` learns a preference sign for each strict pair, discarding ties. `GapStore` instead expects **exactly two** independently verified comparable outcomes per event and learns the numeric difference in units of 1,000; equal returns constrain the difference toward zero. Pick one per directory. The writer rejects mismatched objective metadata. You may not resume learning from a detached reader alone. Signed and numerical policies share the `Reader` format, but not their objective, uncertainty or score units. Scaling the returns differently across events changes the meaning of the fit.
+
+```python
+import numpy as np
+from tempfile import TemporaryDirectory
+from lab.stream_voice.store import GapStore, Reader
+
+# Fabricated example: one feature row per action, one verified payoff per row.
+with TemporaryDirectory() as folder:
+    memory = GapStore(folder, 'fixture/v1')
+    events = [(np.array([[1., 0.], [0., 1.]]), [1100., 1300.])]
+    memory.observe(1, events, verified=True)
+    candidate = memory.stage()
+    shadow = Reader.load(memory.reader_path(candidate=True), 'fixture/v1')
+    print(shadow.score(np.eye(2)).argmax())  # 1; nothing promoted
+```
+
+If only one outcome was observed, use neither of these paired writers. A logging estimator requires a deliberate randomized policy and its probabilities, not an invented second grade. The separate `lab/one_dream` test uses just such an estimator. The [numerical-gap test checkpoint](../experiments/results/2026-12-15-one-verified-alternative/gap.npz) works with the Farm adapter above in place of `64.npz`; this checkpoint is **not** included in the small demo ZIP.

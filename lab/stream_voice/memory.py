@@ -169,6 +169,9 @@ class Reader:
 class Memory:
     """Sufficient statistics A (dim x dim), b (dim), count for pairwise ridge. Never stores examples."""
 
+    KIND = "memory"
+    GAP = False
+
     def __init__(self, dim: int, encoder: str):
         self.dim = _dim(dim)
         self.encoder = _encoder_id(encoder)
@@ -240,12 +243,13 @@ class Memory:
             return 0
         a, b = self._A.copy(), self._b.copy()
         block = np.empty((256, self.dim), dtype=np.float64)
+        target = np.ones(len(block), dtype=np.float64)
         used = count = 0
 
         def flush(n):
             d = block[:n]
             a[:] += d.T @ d
-            b[:] += d.sum(axis=0)
+            b[:] += d.T @ target[:n] if self.GAP else d.sum(axis=0)
 
         with np.errstate(over="raise", invalid="raise"):
             try:
@@ -254,11 +258,15 @@ class Memory:
                     r = _vector(rewards, "rewards")
                     if len(x) != len(r) or len(x) < 2:
                         raise ValueError("need at least two matched alternatives")
+                    if self.GAP and len(r) != 2:
+                        raise ValueError("one verified pair required")
                     for j in range(1, len(r)):
                         for i in range(j):
-                            if r[i] == r[j]:
+                            if r[i] == r[j] and not self.GAP:
                                 continue
                             win, lose = (j, i) if r[j] > r[i] else (i, j)
+                            if self.GAP:
+                                target[used] = (r[win] - r[lose]) / 1000
                             np.subtract(x[win], x[lose], out=block[used])
                             used += 1
                             count += 1
@@ -297,7 +305,7 @@ class Memory:
     def save(self, path) -> None:
         _atomic_npz(
             path,
-            kind=np.array("memory"),
+            kind=np.array(self.KIND),
             version=np.array(VERSION, dtype=np.int64),
             encoder=np.array(self.encoder),
             dim=np.array(self.dim, dtype=np.int64),
@@ -308,7 +316,7 @@ class Memory:
 
     @classmethod
     def load(cls, path, encoder: str) -> Memory:
-        d = _read_npz(path, _MEMORY_KEYS, "memory", encoder)
+        d = _read_npz(path, _MEMORY_KEYS, cls.KIND, encoder)
         dim, count, a, b = d["dim"], d["count"], d["A"], d["b"]
         if a.shape != (dim, dim) or b.shape != (dim,):
             raise ValueError("A or b shape does not match dim")
@@ -319,3 +327,13 @@ class Memory:
         m = cls(dim, encoder)
         m._A, m._b, m._count = a.copy(), b.copy(), count
         return m
+
+
+class GapMemory(Memory):
+    """One verified pair per event. A tie is a zero target, not missing feedback."""
+
+    KIND = "pair-gap-1000"
+    GAP = True
+
+    def observe(self, x, rewards, *, verified: bool) -> int:
+        return self.observe_batch([(x, rewards)], verified=verified)

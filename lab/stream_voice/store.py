@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .memory import Memory, Reader
+from .memory import GapMemory, Memory, Reader
 
 
 def checksum(path):
@@ -20,6 +20,8 @@ def checksum(path):
 
 
 class Store:
+    writer_type = Memory
+
     def __init__(self, path, encoder):
         self.root = Path(path)
         self.root.mkdir(mode=0o700, exist_ok=True, parents=True)
@@ -37,6 +39,7 @@ class Store:
                 if p.exists()
                 else {
                     "encoder": self.encoder,
+                    "objective": self.writer_type.KIND,
                     "sequence": 0,
                     "writer": None,
                     "candidate": None,
@@ -46,6 +49,8 @@ class Store:
             )
             if state["encoder"] != self.encoder:
                 raise ValueError("encoder mismatch")
+            if state.get("objective", "memory") != self.writer_type.KIND:
+                raise ValueError("writer objective mismatch")
             before = state.copy()
             yield state
             if before == state:
@@ -86,7 +91,7 @@ class Store:
         with self._transaction() as s:
             if type(sequence) is not int or sequence != s["sequence"] + 1:
                 raise ValueError("unexpected batch sequence")
-            writer = Memory.load(self._checked(s["writer"]), self.encoder) if s["writer"] else None
+            writer = self.writer_type.load(self._checked(s["writer"]), self.encoder) if s["writer"] else None
             it = iter(events)
             if writer is None:
                 first = next(it, None)
@@ -95,11 +100,11 @@ class Store:
                 x = np.asarray(first[0])
                 if x.ndim != 2:
                     raise ValueError("expected candidate matrix")
-                writer = Memory(x.shape[1], self.encoder)
+                writer = self.writer_type(x.shape[1], self.encoder)
                 it = itertools.chain((first,), it)
             count = writer.observe_batch(it, verified=True)
             if not count:
-                raise ValueError("no strict comparisons")
+                raise ValueError("no usable comparisons")
             s.update(sequence=sequence, writer=self._save(writer), candidate=None)
             return count
 
@@ -107,7 +112,7 @@ class Store:
         with self._transaction() as s:
             if not s["writer"]:
                 raise ValueError("nothing to publish")
-            reader = Memory.load(self._checked(s["writer"]), self.encoder).reader()
+            reader = self.writer_type.load(self._checked(s["writer"]), self.encoder).reader()
             h = self._save(reader)
             s["candidate"] = h
             return h
@@ -132,3 +137,9 @@ class Store:
         with self._transaction() as s:
             h = s["candidate" if candidate else "active"]
             return self._checked(h) if h else None
+
+
+class GapStore(Store):
+    """Use a different directory from the ordinal Store. See STORE.md."""
+
+    writer_type = GapMemory

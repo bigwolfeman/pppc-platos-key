@@ -36,3 +36,18 @@ def test_unique_fallback_slot():
         assert max(cash[1:]) >= cash[0]
         for a in arms.values():
             assert a["cash"][1:] == cash[1:] and a["profit"] == max(a["cash"])
+
+
+def test_sparse_receipts():
+    import numpy as np
+
+    from lab.one_dream.stats import compare
+    from lab.stream_voice.run import ENCODER, Reader
+
+    path = ROOT / "2026-12-15-one-verified-alternative"
+    rows = read(path / "rows.json")
+    assert compare(rows) == read(path / "result.json")
+    assert digest(rows) == read(path / "grade-receipt.json")["result"]["outcomes"]
+    assert digest(read(path / "frozen.json")) == read(path / "choose-receipt.json")["result"]["freeze"]
+    with np.load(path / "weights.npz", allow_pickle=False) as bank:
+        np.testing.assert_array_equal(bank["gap"], Reader.load(path / "gap.npz", ENCODER).w)
