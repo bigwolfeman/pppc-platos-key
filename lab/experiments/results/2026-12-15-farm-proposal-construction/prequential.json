@@ -1,0 +1,25 @@
+{
+  "arms": {
+    "early": {
+      "both": 530,
+      "correct": 5584,
+      "offset_switched": 566,
+      "switched": 540
+    },
+    "fixed": {
+      "both": 41,
+      "correct": 4254,
+      "offset_switched": 0,
+      "switched": 45
+    },
+    "static": {
+      "both": 10,
+      "correct": 4908,
+      "offset_switched": 0,
+      "switched": 10
+    }
+  },
+  "comparisons": 6576,
+  "matched": 1101,
+  "same_task": 193
+}

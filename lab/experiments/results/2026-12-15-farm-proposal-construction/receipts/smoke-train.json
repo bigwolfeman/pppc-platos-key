@@ -1,0 +1,59 @@
+{
+  "config": {
+    "early": 16,
+    "hard": 128,
+    "hidden": 32,
+    "lr": 0.01,
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/farm-search-UPow/run",
+    "seconds_per_plan": 1.0,
+    "seed": 0,
+    "stage": "train",
+    "standard": 64,
+    "steps": 160,
+    "train": 64,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "forks.json": "d6a1973e6692c511f6906c9dd26c9f45fc2869c9d3ddf2c3ffacb839843dbdee",
+    "losses.json": "a19971120977d6f38ebd7cdad4b045994a7efdcd5573f76a78e755f71009af4b",
+    "prequential.json": "71beed619300cdbdd05aca4dc2331bb06ccbab365ed06a58ff8030f6d9a14340",
+    "weights/early.npz": "140725eda93ea5c3f1e44d85ac4ed0522d5235a0adb45cd6d408636d18c83900",
+    "weights/fixed.npz": "b929218389331ddfa4164472cacf64c5323f71aec6accc378b008e30eb636605",
+    "weights/inverted.npz": "23f61d4eefbbafca31d7dc96896894afc6037a637755d092704eb12409c15fd4",
+    "weights/learned.npz": "55e30fd03c159e1b02012dbaa93bc5fb49de4ae1a32184c37abd9d02683d69b7",
+    "weights/shuffled.npz": "263ce4b772770c19194f044ee539084d365a75e81980e02d9c041c74ce3d72e4",
+    "weights/static.npz": "c76a4024b30b53ef1afcc13327c6538d9872035ca45a461405b6b1a6d1b7e588"
+  },
+  "git": "4c65f452b6b15efe8875f6b3ae3b4f3d5ccf5c1c",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": null,
+  "result": {
+    "calls": 126,
+    "comparisons": 343,
+    "decisions": 21,
+    "early_comparisons": 190,
+    "loss": [
+      0.6104617118835449,
+      0.3611336648464203
+    ],
+    "scalars": 643,
+    "weights": {
+      "early": "140725eda93ea5c3f1e44d85ac4ed0522d5235a0adb45cd6d408636d18c83900",
+      "fixed": "b929218389331ddfa4164472cacf64c5323f71aec6accc378b008e30eb636605",
+      "inverted": "23f61d4eefbbafca31d7dc96896894afc6037a637755d092704eb12409c15fd4",
+      "learned": "55e30fd03c159e1b02012dbaa93bc5fb49de4ae1a32184c37abd9d02683d69b7",
+      "shuffled": "263ce4b772770c19194f044ee539084d365a75e81980e02d9c041c74ce3d72e4",
+      "static": "c76a4024b30b53ef1afcc13327c6538d9872035ca45a461405b6b1a6d1b7e588"
+    }
+  },
+  "seconds": 4.968270006007515,
+  "versions": {
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0"
+  }
+}

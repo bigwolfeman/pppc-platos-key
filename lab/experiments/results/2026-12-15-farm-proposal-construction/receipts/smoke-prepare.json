@@ -1,0 +1,38 @@
+{
+  "config": {
+    "early": 16,
+    "hard": 128,
+    "hidden": 32,
+    "lr": 0.01,
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/farm-search-UPow/run",
+    "seconds_per_plan": 1.0,
+    "seed": 0,
+    "stage": "prepare",
+    "standard": 64,
+    "steps": 160,
+    "train": 64,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "private.json": "6e95b525486a7823e0d44f17feb679524f8a3f71767d804474bdeff8c56ba85e",
+    "public.json": "5a4863ab70564aa11439a094a26f5b7473ed09c35a4a27f8330f8aae0b3a3f83"
+  },
+  "git": "4c65f452b6b15efe8875f6b3ae3b4f3d5ccf5c1c",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "6fb2aa203ab5a36511677e8153b9ce72269a0957c82966f8e11f4cfdb332fa5b",
+  "result": {
+    "n": 6,
+    "private": "aea804b6eb3bbb4b9bb0ffcac65f9d10a43e1ed30e5c02d3024b8440c791d0fb",
+    "public": "96f60377dbd7c226273472f4d44c19ec6b0a9e3d38fc036ca25fde3b8f850ee7"
+  },
+  "seconds": 0.24554762605112046,
+  "versions": {
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0"
+  }
+}
