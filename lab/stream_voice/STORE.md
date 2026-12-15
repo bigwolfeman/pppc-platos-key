@@ -15,3 +15,16 @@ if approved, activate exactly that digest and retain the old reader as fallback;
 For a runnable example from the repository root: `python -m lab.stream_voice.demo` (NumPy only, temporary directory, fabricated evidence). `Store.observe` requires a **batch** of `(X, rewards)` events: X is a matrix of the current situation's candidate vectors, in the same order as rewards. A single winning action with no verified alternative supplies no direction. Use actual verified returns on the same situation; never treat an untested alternative, a self-critique or a textual explanation as a negative label. `verified=True` is an assertion by the trusted caller, not authentication. A sequence detects duplicate delivery at the same offset, not the same event maliciously sent at a new offset. Assign offsets upstream. Prefer small batches to avoid rewriting the full statistics for each example. Serving can load a deployed file without acquiring a writer lock; publish a new instance between decisions. If no model has been promoted, retain the original policy.
 
 The on-disk writer has quadratic dimension cost, temporary atomic replacement needs disk headroom, and computing its reader is cubic. At width 4096 the FP64 matrix alone is 128 MiB. Archived readers are immutable files and may accumulate; prune only offline with no users of those files. A normal update deletes the replaced writer checkpoint. Interrupted writes may leave an unreferenced temporary or content-addressed file. Local POSIX `flock` and same-filesystem `replace` are required. This is process-crash isolation, not a distributed transaction or power-loss guarantee. Protect the directory as sensitive data. Rollback only switches the reader; to unlearn bad evidence rebuild the writer from trusted upstream records. No automatic action or promotion is authorized by this code.
+
+## Farm test adapter
+
+`lab/stream_voice/farm.py` uses a detached **linear contextual** reader for the single-intervention test. The input is only the JSON block from the upstream public task prompt, not the full task containing reference data. It uses the same head-1 planner and middle choice, then continues with the original policy. No scorer, training call or reward input. It is intentionally limited to this simulator.
+
+```bash
+# Opt-in only, repository root and project environment. Requires CUDA and the exact cached parent.
+PYTHONPATH=.:src HF_HUB_OFFLINE=1 python -m lab.stream_voice.farm \
+  --reader lab/experiments/results/2026-12-15-incremental-activation-memory/64.npz \
+  < public-farm.json > plan.json
+```
+
+Use `plan(public_dict, reader, encode)` in a long-running process to reuse `local_encoder()` between decisions. One batched pass over all distinct candidate prompts, not a single sequence for the entire farm. This uses the registered full BF16 9B model, not a quantized substitute. The captured-bank replay and a fresh local GPU invocation are distinct checks: a different batch shape or CUDA environment can change numerical margins. The command is intended for local evaluation; it has not been run on a DGX Spark.
