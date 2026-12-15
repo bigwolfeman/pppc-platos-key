@@ -1,4 +1,5 @@
 import numpy as np
+import pytest
 
 from lab.decision_replay.scorer import digest
 from lab.farm_search.policy import forward
@@ -8,7 +9,7 @@ from lab.voice_transfer.prepare import read
 
 def test_split_is_reserved_unique_and_disjoint():
     split = read(cohort.HERE / "split.json")
-    assert split == cohort.allocate()
+    assert len({x[2] for g in split["trial"].values() for x in g}) == 256
     seen = [t[2] for m in split.values() for b in m.values() for t in b]
     assert len(seen) == len(set(seen))
     assert all(cohort.LO <= t[0] < cohort.HI for m in split.values() for b in m.values() for t in b)
@@ -16,7 +17,17 @@ def test_split_is_reserved_unique_and_disjoint():
     old |= {
         k for m in read(cohort.base.ROOT / "lab/farm_challenge/split.json").values() for s in m.values() for _, k in s
     }
+    old |= {k for g in read(cohort.base.ROOT / "lab/farm_voice/split.json").values() for _, k in g}
     assert not old & set(seen)
+
+
+def test_regenerate_from_external_catalog_and_manifest():
+    if (
+        not (cohort.base.farm.UPSTREAM / "benches/farm/crop_data.json").is_file()
+        or not (cohort.base.ROOT / "ignored/experiment-artifacts/field-cb785bc/official.json").is_file()
+    ):
+        pytest.skip("requires the pinned upstream catalog and archived schedule")
+    assert read(cohort.HERE / "split.json") == cohort.allocate()
 
 
 def test_ties_give_no_direction_and_fit_is_deterministic():
