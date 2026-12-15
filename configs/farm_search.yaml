@@ -1,0 +1,19 @@
+mode: smoke
+root: ignored/farm_search
+seed: 0
+steps: 160
+lr: 0.01
+hidden: 32
+train: 64
+early: 16
+standard: 64
+hard: 128
+seconds_per_plan: 1.0
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/farm_search/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING

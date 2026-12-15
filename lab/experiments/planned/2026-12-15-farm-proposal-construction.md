@@ -33,3 +33,7 @@ seal final executable JSON strings before grading; compare executed scores, vali
 ```
 
 This future fresh-schedule experiment is an adaptation, not the official RSI protocol. Lock candidate representation, optimizer, runtime, split sizes, seed count, paired resampling details and gates before any measurement. Do not spend extra game or model calls for learned arms. No launch implied.
+
+### 2026-12-15 UTC execution lock
+
+[Exact protocol, data allocation, controls, budget and gates](../../farm_search/PROTOCOL.md). Four trajectories each; compare fixed log priorities and neural residuals trained by verified same-state intervention on practice tasks. No changes to the main prediction. This CPU experiment tests the writer in a transparent numerical policy, not an LLM or official RSI submission.
