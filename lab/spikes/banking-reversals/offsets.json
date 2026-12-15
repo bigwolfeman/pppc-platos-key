@@ -1,0 +1,234 @@
+{
+  "all_exact": {
+    "four_four": {
+      "direction": {
+        "complete": 0,
+        "different_from_own": 7,
+        "same": 19,
+        "singles": 19
+      },
+      "exchange": {
+        "complete": 1,
+        "different_from_own": 1,
+        "same": 17,
+        "singles": 19
+      },
+      "mean": {
+        "complete": 1,
+        "different_from_own": 0,
+        "same": 18,
+        "singles": 20
+      },
+      "own": {
+        "complete": 1,
+        "different_from_own": 0,
+        "same": 18,
+        "singles": 20
+      },
+      "parent": {
+        "complete": 1,
+        "different_from_own": 14,
+        "same": 16,
+        "singles": 18
+      },
+      "realized": {
+        "complete": 1,
+        "different_from_own": 0,
+        "same": 18,
+        "singles": 20
+      }
+    },
+    "four_one": {
+      "direction": {
+        "complete": 0,
+        "different_from_own": 10,
+        "same": 19,
+        "singles": 19
+      },
+      "exchange": {
+        "complete": 2,
+        "different_from_own": 2,
+        "same": 15,
+        "singles": 19
+      },
+      "mean": {
+        "complete": 3,
+        "different_from_own": 1,
+        "same": 14,
+        "singles": 20
+      },
+      "own": {
+        "complete": 3,
+        "different_from_own": 0,
+        "same": 15,
+        "singles": 21
+      },
+      "parent": {
+        "complete": 1,
+        "different_from_own": 11,
+        "same": 16,
+        "singles": 18
+      },
+      "realized": {
+        "complete": 3,
+        "different_from_own": 0,
+        "same": 15,
+        "singles": 21
+      }
+    },
+    "one_one": {
+      "direction": {
+        "complete": 1,
+        "different_from_own": 7,
+        "same": 18,
+        "singles": 20
+      },
+      "exchange": {
+        "complete": 2,
+        "different_from_own": 1,
+        "same": 16,
+        "singles": 20
+      },
+      "mean": {
+        "complete": 2,
+        "different_from_own": 1,
+        "same": 16,
+        "singles": 20
+      },
+      "own": {
+        "complete": 2,
+        "different_from_own": 0,
+        "same": 17,
+        "singles": 21
+      },
+      "parent": {
+        "complete": 1,
+        "different_from_own": 19,
+        "same": 16,
+        "singles": 18
+      },
+      "realized": {
+        "complete": 2,
+        "different_from_own": 0,
+        "same": 17,
+        "singles": 21
+      }
+    }
+  },
+  "hidden_exact": {
+    "four_four": {
+      "direction": {
+        "complete": 0,
+        "different_from_own": 3,
+        "same": 7,
+        "singles": 7
+      },
+      "exchange": {
+        "complete": 1,
+        "different_from_own": 0,
+        "same": 6,
+        "singles": 8
+      },
+      "mean": {
+        "complete": 1,
+        "different_from_own": 0,
+        "same": 6,
+        "singles": 8
+      },
+      "own": {
+        "complete": 1,
+        "different_from_own": 0,
+        "same": 6,
+        "singles": 8
+      },
+      "parent": {
+        "complete": 1,
+        "different_from_own": 4,
+        "same": 6,
+        "singles": 8
+      },
+      "realized": {
+        "complete": 1,
+        "different_from_own": 0,
+        "same": 6,
+        "singles": 8
+      }
+    },
+    "four_one": {
+      "direction": {
+        "complete": 0,
+        "different_from_own": 4,
+        "same": 7,
+        "singles": 7
+      },
+      "exchange": {
+        "complete": 1,
+        "different_from_own": 1,
+        "same": 6,
+        "singles": 8
+      },
+      "mean": {
+        "complete": 2,
+        "different_from_own": 0,
+        "same": 5,
+        "singles": 9
+      },
+      "own": {
+        "complete": 2,
+        "different_from_own": 0,
+        "same": 5,
+        "singles": 9
+      },
+      "parent": {
+        "complete": 1,
+        "different_from_own": 3,
+        "same": 6,
+        "singles": 8
+      },
+      "realized": {
+        "complete": 2,
+        "different_from_own": 0,
+        "same": 5,
+        "singles": 9
+      }
+    },
+    "one_one": {
+      "direction": {
+        "complete": 0,
+        "different_from_own": 0,
+        "same": 7,
+        "singles": 7
+      },
+      "exchange": {
+        "complete": 0,
+        "different_from_own": 0,
+        "same": 7,
+        "singles": 7
+      },
+      "mean": {
+        "complete": 0,
+        "different_from_own": 0,
+        "same": 7,
+        "singles": 7
+      },
+      "own": {
+        "complete": 0,
+        "different_from_own": 0,
+        "same": 7,
+        "singles": 7
+      },
+      "parent": {
+        "complete": 1,
+        "different_from_own": 9,
+        "same": 6,
+        "singles": 8
+      },
+      "realized": {
+        "complete": 0,
+        "different_from_own": 0,
+        "same": 7,
+        "singles": 7
+      }
+    }
+  }
+}

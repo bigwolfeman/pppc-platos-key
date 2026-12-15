@@ -14,3 +14,7 @@ after the upstream scorer runs:
 ```
 
 No fitting. This is an explicit domain-informed text program. Run `python lab/spikes/visible-farm-arithmetic/check.py choose <root>` then `... verify <root>` after grading. No model process receives the output.
+
+## Observed
+
+The [prediction file](predictions.json) was frozen locally before either holdout execution (SHA256 `0dde167b0431edbfce5570c201fdb7945992375e3b4c8b3d0e7f7c0c96da15e2`). It predicts all 80 raw profits exactly. The chosen actions are the better available plan on 20/20 d3 and 20/20 d5, but only reach the reference on 6/20 and 2/20 respectively. See [actual simulations](../../experiments/results/2026-12-14-farm-plan-transfer/rows.json). Choosing between already specified valid plans is a different problem from finding a competitive plan.
