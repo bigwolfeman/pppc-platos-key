@@ -41,3 +41,14 @@ def test_frozen_behavior():
         policy.forward(weights["static"], x, True), policy.forward(weights["static"], y, True)
     )
     assert np.any(policy.forward(weights["learned"], x) != policy.forward(weights["learned"], y))
+
+
+def test_challenge_replay():
+    p = run.OLD.parent / "2026-12-15-resource-aware-farm-challenge"
+    rows = run.read(p / "rows.json")
+    plans = run.read(p / "plans.json")
+    assert run.summarize(rows) == run.read(p / "result.json")
+    for r in rows:
+        for a, v in r["arms"].items():
+            assert policy.sha(plans[r["id"]][a]) == v["plan"] and v["status"] == "completed"
+            assert v["seconds"] < 1 and v["proposals"] == 4

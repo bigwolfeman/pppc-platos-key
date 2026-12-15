@@ -1,6 +1,6 @@
 # Experiment: Resource-aware Farm challenge
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-15 UTC
 Owner: PPPC home · budget matched robustness
@@ -32,3 +32,15 @@ compare paired official relative score, reference success, scheduled profit, win
 ```
 
 [Execution lock](../../farm_challenge/PROTOCOL.md). Adaptation, not a new official benchmark run. The only changed factor in the challenger is the rule used to rank affordable legal crops. No neural updates, more trials or different search allowance.
+
+## Results
+
+[Per-difficulty results and complete schedules](../results/2026-12-15-resource-aware-farm-challenge/summary.md). On 128 newly generated d5 tasks the original neural correction earned more than the new arithmetic challenger on 12, less on 99 and tied on 17. The challenger reached 100 references versus 54. The learned score still beat the original four priorities by +0.25810 [0.23220, 0.28414], 121 better with none worse. On the d6 extension it beat the crop-only learned control by +0.27552 [0.22375, 0.32756], 60 better, 3 worse and one tie.
+
+## Verdict
+
+not supported: mean paired d5 relative score was −0.19219 [−0.22092, −0.16363] versus resource-aware arithmetic (0.95899 vs 1.15117). The direction is opposite to the prediction. Quicker CPU decisions did not matter for this endpoint. No change to the already frozen network or original task schedule.
+
+## Updated hypothesis
+
+Experience can teach useful conditional priorities without beating a carefully designed prior. Test whether a small residual on the **strong** controller can learn its particular mistakes with verified alternatives and abstain on its successes. Measure collateral damage and benefit per additional practice simulation. A learner that merely reconstructs the strong prior is not the goal.

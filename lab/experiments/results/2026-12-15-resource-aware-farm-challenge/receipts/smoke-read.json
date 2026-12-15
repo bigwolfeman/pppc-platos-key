@@ -1,0 +1,23 @@
+{
+  "config": {
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/farm-search-UPow/challenge",
+    "seed": 0,
+    "stage": "read",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "proposals.json": "d1790508543bf714d41a9b8fe5e6e93c614f7b431f5f059283042b0ae88638dc"
+  },
+  "git": "4d7fda59a691e3b9e2f5c7c9677209ee8982dc3c",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "2f672e1f5ef618429f2cd50c5a69f7e7596495e41228b85521938fca2808df89",
+  "result": {
+    "n": 6,
+    "seal": "7256787c7a5bb5a0ea009e40eb75a6a3f18d910f675dcff74914d60d07376b4d"
+  },
+  "seconds": 0.09446268307510763
+}
