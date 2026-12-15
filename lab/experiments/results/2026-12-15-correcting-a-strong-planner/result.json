@@ -1,0 +1,1018 @@
+{
+  "d3": {
+    "arms": {
+      "crop_only": {
+        "n": 64,
+        "profit_mean": 1171.484375,
+        "profit_total": 74975,
+        "proposals_total": 256,
+        "score_mean": 1.0519206646558392,
+        "score_total": 67.32292253797371,
+        "seconds_mean": 0.0027295175312500005,
+        "seconds_total": 0.17468912200000003,
+        "success_rate": 0.8125,
+        "successes": 52,
+        "unique_counts": {
+          "1": 0,
+          "2": 12,
+          "3": 28,
+          "4": 24
+        },
+        "unique_mean": 3.1875,
+        "unique_total": 204
+      },
+      "expert4": {
+        "n": 64,
+        "profit_mean": 1171.484375,
+        "profit_total": 74975,
+        "proposals_total": 256,
+        "score_mean": 1.0519206646558392,
+        "score_total": 67.32292253797371,
+        "seconds_mean": 0.0023938748124999994,
+        "seconds_total": 0.15320798799999996,
+        "success_rate": 0.8125,
+        "successes": 52,
+        "unique_counts": {
+          "1": 11,
+          "2": 26,
+          "3": 17,
+          "4": 10
+        },
+        "unique_mean": 2.40625,
+        "unique_total": 154
+      },
+      "inverted": {
+        "n": 64,
+        "profit_mean": 1171.484375,
+        "profit_total": 74975,
+        "proposals_total": 256,
+        "score_mean": 1.0519206646558392,
+        "score_total": 67.32292253797371,
+        "seconds_mean": 0.0024600549374999897,
+        "seconds_total": 0.15744351599999934,
+        "success_rate": 0.8125,
+        "successes": 52,
+        "unique_counts": {
+          "1": 5,
+          "2": 20,
+          "3": 22,
+          "4": 17
+        },
+        "unique_mean": 2.796875,
+        "unique_total": 179
+      },
+      "no_fallback": {
+        "n": 64,
+        "profit_mean": 1183.125,
+        "profit_total": 75720,
+        "proposals_total": 256,
+        "score_mean": 1.0628458111680943,
+        "score_total": 68.02213191475803,
+        "seconds_mean": 0.0025766399531250038,
+        "seconds_total": 0.16490495700000024,
+        "success_rate": 0.875,
+        "successes": 56,
+        "unique_counts": {
+          "1": 10,
+          "2": 19,
+          "3": 23,
+          "4": 12
+        },
+        "unique_mean": 2.578125,
+        "unique_total": 165
+      },
+      "repair": {
+        "n": 64,
+        "profit_mean": 1191.953125,
+        "profit_total": 76285,
+        "proposals_total": 256,
+        "score_mean": 1.0710093426411826,
+        "score_total": 68.54459792903569,
+        "seconds_mean": 0.0029287278437499977,
+        "seconds_total": 0.18743858199999985,
+        "success_rate": 0.890625,
+        "successes": 57,
+        "unique_counts": {
+          "1": 0,
+          "2": 14,
+          "3": 25,
+          "4": 25
+        },
+        "unique_mean": 3.171875,
+        "unique_total": 203
+      },
+      "weak_swap": {
+        "n": 64,
+        "profit_mean": 1181.5625,
+        "profit_total": 75620,
+        "proposals_total": 256,
+        "score_mean": 1.0619801606733696,
+        "score_total": 67.96673028309566,
+        "seconds_mean": 0.002177581703124997,
+        "seconds_total": 0.1393652289999998,
+        "success_rate": 0.921875,
+        "successes": 59,
+        "unique_counts": {
+          "1": 11,
+          "2": 13,
+          "3": 26,
+          "4": 14
+        },
+        "unique_mean": 2.671875,
+        "unique_total": 171
+      }
+    },
+    "paired_controls": {
+      "repair_vs_crop_only": {
+        "a": "repair",
+        "b": "crop_only",
+        "n": 64,
+        "plans_changed": 9,
+        "profit": {
+          "ci95": [
+            5.703125,
+            38.28320312499997
+          ],
+          "equal": 55,
+          "higher": 9,
+          "lower": 0,
+          "mean_diff": 20.46875,
+          "total_diff": 1310
+        },
+        "score": {
+          "better": 9,
+          "ci95": [
+            0.005042303493449781,
+            0.03624028093649357
+          ],
+          "mean_diff": 0.019088677985343326,
+          "tie": 55,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.00019921031249999725,
+        "success": {
+          "a": 57,
+          "b": 52,
+          "ci95": [
+            0.015625,
+            0.140625
+          ],
+          "gained": 5,
+          "lost": 0,
+          "mean_diff": 0.078125,
+          "net": 5
+        },
+        "unique_mean_diff": -0.015625
+      },
+      "repair_vs_inverted": {
+        "a": "repair",
+        "b": "inverted",
+        "n": 64,
+        "plans_changed": 9,
+        "profit": {
+          "ci95": [
+            5.703125,
+            38.28320312499997
+          ],
+          "equal": 55,
+          "higher": 9,
+          "lower": 0,
+          "mean_diff": 20.46875,
+          "total_diff": 1310
+        },
+        "score": {
+          "better": 9,
+          "ci95": [
+            0.005042303493449781,
+            0.03624028093649357
+          ],
+          "mean_diff": 0.019088677985343326,
+          "tie": 55,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.00046867290625000804,
+        "success": {
+          "a": 57,
+          "b": 52,
+          "ci95": [
+            0.015625,
+            0.140625
+          ],
+          "gained": 5,
+          "lost": 0,
+          "mean_diff": 0.078125,
+          "net": 5
+        },
+        "unique_mean_diff": 0.375
+      },
+      "repair_vs_no_fallback": {
+        "a": "repair",
+        "b": "no_fallback",
+        "n": 64,
+        "plans_changed": 11,
+        "profit": {
+          "ci95": [
+            -4.921875,
+            22.1875
+          ],
+          "equal": 54,
+          "higher": 8,
+          "lower": 2,
+          "mean_diff": 8.828125,
+          "total_diff": 565
+        },
+        "score": {
+          "better": 8,
+          "ci95": [
+            -0.004596054879332261,
+            0.020677548211900702
+          ],
+          "mean_diff": 0.008163531473088143,
+          "tie": 54,
+          "worse": 2
+        },
+        "seconds_mean_diff": 0.00035208789062499395,
+        "success": {
+          "a": 57,
+          "b": 56,
+          "ci95": [
+            -0.046875,
+            0.078125
+          ],
+          "gained": 3,
+          "lost": 2,
+          "mean_diff": 0.015625,
+          "net": 1
+        },
+        "unique_mean_diff": 0.59375
+      },
+      "repair_vs_weak_swap": {
+        "a": "repair",
+        "b": "weak_swap",
+        "n": 64,
+        "plans_changed": 14,
+        "profit": {
+          "ci95": [
+            -0.546875,
+            23.359375
+          ],
+          "equal": 51,
+          "higher": 9,
+          "lower": 4,
+          "mean_diff": 10.390625,
+          "total_diff": 665
+        },
+        "score": {
+          "better": 9,
+          "ci95": [
+            -0.0013800267181158614,
+            0.021066088760246345
+          ],
+          "mean_diff": 0.00902918196781293,
+          "tie": 51,
+          "worse": 4
+        },
+        "seconds_mean_diff": 0.0007511461406250006,
+        "success": {
+          "a": 57,
+          "b": 59,
+          "ci95": [
+            -0.109375,
+            0.046875
+          ],
+          "gained": 2,
+          "lost": 4,
+          "mean_diff": -0.03125,
+          "net": -2
+        },
+        "unique_mean_diff": 0.5
+      }
+    },
+    "regressions_where_removed_head_mattered": 0,
+    "removed_head_was_uniquely_best": 0,
+    "repair_changed_profit_fraction": 0.140625,
+    "slot_won": {
+      "crop_only": 0,
+      "expert4": 41,
+      "inverted": 6,
+      "no_fallback": 45,
+      "repair": 10,
+      "weak_swap": 29
+    },
+    "vs_expert4": {
+      "crop_only": {
+        "a": "crop_only",
+        "b": "expert4",
+        "n": 64,
+        "plans_changed": 0,
+        "profit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "equal": 64,
+          "higher": 0,
+          "lower": 0,
+          "mean_diff": 0.0,
+          "total_diff": 0
+        },
+        "score": {
+          "better": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_diff": 0.0,
+          "tie": 64,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.00033564271875000107,
+        "success": {
+          "a": 52,
+          "b": 52,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "gained": 0,
+          "lost": 0,
+          "mean_diff": 0.0,
+          "net": 0
+        },
+        "unique_mean_diff": 0.78125
+      },
+      "inverted": {
+        "a": "inverted",
+        "b": "expert4",
+        "n": 64,
+        "plans_changed": 0,
+        "profit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "equal": 64,
+          "higher": 0,
+          "lower": 0,
+          "mean_diff": 0.0,
+          "total_diff": 0
+        },
+        "score": {
+          "better": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_diff": 0.0,
+          "tie": 64,
+          "worse": 0
+        },
+        "seconds_mean_diff": 6.618012499999028e-05,
+        "success": {
+          "a": 52,
+          "b": 52,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "gained": 0,
+          "lost": 0,
+          "mean_diff": 0.0,
+          "net": 0
+        },
+        "unique_mean_diff": 0.390625
+      },
+      "no_fallback": {
+        "a": "no_fallback",
+        "b": "expert4",
+        "n": 64,
+        "plans_changed": 9,
+        "profit": {
+          "ci95": [
+            1.953125,
+            24.0625
+          ],
+          "equal": 59,
+          "higher": 5,
+          "lower": 0,
+          "mean_diff": 11.640625,
+          "total_diff": 745
+        },
+        "score": {
+          "better": 5,
+          "ci95": [
+            0.0017261563455657492,
+            0.022634064898448526
+          ],
+          "mean_diff": 0.010925146512255183,
+          "tie": 59,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.00018276514062500436,
+        "success": {
+          "a": 56,
+          "b": 52,
+          "ci95": [
+            0.015625,
+            0.125
+          ],
+          "gained": 4,
+          "lost": 0,
+          "mean_diff": 0.0625,
+          "net": 4
+        },
+        "unique_mean_diff": 0.171875
+      },
+      "repair": {
+        "a": "repair",
+        "b": "expert4",
+        "n": 64,
+        "plans_changed": 9,
+        "profit": {
+          "ci95": [
+            5.703125,
+            38.28320312499997
+          ],
+          "equal": 55,
+          "higher": 9,
+          "lower": 0,
+          "mean_diff": 20.46875,
+          "total_diff": 1310
+        },
+        "score": {
+          "better": 9,
+          "ci95": [
+            0.005042303493449781,
+            0.03624028093649357
+          ],
+          "mean_diff": 0.019088677985343326,
+          "tie": 55,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.0005348530312499983,
+        "success": {
+          "a": 57,
+          "b": 52,
+          "ci95": [
+            0.015625,
+            0.140625
+          ],
+          "gained": 5,
+          "lost": 0,
+          "mean_diff": 0.078125,
+          "net": 5
+        },
+        "unique_mean_diff": 0.765625
+      },
+      "weak_swap": {
+        "a": "weak_swap",
+        "b": "expert4",
+        "n": 64,
+        "plans_changed": 8,
+        "profit": {
+          "ci95": [
+            2.421875,
+            19.84375
+          ],
+          "equal": 57,
+          "higher": 7,
+          "lower": 0,
+          "mean_diff": 10.078125,
+          "total_diff": 645
+        },
+        "score": {
+          "better": 7,
+          "ci95": [
+            0.002459848962319362,
+            0.019745601763148928
+          ],
+          "mean_diff": 0.010059496017530397,
+          "tie": 57,
+          "worse": 0
+        },
+        "seconds_mean_diff": -0.00021629310937500233,
+        "success": {
+          "a": 59,
+          "b": 52,
+          "ci95": [
+            0.046875,
+            0.1875
+          ],
+          "gained": 7,
+          "lost": 0,
+          "mean_diff": 0.109375,
+          "net": 7
+        },
+        "unique_mean_diff": 0.265625
+      }
+    }
+  },
+  "d5": {
+    "arms": {
+      "crop_only": {
+        "n": 128,
+        "profit_mean": 3988.0859375,
+        "profit_total": 510475,
+        "proposals_total": 512,
+        "score_mean": 1.1496453824315531,
+        "score_total": 147.1546089512388,
+        "seconds_mean": 0.005171202390624994,
+        "seconds_total": 0.6619139059999992,
+        "success_rate": 0.8203125,
+        "successes": 105,
+        "unique_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 9,
+          "4": 119
+        },
+        "unique_mean": 3.9296875,
+        "unique_total": 503
+      },
+      "expert4": {
+        "n": 128,
+        "profit_mean": 3988.0859375,
+        "profit_total": 510475,
+        "proposals_total": 512,
+        "score_mean": 1.1496453824315531,
+        "score_total": 147.1546089512388,
+        "seconds_mean": 0.004103637632812499,
+        "seconds_total": 0.5252656169999999,
+        "success_rate": 0.8203125,
+        "successes": 105,
+        "unique_counts": {
+          "1": 0,
+          "2": 8,
+          "3": 80,
+          "4": 40
+        },
+        "unique_mean": 3.25,
+        "unique_total": 416
+      },
+      "inverted": {
+        "n": 128,
+        "profit_mean": 3988.0859375,
+        "profit_total": 510475,
+        "proposals_total": 512,
+        "score_mean": 1.1496453824315531,
+        "score_total": 147.1546089512388,
+        "seconds_mean": 0.004554855453125001,
+        "seconds_total": 0.5830214980000001,
+        "success_rate": 0.8203125,
+        "successes": 105,
+        "unique_counts": {
+          "1": 0,
+          "2": 3,
+          "3": 22,
+          "4": 103
+        },
+        "unique_mean": 3.78125,
+        "unique_total": 484
+      },
+      "no_fallback": {
+        "n": 128,
+        "profit_mean": 4013.046875,
+        "profit_total": 513670,
+        "proposals_total": 512,
+        "score_mean": 1.158828892326877,
+        "score_total": 148.33009821784026,
+        "seconds_mean": 0.004585878296874969,
+        "seconds_total": 0.586992421999996,
+        "success_rate": 0.828125,
+        "successes": 106,
+        "unique_counts": {
+          "1": 0,
+          "2": 2,
+          "3": 36,
+          "4": 90
+        },
+        "unique_mean": 3.6875,
+        "unique_total": 472
+      },
+      "repair": {
+        "n": 128,
+        "profit_mean": 3989.3359375,
+        "profit_total": 510635,
+        "proposals_total": 512,
+        "score_mean": 1.1499703230138465,
+        "score_total": 147.19620134577235,
+        "seconds_mean": 0.004898012226562507,
+        "seconds_total": 0.6269455650000009,
+        "success_rate": 0.828125,
+        "successes": 106,
+        "unique_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 10,
+          "4": 118
+        },
+        "unique_mean": 3.921875,
+        "unique_total": 502
+      },
+      "weak_swap": {
+        "n": 128,
+        "profit_mean": 3988.0859375,
+        "profit_total": 510475,
+        "proposals_total": 512,
+        "score_mean": 1.1496453824315531,
+        "score_total": 147.1546089512388,
+        "seconds_mean": 0.0038280104687500056,
+        "seconds_total": 0.4899853400000007,
+        "success_rate": 0.8203125,
+        "successes": 105,
+        "unique_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 10,
+          "4": 118
+        },
+        "unique_mean": 3.921875,
+        "unique_total": 502
+      }
+    },
+    "paired_controls": {
+      "repair_vs_crop_only": {
+        "a": "repair",
+        "b": "crop_only",
+        "n": 128,
+        "plans_changed": 2,
+        "profit": {
+          "ci95": [
+            0.0,
+            3.125
+          ],
+          "equal": 126,
+          "higher": 2,
+          "lower": 0,
+          "mean_diff": 1.25,
+          "total_diff": 160
+        },
+        "score": {
+          "better": 2,
+          "ci95": [
+            0.0,
+            0.0008169934640522899
+          ],
+          "mean_diff": 0.0003249405822935243,
+          "tie": 126,
+          "worse": 0
+        },
+        "seconds_mean_diff": -0.0002731901640624871,
+        "success": {
+          "a": 106,
+          "b": 105,
+          "ci95": [
+            0.0,
+            0.0234375
+          ],
+          "gained": 1,
+          "lost": 0,
+          "mean_diff": 0.0078125,
+          "net": 1
+        },
+        "unique_mean_diff": -0.0078125
+      },
+      "repair_vs_inverted": {
+        "a": "repair",
+        "b": "inverted",
+        "n": 128,
+        "plans_changed": 2,
+        "profit": {
+          "ci95": [
+            0.0,
+            3.125
+          ],
+          "equal": 126,
+          "higher": 2,
+          "lower": 0,
+          "mean_diff": 1.25,
+          "total_diff": 160
+        },
+        "score": {
+          "better": 2,
+          "ci95": [
+            0.0,
+            0.0008169934640522899
+          ],
+          "mean_diff": 0.0003249405822935243,
+          "tie": 126,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.0003431567734375057,
+        "success": {
+          "a": 106,
+          "b": 105,
+          "ci95": [
+            0.0,
+            0.0234375
+          ],
+          "gained": 1,
+          "lost": 0,
+          "mean_diff": 0.0078125,
+          "net": 1
+        },
+        "unique_mean_diff": 0.140625
+      },
+      "repair_vs_no_fallback": {
+        "a": "repair",
+        "b": "no_fallback",
+        "n": 128,
+        "plans_changed": 14,
+        "profit": {
+          "ci95": [
+            -53.986328125,
+            -1.2890625
+          ],
+          "equal": 119,
+          "higher": 0,
+          "lower": 9,
+          "mean_diff": -23.7109375,
+          "total_diff": -3035
+        },
+        "score": {
+          "better": 0,
+          "ci95": [
+            -0.019722476412276837,
+            -0.00037074106146411435
+          ],
+          "mean_diff": -0.008858569313030558,
+          "tie": 119,
+          "worse": 9
+        },
+        "seconds_mean_diff": 0.0003121339296875379,
+        "success": {
+          "a": 106,
+          "b": 106,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "gained": 0,
+          "lost": 0,
+          "mean_diff": 0.0,
+          "net": 0
+        },
+        "unique_mean_diff": 0.234375
+      },
+      "repair_vs_weak_swap": {
+        "a": "repair",
+        "b": "weak_swap",
+        "n": 128,
+        "plans_changed": 2,
+        "profit": {
+          "ci95": [
+            0.0,
+            3.125
+          ],
+          "equal": 126,
+          "higher": 2,
+          "lower": 0,
+          "mean_diff": 1.25,
+          "total_diff": 160
+        },
+        "score": {
+          "better": 2,
+          "ci95": [
+            0.0,
+            0.0008169934640522899
+          ],
+          "mean_diff": 0.0003249405822935243,
+          "tie": 126,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.0010700017578125012,
+        "success": {
+          "a": 106,
+          "b": 105,
+          "ci95": [
+            0.0,
+            0.0234375
+          ],
+          "gained": 1,
+          "lost": 0,
+          "mean_diff": 0.0078125,
+          "net": 1
+        },
+        "unique_mean_diff": 0.0
+      }
+    },
+    "regressions_where_removed_head_mattered": 0,
+    "removed_head_was_uniquely_best": 0,
+    "repair_changed_profit_fraction": 0.015625,
+    "slot_won": {
+      "crop_only": 0,
+      "expert4": 8,
+      "inverted": 1,
+      "no_fallback": 30,
+      "repair": 2,
+      "weak_swap": 0
+    },
+    "vs_expert4": {
+      "crop_only": {
+        "a": "crop_only",
+        "b": "expert4",
+        "n": 128,
+        "plans_changed": 3,
+        "profit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "equal": 128,
+          "higher": 0,
+          "lower": 0,
+          "mean_diff": 0.0,
+          "total_diff": 0
+        },
+        "score": {
+          "better": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_diff": 0.0,
+          "tie": 128,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.001067564757812495,
+        "success": {
+          "a": 105,
+          "b": 105,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "gained": 0,
+          "lost": 0,
+          "mean_diff": 0.0,
+          "net": 0
+        },
+        "unique_mean_diff": 0.6796875
+      },
+      "inverted": {
+        "a": "inverted",
+        "b": "expert4",
+        "n": 128,
+        "plans_changed": 3,
+        "profit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "equal": 128,
+          "higher": 0,
+          "lower": 0,
+          "mean_diff": 0.0,
+          "total_diff": 0
+        },
+        "score": {
+          "better": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_diff": 0.0,
+          "tie": 128,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.00045121782031250224,
+        "success": {
+          "a": 105,
+          "b": 105,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "gained": 0,
+          "lost": 0,
+          "mean_diff": 0.0,
+          "net": 0
+        },
+        "unique_mean_diff": 0.53125
+      },
+      "no_fallback": {
+        "a": "no_fallback",
+        "b": "expert4",
+        "n": 128,
+        "plans_changed": 13,
+        "profit": {
+          "ci95": [
+            2.694335937500001,
+            54.68945312499997
+          ],
+          "equal": 117,
+          "higher": 11,
+          "lower": 0,
+          "mean_diff": 24.9609375,
+          "total_diff": 3195
+        },
+        "score": {
+          "better": 11,
+          "ci95": [
+            0.0007182696788930273,
+            0.02010916429245893
+          ],
+          "mean_diff": 0.009183509895324082,
+          "tie": 117,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.00048224066406247004,
+        "success": {
+          "a": 106,
+          "b": 105,
+          "ci95": [
+            0.0,
+            0.0234375
+          ],
+          "gained": 1,
+          "lost": 0,
+          "mean_diff": 0.0078125,
+          "net": 1
+        },
+        "unique_mean_diff": 0.4375
+      },
+      "repair": {
+        "a": "repair",
+        "b": "expert4",
+        "n": 128,
+        "plans_changed": 5,
+        "profit": {
+          "ci95": [
+            0.0,
+            3.125
+          ],
+          "equal": 126,
+          "higher": 2,
+          "lower": 0,
+          "mean_diff": 1.25,
+          "total_diff": 160
+        },
+        "score": {
+          "better": 2,
+          "ci95": [
+            0.0,
+            0.0008169934640522899
+          ],
+          "mean_diff": 0.0003249405822935243,
+          "tie": 126,
+          "worse": 0
+        },
+        "seconds_mean_diff": 0.000794374593750008,
+        "success": {
+          "a": 106,
+          "b": 105,
+          "ci95": [
+            0.0,
+            0.0234375
+          ],
+          "gained": 1,
+          "lost": 0,
+          "mean_diff": 0.0078125,
+          "net": 1
+        },
+        "unique_mean_diff": 0.671875
+      },
+      "weak_swap": {
+        "a": "weak_swap",
+        "b": "expert4",
+        "n": 128,
+        "plans_changed": 3,
+        "profit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "equal": 128,
+          "higher": 0,
+          "lower": 0,
+          "mean_diff": 0.0,
+          "total_diff": 0
+        },
+        "score": {
+          "better": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_diff": 0.0,
+          "tie": 128,
+          "worse": 0
+        },
+        "seconds_mean_diff": -0.00027562716406249327,
+        "success": {
+          "a": 105,
+          "b": 105,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "gained": 0,
+          "lost": 0,
+          "mean_diff": 0.0,
+          "net": 0
+        },
+        "unique_mean_diff": 0.671875
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "files": {
+    "private.json": "b0baccb57708f8ff71223fa658eeecbcc603035b13d178798ab04ed4130ea704",
+    "public.json": "779440258af715a3c3df57772a4a11b6f6923c3f1d93115cffa3fc853c14ded9"
+  },
+  "git": "ab929df5af264be8a4c91408250710902329e30d",
+  "mode": "smoke",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "edadc2ef28d78f21a25876e8add4b41c02e0ddfed460bd7dc557615b0108f238",
+  "result": {
+    "n": 4,
+    "private": "658a02dbcd9fcd7547b1142617c8fd95d1cf1e371f73fd428756e30e67305c74",
+    "public": "d7f946ec5a3b8b759cf9bd760eb8f0ca7d0b2d1165b61c961cb0f110b3fb8d3a"
+  },
+  "seconds": 0.27078580704983324,
+  "stage": "prepare"
+}

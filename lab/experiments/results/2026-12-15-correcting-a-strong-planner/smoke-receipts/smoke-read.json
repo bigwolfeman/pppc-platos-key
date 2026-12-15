@@ -1,0 +1,16 @@
+{
+  "files": {
+    "proposals.json": "04e904f323fb953d246713e8ddbae6e927443fdba6dd91e46940786e1d12f983"
+  },
+  "git": "ab929df5af264be8a4c91408250710902329e30d",
+  "mode": "smoke",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "7b2ce98711e7965396278e04aa17031ffa4297a628513f21bab58ecf8fa3d722",
+  "result": {
+    "n": 4,
+    "seal": "16449aefca2ae84e52581d531cfd066ed59550394140a19040070143c07321ca"
+  },
+  "seconds": 0.12206456204876304,
+  "stage": "read"
+}
