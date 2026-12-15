@@ -1,0 +1,76 @@
+{
+  "files": {
+    "forks.json": "973b85e6535570e2f4a23d843ae894f9759d6b2c4623d0f2808e6dc6090a9e05",
+    "losses.json": "8ccf583420a0f5a1e53d8c19a9e2bc625e1420947b10c257017263ba0a20cc6e",
+    "pairs.json": "c38f3e7623bf18d7161dc02abd3b68fbe45ba68212093dbf615b7d85c3dd02a6"
+  },
+  "git": "ab929df5af264be8a4c91408250710902329e30d",
+  "mode": "smoke",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": null,
+  "result": {
+    "calls": {
+      "official_runs": 86,
+      "rollouts": 86
+    },
+    "counts": {
+      "crop_only": {
+        "pairs": 250,
+        "strict": 5,
+        "ties": 245
+      },
+      "inverted": {
+        "pairs": 250,
+        "strict": 5,
+        "ties": 245
+      },
+      "no_fallback": {
+        "pairs": 250,
+        "strict": 244,
+        "ties": 6
+      },
+      "repair": {
+        "pairs": 250,
+        "strict": 5,
+        "ties": 245
+      }
+    },
+    "cpu_seconds": 4.670182792,
+    "loss_first_last": {
+      "crop_only": [
+        0.6051350831985474,
+        0.1274012178182602
+      ],
+      "inverted": [
+        0.7971169352531433,
+        0.09498457610607147
+      ],
+      "no_fallback": [
+        0.5447806119918823,
+        0.25388216972351074
+      ],
+      "repair": [
+        0.6051350831985474,
+        0.07591461390256882
+      ]
+    },
+    "opportunities": {
+      "forks": 10,
+      "forks_with_strict_kept_gap": 1,
+      "forks_with_strict_raw_gap": 9,
+      "tasks": 4,
+      "tasks_head0_best_alone": 0,
+      "tasks_raw_improves_on_fallback": 1,
+      "tasks_raw_improves_on_own": 3
+    },
+    "weights": {
+      "crop_only": "b63430765422a4498496aa1b40ec50ff5bd44affe025d9fcaeaae8d60c054ebb",
+      "inverted": "2fdfe793b66fcb3771fb2404da52a4742d04ee2c8b7ebec18f54505f2d0a8f73",
+      "no_fallback": "7602a1d56a94200d2a38ab563174b621ee04516a4763156922bbe6342cd05a06",
+      "repair": "902a39c39155463756c5d9165a79eacdab746276924c914e4cae0ecc15dc6d8b"
+    }
+  },
+  "seconds": 4.702912912005559,
+  "stage": "train"
+}

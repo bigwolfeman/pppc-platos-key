@@ -1,0 +1,17 @@
+{
+  "files": {
+    "result.json": "ded5e85006cf68cd0d613026a70e368967e09e41850085a3486192513cc1775f",
+    "rows.json": "2df9c58b9a752dda961689119cf79e8dd21dfb3c218f2ce10b38087f487a067e"
+  },
+  "git": "ab929df5af264be8a4c91408250710902329e30d",
+  "mode": "trial",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "3278f5f1d90f7c86dd92a9dca89cb39b78771a3ce11bb43fa68f167638675084",
+  "result": {
+    "completed": 1152,
+    "official_runs_distinct_plans": 234
+  },
+  "seconds": 0.8674663529964164,
+  "stage": "grade"
+}

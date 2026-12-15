@@ -1,0 +1,5936 @@
+[
+  {
+    "fallback": 1110,
+    "forks": [
+      {
+        "crops": [
+          "carrot",
+          "garlic",
+          "kale",
+          "rhubarb",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          845,
+          825,
+          1145,
+          240,
+          1110
+        ],
+        "kept": [
+          1110,
+          1110,
+          1145,
+          1110,
+          1110
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "carrot",
+          "garlic",
+          "kale",
+          "strawberry",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          845,
+          805,
+          640,
+          750,
+          810
+        ],
+        "kept": [
+          1110,
+          1110,
+          1110,
+          1110,
+          1110
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 845,
+    "task": 0
+  },
+  {
+    "fallback": 1135,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "cauliflower",
+          "garlic",
+          "kale",
+          "parsnip",
+          "sunflower",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          1135,
+          580,
+          390,
+          920,
+          810,
+          1065,
+          600,
+          1100
+        ],
+        "kept": [
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "garlic",
+          "kale",
+          "parsnip",
+          "sunflower",
+          "unmilled_rice"
+        ],
+        "day": 8,
+        "end": [
+          1135,
+          925,
+          745,
+          910,
+          740,
+          1125
+        ],
+        "kept": [
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135
+        ],
+        "pos": 3
+      },
+      {
+        "crops": [
+          "garlic",
+          "parsnip"
+        ],
+        "day": 12,
+        "end": [
+          1135,
+          1130
+        ],
+        "kept": [
+          1135,
+          1135
+        ],
+        "pos": 4
+      }
+    ],
+    "own": 1135,
+    "task": 1
+  },
+  {
+    "fallback": 540,
+    "forks": [
+      {
+        "crops": [
+          "cauliflower",
+          "garlic",
+          "kale",
+          "rhubarb",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          270,
+          520,
+          520,
+          240,
+          540
+        ],
+        "kept": [
+          540,
+          540,
+          540,
+          540,
+          540
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "garlic",
+          "kale",
+          "strawberry",
+          "unmilled_rice"
+        ],
+        "day": 5,
+        "end": [
+          460,
+          480,
+          300,
+          520
+        ],
+        "kept": [
+          540,
+          540,
+          540,
+          540
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 520,
+    "task": 2
+  },
+  {
+    "fallback": 1315,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "garlic",
+          "green_bean",
+          "melon",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          1230,
+          920,
+          360,
+          720,
+          1100,
+          1315
+        ],
+        "kept": [
+          1315,
+          1315,
+          1315,
+          1315,
+          1315,
+          1315
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "garlic",
+          "strawberry",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 8,
+        "end": [
+          1180,
+          990,
+          1030,
+          1230,
+          985
+        ],
+        "kept": [
+          1315,
+          1315,
+          1315,
+          1315,
+          1315
+        ],
+        "pos": 4
+      },
+      {
+        "crops": [
+          "garlic",
+          "wheat"
+        ],
+        "day": 12,
+        "end": [
+          1230,
+          1225
+        ],
+        "kept": [
+          1315,
+          1315
+        ],
+        "pos": 7
+      }
+    ],
+    "own": 1230,
+    "task": 3
+  },
+  {
+    "fallback": 1135,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "parsnip",
+          "rhubarb",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          1135,
+          580,
+          390,
+          920,
+          360,
+          1065,
+          240,
+          1100
+        ],
+        "kept": [
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "garlic",
+          "parsnip",
+          "unmilled_rice"
+        ],
+        "day": 8,
+        "end": [
+          1135,
+          925,
+          910,
+          1125
+        ],
+        "kept": [
+          1135,
+          1135,
+          1135,
+          1135
+        ],
+        "pos": 3
+      },
+      {
+        "crops": [
+          "garlic",
+          "parsnip"
+        ],
+        "day": 12,
+        "end": [
+          1135,
+          1130
+        ],
+        "kept": [
+          1135,
+          1135
+        ],
+        "pos": 4
+      }
+    ],
+    "own": 1135,
+    "task": 4
+  },
+  {
+    "fallback": 1360,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "green_bean",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "tulip",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          960,
+          360,
+          1030,
+          840,
+          700,
+          1360,
+          1120
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          1360,
+          880,
+          1000,
+          800,
+          700,
+          1040,
+          880
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1360,
+    "task": 5
+  },
+  {
+    "fallback": 840,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "cauliflower",
+          "garlic",
+          "kale",
+          "potato",
+          "rhubarb"
+        ],
+        "day": 1,
+        "end": [
+          820,
+          300,
+          580,
+          610,
+          840,
+          240
+        ],
+        "kept": [
+          840,
+          840,
+          840,
+          840,
+          840,
+          840
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "garlic",
+          "kale",
+          "potato",
+          "strawberry"
+        ],
+        "day": 7,
+        "end": [
+          840,
+          700,
+          450,
+          600,
+          560
+        ],
+        "kept": [
+          840,
+          840,
+          840,
+          840,
+          840
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 840,
+    "task": 6
+  },
+  {
+    "fallback": 1100,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "cauliflower",
+          "green_bean",
+          "melon",
+          "potato"
+        ],
+        "day": 1,
+        "end": [
+          1100,
+          820,
+          390,
+          120,
+          540,
+          850
+        ],
+        "kept": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "potato",
+          "strawberry"
+        ],
+        "day": 8,
+        "end": [
+          1100,
+          800,
+          800
+        ],
+        "kept": [
+          1100,
+          1100,
+          1100
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1100,
+    "task": 7
+  },
+  {
+    "fallback": 720,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "parsnip"
+        ],
+        "day": 1,
+        "end": [
+          580,
+          340,
+          580,
+          360,
+          695
+        ],
+        "kept": [
+          720,
+          720,
+          720,
+          720,
+          720
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "garlic",
+          "parsnip"
+        ],
+        "day": 5,
+        "end": [
+          695,
+          700
+        ],
+        "kept": [
+          720,
+          720
+        ],
+        "pos": 2
+      },
+      {
+        "crops": [
+          "garlic",
+          "parsnip"
+        ],
+        "day": 9,
+        "end": [
+          685,
+          695
+        ],
+        "kept": [
+          720,
+          720
+        ],
+        "pos": 3
+      }
+    ],
+    "own": 695,
+    "task": 8
+  },
+  {
+    "fallback": 1360,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "cauliflower",
+          "rhubarb",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          1180,
+          960,
+          510,
+          240,
+          1360,
+          1100,
+          1220
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "strawberry",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          1200,
+          1360,
+          800,
+          1040,
+          1300,
+          880
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1360,
+    "task": 9
+  },
+  {
+    "fallback": 1360,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "cauliflower",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          960,
+          510,
+          1030,
+          840,
+          240,
+          700,
+          1360
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 7,
+        "end": [
+          1360,
+          880,
+          1000,
+          800,
+          700,
+          1040
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1360,
+    "task": 10
+  },
+  {
+    "fallback": 1360,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "melon",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          970,
+          890,
+          510,
+          1020,
+          660,
+          700,
+          1360
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "garlic",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 7,
+        "end": [
+          1360,
+          1150,
+          1020,
+          700,
+          1040
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1360,
+    "task": 11
+  },
+  {
+    "fallback": 800,
+    "forks": [
+      {
+        "crops": [
+          "carrot",
+          "garlic",
+          "melon",
+          "parsnip",
+          "rhubarb",
+          "sunflower"
+        ],
+        "day": 1,
+        "end": [
+          800,
+          780,
+          490,
+          915,
+          240,
+          480
+        ],
+        "kept": [
+          800,
+          800,
+          800,
+          915,
+          800,
+          800
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "carrot",
+          "garlic",
+          "parsnip",
+          "strawberry",
+          "sunflower"
+        ],
+        "day": 7,
+        "end": [
+          800,
+          790,
+          810,
+          645,
+          500
+        ],
+        "kept": [
+          800,
+          800,
+          810,
+          800,
+          800
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 800,
+    "task": 12
+  },
+  {
+    "fallback": 1360,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "potato",
+          "tulip",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          1110,
+          970,
+          1000,
+          510,
+          840,
+          1360,
+          1220
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "potato",
+          "tulip",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          1200,
+          1360,
+          1150,
+          1000,
+          1040,
+          880
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1360,
+    "task": 13
+  },
+  {
+    "fallback": 970,
+    "forks": [
+      {
+        "crops": [
+          "cauliflower",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower"
+        ],
+        "day": 1,
+        "end": [
+          365,
+          360,
+          515,
+          740,
+          600,
+          240,
+          565
+        ],
+        "kept": [
+          970,
+          970,
+          970,
+          970,
+          970,
+          970,
+          970
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "parsnip",
+          "potato",
+          "sunflower"
+        ],
+        "day": 7,
+        "end": [
+          680,
+          600,
+          400
+        ],
+        "kept": [
+          970,
+          970,
+          970
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 600,
+    "task": 14
+  },
+  {
+    "fallback": 980,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "parsnip",
+          "potato",
+          "rhubarb"
+        ],
+        "day": 1,
+        "end": [
+          970,
+          800,
+          405,
+          780,
+          360,
+          915,
+          840,
+          240
+        ],
+        "kept": [
+          980,
+          980,
+          980,
+          980,
+          980,
+          980,
+          980,
+          980
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "garlic",
+          "parsnip",
+          "potato"
+        ],
+        "day": 7,
+        "end": [
+          940,
+          800,
+          790,
+          810,
+          700
+        ],
+        "kept": [
+          980,
+          980,
+          980,
+          980,
+          980
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 800,
+    "task": 15
+  },
+  {
+    "fallback": 1040,
+    "forks": [
+      {
+        "crops": [
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "rhubarb",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          510,
+          1020,
+          360,
+          660,
+          1110,
+          240,
+          1040
+        ],
+        "kept": [
+          1040,
+          1040,
+          1040,
+          1040,
+          1110,
+          1040,
+          1040
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "garlic",
+          "parsnip",
+          "strawberry",
+          "tulip"
+        ],
+        "day": 7,
+        "end": [
+          1020,
+          960,
+          800,
+          1040
+        ],
+        "kept": [
+          1040,
+          1040,
+          1040,
+          1040
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1040,
+    "task": 16
+  },
+  {
+    "fallback": 1300,
+    "forks": [
+      {
+        "crops": [
+          "garlic",
+          "green_bean",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          1020,
+          360,
+          700,
+          1300,
+          940,
+          1200
+        ],
+        "kept": [
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "garlic",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          1020,
+          800,
+          700,
+          1040,
+          1300,
+          960
+        ],
+        "kept": [
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1300,
+    "task": 17
+  },
+  {
+    "fallback": 1360,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "kale",
+          "potato",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          1180,
+          960,
+          840,
+          840,
+          1360,
+          1100,
+          1220
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "kale",
+          "potato",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          1200,
+          1360,
+          815,
+          1000,
+          1040,
+          1300,
+          880
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1360,
+    "task": 18
+  },
+  {
+    "fallback": 1200,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "potato",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          1110,
+          510,
+          1020,
+          360,
+          660,
+          1110,
+          840,
+          1200
+        ],
+        "kept": [
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200,
+          1200
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "garlic",
+          "parsnip",
+          "potato",
+          "tulip"
+        ],
+        "day": 7,
+        "end": [
+          1200,
+          1020,
+          960,
+          1000,
+          1040
+        ],
+        "kept": [
+          1200,
+          1200,
+          1200,
+          1200,
+          1200
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1200,
+    "task": 19
+  },
+  {
+    "fallback": 1360,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "garlic",
+          "green_bean",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          1110,
+          970,
+          1000,
+          1020,
+          280,
+          700,
+          1360
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "garlic",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 7,
+        "end": [
+          1200,
+          1360,
+          1150,
+          1020,
+          700,
+          1040
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1360,
+    "task": 20
+  },
+  {
+    "fallback": 1030,
+    "forks": [
+      {
+        "crops": [
+          "carrot",
+          "cauliflower",
+          "kale",
+          "parsnip",
+          "sunflower",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          830,
+          540,
+          1140,
+          855,
+          580,
+          1030
+        ],
+        "kept": [
+          1030,
+          1030,
+          1140,
+          1030,
+          1030,
+          1030
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "carrot",
+          "kale",
+          "parsnip",
+          "strawberry",
+          "sunflower",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          830,
+          565,
+          730,
+          675,
+          530,
+          730
+        ],
+        "kept": [
+          1030,
+          1030,
+          1030,
+          1030,
+          1030,
+          1030
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "parsnip",
+          "wheat"
+        ],
+        "day": 11,
+        "end": [
+          830,
+          845
+        ],
+        "kept": [
+          1030,
+          1030
+        ],
+        "pos": 3
+      }
+    ],
+    "own": 830,
+    "task": 21
+  },
+  {
+    "fallback": 970,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "parsnip",
+          "potato",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          835,
+          365,
+          580,
+          360,
+          665,
+          800,
+          800
+        ],
+        "kept": [
+          970,
+          970,
+          970,
+          970,
+          970,
+          970,
+          970
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "garlic",
+          "parsnip",
+          "potato",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          840,
+          700,
+          760,
+          600,
+          800
+        ],
+        "kept": [
+          970,
+          970,
+          970,
+          970,
+          970
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 800,
+    "task": 22
+  },
+  {
+    "fallback": 1040,
+    "forks": [
+      {
+        "crops": [
+          "cauliflower",
+          "kale",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          510,
+          840,
+          1030,
+          840,
+          700,
+          1040
+        ],
+        "kept": [
+          1040,
+          1040,
+          1040,
+          1040,
+          1040,
+          1040
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "kale",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 7,
+        "end": [
+          800,
+          880,
+          1000,
+          700,
+          1040
+        ],
+        "kept": [
+          1040,
+          1040,
+          1040,
+          1040,
+          1040
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1040,
+    "task": 23
+  },
+  {
+    "fallback": 955,
+    "forks": [
+      {
+        "crops": [
+          "carrot",
+          "green_bean",
+          "kale",
+          "rhubarb",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          955,
+          360,
+          1140,
+          240,
+          580,
+          930,
+          900
+        ],
+        "kept": [
+          955,
+          955,
+          1140,
+          955,
+          955,
+          955,
+          955
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "carrot",
+          "kale",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          845,
+          640,
+          545,
+          955,
+          730
+        ],
+        "kept": [
+          955,
+          955,
+          955,
+          955,
+          955
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 955,
+    "task": 24
+  },
+  {
+    "fallback": 900,
+    "forks": [
+      {
+        "crops": [
+          "cauliflower",
+          "melon",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          650,
+          600,
+          800,
+          240,
+          580,
+          800,
+          900
+        ],
+        "kept": [
+          900,
+          900,
+          900,
+          900,
+          900,
+          900,
+          900
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "potato",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 5,
+        "end": [
+          925,
+          725,
+          900,
+          1175
+        ],
+        "kept": [
+          925,
+          900,
+          900,
+          1175
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 900,
+    "task": 25
+  },
+  {
+    "fallback": 1150,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "cauliflower",
+          "rhubarb",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          1110,
+          1000,
+          510,
+          240,
+          700,
+          1150
+        ],
+        "kept": [
+          1150,
+          1150,
+          1150,
+          1150,
+          1150,
+          1150
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 7,
+        "end": [
+          1200,
+          1150,
+          700,
+          1040
+        ],
+        "kept": [
+          1200,
+          1150,
+          1150,
+          1150
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1150,
+    "task": 26
+  },
+  {
+    "fallback": 1135,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "cauliflower",
+          "garlic",
+          "parsnip",
+          "sunflower",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          1135,
+          580,
+          390,
+          920,
+          1065,
+          600,
+          1100
+        ],
+        "kept": [
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135,
+          1135
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "garlic",
+          "parsnip",
+          "sunflower",
+          "unmilled_rice"
+        ],
+        "day": 8,
+        "end": [
+          1135,
+          925,
+          910,
+          740,
+          1125
+        ],
+        "kept": [
+          1135,
+          1135,
+          1135,
+          1135,
+          1135
+        ],
+        "pos": 3
+      },
+      {
+        "crops": [
+          "garlic",
+          "parsnip"
+        ],
+        "day": 12,
+        "end": [
+          1135,
+          1130
+        ],
+        "kept": [
+          1135,
+          1135
+        ],
+        "pos": 4
+      }
+    ],
+    "own": 1135,
+    "task": 27
+  },
+  {
+    "fallback": 1315,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "rhubarb",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          1225,
+          970,
+          1000,
+          240,
+          600,
+          1100,
+          1245
+        ],
+        "kept": [
+          1315,
+          1315,
+          1315,
+          1315,
+          1315,
+          1315,
+          1315
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "strawberry",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 8,
+        "end": [
+          1175,
+          1105,
+          1080,
+          955,
+          1225,
+          915
+        ],
+        "kept": [
+          1315,
+          1315,
+          1315,
+          1315,
+          1315,
+          1315
+        ],
+        "pos": 4
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "wheat"
+        ],
+        "day": 9,
+        "end": [
+          1225,
+          1225,
+          1190
+        ],
+        "kept": [
+          1315,
+          1315,
+          1315
+        ],
+        "pos": 5
+      }
+    ],
+    "own": 1225,
+    "task": 28
+  },
+  {
+    "fallback": 1300,
+    "forks": [
+      {
+        "crops": [
+          "carrot",
+          "kale",
+          "potato",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          890,
+          840,
+          840,
+          1300,
+          940
+        ],
+        "kept": [
+          1300,
+          1300,
+          1300,
+          1300,
+          1300
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "carrot",
+          "kale",
+          "potato",
+          "strawberry",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          1150,
+          780,
+          1000,
+          800,
+          1040,
+          1300
+        ],
+        "kept": [
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1300,
+    "task": 29
+  },
+  {
+    "fallback": 1360,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "green_bean",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          970,
+          890,
+          120,
+          700,
+          1360
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "strawberry",
+          "sunflower",
+          "tulip"
+        ],
+        "day": 7,
+        "end": [
+          1360,
+          1150,
+          800,
+          700,
+          1040
+        ],
+        "kept": [
+          1360,
+          1360,
+          1360,
+          1360,
+          1360
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1360,
+    "task": 30
+  },
+  {
+    "fallback": 1300,
+    "forks": [
+      {
+        "crops": [
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          890,
+          510,
+          1020,
+          360,
+          660,
+          1110,
+          1300,
+          940
+        ],
+        "kept": [
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "carrot",
+          "garlic",
+          "parsnip",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          1150,
+          1020,
+          960,
+          1040,
+          1300
+        ],
+        "kept": [
+          1300,
+          1300,
+          1300,
+          1300,
+          1300
+        ],
+        "pos": 1
+      }
+    ],
+    "own": 1300,
+    "task": 31
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "garlic",
+          "kale",
+          "melon",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "tulip",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2520,
+          2680,
+          3040,
+          2680,
+          2335,
+          3235,
+          2680,
+          1800,
+          3080,
+          3450
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "coffee_bean",
+          "garlic",
+          "kale",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "wheat"
+        ],
+        "day": 14,
+        "end": [
+          2600,
+          3080,
+          2480,
+          3080,
+          2850,
+          2960,
+          3080,
+          2660,
+          2680,
+          2840,
+          2960
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      },
+      {
+        "crops": [
+          "garlic",
+          "parsnip",
+          "wheat"
+        ],
+        "day": 20,
+        "end": [
+          3080,
+          2960,
+          2960
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 3
+      }
+    ],
+    "own": 3080,
+    "task": 32
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "cauliflower",
+          "garlic",
+          "melon",
+          "potato",
+          "rhubarb",
+          "tulip",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          3595,
+          2395,
+          2125,
+          2800,
+          2490,
+          2920,
+          1600,
+          3960,
+          3180
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carambola",
+          "cauliflower",
+          "coffee_bean",
+          "garlic",
+          "melon",
+          "potato",
+          "rhubarb",
+          "strawberry",
+          "tulip",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          3960,
+          2560,
+          2330,
+          1775,
+          2015,
+          2800,
+          2280,
+          2920,
+          1600,
+          2400,
+          3935,
+          2915
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "coffee_bean",
+          "garlic",
+          "potato",
+          "strawberry",
+          "tulip",
+          "wheat"
+        ],
+        "day": 14,
+        "end": [
+          2600,
+          3960,
+          2290,
+          3080,
+          3080,
+          2560,
+          2840,
+          2960
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3960,
+    "task": 33
+  },
+  {
+    "fallback": 2830,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "kale",
+          "melon",
+          "potato",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2600,
+          2350,
+          1910,
+          3040,
+          2240,
+          2100,
+          2240,
+          1800,
+          2740,
+          2700
+        ],
+        "kept": [
+          2830,
+          2830,
+          2830,
+          3040,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "kale",
+          "melon",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          2840,
+          2030,
+          2590,
+          1695,
+          3040,
+          2220,
+          2230,
+          2440,
+          2240,
+          2080,
+          2800,
+          2740
+        ],
+        "kept": [
+          2840,
+          2830,
+          2830,
+          2830,
+          3040,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "garlic",
+          "kale",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          2500,
+          2260,
+          2190,
+          2500,
+          2300,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 2740,
+    "task": 34
+  },
+  {
+    "fallback": 4015,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2720,
+          2670,
+          1630,
+          3040,
+          1960,
+          2400,
+          1880,
+          3230,
+          2140,
+          3700,
+          3600
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          2800,
+          2225,
+          3290,
+          1745,
+          3040,
+          1960,
+          2340,
+          2270,
+          3160,
+          2140,
+          3895,
+          3700
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "garlic",
+          "kale",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          3700,
+          2500,
+          2260,
+          2180,
+          2140,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 35
+  },
+  {
+    "fallback": 3180,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "cauliflower",
+          "kale",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2285,
+          1525,
+          2500,
+          2400,
+          2400,
+          900,
+          1820,
+          2400,
+          3180
+        ],
+        "kept": [
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carambola",
+          "cauliflower",
+          "coffee_bean",
+          "kale",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "strawberry",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 5,
+        "end": [
+          3180,
+          1965,
+          2070,
+          1760,
+          2625,
+          4290,
+          3000,
+          2000,
+          2465,
+          2600,
+          3090,
+          4290
+        ],
+        "kept": [
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          4290,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          4290
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "cabbage",
+          "coffee_bean",
+          "kale",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 14,
+        "end": [
+          3180,
+          2040,
+          2225,
+          2660,
+          2660,
+          2060,
+          2205,
+          2540,
+          2660
+        ],
+        "kept": [
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180,
+          3180
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3180,
+    "task": 36
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2720,
+          2815,
+          1685,
+          3040,
+          1960,
+          1880,
+          3345,
+          2140,
+          3700,
+          3600,
+          3450
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "coffee_bean",
+          "garlic",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          2800,
+          3345,
+          1745,
+          2345,
+          3040,
+          1960,
+          2270,
+          3160,
+          2140,
+          3895,
+          3700,
+          3160
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "garlic",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          3700,
+          2500,
+          2260,
+          2140,
+          2160,
+          2260,
+          2740,
+          2140
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 37
+  },
+  {
+    "fallback": 4015,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "cauliflower",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2720,
+          1630,
+          1720,
+          2400,
+          1880,
+          2855,
+          2140,
+          3700,
+          3600
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carambola",
+          "cauliflower",
+          "coffee_bean",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          2800,
+          2135,
+          1630,
+          1775,
+          1720,
+          2340,
+          2155,
+          2800,
+          2400,
+          2140,
+          3905,
+          3700
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "cabbage",
+          "kale",
+          "parsnip",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          3700,
+          2180,
+          2020,
+          2300,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 38
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "kale",
+          "melon",
+          "potato",
+          "rhubarb",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2720,
+          2815,
+          1685,
+          3040,
+          2400,
+          1880,
+          2400,
+          1600,
+          3700,
+          3600,
+          3450
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "coffee_bean",
+          "garlic",
+          "kale",
+          "melon",
+          "potato",
+          "rhubarb",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          2800,
+          3345,
+          1745,
+          2345,
+          3040,
+          2340,
+          2270,
+          2920,
+          1600,
+          3910,
+          3700,
+          3160
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "garlic",
+          "kale",
+          "potato",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          3700,
+          2500,
+          2260,
+          2225,
+          2500,
+          2260,
+          2740,
+          2140
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 39
+  },
+  {
+    "fallback": 3835,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2410,
+          2760,
+          1420,
+          2330,
+          1760,
+          2800,
+          2400,
+          1150,
+          1810,
+          2730,
+          3465
+        ],
+        "kept": [
+          3835,
+          3835,
+          3835,
+          3835,
+          3835,
+          3835,
+          3835,
+          3835,
+          3835,
+          3835,
+          3835
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "parsnip",
+          "wheat"
+        ],
+        "day": 11,
+        "end": [
+          2760,
+          2820
+        ],
+        "kept": [
+          3835,
+          3835
+        ],
+        "pos": 3
+      },
+      {
+        "crops": [
+          "carrot",
+          "parsnip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          2750,
+          2790,
+          2760,
+          2835
+        ],
+        "kept": [
+          3835,
+          3835,
+          3835,
+          3835
+        ],
+        "pos": 5
+      }
+    ],
+    "own": 2760,
+    "task": 40
+  },
+  {
+    "fallback": 4445,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "garlic",
+          "green_bean",
+          "melon",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2825,
+          2395,
+          2605,
+          1720,
+          2325,
+          2240,
+          1035,
+          1800,
+          2575,
+          3645
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "garlic",
+          "potato",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 13,
+        "end": [
+          2840,
+          2835,
+          2835,
+          2680,
+          2825,
+          2825
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 8
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "garlic",
+          "potato",
+          "sunflower",
+          "wheat"
+        ],
+        "day": 17,
+        "end": [
+          2675,
+          2675,
+          2585,
+          2675,
+          2825,
+          2570
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 12
+      }
+    ],
+    "own": 2825,
+    "task": 41
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "melon",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2720,
+          2815,
+          1685,
+          3040,
+          1880,
+          3345,
+          2140,
+          3700,
+          3600,
+          3450
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "coffee_bean",
+          "garlic",
+          "melon",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          2800,
+          2225,
+          3345,
+          1745,
+          2345,
+          3040,
+          2270,
+          3160,
+          2140,
+          3895,
+          3700,
+          3160
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "garlic",
+          "parsnip",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          3700,
+          2500,
+          2260,
+          2140,
+          2160,
+          2260,
+          2740,
+          2140
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 42
+  },
+  {
+    "fallback": 2830,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "kale",
+          "melon",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2600,
+          2350,
+          1910,
+          3040,
+          1960,
+          2240,
+          2100,
+          1600,
+          1800,
+          2740,
+          2700
+        ],
+        "kept": [
+          2830,
+          2830,
+          2830,
+          3040,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "cauliflower",
+          "coffee_bean",
+          "garlic",
+          "green_bean",
+          "kale",
+          "melon",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          2840,
+          2590,
+          1695,
+          2020,
+          3040,
+          1960,
+          2220,
+          2230,
+          1600,
+          2080,
+          2800,
+          2740
+        ],
+        "kept": [
+          2840,
+          2830,
+          2830,
+          2830,
+          3040,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "garlic",
+          "kale",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          2500,
+          2260,
+          2190,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 2740,
+    "task": 43
+  },
+  {
+    "fallback": 3855,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "garlic",
+          "green_bean",
+          "kale",
+          "melon",
+          "potato",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2410,
+          2835,
+          2645,
+          1420,
+          2690,
+          1775,
+          2400,
+          1810,
+          2755,
+          3645
+        ],
+        "kept": [
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "garlic",
+          "kale",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          2835,
+          2155,
+          1915,
+          1680,
+          2105,
+          1995,
+          1720,
+          2395,
+          1795
+        ],
+        "kept": [
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855
+        ],
+        "pos": 4
+      },
+      {
+        "crops": [
+          "carrot",
+          "garlic",
+          "potato",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          2825,
+          2805,
+          2765,
+          2835,
+          2865
+        ],
+        "kept": [
+          3855,
+          3855,
+          3855,
+          3855,
+          3855
+        ],
+        "pos": 5
+      }
+    ],
+    "own": 2835,
+    "task": 44
+  },
+  {
+    "fallback": 3855,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "garlic",
+          "green_bean",
+          "kale",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2620,
+          2400,
+          2200,
+          1625,
+          2065,
+          2400,
+          2400,
+          1880,
+          2565,
+          3180
+        ],
+        "kept": [
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carambola",
+          "garlic",
+          "green_bean",
+          "kale",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 8,
+        "end": [
+          3420,
+          2425,
+          1495,
+          2635,
+          1990,
+          2380,
+          2850,
+          2740,
+          2365,
+          2260,
+          2620,
+          2850
+        ],
+        "kept": [
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855
+        ],
+        "pos": 3
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "garlic",
+          "kale",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "wheat"
+        ],
+        "day": 17,
+        "end": [
+          2620,
+          2560,
+          2600,
+          2550,
+          2620,
+          2720,
+          2550
+        ],
+        "kept": [
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855,
+          3855
+        ],
+        "pos": 6
+      }
+    ],
+    "own": 2620,
+    "task": 45
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "tulip",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2500,
+          2560,
+          1960,
+          2230,
+          3235,
+          2560,
+          1480,
+          2960,
+          3450
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "coffee_bean",
+          "green_bean",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "tulip",
+          "wheat"
+        ],
+        "day": 14,
+        "end": [
+          2600,
+          2960,
+          2505,
+          2360,
+          2960,
+          2960,
+          2720,
+          2720,
+          2960
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      },
+      {
+        "crops": [
+          "parsnip",
+          "wheat"
+        ],
+        "day": 20,
+        "end": [
+          2960,
+          2960
+        ],
+        "kept": [
+          4515,
+          4515
+        ],
+        "pos": 3
+      }
+    ],
+    "own": 2960,
+    "task": 46
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "garlic",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "potato",
+          "tulip",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          3580,
+          2395,
+          2800,
+          1960,
+          2920,
+          2490,
+          3110,
+          2920,
+          3960,
+          3180
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "coffee_bean",
+          "garlic",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "tulip",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          3960,
+          2560,
+          2015,
+          2800,
+          1960,
+          2400,
+          2280,
+          2915,
+          2920,
+          2400,
+          3920,
+          2915
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "coffee_bean",
+          "garlic",
+          "green_bean",
+          "kale",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "tulip",
+          "wheat"
+        ],
+        "day": 14,
+        "end": [
+          2600,
+          3960,
+          2275,
+          3080,
+          2360,
+          2845,
+          2960,
+          3080,
+          2560,
+          2840,
+          2960
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3960,
+    "task": 47
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "garlic",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2700,
+          2395,
+          2800,
+          1960,
+          2485,
+          3125,
+          2400,
+          1600,
+          1880,
+          3700,
+          3600,
+          3180
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "garlic",
+          "green_bean",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          3960,
+          2800,
+          2800,
+          1960,
+          2270,
+          2915,
+          2920,
+          1600,
+          2140,
+          3895,
+          3700,
+          2915
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "garlic",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          3700,
+          2260,
+          2140,
+          2500,
+          2160,
+          2260,
+          2740,
+          2140
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 48
+  },
+  {
+    "fallback": 3605,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2410,
+          2760,
+          1970,
+          2645,
+          1420,
+          2805,
+          2400,
+          1810,
+          2730,
+          3465
+        ],
+        "kept": [
+          3605,
+          3605,
+          3605,
+          3605,
+          3605,
+          3605,
+          3605,
+          3605,
+          3605,
+          3605
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "parsnip",
+          "wheat"
+        ],
+        "day": 11,
+        "end": [
+          2760,
+          2820
+        ],
+        "kept": [
+          3605,
+          3605
+        ],
+        "pos": 3
+      },
+      {
+        "crops": [
+          "carrot",
+          "garlic",
+          "parsnip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          2750,
+          2755,
+          2780,
+          2760,
+          2815
+        ],
+        "kept": [
+          3605,
+          3605,
+          3605,
+          3605,
+          3605
+        ],
+        "pos": 5
+      }
+    ],
+    "own": 2760,
+    "task": 49
+  },
+  {
+    "fallback": 2830,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "melon",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2600,
+          2350,
+          1910,
+          3040,
+          1960,
+          2100,
+          1600,
+          1800,
+          2740,
+          2700
+        ],
+        "kept": [
+          2830,
+          2830,
+          2830,
+          3040,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "coffee_bean",
+          "garlic",
+          "green_bean",
+          "melon",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          2840,
+          2030,
+          2590,
+          1695,
+          2020,
+          3040,
+          1960,
+          2230,
+          1600,
+          2080,
+          2800,
+          2740
+        ],
+        "kept": [
+          2840,
+          2830,
+          2830,
+          2830,
+          2830,
+          3040,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "garlic",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          2500,
+          2260,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          2830,
+          2830,
+          2830,
+          2830,
+          2830,
+          2830
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 2740,
+    "task": 50
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "carrot",
+          "cauliflower",
+          "kale",
+          "melon",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2395,
+          1830,
+          2240,
+          1935,
+          2240,
+          1480,
+          2090,
+          2740,
+          2700,
+          3450
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "kale",
+          "melon",
+          "potato",
+          "rhubarb",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          1975,
+          2590,
+          1610,
+          2220,
+          2125,
+          2440,
+          1480,
+          2240,
+          2090,
+          2800,
+          2740,
+          3160
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "carrot",
+          "kale",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          2225,
+          2500,
+          2300,
+          2160,
+          2260,
+          2740,
+          2020
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 2740,
+    "task": 51
+  },
+  {
+    "fallback": 4140,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "kale",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2720,
+          2815,
+          1685,
+          2400,
+          3345,
+          2400,
+          1480,
+          2140,
+          3700,
+          3600,
+          3340
+        ],
+        "kept": [
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "kale",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          2800,
+          3345,
+          1630,
+          2340,
+          3160,
+          2920,
+          1480,
+          2400,
+          2140,
+          3905,
+          3700,
+          3160
+        ],
+        "kept": [
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "kale",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          3700,
+          2500,
+          2210,
+          2020,
+          2500,
+          2300,
+          2160,
+          2260,
+          2740,
+          2020
+        ],
+        "kept": [
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 52
+  },
+  {
+    "fallback": 3960,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "garlic",
+          "green_bean",
+          "melon",
+          "potato",
+          "rhubarb",
+          "tulip"
+        ],
+        "day": 1,
+        "end": [
+          2480,
+          3270,
+          1630,
+          3040,
+          1960,
+          2090,
+          2920,
+          1600,
+          3320
+        ],
+        "kept": [
+          3960,
+          3960,
+          3960,
+          3960,
+          3960,
+          3960,
+          3960,
+          3960,
+          3960
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "coffee_bean",
+          "garlic",
+          "green_bean",
+          "potato",
+          "strawberry",
+          "tulip"
+        ],
+        "day": 13,
+        "end": [
+          3320,
+          2830,
+          1600,
+          2830,
+          2120,
+          2830,
+          2200,
+          2590
+        ],
+        "kept": [
+          3960,
+          3960,
+          3960,
+          3960,
+          3960,
+          3960,
+          3960,
+          3960
+        ],
+        "pos": 2
+      },
+      {
+        "crops": [
+          "carrot",
+          "garlic",
+          "potato",
+          "tulip"
+        ],
+        "day": 13,
+        "end": [
+          3320,
+          3340,
+          3320,
+          3370
+        ],
+        "kept": [
+          3960,
+          3960,
+          3960,
+          3960
+        ],
+        "pos": 3
+      }
+    ],
+    "own": 3320,
+    "task": 53
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "kale",
+          "melon",
+          "potato",
+          "rhubarb",
+          "tulip",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          3645,
+          2390,
+          2920,
+          2025,
+          2920,
+          2405,
+          2920,
+          1480,
+          3960,
+          3450
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "coffee_bean",
+          "kale",
+          "melon",
+          "potato",
+          "rhubarb",
+          "tulip",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          3960,
+          2560,
+          2230,
+          3470,
+          1690,
+          2015,
+          2400,
+          2140,
+          2920,
+          1480,
+          3985,
+          3160
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "coffee_bean",
+          "kale",
+          "potato",
+          "tulip",
+          "wheat"
+        ],
+        "day": 14,
+        "end": [
+          2600,
+          3960,
+          2960,
+          2410,
+          2730,
+          2960,
+          2720,
+          2960
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3960,
+    "task": 54
+  },
+  {
+    "fallback": 2800,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "kale",
+          "melon",
+          "parsnip",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2600,
+          2350,
+          2240,
+          2010,
+          3230,
+          1480,
+          1800,
+          2740,
+          2700
+        ],
+        "kept": [
+          2800,
+          2800,
+          2800,
+          2800,
+          3230,
+          2800,
+          2800,
+          2800,
+          2800
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carambola",
+          "carrot",
+          "coffee_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "rhubarb",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          2840,
+          1975,
+          2590,
+          2000,
+          2220,
+          2125,
+          3160,
+          1480,
+          2240,
+          2090,
+          2800,
+          2740
+        ],
+        "kept": [
+          2840,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          3160,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "kale",
+          "parsnip",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          2500,
+          2190,
+          2020,
+          2300,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 2740,
+    "task": 55
+  },
+  {
+    "fallback": 4445,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "garlic",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "rhubarb",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2640,
+          2400,
+          2760,
+          2585,
+          1720,
+          2065,
+          2425,
+          2820,
+          985,
+          2565,
+          3325
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "garlic",
+          "kale",
+          "melon",
+          "parsnip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 11,
+        "end": [
+          2690,
+          2640,
+          2725,
+          2605,
+          2670,
+          2720,
+          2600,
+          2880
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 6
+      },
+      {
+        "crops": [
+          "garlic",
+          "parsnip",
+          "wheat"
+        ],
+        "day": 19,
+        "end": [
+          2640,
+          2635,
+          2635
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 12
+      }
+    ],
+    "own": 2640,
+    "task": 56
+  },
+  {
+    "fallback": 2800,
+    "forks": [
+      {
+        "crops": [
+          "carrot",
+          "cauliflower",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2350,
+          1830,
+          1960,
+          2240,
+          1935,
+          3230,
+          2240,
+          1480,
+          2090,
+          2740,
+          2700
+        ],
+        "kept": [
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          3230,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "green_bean",
+          "kale",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          1975,
+          2590,
+          1610,
+          1960,
+          2220,
+          2125,
+          3160,
+          2440,
+          1480,
+          2090,
+          2800,
+          2740
+        ],
+        "kept": [
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          3160,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "carrot",
+          "kale",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          2180,
+          2020,
+          2500,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800,
+          2800
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 2740,
+    "task": 57
+  },
+  {
+    "fallback": 4445,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "green_bean",
+          "melon",
+          "potato",
+          "sunflower",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2825,
+          2415,
+          2835,
+          1720,
+          2335,
+          2400,
+          1880,
+          2575,
+          3645
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "potato",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 13,
+        "end": [
+          2835,
+          2830,
+          2675,
+          2825,
+          2825
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 8
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "potato",
+          "sunflower",
+          "wheat"
+        ],
+        "day": 17,
+        "end": [
+          2675,
+          2675,
+          2675,
+          2825,
+          2570
+        ],
+        "kept": [
+          4445,
+          4445,
+          4445,
+          4445,
+          4445
+        ],
+        "pos": 12
+      }
+    ],
+    "own": 2825,
+    "task": 58
+  },
+  {
+    "fallback": 4015,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "cauliflower",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2695,
+          2370,
+          1980,
+          2075,
+          3070,
+          2400,
+          1480,
+          3700,
+          3600
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carambola",
+          "cauliflower",
+          "coffee_bean",
+          "melon",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "strawberry",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          3960,
+          2800,
+          2135,
+          1590,
+          2000,
+          2155,
+          2910,
+          2920,
+          1480,
+          2400,
+          3905,
+          3700
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          3700,
+          2020,
+          2500,
+          2300,
+          2260,
+          2740
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 59
+  },
+  {
+    "fallback": 4515,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "cauliflower",
+          "melon",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2600,
+          2395,
+          1830,
+          2210,
+          2240,
+          1480,
+          1800,
+          2740,
+          2700,
+          3450
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "cauliflower",
+          "coffee_bean",
+          "melon",
+          "potato",
+          "rhubarb",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          2840,
+          2590,
+          1605,
+          2000,
+          2125,
+          2440,
+          1480,
+          2240,
+          2090,
+          2800,
+          2740,
+          3160
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "carrot",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          2500,
+          2500,
+          2300,
+          2160,
+          2260,
+          2740,
+          2020
+        ],
+        "kept": [
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515,
+          4515
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 2740,
+    "task": 60
+  },
+  {
+    "fallback": 4015,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "garlic",
+          "kale",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2700,
+          2370,
+          2670,
+          3040,
+          2400,
+          3230,
+          2400,
+          1600,
+          1880,
+          3700,
+          3600
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "coffee_bean",
+          "garlic",
+          "kale",
+          "parsnip",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          3960,
+          2800,
+          3290,
+          2020,
+          3040,
+          2340,
+          3160,
+          2920,
+          1600,
+          2140,
+          3895,
+          3700
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "garlic",
+          "kale",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          3700,
+          2500,
+          2260,
+          2190,
+          2140,
+          2500,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 61
+  },
+  {
+    "fallback": 4140,
+    "forks": [
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "kale",
+          "potato",
+          "rhubarb",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 1,
+        "end": [
+          2720,
+          2815,
+          1685,
+          2400,
+          2400,
+          1480,
+          2140,
+          3700,
+          3600,
+          3340
+        ],
+        "kept": [
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "kale",
+          "potato",
+          "rhubarb",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 7,
+        "end": [
+          2800,
+          2135,
+          3345,
+          1630,
+          2340,
+          2920,
+          1480,
+          2400,
+          2140,
+          3950,
+          3700,
+          3160
+        ],
+        "kept": [
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "cabbage",
+          "carrot",
+          "kale",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice",
+          "wheat"
+        ],
+        "day": 15,
+        "end": [
+          3700,
+          2500,
+          2225,
+          2500,
+          2300,
+          2160,
+          2260,
+          2740,
+          2020
+        ],
+        "kept": [
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140,
+          4140
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 62
+  },
+  {
+    "fallback": 4015,
+    "forks": [
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "melon",
+          "parsnip",
+          "potato",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 1,
+        "end": [
+          2695,
+          2370,
+          2670,
+          1980,
+          2075,
+          3230,
+          2400,
+          1880,
+          3700,
+          3600
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 0
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carambola",
+          "carrot",
+          "cauliflower",
+          "melon",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 7,
+        "end": [
+          3960,
+          2800,
+          2135,
+          3290,
+          1590,
+          2155,
+          3160,
+          2920,
+          2400,
+          2140,
+          3905,
+          3700
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 1
+      },
+      {
+        "crops": [
+          "blue_jazz",
+          "cabbage",
+          "carrot",
+          "parsnip",
+          "potato",
+          "strawberry",
+          "sunflower",
+          "tulip",
+          "unmilled_rice"
+        ],
+        "day": 15,
+        "end": [
+          2500,
+          3700,
+          2500,
+          2020,
+          2500,
+          2300,
+          2160,
+          2260,
+          2740
+        ],
+        "kept": [
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015,
+          4015
+        ],
+        "pos": 2
+      }
+    ],
+    "own": 3700,
+    "task": 63
+  }
+]

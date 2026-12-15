@@ -1,0 +1,76 @@
+{
+  "files": {
+    "forks.json": "803e9758df15b61920857e775b00befa7631c27ed4d0e1d665341859d82b1d3c",
+    "losses.json": "fdd7dfc71cfd3737badfe56c9ca7d154d2d899c9add8e650c1cd0e14c47457d6",
+    "pairs.json": "35353803d78e2c5a80f0d2c3fc7c71d6e6af340c61487cc45dd7e9c47744330f"
+  },
+  "git": "ab929df5af264be8a4c91408250710902329e30d",
+  "mode": "trial",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": null,
+  "result": {
+    "calls": {
+      "official_runs": 1528,
+      "rollouts": 1528
+    },
+    "counts": {
+      "crop_only": {
+        "pairs": 4925,
+        "strict": 199,
+        "ties": 4726
+      },
+      "inverted": {
+        "pairs": 4925,
+        "strict": 199,
+        "ties": 4726
+      },
+      "no_fallback": {
+        "pairs": 4925,
+        "strict": 4809,
+        "ties": 116
+      },
+      "repair": {
+        "pairs": 4925,
+        "strict": 199,
+        "ties": 4726
+      }
+    },
+    "cpu_seconds": 10.683629393,
+    "loss_first_last": {
+      "crop_only": [
+        0.6138785481452942,
+        0.34613651037216187
+      ],
+      "inverted": [
+        0.857180118560791,
+        0.24457663297653198
+      ],
+      "no_fallback": [
+        0.5429529547691345,
+        0.2913440763950348
+      ],
+      "repair": [
+        0.6138785481452942,
+        0.19909816980361938
+      ]
+    },
+    "opportunities": {
+      "forks": 167,
+      "forks_with_strict_kept_gap": 19,
+      "forks_with_strict_raw_gap": 166,
+      "tasks": 64,
+      "tasks_head0_best_alone": 0,
+      "tasks_raw_improves_on_fallback": 13,
+      "tasks_raw_improves_on_own": 44
+    },
+    "weights": {
+      "crop_only": "7740c3e10e703ebb5062ed949cc7d1f3bb7629ebf424a119f3d74e34d9730455",
+      "inverted": "42edaf95ed3216cb9b292c202b01b365d10115d0e84c5c849edda5983237cdc8",
+      "no_fallback": "b9c6257f4e5943bdbea179aa0f24b143280076b0224269aaed271e570507daff",
+      "repair": "8f123b737a2479ccf4c330fb8e1ca494e4b22c0a17cb081f1c06e1e556e4a237"
+    }
+  },
+  "seconds": 10.722404460073449,
+  "stage": "train"
+}

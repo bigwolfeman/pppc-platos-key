@@ -1,0 +1,16 @@
+{
+  "files": {
+    "rows.json": "1eaff85a794f407543fb32eec9834d74791a183a0ecaad48b74a0668729e6091"
+  },
+  "git": "ab929df5af264be8a4c91408250710902329e30d",
+  "mode": "smoke",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "f2ecbf412d935576399df8f600c7ca0b20634571545032d59758e060b019f3eb",
+  "result": {
+    "completed": 24,
+    "official_runs_distinct_plans": 5
+  },
+  "seconds": 0.07699349091853946,
+  "stage": "grade"
+}
