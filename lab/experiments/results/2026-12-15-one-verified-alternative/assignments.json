@@ -1,0 +1,898 @@
+[
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "2fca3e4865489393a382a126a0d358631d2e1feb218a42eb6fd4e382a71a34e0",
+    "random": 2,
+    "runner": 2
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "737c4a741c4ddea35695e126e331ea1baa096ec4122cf7d704f73df6367fd48d",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "02d376f6bd573a013abac61ee26b25ef713cb09df27e0af98759d3f0bf2d6382",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "6c7a408ca68dace5e856d6b0d9a34bf677a03d2529049c4da07bd4df4f3ac1f9",
+    "random": 1,
+    "runner": 2
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "b33968fab851abb172019f6585c4ff52766c2868a47e542c54415adc42cd1d4b",
+    "random": 3,
+    "runner": 2
+  },
+  {
+    "anchor": 7,
+    "coin": 0,
+    "id": "35efd0e4f4b3fe554acd492199210401b5ed5d6e7a5188f7f463da933575d362",
+    "random": 2,
+    "runner": 5
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "ae5cd4c43c865510f490c4744c182bd4a02cd6ea68c47e2fcfc3b301652ec524",
+    "random": 4,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "707ec1d419458b5834ed40cac2db58a2fbec72a9bbc10ec26b90360ae88eb191",
+    "random": 1,
+    "runner": 2
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "83c4fbfa21d8305fc989fe9532233db22a0636774cbb4ae70c66da1d345129b3",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "9553a4bbed2e6787b173831364aff4c8976d74ba86a403ee1b27c5ea23e62864",
+    "random": 1,
+    "runner": 4
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "84501ce3b3246b43b01f130e3e8fd2744f38c5b9e87b9d3c2912b087f407a70d",
+    "random": 0,
+    "runner": 4
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "b2a08d3dd7606c943f7234dd4080bdc977c2ed93318206bb9384b7bb61de2bf8",
+    "random": 2,
+    "runner": 2
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "cde0d5f45e101c31c26e8ba0f7c18c1adca0d6c00142036bbc6b701e82f0062f",
+    "random": 3,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "91efdc2ea2b42573d3b653a70ffb0f98805d864cdc1b11a4b2c8269d945c6890",
+    "random": 1,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "8f6e5156c9e0dcc0fa2973bd14f2aea4e6def06d116ad7ec78bb9971156d7c7d",
+    "random": 1,
+    "runner": 2
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "a713b53892905a58820795ebbac2ab36a32bba3a0ba9b6bd3f4545fd57d2870a",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "da66f717e3aedf5a99c47b6d54533759ec22bcac1a18e171c9068b8bef7d16c6",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "ff6bc336177e9b9079165eec19f4dd82184a1bc1fc0a41ba9c762113da460b06",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "89fd793c1892bf2ec0569b0232fe359f787f256b58d052e9b8df519de7df60f3",
+    "random": 2,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "0779290db9cdd92e22d1f836fb9a053ca6ed0034f70e9ed07c045957876e58b3",
+    "random": 3,
+    "runner": 4
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "22fc4af1dcc3cd9ac9352e84044f49f4234e1b46d4bf613b49edc6668ba85aa8",
+    "random": 1,
+    "runner": 0
+  },
+  {
+    "anchor": 7,
+    "coin": 1,
+    "id": "ea443cd7b58384365725b058f8f55c76d043429a094752f00cff62d2db08a8dc",
+    "random": 5,
+    "runner": 6
+  },
+  {
+    "anchor": 3,
+    "coin": 0,
+    "id": "f26471b0822a0ecacd74439350b47514f378cca3c7c91145e690d9db0521be87",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 3,
+    "coin": 1,
+    "id": "dbb72f65380ec125a2217239094d3498732feee707593bc3e8e90199cb5cd8d4",
+    "random": 1,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "0d9e3ee13a5c0032b7302efc1fe22a26eb7b253e4f5d9b2d4b8faff5890242c4",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "b435104f9732fe508f3a53a0cf180e44ba285532ffd3126b2751448744801e9b",
+    "random": 3,
+    "runner": 0
+  },
+  {
+    "anchor": 6,
+    "coin": 1,
+    "id": "d446992a9b3284c812ab769c0ec6bcb638d56f29fe00a0a3926ae30921a8250b",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "362eed8f992345eae33bdfbcdb3250e64d089506a553ff253ccacc8e8fff8e1b",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "0a6f59a673ca420311cd5a25276904e28dea430af3f996182d4769d67775de66",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "20b73d1935cda5caa135ecc581c91239b1fe7facf339e4a555185e347bd3c205",
+    "random": 0,
+    "runner": 2
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "a4d2fc6f2974203d3cf54604a581601fb28bcdf736f91f097e580fd63fd955c7",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 7,
+    "coin": 0,
+    "id": "cb796bf31363eaa27ea01483e8bab347bc6df10f2bddf3ec2c8e7b7a231dcde8",
+    "random": 6,
+    "runner": 6
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "b5ecb9844f197b3773af7566438223f84b7cd1374b9c9de77aa93219ca0d0fed",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 3,
+    "coin": 1,
+    "id": "e132a9e21d84e6823ea3e4b4bbc909e6fcc37b25f75c2ccb4694252b39b62e75",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 3,
+    "coin": 0,
+    "id": "a8e7cbc72d4f8fe1dabe989c9a2ea266649763ebaa30d38d36aa3c21e3634be7",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "6358e8cca346e52020111caab2907a01b8caedeee91670dac6538e3f222479c2",
+    "random": 4,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "d30e9e350c64fbec472e96d4566a80344d25211b77419e20183086733c39607a",
+    "random": 3,
+    "runner": 2
+  },
+  {
+    "anchor": 6,
+    "coin": 0,
+    "id": "bc182752fd5abfbfa27c8ab54ac0f5c12ef2a896221c48546eb9c8edf1a75efb",
+    "random": 3,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "a2abb27f71c24f307377978824fa423cf1104d9865edfe5d58319c051e1a1f56",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "1779c95794613045cc4c21ca2fdb7a5081e135e2cca186a6f463c8e4c3325018",
+    "random": 3,
+    "runner": 0
+  },
+  {
+    "anchor": 2,
+    "coin": 1,
+    "id": "07e88684bd6a12a5e36c004e7eaeb6088bf49acb8130f286985949860cf3e838",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "1c28d9b24948f498a1d0bc57682236135da53540edbb53731428c047a08adea5",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "4e65169790f98979354ccc79248f65faafee87b7a5a4edc14893d3ddee5f798b",
+    "random": 2,
+    "runner": 5
+  },
+  {
+    "anchor": 6,
+    "coin": 0,
+    "id": "05b96b94ca9936123704c5f6cdbbd3371391c6b4c05b02ea6fce1fdd0ea138a7",
+    "random": 4,
+    "runner": 0
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "c17b65759432e27c2f5725e8894a0456f5fede26a67a3472971c82cf6e00f83e",
+    "random": 4,
+    "runner": 1
+  },
+  {
+    "anchor": 1,
+    "coin": 1,
+    "id": "f3c2c8280fefefd604588c5c80cc52c3cbde66e294b8abcc89c9239cb479f474",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "181a7054743190352106d08f1a08f4704252f98c248b3bdec1feb1bd04d84e50",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 6,
+    "coin": 0,
+    "id": "2d8864163637e546b9f208b21c0622d63e84d93a308d2375e464b9c799d962d1",
+    "random": 4,
+    "runner": 5
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "db6e2664b22077d8d42fadada5a42669ab1ad6339b72142e1325f281b8ba8e06",
+    "random": 4,
+    "runner": 1
+  },
+  {
+    "anchor": 1,
+    "coin": 0,
+    "id": "49c2ccf3d7db6dcb393706485a1fe5d38bce2f0a2f515dc4817393c08918063d",
+    "random": 0,
+    "runner": 2
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "e545aaec6b958532397cb9c84f56fdec79bf5734148a109376fc4e9f536c2121",
+    "random": 3,
+    "runner": 0
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "4d81438a21b0017014452c6febde5bf0773b779584afbf874a4128da0782d9ca",
+    "random": 0,
+    "runner": 2
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "2b4cb1c8eb947598d34c91524b3b72f11284843dee41991236c5bc880a4d9184",
+    "random": 2,
+    "runner": 3
+  },
+  {
+    "anchor": 1,
+    "coin": 1,
+    "id": "6d734875e95fea684f78f330569962d68b2000174e446072d1938b0c2431e21f",
+    "random": 0,
+    "runner": 4
+  },
+  {
+    "anchor": 6,
+    "coin": 0,
+    "id": "47250233c1b9401df17d119b29f2a40787f738647557b76ea01d0cb8c0e5e65a",
+    "random": 5,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "03b8ab8e56781a0c81735895dda49d97e31238ddad62dfe8c546714ed751d8b5",
+    "random": 2,
+    "runner": 4
+  },
+  {
+    "anchor": 6,
+    "coin": 1,
+    "id": "e21e415d1bb4a38bdb1a3bf0bee9ccb50ebccfb8ab43c505b96bca81bad45be8",
+    "random": 2,
+    "runner": 5
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "4437413053c15d2b09707674d4bae08006fc8fe8ce26110d28277f42c3fa35f6",
+    "random": 2,
+    "runner": 2
+  },
+  {
+    "anchor": 1,
+    "coin": 0,
+    "id": "8c0ebec359bc85eaeba408d802b0da91f802a8062d5eaabff17af5ed55b7b95c",
+    "random": 3,
+    "runner": 3
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "1ec40fd78d4f2934ef4e748a1717b9d2907e65688cd4cefc55ec78790f7d5a34",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 2,
+    "coin": 0,
+    "id": "c82b4368f851928a790465873b2c3e171df4ea8e427c88673c6c04ac26f84733",
+    "random": 3,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "1c2a2a1f154c4e134b715fb2a04551681e475e5b3a3ee79d020f1d42d80b9268",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 3,
+    "coin": 0,
+    "id": "444a5bfca00704f11051067ecc0f53e334940ec366231fb7fbe371271f232b76",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "8560cbd29a96e41756bbf97006925259c72f10f1cf2d1d8e8b021510edd39472",
+    "random": 0,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "30a749e19b89bfa1ea14c7f5de9b2879ec7338b08628e5a9ba952e1357372f26",
+    "random": 2,
+    "runner": 2
+  },
+  {
+    "anchor": 2,
+    "coin": 1,
+    "id": "c7ffca5fe04b5731dba55dd23b71601d7e7d1f0141d2896dfe9ec0d7ff6b3457",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "51114aa0a6b2207c3342966116cca2aa4d4fd40e45b79c00f5aad1b60587e349",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "972e595b3f906e4d801a3666e991c1535400135fefd55ccd673c80bf969897d3",
+    "random": 0,
+    "runner": 1
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "3ddb05ecef2e98518c692111afe76b49278e4225c7458e3208f3f71b7be55a03",
+    "random": 1,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "096ac8a9b9e1d9a02e68bf484603d12967ed3b569539b3a82ddb6d54fa751123",
+    "random": 0,
+    "runner": 1
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "73d4ec260e82e786332a314cb674ec2bb64865bdec3d819861deea78a692137d",
+    "random": 0,
+    "runner": 4
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "d9764699b9ba47af1b42fecb2698d6d6a70218d2fe4bb799945da28cf3bc5f91",
+    "random": 1,
+    "runner": 0
+  },
+  {
+    "anchor": 6,
+    "coin": 1,
+    "id": "2380a88404c114eb8ab46ddd64f49cfd1f2c6719ece5d319f06f425ee02a9ea0",
+    "random": 5,
+    "runner": 0
+  },
+  {
+    "anchor": 6,
+    "coin": 0,
+    "id": "9294486ff62862314a4f847871ccaa8b823e5b0215491880fe45b7eb029725db",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 1,
+    "coin": 1,
+    "id": "92805a4407f4d26344209a3f61d00649df07a7b65dda4137de5fed72e2da7be8",
+    "random": 3,
+    "runner": 3
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "896ac7e7e08038073ad93cb9fba214e3fbd7e3db13f894937e4e3062af9cef3d",
+    "random": 3,
+    "runner": 1
+  },
+  {
+    "anchor": 3,
+    "coin": 1,
+    "id": "4cb4b72e96a5d33e8145348d0a5a91deeaa630210a7576f6f62d3d4a119a861a",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 7,
+    "coin": 1,
+    "id": "c6ff79092e0827dd296427db6d721484e49c73ddb35f0f1f502d42c137f05344",
+    "random": 4,
+    "runner": 5
+  },
+  {
+    "anchor": 7,
+    "coin": 0,
+    "id": "3f07b45205158e8f6ef1e3d5d30cabbf540e75210af96a4bb4ab4e2ae2277a24",
+    "random": 3,
+    "runner": 6
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "20448c876b7f1d6a8a60f74817b3463657cba8b33a984444d71d620c578afe6c",
+    "random": 3,
+    "runner": 0
+  },
+  {
+    "anchor": 6,
+    "coin": 1,
+    "id": "43cd1afb1909aa82a83d88fbf02fa554111f536f2274cda09fc7f2ea8cc241a7",
+    "random": 4,
+    "runner": 5
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "d2078a92d844589ed8933f1721053c9ce7a39009a56eb75142ff8db3024e32b5",
+    "random": 0,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "8cbe452a7adda167d101c3835ed129c35d12be391544f0df2efea64313a7b14f",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "2aa3ca54c64c159b8fde81541f1337d0f6c5b394f08f66f5f8ac6977b3028b85",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 6,
+    "coin": 0,
+    "id": "9f9a12f32009e31912b284e5933981e61ca88de4199613f342defe80d02647ee",
+    "random": 0,
+    "runner": 3
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "bab6a4e6322aaabd9e393d490d970e6e2eee8ae29b02583d04970a2f3ea9f4f0",
+    "random": 2,
+    "runner": 1
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "3ea64ababe7ab5edf2415689c0106b7fcc1b92581ccff802979d5e861b4b9767",
+    "random": 0,
+    "runner": 1
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "0a69b85cc8e1200cbdc1fa43053625c28198e2fd6e689d3b2fcd23c639002eae",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "3652d82bb3ef68dc31a010fbc26687444becb14bb2a9e0f18c27da1e4a0f83f9",
+    "random": 4,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "0476d79a26851ef6081a519040b890fb84c9ed019e853668a38822b3f8e2fca3",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 6,
+    "coin": 0,
+    "id": "802f895883d4637aa5927f5015460973bc90872f9cf70b6a62b2d2715e36a32b",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "ed510f33efa3f0a7507b0e30b9e2528cd870e0e5968af5409dc708327e4da3bd",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 3,
+    "coin": 0,
+    "id": "f3f7006dcb2c32007b8c5c20e82ddbcc721cf0f1641b710af11e5be10f5c5c0c",
+    "random": 0,
+    "runner": 1
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "4a4509b6f402192d97f374822ebb87934703fa963e5df489ac54f97762cfc17d",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 6,
+    "coin": 1,
+    "id": "b0679e3fc9073c9413f5824841a0ae4b7cb2a389fc31f97ccc0c64c0daa4d16e",
+    "random": 1,
+    "runner": 0
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "67c9eccf14b609a54fa8d7a84ccca9be0770731d51b81ce2655c08a430dd2c6d",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 5,
+    "coin": 1,
+    "id": "36e7eddaca2d8d41b847d183a63fd5a96bcdf5fa06e8d711e694a1b2b0cdd4aa",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "c9a291b8151a6561a6fc12fbe4552317baaf0817dca4bc9a125130b5b167e851",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "40a4575ce24e74fd7c01ad05f93978178388671be430aad7abe6ace7a660614f",
+    "random": 3,
+    "runner": 2
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "3f3fd00317f8b1807cd2e6003ae8fccf27b28b00d792b6b85b03db364d955ca1",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "3eef74d8d00b881db6e3f6a511163d53aef3156ccf993c4333ddcf4986837512",
+    "random": 3,
+    "runner": 1
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "4c169766f34bdb6dbe3ecb5802298b500859d80790369f2259623664fb3598c8",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "c63c3e6afe13e261271044b61f955b653414a4ab63fdb64db8961e4de5f3c33e",
+    "random": 0,
+    "runner": 2
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "5d2ea27956d8c0ea46651743d45da0cc0c2aedee7d99f5e45fdfa2a40272f010",
+    "random": 3,
+    "runner": 5
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "57803eb7e4428bec6d12d9032dd4a19546a102e6a9a96b839ea4fada53a23802",
+    "random": 1,
+    "runner": 3
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "6d6de6e6d70b8c7ee017a54c3b377b65ded5244c6354fe3602b9f5ae3623c22a",
+    "random": 3,
+    "runner": 1
+  },
+  {
+    "anchor": 3,
+    "coin": 0,
+    "id": "bb5917a96aaac63f45c984a3ce5cb6c4c434b3b18255b73c7b77fee50c5527ae",
+    "random": 0,
+    "runner": 1
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "d6623779171378842081f74a4aeac7a32d6bc2dd71bafe00bc18ce0e088c59c2",
+    "random": 1,
+    "runner": 2
+  },
+  {
+    "anchor": 3,
+    "coin": 0,
+    "id": "290f835df429636a37363d55d01d241bfbfc6aab0c526e88262cdbce9a517fe1",
+    "random": 4,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "f4d1b94e74f919f48d8b5a3e29058cb61b3445f7858ae52c1dcbee5f61374eb6",
+    "random": 2,
+    "runner": 2
+  },
+  {
+    "anchor": 0,
+    "coin": 1,
+    "id": "37be77f74de0b320bb719c8535461256ba95edc14298360e5ffdd7bd1eb1b0b4",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "96489911a5f93ca0c513b9e64d6f0c8dcbba37951697a6a3c814837db8e8090d",
+    "random": 3,
+    "runner": 4
+  },
+  {
+    "anchor": 7,
+    "coin": 0,
+    "id": "69fb91c5cadb03e491dc0b31ab4d26f404e2815ca9606aac5bbfde7506c5ff46",
+    "random": 4,
+    "runner": 0
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "9059a6ce995f533c866aa63589751bd3540c197779ef25be1c80fc8d541db63d",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "18c39c51bd6c19464e1c4e570e10f24a04a8b26ed1ea3e59cd82763bd636ec67",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 2,
+    "coin": 1,
+    "id": "6115e89f8429c24d1f750b5e3ccdf4f610fb8671f98810dd107026ab37f2703c",
+    "random": 1,
+    "runner": 0
+  },
+  {
+    "anchor": 3,
+    "coin": 1,
+    "id": "6077a1b36f3659886e096dbeeadfd8fd1602aada10b06586ff1503ea06f581a6",
+    "random": 4,
+    "runner": 1
+  },
+  {
+    "anchor": 1,
+    "coin": 0,
+    "id": "13aa5722c07d01f5d5550ecb82cfedc1805f4b79cc8e304834bfc764280f3f34",
+    "random": 3,
+    "runner": 3
+  },
+  {
+    "anchor": 3,
+    "coin": 1,
+    "id": "db822a519769fa5fa53dd7f752ea35e97f82e509c581a8b2e97e9ea6675d5a7d",
+    "random": 4,
+    "runner": 1
+  },
+  {
+    "anchor": 5,
+    "coin": 0,
+    "id": "15c97312f006740b2cc113e5c0ea38d5e8353cbc009e872188e08dac6fa18fb3",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "a396c68ba5f05816ba393bab0c909d564005d79a60db8824f9f5d11d9f0b0f85",
+    "random": 5,
+    "runner": 1
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "f838bb6d39117481da15a5b891e35845236152975af47f5092dd0b3bf95e38cf",
+    "random": 0,
+    "runner": 0
+  },
+  {
+    "anchor": 4,
+    "coin": 1,
+    "id": "f6cca0dd16d09b53d920d86d35c4935dc0cd19cec5278e15c32cde0343c97307",
+    "random": 1,
+    "runner": 0
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "8172efd932168d18be4cb3c21fa65fc567cf328d1dbc67b28fa48957c69963bc",
+    "random": 1,
+    "runner": 1
+  },
+  {
+    "anchor": 4,
+    "coin": 0,
+    "id": "fcbb9251e1a941b709cf50f8c4069602b207151bce88ce6fb370cdff0665a7ec",
+    "random": 2,
+    "runner": 0
+  },
+  {
+    "anchor": 6,
+    "coin": 1,
+    "id": "05c8b719dd6d085faa28f7f56b5a46edc48c96a3e214c106a91ccf4adfc7a8f5",
+    "random": 5,
+    "runner": 4
+  },
+  {
+    "anchor": 1,
+    "coin": 1,
+    "id": "77477b5495cb2a3a7b996abdfdda18fc1a89ae2dc978f474e85ab1beef4d2596",
+    "random": 2,
+    "runner": 5
+  },
+  {
+    "anchor": 0,
+    "coin": 0,
+    "id": "0be6d520c65b77e5a16eeb5757c62cb2775366fa4a9fdbf5b775978c319fda82",
+    "random": 1,
+    "runner": 1
+  }
+]

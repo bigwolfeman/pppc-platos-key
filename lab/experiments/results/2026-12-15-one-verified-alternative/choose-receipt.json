@@ -1,0 +1,10 @@
+{
+  "bank": "a7c27fbdb63663bb8c14d0e676d24185fddd71d7be96ba00b4ecfc78625d34fb",
+  "previous": "08a28c38cd00643ad269195406f8b6411f85558b71c3c78130eb0fd4d57468c2",
+  "result": {
+    "cases": 192,
+    "freeze": "58d0ce53105d83a1508fca94e090b0368019514be3bae23271bdad4fa131b136"
+  },
+  "seconds": 0.7856604380067438,
+  "stage": "choose"
+}

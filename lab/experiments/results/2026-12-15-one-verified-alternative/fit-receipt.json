@@ -1,0 +1,11 @@
+{
+  "bank": "a7c27fbdb63663bb8c14d0e676d24185fddd71d7be96ba00b4ecfc78625d34fb",
+  "previous": null,
+  "result": {
+    "bytes": 200848,
+    "events": 128,
+    "weights": "57aaf2a0e68c747e13f7534a0e266745924d805d0de356bd43c823bfa88fa5ae"
+  },
+  "seconds": 2.2961120690451935,
+  "stage": "fit"
+}

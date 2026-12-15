@@ -1,0 +1,55 @@
+{
+  "arms": {
+    "crop": {
+      "distinct": 238,
+      "loss": 0.2818267582882986,
+      "pairs": 119
+    },
+    "gap": {
+      "distinct": 256,
+      "loss": 0.012022105017608578,
+      "pairs": 128
+    },
+    "inverted": {
+      "distinct": 238,
+      "pairs": 119,
+      "ties": 9
+    },
+    "late": {
+      "distinct": 238,
+      "loss": 0.2776548640576293,
+      "pairs": 119
+    },
+    "random": {
+      "distinct": 238,
+      "loss": 0.25284394660427567,
+      "pairs": 119,
+      "ties": 9
+    },
+    "rate": {
+      "distinct": 0,
+      "pairs": 0
+    },
+    "raw_mlp": {
+      "distinct": 238,
+      "loss": 0.2559226453304291,
+      "loss_start": 0.6931471824645996,
+      "pairs": 119
+    },
+    "runner": {
+      "distinct": 234,
+      "loss": 0.1339768215308955,
+      "pairs": 117,
+      "ties": 11
+    },
+    "single": {
+      "distinct": 256,
+      "loss": 0.08779332094474565,
+      "observed_anchor": 69,
+      "observed_rival": 59,
+      "pairs": 128
+    }
+  },
+  "forks": 128,
+  "union_distinct": 341
+}
