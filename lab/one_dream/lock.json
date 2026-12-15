@@ -1,0 +1,84 @@
+{
+  "capture": {
+    "bank": "7f9941bdc076917d98b410e182e22e74ac26cca64c89edd1aa9acf3d3d85ee64",
+    "encoding": {
+      "audit": {
+        "encoded": "810c1acad652d8667bf49344f429112ac40fe9c505e33233baacd8c68a5da965",
+        "max": 381,
+        "n": 1789,
+        "tokens": 651630
+      },
+      "practice": {
+        "encoded": "87ec788fd45fafe10b1ab39ecf31de3da6230286b3ce4feb15204a0d916eedd4",
+        "max": 334,
+        "n": 345,
+        "tokens": 111512
+      }
+    },
+    "hashes": {
+      "assignments": "02e60bc73d8e9ad2571589fa8cd779d4726962f2d5d32844e27b1dd17e348569",
+      "audit": "d056fa08c17ddc1c11d7db7da8ec4b84de6f09555c107330b1bf18cd9f4f4cb2",
+      "feedback": "21813f48de027b7c69b32f8a1ffc4e857230ffbc402a337683dc54aee504b5df",
+      "practice": "6ce8e9e5bbbce4c602126b2e085c0a189e6fa1b286d39ba0dcbbd9ab6c8c65a3",
+      "private": "38b3839afe77c7db9c5b818b83077bb5cf31b0807105660cf6d5d5d8649bd682"
+    },
+    "overlap_unique_prompts": 0,
+    "practice": {
+      "dummy_forks": 0,
+      "forks": 128,
+      "no_choice_forks": 0,
+      "options": 345,
+      "unique_prompts": 345
+    },
+    "test": {
+      "dummy_forks": 0,
+      "forks": 192,
+      "no_choice_forks": 0,
+      "options": 1789,
+      "unique_prompts": 1789
+    },
+    "test_options_seen_in_practice": 0,
+    "test_options_unseen": 1789
+  },
+  "smoke": {
+    "bank": "874f6e76038271bfac9af30adcda10cadea59335299e7ffcefd0209278afd4e3",
+    "encoding": {
+      "audit": {
+        "encoded": "361d03fe88801cc2d29eaddff34a8c3b6fb1565a9a06ba93ee2af96791cc0e1e",
+        "max": 376,
+        "n": 21,
+        "tokens": 7832
+      },
+      "practice": {
+        "encoded": "eb427e5950a9fbd959aaf51d9173fe62c3923d85bb0bcf50875ba5fd0c045988",
+        "max": 325,
+        "n": 6,
+        "tokens": 1944
+      }
+    },
+    "hashes": {
+      "assignments": "088f2b73d8fa9749d64ba63ac0d8bf535db4ad45d1d0c3f51927bdcf369bbf06",
+      "audit": "507532538e31e5cf99b47add378f60c71d99717399194e4e4d0d1125e72c4034",
+      "feedback": "987e6356da8cebb2238b3ea577e726b8dbd5a81a1a0b8926cb14ed551c7ff507",
+      "practice": "b4b77bc438adff16a1186e76a834b62a62ad4eb6dcac0fd697c8365680daeec3",
+      "private": "c274561f6e63a140c91985d71846dd15127ab0ad31550eb0b386a63cdbad640d"
+    },
+    "overlap_unique_prompts": 0,
+    "practice": {
+      "dummy_forks": 0,
+      "forks": 2,
+      "no_choice_forks": 0,
+      "options": 6,
+      "unique_prompts": 6
+    },
+    "test": {
+      "dummy_forks": 0,
+      "forks": 2,
+      "no_choice_forks": 0,
+      "options": 21,
+      "unique_prompts": 21
+    },
+    "test_options_seen_in_practice": 0,
+    "test_options_unseen": 21
+  }
+}
