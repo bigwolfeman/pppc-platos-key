@@ -1,0 +1,89 @@
+{
+  "bank": "8d188668021408e6032d1c9d322a1dcece243d60b3ae178d7182eadd23f6eaf9",
+  "estimate": 508.6,
+  "files": {
+    "audit.pt": "59a2f2b14bf105e8e77222bd5e29d7c1467227b5b81680471f77301d3b5e26d6",
+    "practice.pt": "7b4570ea8860fac675166ae98a56a2ece95c2fb6a932612d487b5e1a0c9091fb",
+    "start.json": "9766f98eca0c64b6c94e508ee9dc7d81210f7f9ec1b6b60f08294bc7b225922d"
+  },
+  "gates": [
+    "repeat",
+    "zero",
+    "prefix",
+    "spread",
+    "pin",
+    "resume",
+    "budget"
+  ],
+  "git": "192b52d3e5f9593347082a99ee0daafa0ba8536e",
+  "gpu": "NVIDIA L40S",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "mode": "smoke",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "passed": true,
+  "peak": 19457235456,
+  "previous": null,
+  "roles": {
+    "audit": {
+      "cost": {
+        "batches": 2,
+        "calls": 4,
+        "layers": [
+          7,
+          15,
+          23
+        ],
+        "padded": 15802,
+        "pools": [
+          "crop_body_mean",
+          "last_token"
+        ],
+        "prefills": 42,
+        "repeat": true,
+        "rows": 21,
+        "seconds": 2.323,
+        "tokens": 15722
+      },
+      "inputs": "28ae3bd15536dd9c1306ba576aa0e3eb8383dda0258debbc7730868b5ec5926c"
+    },
+    "practice": {
+      "cost": {
+        "batches": 3,
+        "calls": 6,
+        "layers": [
+          7,
+          15,
+          23
+        ],
+        "padded": 23846,
+        "pools": [
+          "crop_body_mean",
+          "last_token"
+        ],
+        "prefills": 74,
+        "repeat": true,
+        "rows": 37,
+        "seconds": 4.156,
+        "tokens": 23758
+      },
+      "inputs": "c3e5fce91537a99223813f8670196f65147ad92b7ffa852cdf8594d29d5f17cc"
+    }
+  },
+  "seconds": 6.547214729000018,
+  "setup_seconds": 138.8099476,
+  "total": 47719186432,
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}

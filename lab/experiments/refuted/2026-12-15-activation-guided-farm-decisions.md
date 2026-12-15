@@ -1,6 +1,6 @@
 # Experiment: Activation guided Farm decisions
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-15 UTC
 Owner: PPPC home · frozen neural action policies
@@ -33,3 +33,15 @@ compare to the best available intervention, unchanged plan, explicit controls an
 ```
 
 [Public schedule, controls and gates](../../farm_voice/PROTOCOL.md). CPU fits on one frozen 9B extraction. Offline adaptation, not online continual learning, a full RSI protocol, unassisted generation or a parent weight edit.
+
+## Results
+
+[Complete counts and comparison intervals](../results/2026-12-15-activation-guided-farm-decisions/summary.md). The layer-15 context reader reached the reference on 13/128 d5 tasks vs 14/128 crop-only. Against the original return-rate policy it improved 103, worsened five and tied 20 (+0.14107 [0.12278, 0.15983]). Negating its feedback was worse on 115, better on 13 (+0.14205 [0.12513, 0.15946] for the real readout). A nonlinear reader on raw numbers attained 22 references; the tested contextual MLP got 14. On d3 the primary comparison was inconclusive (+0.01014 [−0.01113, 0.03330]).
+
+## Verdict
+
+not supported: context minus crop-only was −0.00812 [−0.01519, −0.00096] mean relative score on d5. Twenty better, 36 worse and 72 tied. Context-dependent rankings are measurable but not necessarily reliable enough to improve the decision. The change in pooling position also prevents attributing this solely to the presence of more information.
+
+## Updated hypothesis
+
+In a structured task, directly available operational quantities may be a better input than a single pooled text representation. Compare both with an explicit interaction between action and situation, and require new blind cases when choosing a different layer. The linear interface can be updated incrementally; that engineering result is separate from this negative primary.
