@@ -33,3 +33,9 @@ Files: `result.json` (all contrasts), `rows.json` (per task per arm official sco
 | weak_swap - expert4 | +0.01006 [0.00246, 0.01975], 7/0/57 | 0.00000, 0/0/128 |
 
 d5 repair - expert4 profit: +1.25 per task [0, 3.1], 2 higher of 128. Plans changed vs expert4: repair 9/64 (d3), 5/128 (d5; 3 of those changed plans with no profit change). Slot-0 proposal won in d5: repair 2, no_fallback 30, expert4 8, weak_swap 0. Regressions where head 0 was the unique best: 0. Inference: 4 trajectories per arm; mean CPU per task, d5: expert4 4.1 ms, repair 4.9 ms. All gates passed (smoke: 4 practice + 4 test tasks, 24 grades).
+
+## Independent replay and limits
+
+A second inventory and cash ledger reproduced all 1,152 executed holdout profits and verified the three retained heads' cash values were identical across methods within each task. The removed slot was uniquely best on **0/64 d3 and 0/128 d5** tasks. Therefore a loss against the original four-head maximum was not possible here, provided the other proposals were untouched and the cash selector accurate. Zero observed regressions in this study is **not** evidence of skill preservation. A new slot or distribution may not be so forgiving. The unadjusted-profit control improved 11 of the hard cases vs 2 with the fallback-aware loss. This was not the main hypothesis.
+
+The independent CPU driver used argparse and committed constants rather than the repository's requested Hydra entry point, a tooling deviation. W&B was waived. The full raw output is under `ignored/experiment-artifacts/strong-repair-ab929df/`; no new run was made to change tooling. The implemented expert priority is the underlying engine log priority **plus** `expert.adjust`, then the residual; `expert.adjust` returns an offset, not the complete score. See `lab/strong_repair/learn.py` for the target calculation and `run.py` for the decision-time rule.
