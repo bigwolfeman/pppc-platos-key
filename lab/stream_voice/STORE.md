@@ -1,0 +1,17 @@
+# Local shadow sidecar
+
+A small local Python interface for ranking verified alternatives from **one** situation. No service, installer, background monitor or network. Use a trusted local directory and an immutable fingerprint of the model, tokenizer, hook, pooling, rendering and action format. A serving worker needs only `Reader.load(path, encoder)` and NumPy. The writer is separate; do not send it to serving. This is not an instruction generator or a policy for taking arbitrary actions.
+
+```
+accept batch only from trusted external evaluator in canonical order: receipt sequence == previous + 1
+    validate all matrices, actual numeric returns, verification and encoder identity
+    accumulate all strict same-event comparisons in a temporary writer, no input rows saved
+    persist new moments then atomically switch the writer manifest; stale candidates cannot be promoted
+at the chosen publication cadence solve one linear system, stage a small reader and return its digest
+run your independent acceptance tests using the staged weights, not the training returns
+if approved, activate exactly that digest and retain the old reader as fallback; otherwise keep serving the old reader
+```
+
+For a runnable example from the repository root: `python -m lab.stream_voice.demo` (NumPy only, temporary directory, fabricated evidence). `Store.observe` requires a **batch** of `(X, rewards)` events: X is a matrix of the current situation's candidate vectors, in the same order as rewards. A single winning action with no verified alternative supplies no direction. Use actual verified returns on the same situation; never treat an untested alternative, a self-critique or a textual explanation as a negative label. `verified=True` is an assertion by the trusted caller, not authentication. A sequence detects duplicate delivery at the same offset, not the same event maliciously sent at a new offset. Assign offsets upstream. Prefer small batches to avoid rewriting the full statistics for each example. Serving can load a deployed file without acquiring a writer lock; publish a new instance between decisions. If no model has been promoted, retain the original policy.
+
+The on-disk writer has quadratic dimension cost, temporary atomic replacement needs disk headroom, and computing its reader is cubic. At width 4096 the FP64 matrix alone is 128 MiB. Archived readers are immutable files and may accumulate; prune only offline with no users of those files. A normal update deletes the replaced writer checkpoint. Interrupted writes may leave an unreferenced temporary or content-addressed file. Local POSIX `flock` and same-filesystem `replace` are required. This is process-crash isolation, not a distributed transaction or power-loss guarantee. Protect the directory as sensitive data. Rollback only switches the reader; to unlearn bad evidence rebuild the writer from trusted upstream records. No automatic action or promotion is authorized by this code.
