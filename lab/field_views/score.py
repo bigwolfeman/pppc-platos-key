@@ -361,7 +361,7 @@ def _bank_report(t, draws):
             block["arms"][arm] = _bank_estimand(tiers, draws, lambda sums, arm=arm: sums[arm])
         for name, (a, b) in {**PRIMARY, **SECONDARY}.items():
             res = _bank_estimand(tiers, draws, lambda sums, a=a, b=b: sums[a] - sums[b])
-            res["primary"] = name in PRIMARY
+            res["primary"] = name in PRIMARY and category == "hidden"
             res["a"], res["b"] = a, b
             res["tasks"] = {s: _counts(t.value[a][mask[s]], t.value[b][mask[s]]) for s in BANK_STREAMS}
             both_a = np.concatenate([t.value[a][mask[s]] for s in BANK_STREAMS])

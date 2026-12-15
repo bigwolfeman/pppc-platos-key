@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "practice": {
+      "distinct": 491,
+      "encodings": "e704aefac718c7de337035c222bd9fa328c82f282bdfea2a606ea83ebdafecaa",
+      "max": 309,
+      "tokens": 216952
+    },
+    "questions": {
+      "distinct": 479,
+      "encodings": "e4c706ee10970b8493aad1084eb97b0842fc3cee5c7213d535abe7ae9d129b07",
+      "max": 408,
+      "tokens": 286904
+    },
+    "smoke": {
+      "distinct": 20,
+      "encodings": "0883a83b4cabcf3c7c05300e34c3a99d2f3eb23a169960990470930da68f7bf9",
+      "max": 39,
+      "tokens": 2968
+    }
+  },
+  "inputs": {
+    "practice": "6083943162f5f58e9cb4e0c3b08a17892e23db6ed0481e9e1e417935b7b4f0c2",
+    "questions": "ffc0eddac671744a58ff33cfd1a9f970cb353e7ba8ff006b6a7489bde9d32c61",
+    "smoke": "d6c3c203cee9cd6f7740d828b01cbfb955d37e0da89a7acd37d5081118f12b5c"
+  },
+  "labels": [
+    82739,
+    44332
+  ],
+  "manifest": "7c7cd17090c710f8b63fdf3dc4b326e69801051474f7f701597186d01db95474"
+}

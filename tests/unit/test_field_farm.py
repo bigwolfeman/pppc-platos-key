@@ -88,9 +88,7 @@ def manifest():
 
 
 def test_pin_and_import_paths():
-    if not farm.UPSTREAM.exists():
-    pytest.skip("requires pinned game checkout", allow_module_level=True)
-farm._upstream()
+    farm._upstream()
     from benchmark import tasks
 
     assert str(tasks.__file__).startswith(str(farm.UPSTREAM))

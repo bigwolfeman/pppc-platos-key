@@ -187,6 +187,7 @@ def test_primary_estimand_is_equal_tier_mean_of_ratio_of_sums():
     assert 0 <= lo <= arm["estimate"] + 0.2 and arm["estimate"] - 0.2 <= hi <= 1
     prim = out["banking"]["hidden"]["contrasts"]["four_one_minus_one_one"]
     assert prim["primary"] is True
+    assert not out["banking"]["fully_specified"]["contrasts"]["four_one_minus_one_one"]["primary"]
     assert prim["estimate"] == pytest.approx(1 - arm["estimate"])
     assert out["primary_contrasts"] == ["four_one_minus_one_one"]
     assert out["banking"]["fully_specified"]["contrasts"]["four_one_minus_one_one"]["estimate"] is not None
