@@ -2,6 +2,7 @@
 
 import fcntl
 import hashlib
+import itertools
 import json
 import os
 import tempfile
@@ -86,14 +87,17 @@ class Store:
             if type(sequence) is not int or sequence != s["sequence"] + 1:
                 raise ValueError("unexpected batch sequence")
             writer = Memory.load(self._checked(s["writer"]), self.encoder) if s["writer"] else None
-            count = 0
-            for x, r in events:
-                x = np.asarray(x)
-                if x.ndim != 2 or x.shape[0] < 2:
-                    raise ValueError("need at least two alternatives")
-                if writer is None:
-                    writer = Memory(x.shape[1], self.encoder)
-                count += writer.observe(x, r, verified=True)
+            it = iter(events)
+            if writer is None:
+                first = next(it, None)
+                if first is None:
+                    raise ValueError("no observations")
+                x = np.asarray(first[0])
+                if x.ndim != 2:
+                    raise ValueError("expected candidate matrix")
+                writer = Memory(x.shape[1], self.encoder)
+                it = itertools.chain((first,), it)
+            count = writer.observe_batch(it, verified=True)
             if not count:
                 raise ValueError("no strict comparisons")
             s.update(sequence=sequence, writer=self._save(writer), candidate=None)

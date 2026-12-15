@@ -229,6 +229,55 @@ class Memory:
         self._A, self._b, self._count = new_a, new_b, self._count + m
         return m
 
+    def observe_batch(self, events, *, verified: bool) -> int:
+        """Atomically update from verified (features, rewards) events in bounded blocks.
+
+        No pairs cross event boundaries. See ../spikes/batched-preferences/NOTES.md.
+        """
+        if not isinstance(verified, (bool, np.bool_)):
+            raise TypeError("verified must be a bool")
+        if not verified:
+            return 0
+        a, b = self._A.copy(), self._b.copy()
+        block = np.empty((256, self.dim), dtype=np.float64)
+        used = count = 0
+
+        def flush(n):
+            d = block[:n]
+            a[:] += d.T @ d
+            b[:] += d.sum(axis=0)
+
+        with np.errstate(over="raise", invalid="raise"):
+            try:
+                for x, rewards in events:
+                    x = _matrix(x, self.dim, "x")
+                    r = _vector(rewards, "rewards")
+                    if len(x) != len(r) or len(x) < 2:
+                        raise ValueError("need at least two matched alternatives")
+                    for j in range(1, len(r)):
+                        for i in range(j):
+                            if r[i] == r[j]:
+                                continue
+                            win, lose = (j, i) if r[j] > r[i] else (i, j)
+                            np.subtract(x[win], x[lose], out=block[used])
+                            used += 1
+                            count += 1
+                            if used == len(block):
+                                flush(used)
+                                used = 0
+                if used:
+                    flush(used)
+                if not count:
+                    return 0
+                if not np.array_equal(a, a.T):
+                    a = (a + a.T) * 0.5
+            except FloatingPointError as exc:
+                raise ValueError("statistics overflow") from exc
+        if not (np.isfinite(a).all() and np.isfinite(b).all()):
+            raise ValueError("statistics overflow")
+        self._A, self._b, self._count = a, b, self._count + count
+        return count
+
     def weights(self) -> np.ndarray:
         """w = solve(A + s I, b), s = trace(A)/count. Zeros when empty or when A has no energy."""
         if self._count == 0:

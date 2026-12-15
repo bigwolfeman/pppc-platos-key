@@ -89,3 +89,35 @@ def test_failed_publish(tmp_path, monkeypatch):
         s.observe(2, PAIR, verified=True)
     assert s.status() == before
     assert Reader.load(s.reader_path(), "v1").count == 1
+
+
+def test_batch_matches_whole_stream_with_ties():
+    from lab.stream_voice.memory import Memory
+
+    rng = np.random.default_rng(0)
+    events = [(rng.normal(size=(9, 23)), rng.integers(0, 5, size=9)) for _ in range(40)]
+    ref = Memory(23, "v")
+    candidate = Memory(23, "v")
+    for x, y in events:
+        ref.observe(x, y, verified=True)
+    for batch in (events[:10], events[10:]):
+        candidate.observe_batch(iter(batch), verified=True)
+    assert candidate.count == ref.count > 256
+    for a, b in [(candidate.A, ref.A), (candidate.b, ref.b), (candidate.weights(), ref.weights())]:
+        np.testing.assert_allclose(a, b, atol=1e-10)
+    before = candidate.A.copy()
+    assert candidate.observe_batch(events, verified=False) == 0
+    with pytest.raises(ValueError):
+        candidate.observe_batch(events + [(X, [0, 0])], verified=True)
+    np.testing.assert_array_equal(before, candidate.A)
+
+
+def test_no_cross_event_comparisons():
+    from lab.stream_voice.memory import Memory
+
+    m = Memory(2, "v")
+    assert m.observe_batch([(X, [0, 0]), (X, [1, 1])], verified=True) == m.count == 0
+    assert m.observe_batch([(X, [0, 1])], verified=True) == 1
+    with pytest.raises(ValueError):
+        m.observe_batch([(X * 1e300, [1, 2])], verified=True)
+    assert m.count == 1
