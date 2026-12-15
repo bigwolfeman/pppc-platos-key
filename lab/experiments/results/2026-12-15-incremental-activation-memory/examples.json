@@ -1,0 +1,77 @@
+{
+  "encoder": "3d32b7c557c99b5fa08486ccfeffaed867637af77100a92b4cdae45b57b137b3",
+  "cases": [
+    {
+      "id": "farm-d5-c2-s835006",
+      "names": [
+        "cabbage",
+        "carambola",
+        "carrot",
+        "cauliflower",
+        "coffee_bean",
+        "kale",
+        "parsnip",
+        "potato",
+        "strawberry",
+        "sunflower",
+        "tulip",
+        "wheat"
+      ],
+      "profit": [
+        2615,
+        2005,
+        2460,
+        2120,
+        1860,
+        1890,
+        1740,
+        2245,
+        2080,
+        1870,
+        2340,
+        1740
+      ],
+      "expected": {
+        "4": 10,
+        "16": 10,
+        "64": 2
+      }
+    },
+    {
+      "id": "farm-d5-c0-s835002",
+      "names": [
+        "blue_jazz",
+        "carambola",
+        "cauliflower",
+        "coffee_bean",
+        "green_bean",
+        "kale",
+        "melon",
+        "parsnip",
+        "rhubarb",
+        "strawberry",
+        "sunflower",
+        "wheat"
+      ],
+      "profit": [
+        2580,
+        2005,
+        2120,
+        1860,
+        1815,
+        1890,
+        2870,
+        1740,
+        2175,
+        2080,
+        1870,
+        1740
+      ],
+      "expected": {
+        "4": 10,
+        "16": 6,
+        "64": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/overnight-Ui67",
+    "seed": 0,
+    "stage": "stage",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "encoder": "3d32b7c557c99b5fa08486ccfeffaed867637af77100a92b4cdae45b57b137b3",
+  "files": {
+    "first.pt": "1957c04df24162c714794901b4f3d6dbfa30a1f93d03d6b1e446626579577b2f",
+    "resume.pt": "488214e0d9b57e73ef5e822c3d8924ac7d67873d8082ac0152757908fb3af697"
+  },
+  "previous": null,
+  "result": {
+    "dim": 4096,
+    "events": 171,
+    "worlds": 64
+  },
+  "seconds": 0.3631746460450813,
+  "stage": "stage"
+}

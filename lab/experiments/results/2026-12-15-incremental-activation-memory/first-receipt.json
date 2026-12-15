@@ -1,0 +1,36 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/overnight-Ui67",
+    "seed": 0,
+    "stage": "first",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "encoder": "3d32b7c557c99b5fa08486ccfeffaed867637af77100a92b4cdae45b57b137b3",
+  "files": {
+    "16.npz": "7f3d40b92debe4969748590551cb4c99cf7000f07cdfa6806ef5d4d58abd9231",
+    "4.npz": "9bbe068dbc6f37c96cc3fdb28344a86c26aed698bfe93e642759d4c20716d256",
+    "8.npz": "ff4782e39f71674d033af8440b009ca9f32c1aa64f72f2be23e71c9b6a3e4649",
+    "writer.npz": "268f30021413d8de381960f91a562cd266916a7a2d2817c00d1fd48d09a9b02c"
+  },
+  "previous": "0d005ae02d781bd4493cea9a206468fbf64d63c80adc31b424c8e152b672b2b6",
+  "result": {
+    "counts": {
+      "16": 587,
+      "4": 182,
+      "8": 296
+    },
+    "observe_seconds": 20.4466545348987,
+    "publish_seconds": {
+      "16": 1.269492706982419,
+      "4": 1.2825123730581254,
+      "8": 1.3275174130685627
+    },
+    "reader_bytes": 34540,
+    "writer_bytes": 134252502
+  },
+  "seconds": 24.935206779045984,
+  "stage": "first"
+}

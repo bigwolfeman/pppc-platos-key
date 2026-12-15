@@ -28,3 +28,7 @@ PYTHONPATH=.:src HF_HUB_OFFLINE=1 python -m lab.stream_voice.farm \
 ```
 
 Use `plan(public_dict, reader, encode)` in a long-running process to reuse `local_encoder()` between decisions. One batched pass over all distinct candidate prompts, not a single sequence for the entire farm. This uses the registered full BF16 9B model, not a quantized substitute. The captured-bank replay and a fresh local GPU invocation are distinct checks: a different batch shape or CUDA environment can change numerical margins. The command is intended for local evaluation; it has not been run on a DGX Spark.
+
+## Replaying captured Qwen cases on CPU
+
+Run `python -m lab.stream_voice.replay` from the project or the unpacked small demo. This uses NumPy only; no model download, engine, GPU or upstream benchmark checkout. It multiplies FP64 checkpoint vectors by archived BF16 activation values and checks that each choice matches the recorded prediction. Only then does it display the already graded profit for that choice. This is a playback test of the reader, not a fresh inference or a generic score on text you enter. The two illustrations are selected after scoring; see the study's full paired results before drawing conclusions.

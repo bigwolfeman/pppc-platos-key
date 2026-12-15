@@ -1,0 +1,23 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/overnight-Ui67",
+    "seed": 0,
+    "stage": "predict",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "encoder": "3d32b7c557c99b5fa08486ccfeffaed867637af77100a92b4cdae45b57b137b3",
+  "files": {
+    "frozen.json": "2832e04c0652da712d0dcb68491eebce485107af0d388077073625eba9a2c66e"
+  },
+  "previous": "4b234d1ce8748bba47fef1a463aee2ca96c80d3c4a4426a408632ce35625eb2a",
+  "result": {
+    "max_score_error": 8.455458555545192e-13,
+    "n": 192,
+    "prediction_hash": "06656128be04e156c93ceac6db0e139a3ecc524e760d61108b33cdc2caab5e2c"
+  },
+  "seconds": 0.8455116749973968,
+  "stage": "predict"
+}
