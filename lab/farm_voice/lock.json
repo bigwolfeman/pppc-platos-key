@@ -1,0 +1,82 @@
+{
+  "capture": {
+    "bank": "a455ffcc2f61352e9fc8640c2e9d3aa2a3cecf9da8273e3d23c2eadd38707ec3",
+    "encoding": {
+      "audit": {
+        "encoded": "6a71300ee1e3c1962c84ebd375e4a856d9a129556727283f1292de9dfee67feb",
+        "max": 380,
+        "n": 1783,
+        "tokens": 648591
+      },
+      "practice": {
+        "encoded": "9faf462ae835e271ef73b3efd65c4750a8085e9710598cea51481a118896e5a4",
+        "max": 331,
+        "n": 953,
+        "tokens": 307801
+      }
+    },
+    "hashes": {
+      "audit": "76c6c77b3e7bc1ea10bd42582e94701ee07e9e5802fd4386f354823d26423b4e",
+      "feedback": "f45fab435daffcb7466059cf8de975953cb8c7c3c5f708b2662f184da98a4d3f",
+      "practice": "2d43b0360d24dfb8c7ebafb547d22284011b5bf0cd4d7bde7127636dcd56c9e8",
+      "private": "174528c111f6895a6c68ed2e78d2f942c8d72889ece09e379297c9881e1ada70"
+    },
+    "overlap_unique_prompts": 0,
+    "practice": {
+      "dummy_forks": 0,
+      "forks": 171,
+      "no_choice_forks": 0,
+      "options": 953,
+      "unique_prompts": 953
+    },
+    "test": {
+      "dummy_forks": 0,
+      "forks": 192,
+      "no_choice_forks": 0,
+      "options": 1783,
+      "unique_prompts": 1783
+    },
+    "test_options_seen_in_practice": 0,
+    "test_options_unseen": 1783
+  },
+  "smoke": {
+    "bank": "8d188668021408e6032d1c9d322a1dcece243d60b3ae178d7182eadd23f6eaf9",
+    "encoding": {
+      "audit": {
+        "encoded": "d065826f75409cd7cfd216d621bc30bc371cc9ce97d98800c742a3229240b34e",
+        "max": 377,
+        "n": 21,
+        "tokens": 7861
+      },
+      "practice": {
+        "encoded": "169aaa28c60f292d3b228a2b4acc0076df39156fa5917a53ca5184ed7d82c1e6",
+        "max": 327,
+        "n": 37,
+        "tokens": 11879
+      }
+    },
+    "hashes": {
+      "audit": "e36f48e0ad5a4c4884b9d04f05647e8a664045e2c4a48576ee37dbbdd921e999",
+      "feedback": "9b2188e67e146c83fd1534497632fb987f62df843a43a2f93ef0ef0d4b40bb50",
+      "practice": "1c7320fc96a5fa1394d076473eeea33e83d253d6296e3812dcb85a472026ec73",
+      "private": "6a809c6fc14dc4c0cfe57abb6126033308f963c1a10eb6fca34b9262e7a01e7c"
+    },
+    "overlap_unique_prompts": 0,
+    "practice": {
+      "dummy_forks": 0,
+      "forks": 6,
+      "no_choice_forks": 0,
+      "options": 37,
+      "unique_prompts": 37
+    },
+    "test": {
+      "dummy_forks": 0,
+      "forks": 2,
+      "no_choice_forks": 0,
+      "options": 21,
+      "unique_prompts": 21
+    },
+    "test_options_seen_in_practice": 0,
+    "test_options_unseen": 21
+  }
+}
