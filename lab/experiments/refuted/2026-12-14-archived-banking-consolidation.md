@@ -1,6 +1,6 @@
 # Experiment: Archived banking consolidation
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-14
 Owner: PPPC home · external decision pilot
@@ -34,3 +34,15 @@ compare to each original strategy unchanged and count gains, losses and tasks ne
 ```
 
 [External transfer protocol](../../field_views/PROTOCOL.md). This is adapted off-policy paired-log evaluation, not an official leaderboard result. Prior aggregate scores are already known. Only serving comparisons supervise the new selector. This changes cohort, labels and estimand from the pending synthetic four-answer test and cannot satisfy that prediction.
+
+## Results
+
+[Full counts, controls, curves and timing](../results/2026-12-14-archived-banking-consolidation/summary.md). The one-view writer solved 303/499 Hidden cases and four-view writing solved 291/499 at the same one-pass budget. Both got 381/439 Fully Specified. With one-view writing, four-view reading solved 305/499 Hidden versus 303/499 (+0.65 percentage points, 95% interval −1.52 to +2.76). Two exchanged labels solved 300 versus 302 for two listing orders (−0.32 points, −0.65 to 0). A separate four-pass combination reached 316/499, below the fixed rules policy's 363/499.
+
+## Verdict
+
+can't tell: four-view writing minus ordinary writing at one read was −2.14 percentage points [−4.57, +0.36] on equal-weight Hidden performance, with 26 improvements and 38 regressions. Both tiers moved down. The interval includes zero, not a positive result. Window resampling is a sensitivity analysis of two fixed historical streams, not a population of independent agents.
+
+## Updated hypothesis
+
+The learned intervention may mostly favor a particular proposal rather than distinguish situations that demand opposite choices. [Matched reversals](../../spikes/banking-reversals/NOTES.md) motivate the next experiment, **Case-conditioned boundary writes**: compare case-specific shifts to action-only shifts on independent, verified reversals while charging for regressions on unchanged decisions. Additional views alone are not the priority.

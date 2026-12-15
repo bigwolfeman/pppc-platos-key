@@ -1,0 +1,80 @@
+{
+  "calls": 21,
+  "config": {
+    "mode": "smoke",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/field_views",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "estimate": 675.7,
+  "files": {
+    "fit.json": "694a1376d53bf27ec40f0ab7405e9840321e088b7de10a77ec9ac361d327d93c",
+    "rows.json": "6b819a95596a10f70e57bfba6b17ec936a426e07c0fd7120e5f8a1ab87e4bc44",
+    "start.json": "40608f1d5cedb716ac22c52ec08fbdd913d67b3e578b0306d0d103626d6f1b78"
+  },
+  "gates": {
+    "correct": 20,
+    "loss_end": [
+      0.010097825899720192,
+      0.008551751263439655,
+      0.008659794926643372,
+      0.009020584635436535,
+      0.00113601831253618
+    ],
+    "loss_start": [
+      0.1160351037979126,
+      0.1160351037979126,
+      0.1160351037979126,
+      0.1160351037979126,
+      3.2597851753234863
+    ],
+    "resume": "54efd5dc87975f090209caf90c635cdc50f20bf2f26947a186896c9f3869fe78",
+    "total": 20
+  },
+  "git": "cb785bc09ac43f2a68b4552049b44229f25e375c",
+  "gpu": "NVIDIA L40S",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "interface": "3c02689b34c5ce5f234a16413adac4e449aa9d906866f918d31dbf0248e98df9",
+  "load_test": {
+    "calls": 1,
+    "padded": 6864,
+    "prefills": 16,
+    "repeat": 0,
+    "seconds": 1.0871799669999973,
+    "tokens": 6834
+  },
+  "mode": "smoke",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "passed": true,
+  "peak": 19659758080,
+  "seconds": 3.3274317070000166,
+  "setup_seconds": 222.088702865,
+  "source": "f1700f311d8fb586d52ec1740341774b8ce232fb9de5f0632aab046e8bbae058",
+  "tokens": 14254,
+  "total": 47719186432,
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}

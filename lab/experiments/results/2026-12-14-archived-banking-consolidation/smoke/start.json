@@ -1,0 +1,29 @@
+{
+  "config": {
+    "mode": "smoke",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "ignored/field_views",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "git": "cb785bc09ac43f2a68b4552049b44229f25e375c",
+  "mode": "smoke",
+  "source": "f1700f311d8fb586d52ec1740341774b8ce232fb9de5f0632aab046e8bbae058",
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}
