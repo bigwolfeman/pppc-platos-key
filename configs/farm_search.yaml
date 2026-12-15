@@ -1,4 +1,5 @@
 mode: smoke
+stage: train
 root: ignored/farm_search
 seed: 0
 steps: 160
