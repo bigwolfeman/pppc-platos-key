@@ -76,3 +76,19 @@ There were **zero feasible exchanges**. The first grade call assumed the set wou
 | d5 difference | 0.62351 | 0.74385 | 0.74598 | 23/32 |
 
 No reliable broad advantage of least-tried over uniform is established. These are overlapping replays, not independent benchmark samples. More observed pair types need not mean higher returns. Try **avoiding systematic exclusion**, not maximizing raw variety as an end in itself. A new experiment would need to lock its candidate sets and coverage rule before scoring.
+
+## Try a general acquisition rule, locked before applying it
+
+Given the same action shortlist, can we choose the next verified comparison without domain labels or a coverage table? Try one fixed rule on these already exposed archives. This is a spike, not an independent verdict. Use the **direction** of a possible feature change, not its length, to avoid automatically choosing the most dissimilar action.
+
+```
+initialize inverse coverage to I
+for each event, before observing feedback:
+    form unit vectors q = (alternative - anchor)/norm for every eligible alternative; keep zero as zero
+    select the greatest q' inverse_coverage q (tie within 1e-10: first displayed eligible option)
+    count the attempted direction even if outcomes later tie; update with this q only
+    inverse_coverage -= (inverse_coverage q)(inverse_coverage q)' / (1 + q' inverse_coverage q)
+fit the unchanged score model with only the selected returns, not normalized inputs, then seal choices
+```
+
+The implementation may use a candidate Gram matrix as long as future rows cannot affect prior choices. Match against a direct inverse on invented features and compare prefixes. One pass in original order, no gain, initialization or seed sweep. On codecs use the 538 calibration-excluded practice events, length map only, original zlib anchor and alphabetic-by-index order of rivals. Use same 32 NumPy seeds for a uniform baseline, one mask per draw, on the completed practice table. On Farm use the same 171 events and the original 32 ordered uniform draws. Use gap labels on both and additionally the original sign feedback on Farm. Check the new reader against the mean of individual randomized readers (never an outcome-informed selection or voting ensemble). Report performance versus the original runner-up and uniform baseline separately. No new simulator, compression or GPU calls. Unlike blind random assignment, this policy needs *features for all alternatives* even though only one alternative is verified. The dense Gram computation is an offline diagnostic, not the production cost of online acquisition.
