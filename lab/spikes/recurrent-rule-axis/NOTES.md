@@ -14,3 +14,19 @@ measure endpoint separation and local Jacobian spectral radius of the 2D map at 
 ```
 
 The discrete tanh update is `z_next = nᵀ tanh(Wx + b + (2m)z) / N`. The Jacobian is `(2/N)nᵀ diag(1−tanh²) m`. A radius at the origin is not a stability test unless the origin is fixed; also report step residuals and avoid claiming a bifurcation. The axis is defined in the trained parameterization's Euclidean coordinates; a non-orthogonal factor rescaling can change it. Swaps are privileged diagnostic interventions, not available to the running system. This is a synthetic one-bit dependency, not evidence of context-free knowledge storage in one scalar.
+
+## First diagnostic and follow-up
+
+On 640 decisions at delays 4–8 the training mean-axis exchange changed correct answers from 640 to 0 in seeds 0 and 2, but **640 to 640** in seed 1. Swapping the perpendicular component gave the opposite pattern, and exchanging both failed all. Under a blank distractor sequence, one state in seed 1 visibly alternates. This calls for a check of phase versus excursion, not a general claim of one universal rule axis.
+
+```
+for all three fully trained seeds, define the mean axis on the 512 practice pairs and take its perpendicular
+after subtracting the pooled training mean, split the perpendicular projection into sign and magnitude
+compare exchanging only magnitude, only sign, and reflecting the sign on every case; hold the mean coordinate fixed
+fit nearest centroids to signed and absolute perpendicular coordinates on practice, test on 4–8 distractors
+track alternating signs under ordinary noisy distractors by comparing adjacent projected states on actual cases
+under constant zero-noise distractors iterate 2048 steps from each rule, compare one- and two-step residuals
+compute eigenvalue magnitudes of two-step Jacobian products at both endpoints
+```
+
+Keep the original pairing and all three seeds. Report all outcomes. A small residual plus local contraction is numerical evidence about a particular fixed point of the driven two-step map, not a global theorem. Synthetic noise and constant forcing differ. No refit of network weights, no new training sequences.
