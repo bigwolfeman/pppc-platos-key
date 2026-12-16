@@ -73,7 +73,7 @@ def fit(root, rows, assign, m):
         for alt in m[k]:
             j = np.array(alt)
             d = x[i, j] - x[:, 0]
-            target = y[i, j] - y[:, 0]
+            target = (y[i, j] - y[:, 0]) / 1000
             reg = np.mean(np.sum(d * d, axis=1))
             b = np.linalg.solve(d.T @ d + reg * np.eye(d.shape[1]), d.T @ target)
             if k == "original":

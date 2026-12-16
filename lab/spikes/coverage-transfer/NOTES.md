@@ -18,3 +18,5 @@ report true counts, mean and range across draws, fractions beating deterministic
 ```
 
 Use NumPy default_rng(seed); first permute the full original assignment, then independently permute file positions of each rival using the same RNG and swap the first k pairs, keeping total usage fixed. Endpoints are comparisons of policies, not a zero-cost way to produce extra counterfactuals. Repetitions share files and practice targets. The range is sensitivity across allocation draws, not a confidence interval for independent training or deployment projects. The earlier measurements and costs are untouched. No GPU or network.
+
+Implementation check: the first attempt stopped on the original-weight gate before any predictions because the independent replay omitted the writer’s division by 1,000. Restore that factor with the original masks unchanged. The missing practice sizes had not been persisted so they must be recomputed; count both passes in execution cost.
