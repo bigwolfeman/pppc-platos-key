@@ -1,4 +1,4 @@
-# Plain OmegaConf config. Hydra and W&B are waived for this synthetic CPU study (see PROTOCOL.md).
+# Plain OmegaConf config. No Hydra launcher was used in the reported CPU trials; see the protocol deviation.
 mode: qualify  # qualify | smoke | trial | followup
 root: ignored/neural_worlds
 seed: 0

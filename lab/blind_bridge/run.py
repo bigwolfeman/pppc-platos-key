@@ -123,7 +123,7 @@ def report(pred, cost):
     return {
         "reversals": int(sum(rev)),
         "stable": int(sum(stable)),
-        "styles": build.STYLES[2:],
+        "styles": list(build.STYLES[2:]),
         "by_style": per,
         "arms": out,
         "effects": contrasts,

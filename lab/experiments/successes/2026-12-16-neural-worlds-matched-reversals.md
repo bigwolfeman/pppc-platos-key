@@ -13,7 +13,7 @@ In a fresh synthetic scheduling environment with hidden mechanics, does a small 
 
 ## Hypothesis
 
-A job batch's profit is a sum of effects of its jobs interacting with the world's constraints (price x demand x duration, capacity contention, deadlines). A reversal is the interaction between the batch and the one constraint that changed. Matched quads cancel batch main effects, so a loss on the difference of differences concentrates capacity on the interaction. The [earlier plan](../planned/2026-12-16-world-paired-learning.md) proposed this; a one-line change in how data are drawn could also be doing the work, so sampling and objective are separated. Hidden surcharges and overruns shift every reversal threshold, so a scripted comparator using posted rules should be good but not perfect; the question is whether practice can close that gap better than the comparator's rules already do.
+A job batch's profit is a sum of effects of its jobs interacting with the world's constraints (price x demand x duration, capacity contention, deadlines). A reversal is the interaction between the batch and the one constraint that changed. Matched quads cancel batch main effects, so a loss on the difference of differences concentrates capacity on the interaction. The [earlier plan](../refuted/2026-12-16-world-paired-learning.md) proposed this; a one-line change in how data are drawn could also be doing the work, so sampling and objective are separated. Hidden surcharges and overruns shift every reversal threshold, so a scripted comparator using posted rules should be good but not perfect; the question is whether practice can close that gap better than the comparator's rules already do.
 
 ## Predictions
 
@@ -95,4 +95,4 @@ Reversal skill is learnable from a few verified matched worlds only if the loss 
 
 ## Related
 
-[World-paired decision learning plan](../planned/2026-12-16-world-paired-learning.md), [candidate familiarity spike](../../spikes/candidate-familiarity/NOTES.md).
+[World-paired decision learning plan](../refuted/2026-12-16-world-paired-learning.md), [candidate familiarity spike](../../spikes/candidate-familiarity/NOTES.md).

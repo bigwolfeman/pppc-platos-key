@@ -1,6 +1,6 @@
 # Matched-world reversal protocol
 
-Locked before any measurement. [Planned experiment](../experiments/planned/2026-12-16-neural-worlds-matched-reversals.md). Synthetic CPU study, not an official benchmark, no language model, no GPU, Hydra and W&B waived (plain OmegaConf in `configs/neural_worlds.yaml`, outputs under ignored `ignored/neural_worlds/`).
+Locked before any measurement. [Experiment](../experiments/successes/2026-12-16-neural-worlds-matched-reversals.md). Synthetic CPU study, not an official benchmark, no language model, no GPU, W&B waived; Hydra omitted (deviation, not waived) (plain OmegaConf in `configs/neural_worlds.yaml`, outputs under ignored `ignored/neural_worlds/`).
 
 ## Environment (public descriptors vs hidden mechanics)
 
@@ -80,3 +80,5 @@ Dev re-qualification with the amended mechanics (comparators only): reversal sha
 ## Amendment 2 · 2026-12-16 · training constants from the disjoint smoke split (before any trial measurement)
 
 First smoke (200 practice quads, disjoint seeds) showed: every world-aware arm's loss fell to 0.09-0.13 of its first value, restart difference 0.0, reload difference 0.0, per-cell independence passed, oracle 1.0, routines and blind reader exactly 0 on reversals, peak RSS 727 MB. The gate as worded ("all arms below half") also counted the world-blind negative control, which cannot fit world-dependent outcomes (ratio 0.76, tail flat). Gate corrected: world-aware arms below half, blind arm only has to decrease; this is a wording error in the gate, not a change of arms. Applying the precommitted choice rules: learning rate = lowest final ordinary train loss among {1e-3,3e-3,1e-2,3e-2} = **0.03** (no divergence; max loss after step 10 stayed below the first loss), ridge alpha by smoke validation MSE on smoke in-family cells = **0.01 main, 0.01 bilinear, 0.1 cubic** (cubic's best value sits at the grid edge; not extended). These are locked in `configs/neural_worlds.yaml`. The smoke is rerun with them before the trial.
+
+**Execution note · 2026-12-16 after trials.** The original implementation misread the brief: the owner waived W&B, not Hydra. Both synthetic studies used the checked-in OmegaConf driver with explicit overrides instead of a Hydra launcher. No retroactive rewrite of the measurement or reruns. The comment in the config is clarified; use the original study commits for the measured version. Intervals conditional on five initializations and the simulated environment. Do not read the result as a gain on aggregate regret, natural decisions or a claim that an exact structural model was unavailable.
