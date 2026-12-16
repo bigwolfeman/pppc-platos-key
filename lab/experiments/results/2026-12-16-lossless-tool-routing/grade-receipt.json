@@ -1,0 +1,37 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/codec-bxNX",
+    "seed": 0,
+    "stage": "grade",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "cpython-result.json": "927ea2b5c6f9ad8a911b70bdfb4bca1d236f0acda929569bb71c417f2ee7a5c0",
+    "cpython-rows.json": "b5111189c2c53db799b2451f1b397a1427303577c38acc81fd9e07ec8c43dd63",
+    "django-result.json": "0f9a1381f84c4b1f01667c27074ceb308b14ab3abca51af24a4451a17e019d33",
+    "django-rows.json": "c4680f41782de7291ff5130c0b4598fbe55351460b3edbb9b1abf8f56f0016ad"
+  },
+  "git": "ee3980b890118e8d8839aaac8ffd9009dc91cba8",
+  "inputs": "13cb6f69bada10520d7d4285772266d6dba76db90421c180c0593023499edad2",
+  "numpy": "2.5.5",
+  "passed": true,
+  "previous": "dd6993af35feb9616e8d58c232e3f7b28db69c50f75669638ed814b10f5e9134",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "result": {
+    "calls": 8364,
+    "codec_cpu_seconds": [
+      2.7863227960000505,
+      3.9936623819999855,
+      19.195873149000036
+    ],
+    "n": {
+      "cpython": 1459,
+      "django": 1329
+    }
+  },
+  "seconds": 31.964967692038044,
+  "zlib": "1.3"
+}

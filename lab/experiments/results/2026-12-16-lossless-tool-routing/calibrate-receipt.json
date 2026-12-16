@@ -1,0 +1,128 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/codec-bxNX",
+    "seed": 0,
+    "stage": "calibrate",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "assignments.json": "702e8eddcc48a11a638b9c451d692e831160dd837e6d6479f0f5ab5c9aec9f13",
+    "calibration.json": "e4a54f00a9368159e38f0cb99a0f092bd4351a9d156e5e07a472ed5b0f86a10e",
+    "manifest.json": "a1d17128c5c5ce266c7a694d367ca60a985a4b2ce0e70f9305dba758d6af6ceb"
+  },
+  "git": "ee3980b890118e8d8839aaac8ffd9009dc91cba8",
+  "inputs": "13cb6f69bada10520d7d4285772266d6dba76db90421c180c0593023499edad2",
+  "numpy": "2.5.5",
+  "passed": true,
+  "previous": null,
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "result": {
+    "assignment_hash": "292b3678d3d0a8cb5637f0353b936f2df955416ad13c8e3fc8b34fb779e3835c",
+    "bins": {
+      "10": [
+        0,
+        1,
+        2
+      ],
+      "11": [
+        0,
+        1,
+        2
+      ],
+      "12": [
+        0,
+        1,
+        2
+      ],
+      "13": [
+        2,
+        1,
+        0
+      ],
+      "14": [
+        1,
+        2,
+        0
+      ],
+      "15": [
+        2,
+        1,
+        0
+      ],
+      "16": [
+        1,
+        2,
+        0
+      ],
+      "17": [
+        0,
+        1,
+        2
+      ],
+      "18": [
+        0,
+        1,
+        2
+      ],
+      "5": [
+        0,
+        1,
+        2
+      ],
+      "6": [
+        0,
+        1,
+        2
+      ],
+      "7": [
+        0,
+        1,
+        2
+      ],
+      "8": [
+        0,
+        1,
+        2
+      ],
+      "9": [
+        0,
+        1,
+        2
+      ]
+    },
+    "calls": 384,
+    "n": 538,
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "raw_and_unique": {
+      "cpython/docs": [
+        503,
+        503
+      ],
+      "cpython/python": [
+        967,
+        956
+      ],
+      "django/docs": [
+        604,
+        604
+      ],
+      "django/python": [
+        729,
+        725
+      ],
+      "practice": [
+        667,
+        666
+      ]
+    }
+  },
+  "seconds": 4.777188364067115,
+  "zlib": "1.3"
+}

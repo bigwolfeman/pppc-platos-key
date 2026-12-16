@@ -1,6 +1,6 @@
 # Experiment: Lossless tool routing
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC home · verified work
@@ -34,3 +34,15 @@ compare within-file changes and resample whole file families within each domain
 ```
 
 [Exact protocol and gates](../../codec_choice/PROTOCOL.md). This is a bounded CPU experiment on real public data. No performance claim for an LLM. No cross-stream retention objective. The earlier proposed cross-domain retention experiment remains unrun and is not the question tested here.
+
+## Results
+
+[Counts, byte totals and paired intervals](../results/2026-12-16-lossless-tool-routing/summary.md). On 503 unseen documentation files, content selected a smallest codec 397 times and length alone 412. Content saved +0.8782 percentage points [0.6423, 1.2111] versus calibrated zlib and +0.3907 [0.3008, 0.4789] over the same representation trained on runner-up comparisons. Adding content increased the mean encoded fraction on CPython test files too, despite reducing aggregate bytes by 680 there.
+
+## Verdict
+
+not supported: content versus size-only saved −0.0573 percentage points [−0.1086, −0.0124] on documentation. 45 smaller, 70 larger and 388 ties. The additional features cost 10,595 bytes in total.
+
+## Updated hypothesis
+
+The decision boundary between these codecs is strongly tied to length. The extra features may not generalize across file types, and the same regularization recipe changes scale with feature width. Use a matched-label table before attributing value to the learned parameters.

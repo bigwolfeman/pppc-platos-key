@@ -1,0 +1,45 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/codec-bxNX",
+    "seed": 0,
+    "stage": "practice",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "action.npz": "39caa99c22fc7bb51e2a56041db025720a3e83905366b26ef70a21b1fe4c5b3a",
+    "content.npz": "b70ba9bfa0a9566a203ae7917679e0e28cdf11ecdad64037c33d150f7f90259f",
+    "inverted.npz": "ff5e15d7e3ee22c243947a057a0dfdce13cf6d9c80d06f5cf94c6d4da7d8186a",
+    "practice.json": "5a3696408886698f227ad1d4026946d0cddf2264e4ba77ad56e8705f8f02cf8e",
+    "runner.npz": "e982b621e5c6b5dcdf75e688ff5120915d285c9db12133a3155245ce5ad7e57e",
+    "size.npz": "0dacb4089f6a2bf2c01203a3c1b08e3483b7969715236d9508eb2028e1001278"
+  },
+  "git": "ee3980b890118e8d8839aaac8ffd9009dc91cba8",
+  "inputs": "13cb6f69bada10520d7d4285772266d6dba76db90421c180c0593023499edad2",
+  "numpy": "2.5.5",
+  "passed": true,
+  "previous": "7d7dee8312b6f78521a9d0f967f9c45ecd3c603403c759584817711470ea034e",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "result": {
+    "calls": 1338,
+    "n": 538,
+    "readers": {
+      "action": "39caa99c22fc7bb51e2a56041db025720a3e83905366b26ef70a21b1fe4c5b3a",
+      "content": "b70ba9bfa0a9566a203ae7917679e0e28cdf11ecdad64037c33d150f7f90259f",
+      "inverted": "ff5e15d7e3ee22c243947a057a0dfdce13cf6d9c80d06f5cf94c6d4da7d8186a",
+      "runner": "e982b621e5c6b5dcdf75e688ff5120915d285c9db12133a3155245ce5ad7e57e",
+      "size": "0dacb4089f6a2bf2c01203a3c1b08e3483b7969715236d9508eb2028e1001278"
+    },
+    "width": {
+      "action": 3,
+      "content": 93,
+      "inverted": 93,
+      "runner": 93,
+      "size": 51
+    }
+  },
+  "seconds": 9.621734863962047,
+  "zlib": "1.3"
+}

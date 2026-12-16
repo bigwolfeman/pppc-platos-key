@@ -1,0 +1,615 @@
+{
+  "arms": [
+    "fixed",
+    "binned",
+    "action",
+    "size",
+    "content",
+    "runner",
+    "inverted"
+  ],
+  "bootstrap": {
+    "draws": 10000,
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "seed": 0,
+    "unit": "group, per domain"
+  },
+  "columns": [
+    "fixed",
+    "binned",
+    "action",
+    "size",
+    "content",
+    "runner",
+    "inverted",
+    "always_zlib",
+    "always_bz2",
+    "always_xz",
+    "oracle"
+  ],
+  "domains": {
+    "docs": {
+      "columns": {
+        "action": {
+          "best_choice_k": 238,
+          "choices": {
+            "bz2": 0,
+            "xz": 0,
+            "zlib": 503
+          },
+          "mean_encoded_fraction": 0.36075694562175353,
+          "n": 503,
+          "total_bytes": 3414521
+        },
+        "always_bz2": {
+          "best_choice_k": 234,
+          "choices": {
+            "bz2": 503,
+            "xz": 0,
+            "zlib": 0
+          },
+          "mean_encoded_fraction": 0.3709347105363713,
+          "n": 503,
+          "total_bytes": 3138552
+        },
+        "always_xz": {
+          "best_choice_k": 32,
+          "choices": {
+            "bz2": 0,
+            "xz": 503,
+            "zlib": 0
+          },
+          "mean_encoded_fraction": 0.38607160276520425,
+          "n": 503,
+          "total_bytes": 3235555
+        },
+        "always_zlib": {
+          "best_choice_k": 238,
+          "choices": {
+            "bz2": 0,
+            "xz": 0,
+            "zlib": 503
+          },
+          "mean_encoded_fraction": 0.36075694562175353,
+          "n": 503,
+          "total_bytes": 3414521
+        },
+        "binned": {
+          "best_choice_k": 339,
+          "choices": {
+            "bz2": 120,
+            "xz": 152,
+            "zlib": 231
+          },
+          "mean_encoded_fraction": 0.35331109600578786,
+          "n": 503,
+          "total_bytes": 3198548
+        },
+        "content": {
+          "best_choice_k": 397,
+          "choices": {
+            "bz2": 189,
+            "xz": 27,
+            "zlib": 287
+          },
+          "mean_encoded_fraction": 0.3519753644622228,
+          "n": 503,
+          "total_bytes": 3136232
+        },
+        "fixed": {
+          "best_choice_k": 238,
+          "choices": {
+            "bz2": 0,
+            "xz": 0,
+            "zlib": 503
+          },
+          "mean_encoded_fraction": 0.36075694562175353,
+          "n": 503,
+          "total_bytes": 3414521
+        },
+        "inverted": {
+          "best_choice_k": 28,
+          "choices": {
+            "bz2": 9,
+            "xz": 370,
+            "zlib": 124
+          },
+          "mean_encoded_fraction": 0.38985431131039994,
+          "n": 503,
+          "total_bytes": 3369865
+        },
+        "oracle": {
+          "best_choice_k": 503,
+          "choices": {
+            "bz2": 233,
+            "xz": 32,
+            "zlib": 238
+          },
+          "mean_encoded_fraction": 0.35035326266941846,
+          "n": 503,
+          "total_bytes": 3118009
+        },
+        "runner": {
+          "best_choice_k": 209,
+          "choices": {
+            "bz2": 1,
+            "xz": 301,
+            "zlib": 201
+          },
+          "mean_encoded_fraction": 0.3558827583480706,
+          "n": 503,
+          "total_bytes": 3218373
+        },
+        "size": {
+          "best_choice_k": 412,
+          "choices": {
+            "bz2": 213,
+            "xz": 65,
+            "zlib": 225
+          },
+          "mean_encoded_fraction": 0.35140227156709414,
+          "n": 503,
+          "total_bytes": 3125637
+        }
+      },
+      "contrasts": {
+        "content_minus_action": {
+          "a": "content",
+          "b": "action",
+          "interval95_mean_fraction": [
+            0.006422709186272795,
+            0.012110853985793016
+          ],
+          "losses": 19,
+          "mean_saving_fraction": 0.008781581159530745,
+          "n": 503,
+          "n_changed": 216,
+          "ties": 287,
+          "total_bytes_saved": 278289,
+          "wins": 197
+        },
+        "content_minus_always_zlib": {
+          "a": "content",
+          "b": "always_zlib",
+          "interval95_mean_fraction": [
+            0.006422709186272795,
+            0.012110853985793016
+          ],
+          "losses": 19,
+          "mean_saving_fraction": 0.008781581159530745,
+          "n": 503,
+          "n_changed": 216,
+          "ties": 287,
+          "total_bytes_saved": 278289,
+          "wins": 197
+        },
+        "content_minus_binned": {
+          "a": "content",
+          "b": "binned",
+          "interval95_mean_fraction": [
+            0.0007319459731044948,
+            0.002022414545837405
+          ],
+          "losses": 58,
+          "mean_saving_fraction": 0.001335731543565134,
+          "n": 503,
+          "n_changed": 172,
+          "ties": 332,
+          "total_bytes_saved": 62316,
+          "wins": 113
+        },
+        "content_minus_fixed": {
+          "a": "content",
+          "b": "fixed",
+          "interval95_mean_fraction": [
+            0.006422709186272795,
+            0.012110853985793016
+          ],
+          "losses": 19,
+          "mean_saving_fraction": 0.008781581159530745,
+          "n": 503,
+          "n_changed": 216,
+          "ties": 287,
+          "total_bytes_saved": 278289,
+          "wins": 197
+        },
+        "content_minus_inverted": {
+          "a": "content",
+          "b": "inverted",
+          "interval95_mean_fraction": [
+            0.03271551188703237,
+            0.04373511530101961
+          ],
+          "losses": 60,
+          "mean_saving_fraction": 0.03787894684817714,
+          "n": 503,
+          "n_changed": 503,
+          "ties": 1,
+          "total_bytes_saved": 233633,
+          "wins": 442
+        },
+        "content_minus_oracle": {
+          "a": "content",
+          "b": "oracle",
+          "interval95_mean_fraction": [
+            -0.002242041334652301,
+            -0.0011239665692884967
+          ],
+          "losses": 106,
+          "mean_saving_fraction": -0.0016221017928042469,
+          "n": 503,
+          "n_changed": 106,
+          "ties": 397,
+          "total_bytes_saved": -18223,
+          "wins": 0
+        },
+        "content_minus_runner": {
+          "a": "content",
+          "b": "runner",
+          "interval95_mean_fraction": [
+            0.0030077346767363434,
+            0.004788658202317926
+          ],
+          "losses": 51,
+          "mean_saving_fraction": 0.003907393885847816,
+          "n": 503,
+          "n_changed": 276,
+          "ties": 227,
+          "total_bytes_saved": 82141,
+          "wins": 225
+        },
+        "content_minus_size": {
+          "a": "content",
+          "b": "size",
+          "interval95_mean_fraction": [
+            -0.0010859885631532584,
+            -0.0001242383480359356
+          ],
+          "losses": 70,
+          "mean_saving_fraction": -0.0005730928951286114,
+          "n": 503,
+          "n_changed": 116,
+          "ties": 388,
+          "total_bytes_saved": -10595,
+          "wins": 45
+        },
+        "size_minus_binned": {
+          "a": "size",
+          "b": "binned",
+          "interval95_mean_fraction": [
+            0.0012946840098687425,
+            0.0025669003363219586
+          ],
+          "losses": 11,
+          "mean_saving_fraction": 0.0019088244386937453,
+          "n": 503,
+          "n_changed": 93,
+          "ties": 410,
+          "total_bytes_saved": 72911,
+          "wins": 82
+        },
+        "size_minus_fixed": {
+          "a": "size",
+          "b": "fixed",
+          "interval95_mean_fraction": [
+            0.00689790385923645,
+            0.01266545584437505
+          ],
+          "losses": 33,
+          "mean_saving_fraction": 0.009354674054659357,
+          "n": 503,
+          "n_changed": 278,
+          "ties": 226,
+          "total_bytes_saved": 288884,
+          "wins": 244
+        }
+      },
+      "n_files": 503,
+      "n_groups": 283
+    },
+    "python": {
+      "columns": {
+        "action": {
+          "best_choice_k": 618,
+          "choices": {
+            "bz2": 0,
+            "xz": 0,
+            "zlib": 956
+          },
+          "mean_encoded_fraction": 0.32356806662646204,
+          "n": 956,
+          "total_bytes": 3911893
+        },
+        "always_bz2": {
+          "best_choice_k": 155,
+          "choices": {
+            "bz2": 956,
+            "xz": 0,
+            "zlib": 0
+          },
+          "mean_encoded_fraction": 0.36502740227958524,
+          "n": 956,
+          "total_bytes": 3721417
+        },
+        "always_xz": {
+          "best_choice_k": 188,
+          "choices": {
+            "bz2": 0,
+            "xz": 956,
+            "zlib": 0
+          },
+          "mean_encoded_fraction": 0.39093730960234385,
+          "n": 956,
+          "total_bytes": 3705080
+        },
+        "always_zlib": {
+          "best_choice_k": 618,
+          "choices": {
+            "bz2": 0,
+            "xz": 0,
+            "zlib": 956
+          },
+          "mean_encoded_fraction": 0.32356806662646204,
+          "n": 956,
+          "total_bytes": 3911893
+        },
+        "binned": {
+          "best_choice_k": 652,
+          "choices": {
+            "bz2": 176,
+            "xz": 232,
+            "zlib": 548
+          },
+          "mean_encoded_fraction": 0.3218664859485997,
+          "n": 956,
+          "total_bytes": 3791618
+        },
+        "content": {
+          "best_choice_k": 600,
+          "choices": {
+            "bz2": 157,
+            "xz": 343,
+            "zlib": 456
+          },
+          "mean_encoded_fraction": 0.32218372837331205,
+          "n": 956,
+          "total_bytes": 3675212
+        },
+        "fixed": {
+          "best_choice_k": 618,
+          "choices": {
+            "bz2": 0,
+            "xz": 0,
+            "zlib": 956
+          },
+          "mean_encoded_fraction": 0.32356806662646204,
+          "n": 956,
+          "total_bytes": 3911893
+        },
+        "inverted": {
+          "best_choice_k": 147,
+          "choices": {
+            "bz2": 105,
+            "xz": 410,
+            "zlib": 441
+          },
+          "mean_encoded_fraction": 0.39360706989557337,
+          "n": 956,
+          "total_bytes": 3943665
+        },
+        "oracle": {
+          "best_choice_k": 956,
+          "choices": {
+            "bz2": 154,
+            "xz": 184,
+            "zlib": 618
+          },
+          "mean_encoded_fraction": 0.31995619355502397,
+          "n": 956,
+          "total_bytes": 3630729
+        },
+        "runner": {
+          "best_choice_k": 492,
+          "choices": {
+            "bz2": 8,
+            "xz": 646,
+            "zlib": 302
+          },
+          "mean_encoded_fraction": 0.32485197707373303,
+          "n": 956,
+          "total_bytes": 3680159
+        },
+        "size": {
+          "best_choice_k": 653,
+          "choices": {
+            "bz2": 315,
+            "xz": 120,
+            "zlib": 521
+          },
+          "mean_encoded_fraction": 0.32155665619394674,
+          "n": 956,
+          "total_bytes": 3675892
+        }
+      },
+      "contrasts": {
+        "content_minus_action": {
+          "a": "content",
+          "b": "action",
+          "interval95_mean_fraction": [
+            0.0006633117507931589,
+            0.002198639872699162
+          ],
+          "losses": 206,
+          "mean_saving_fraction": 0.0013843382531500514,
+          "n": 956,
+          "n_changed": 500,
+          "ties": 456,
+          "total_bytes_saved": 236681,
+          "wins": 294
+        },
+        "content_minus_always_zlib": {
+          "a": "content",
+          "b": "always_zlib",
+          "interval95_mean_fraction": [
+            0.0006633117507931589,
+            0.002198639872699162
+          ],
+          "losses": 206,
+          "mean_saving_fraction": 0.0013843382531500514,
+          "n": 956,
+          "n_changed": 500,
+          "ties": 456,
+          "total_bytes_saved": 236681,
+          "wins": 294
+        },
+        "content_minus_binned": {
+          "a": "content",
+          "b": "binned",
+          "interval95_mean_fraction": [
+            -0.0007362092322769241,
+            0.00018300711225805
+          ],
+          "losses": 173,
+          "mean_saving_fraction": -0.00031724242471235965,
+          "n": 956,
+          "n_changed": 296,
+          "ties": 663,
+          "total_bytes_saved": 116406,
+          "wins": 120
+        },
+        "content_minus_fixed": {
+          "a": "content",
+          "b": "fixed",
+          "interval95_mean_fraction": [
+            0.0006633117507931589,
+            0.002198639872699162
+          ],
+          "losses": 206,
+          "mean_saving_fraction": 0.0013843382531500514,
+          "n": 956,
+          "n_changed": 500,
+          "ties": 456,
+          "total_bytes_saved": 236681,
+          "wins": 294
+        },
+        "content_minus_inverted": {
+          "a": "content",
+          "b": "inverted",
+          "interval95_mean_fraction": [
+            0.05218384761782441,
+            0.09530289748958755
+          ],
+          "losses": 191,
+          "mean_saving_fraction": 0.07142334152226129,
+          "n": 956,
+          "n_changed": 956,
+          "ties": 0,
+          "total_bytes_saved": 268453,
+          "wins": 765
+        },
+        "content_minus_oracle": {
+          "a": "content",
+          "b": "oracle",
+          "interval95_mean_fraction": [
+            -0.0025276377413471903,
+            -0.0019289007049132657
+          ],
+          "losses": 356,
+          "mean_saving_fraction": -0.0022275348182880014,
+          "n": 956,
+          "n_changed": 359,
+          "ties": 600,
+          "total_bytes_saved": -44483,
+          "wins": 0
+        },
+        "content_minus_runner": {
+          "a": "content",
+          "b": "runner",
+          "interval95_mean_fraction": [
+            0.001788296853940561,
+            0.0035266032905447754
+          ],
+          "losses": 111,
+          "mean_saving_fraction": 0.0026682487004210166,
+          "n": 956,
+          "n_changed": 313,
+          "ties": 644,
+          "total_bytes_saved": 4947,
+          "wins": 201
+        },
+        "content_minus_size": {
+          "a": "content",
+          "b": "size",
+          "interval95_mean_fraction": [
+            -0.0009091731504676224,
+            -0.00030474957978066515
+          ],
+          "losses": 175,
+          "mean_saving_fraction": -0.0006270721793652101,
+          "n": 956,
+          "n_changed": 294,
+          "ties": 665,
+          "total_bytes_saved": 680,
+          "wins": 116
+        },
+        "size_minus_binned": {
+          "a": "size",
+          "b": "binned",
+          "interval95_mean_fraction": [
+            7.1710028330334045e-06,
+            0.0006631438561849404
+          ],
+          "losses": 70,
+          "mean_saving_fraction": 0.0003098297546528504,
+          "n": 956,
+          "n_changed": 139,
+          "ties": 817,
+          "total_bytes_saved": 115726,
+          "wins": 69
+        },
+        "size_minus_fixed": {
+          "a": "size",
+          "b": "fixed",
+          "interval95_mean_fraction": [
+            0.0013976580035528854,
+            0.002704086410248252
+          ],
+          "losses": 169,
+          "mean_saving_fraction": 0.0020114104325152614,
+          "n": 956,
+          "n_changed": 435,
+          "ties": 521,
+          "total_bytes_saved": 236001,
+          "wins": 266
+        }
+      },
+      "n_files": 956,
+      "n_groups": 486
+    }
+  },
+  "methods": [
+    "zlib",
+    "bz2",
+    "xz"
+  ],
+  "n_rows": 1459,
+  "primary": {
+    "a": "content",
+    "b": "size",
+    "domain": "docs",
+    "interval95_mean_fraction": [
+      -0.0010859885631532584,
+      -0.0001242383480359356
+    ],
+    "losses": 70,
+    "mean_saving_fraction": -0.0005730928951286114,
+    "n": 503,
+    "n_changed": 116,
+    "ties": 388,
+    "total_bytes_saved": -10595,
+    "wins": 45
+  }
+}
