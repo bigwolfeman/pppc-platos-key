@@ -1,0 +1,536 @@
+{
+  "cpython/docs": {
+    "arms": {
+      "global": {
+        "best_mean": 414.953125,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.671875,
+        "bytes_better_draws": 64,
+        "fraction": 0.35144809061561455,
+        "masks": 64,
+        "mean_saving": 0.011008372669120975,
+        "range": [
+          0.009930217124762664,
+          0.01125002718785778
+        ],
+        "total_saved_mean": 102561.265625
+      },
+      "original": {
+        "best_mean": 105.0,
+        "better_draws": 0,
+        "bins_with_both_mean": 0.0,
+        "bytes_better_draws": 0,
+        "fraction": 0.3624564632847355,
+        "masks": 1,
+        "mean_saving": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "total_saved_mean": 0.0
+      },
+      "swap1": {
+        "best_mean": 128.6875,
+        "better_draws": 64,
+        "bins_with_both_mean": 2.0,
+        "bytes_better_draws": 64,
+        "fraction": 0.3602350560670078,
+        "masks": 64,
+        "mean_saving": 0.002221407217727762,
+        "range": [
+          0.0004082382852316768,
+          0.009584934009776114
+        ],
+        "total_saved_mean": 3242.0
+      },
+      "swap16": {
+        "best_mean": 350.171875,
+        "better_draws": 64,
+        "bins_with_both_mean": 8.65625,
+        "bytes_better_draws": 64,
+        "fraction": 0.35266840578894054,
+        "masks": 64,
+        "mean_saving": 0.009788057495795026,
+        "range": [
+          0.00900208114421397,
+          0.010707776891415055
+        ],
+        "total_saved_mean": 76479.875
+      },
+      "swap4": {
+        "best_mean": 215.828125,
+        "better_draws": 64,
+        "bins_with_both_mean": 5.046875,
+        "bytes_better_draws": 64,
+        "fraction": 0.35568152679106696,
+        "masks": 64,
+        "mean_saving": 0.006774936493668567,
+        "range": [
+          0.00174077062419703,
+          0.009656915531234822
+        ],
+        "total_saved_mean": 26687.1875
+      },
+      "swap64": {
+        "best_mean": 396.5,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.140625,
+        "bytes_better_draws": 64,
+        "fraction": 0.3517296639374543,
+        "masks": 64,
+        "mean_saving": 0.010726799347281178,
+        "range": [
+          0.009656915531234822,
+          0.011224084711050297
+        ],
+        "total_saved_mean": 98517.484375
+      }
+    },
+    "n": 503
+  },
+  "cpython/python": {
+    "arms": {
+      "global": {
+        "best_mean": 658.28125,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.671875,
+        "bytes_better_draws": 64,
+        "fraction": 0.3217201898146218,
+        "masks": 64,
+        "mean_saving": 0.006570870478958746,
+        "range": [
+          0.0059922522852049465,
+          0.006948795981756184
+        ],
+        "total_saved_mean": 10140.078125
+      },
+      "original": {
+        "best_mean": 416.0,
+        "better_draws": 0,
+        "bins_with_both_mean": 0.0,
+        "bytes_better_draws": 0,
+        "fraction": 0.32829106029358057,
+        "masks": 1,
+        "mean_saving": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "total_saved_mean": 0.0
+      },
+      "swap1": {
+        "best_mean": 466.65625,
+        "better_draws": 64,
+        "bins_with_both_mean": 2.0,
+        "bytes_better_draws": 64,
+        "fraction": 0.3258628602213026,
+        "masks": 64,
+        "mean_saving": 0.002428200072277951,
+        "range": [
+          0.0005961416593179281,
+          0.007073285765359039
+        ],
+        "total_saved_mean": 4508.609375
+      },
+      "swap16": {
+        "best_mean": 666.59375,
+        "better_draws": 64,
+        "bins_with_both_mean": 8.65625,
+        "bytes_better_draws": 64,
+        "fraction": 0.3212197457705309,
+        "masks": 64,
+        "mean_saving": 0.007071314523049704,
+        "range": [
+          0.006854956851639782,
+          0.0072936584121973125
+        ],
+        "total_saved_mean": 20421.625
+      },
+      "swap4": {
+        "best_mean": 586.203125,
+        "better_draws": 64,
+        "bins_with_both_mean": 5.046875,
+        "bytes_better_draws": 64,
+        "fraction": 0.32235471865576765,
+        "masks": 64,
+        "mean_saving": 0.005936341637812945,
+        "range": [
+          0.0020915140033612167,
+          0.00730973224783793
+        ],
+        "total_saved_mean": 14707.671875
+      },
+      "swap64": {
+        "best_mean": 658.84375,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.140625,
+        "bytes_better_draws": 64,
+        "fraction": 0.32145342875079363,
+        "masks": 64,
+        "mean_saving": 0.006837631542786939,
+        "range": [
+          0.006215714891116275,
+          0.007070609846562881
+        ],
+        "total_saved_mean": 13763.5
+      }
+    },
+    "n": 956
+  },
+  "django/docs": {
+    "arms": {
+      "global": {
+        "best_mean": 534.796875,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.671875,
+        "bytes_better_draws": 64,
+        "fraction": 0.43438021788402137,
+        "masks": 64,
+        "mean_saving": 0.012142544258808907,
+        "range": [
+          0.011672268050273438,
+          0.012512288527475823
+        ],
+        "total_saved_mean": 62330.921875
+      },
+      "original": {
+        "best_mean": 251.0,
+        "better_draws": 0,
+        "bins_with_both_mean": 0.0,
+        "bytes_better_draws": 0,
+        "fraction": 0.44652276214283027,
+        "masks": 1,
+        "mean_saving": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "total_saved_mean": 0.0
+      },
+      "swap1": {
+        "best_mean": 296.859375,
+        "better_draws": 64,
+        "bins_with_both_mean": 2.0,
+        "bytes_better_draws": 64,
+        "fraction": 0.4425087072221492,
+        "masks": 64,
+        "mean_saving": 0.004014054920681066,
+        "range": [
+          0.0013836421561986278,
+          0.011176885104409062
+        ],
+        "total_saved_mean": 4987.328125
+      },
+      "swap16": {
+        "best_mean": 484.4375,
+        "better_draws": 64,
+        "bins_with_both_mean": 8.65625,
+        "bytes_better_draws": 64,
+        "fraction": 0.43525447311996296,
+        "masks": 64,
+        "mean_saving": 0.011268289022867303,
+        "range": [
+          0.010782323218366141,
+          0.011793348768011358
+        ],
+        "total_saved_mean": 44707.1875
+      },
+      "swap4": {
+        "best_mean": 396.0625,
+        "better_draws": 64,
+        "bins_with_both_mean": 5.046875,
+        "bytes_better_draws": 64,
+        "fraction": 0.43728416742535925,
+        "masks": 64,
+        "mean_saving": 0.009238594717471009,
+        "range": [
+          0.00370428771056297,
+          0.011249176206944655
+        ],
+        "total_saved_mean": 18931.765625
+      },
+      "swap64": {
+        "best_mean": 518.5625,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.140625,
+        "bytes_better_draws": 64,
+        "fraction": 0.4346458237539104,
+        "masks": 64,
+        "mean_saving": 0.01187693838891983,
+        "range": [
+          0.011249176206944655,
+          0.012512288527475823
+        ],
+        "total_saved_mean": 59087.828125
+      }
+    },
+    "n": 604
+  },
+  "django/python": {
+    "arms": {
+      "global": {
+        "best_mean": 630.109375,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.671875,
+        "bytes_better_draws": 64,
+        "fraction": 0.366112355711225,
+        "masks": 64,
+        "mean_saving": 0.012318603785450452,
+        "range": [
+          0.012088098572377748,
+          0.012516062954192997
+        ],
+        "total_saved_mean": 51506.796875
+      },
+      "original": {
+        "best_mean": 266.0,
+        "better_draws": 0,
+        "bins_with_both_mean": 0.0,
+        "bytes_better_draws": 0,
+        "fraction": 0.3784309594966755,
+        "masks": 1,
+        "mean_saving": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "total_saved_mean": 0.0
+      },
+      "swap1": {
+        "best_mean": 343.390625,
+        "better_draws": 64,
+        "bins_with_both_mean": 2.0,
+        "bytes_better_draws": 64,
+        "fraction": 0.3736215836316513,
+        "masks": 64,
+        "mean_saving": 0.004809375865024225,
+        "range": [
+          0.0012982697537740062,
+          0.011990878552978035
+        ],
+        "total_saved_mean": 6926.9375
+      },
+      "swap16": {
+        "best_mean": 600.171875,
+        "better_draws": 64,
+        "bins_with_both_mean": 8.65625,
+        "bytes_better_draws": 64,
+        "fraction": 0.3664603792088887,
+        "masks": 64,
+        "mean_saving": 0.011970580287786775,
+        "range": [
+          0.011641123624415994,
+          0.012138614846494089
+        ],
+        "total_saved_mean": 45170.03125
+      },
+      "swap4": {
+        "best_mean": 480.015625,
+        "better_draws": 64,
+        "bins_with_both_mean": 5.046875,
+        "bytes_better_draws": 64,
+        "fraction": 0.3685000670805712,
+        "masks": 64,
+        "mean_saving": 0.00993089241610429,
+        "range": [
+          0.004740330347279387,
+          0.011991296323254519
+        ],
+        "total_saved_mean": 24067.9375
+      },
+      "swap64": {
+        "best_mean": 615.8125,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.140625,
+        "bytes_better_draws": 64,
+        "fraction": 0.3662493181556149,
+        "masks": 64,
+        "mean_saving": 0.012181641341060635,
+        "range": [
+          0.011991296323254519,
+          0.012516062954192997
+        ],
+        "total_saved_mean": 49819.109375
+      }
+    },
+    "n": 725
+  },
+  "go/source": {
+    "arms": {
+      "global": {
+        "best_mean": 2005.984375,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.671875,
+        "bytes_better_draws": 64,
+        "fraction": 0.4416971060947422,
+        "masks": 64,
+        "mean_saving": 0.008278800358892023,
+        "range": [
+          0.007939559305647492,
+          0.008511056004800233
+        ],
+        "total_saved_mean": 37490.53125
+      },
+      "original": {
+        "best_mean": 1228.0,
+        "better_draws": 0,
+        "bins_with_both_mean": 0.0,
+        "bytes_better_draws": 0,
+        "fraction": 0.4499759064536342,
+        "masks": 1,
+        "mean_saving": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "total_saved_mean": 0.0
+      },
+      "swap1": {
+        "best_mean": 1412.21875,
+        "better_draws": 64,
+        "bins_with_both_mean": 2.0,
+        "bytes_better_draws": 64,
+        "fraction": 0.4463850052422649,
+        "masks": 64,
+        "mean_saving": 0.0035909012113693782,
+        "range": [
+          0.0006400115998294043,
+          0.008410236396387716
+        ],
+        "total_saved_mean": 16194.0
+      },
+      "swap16": {
+        "best_mean": 1974.046875,
+        "better_draws": 64,
+        "bins_with_both_mean": 8.65625,
+        "bytes_better_draws": 64,
+        "fraction": 0.44155859080684345,
+        "masks": 64,
+        "mean_saving": 0.008417315646790765,
+        "range": [
+          0.008388592501319625,
+          0.008511863819501198
+        ],
+        "total_saved_mean": 34858.40625
+      },
+      "swap4": {
+        "best_mean": 1768.796875,
+        "better_draws": 64,
+        "bins_with_both_mean": 5.046875,
+        "bytes_better_draws": 64,
+        "fraction": 0.44240896606640034,
+        "masks": 64,
+        "mean_saving": 0.007566940387233918,
+        "range": [
+          0.0034445483023834433,
+          0.008518198882385197
+        ],
+        "total_saved_mean": 43203.921875
+      },
+      "swap64": {
+        "best_mean": 2009.703125,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.140625,
+        "bytes_better_draws": 64,
+        "fraction": 0.4415379090958518,
+        "masks": 64,
+        "mean_saving": 0.008437997357782431,
+        "range": [
+          0.008021141767511897,
+          0.008525375542025648
+        ],
+        "total_saved_mean": 40467.84375
+      }
+    },
+    "n": 2414
+  },
+  "go/tests": {
+    "arms": {
+      "global": {
+        "best_mean": 851.5,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.671875,
+        "bytes_better_draws": 0,
+        "fraction": 0.3917485435447877,
+        "masks": 64,
+        "mean_saving": 0.00905174697865431,
+        "range": [
+          0.00781402655690805,
+          0.01005484166185272
+        ],
+        "total_saved_mean": -36949.296875
+      },
+      "original": {
+        "best_mean": 545.0,
+        "better_draws": 0,
+        "bins_with_both_mean": 0.0,
+        "bytes_better_draws": 0,
+        "fraction": 0.400800290523442,
+        "masks": 1,
+        "mean_saving": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "total_saved_mean": 0.0
+      },
+      "swap1": {
+        "best_mean": 655.546875,
+        "better_draws": 64,
+        "bins_with_both_mean": 2.0,
+        "bytes_better_draws": 64,
+        "fraction": 0.39624754677501156,
+        "masks": 64,
+        "mean_saving": 0.004552743748430464,
+        "range": [
+          0.0009456306690575067,
+          0.01038584736629139
+        ],
+        "total_saved_mean": 9479.984375
+      },
+      "swap16": {
+        "best_mean": 929.453125,
+        "better_draws": 64,
+        "bins_with_both_mean": 8.65625,
+        "bytes_better_draws": 4,
+        "fraction": 0.3904672601801153,
+        "masks": 64,
+        "mean_saving": 0.010333030343326728,
+        "range": [
+          0.009992118249356585,
+          0.01107247940163436
+        ],
+        "total_saved_mean": -7314.5
+      },
+      "swap4": {
+        "best_mean": 886.53125,
+        "better_draws": 64,
+        "bins_with_both_mean": 5.046875,
+        "bytes_better_draws": 59,
+        "fraction": 0.39075379593420545,
+        "masks": 64,
+        "mean_saving": 0.010046494589236527,
+        "range": [
+          0.004152177399749601,
+          0.011272010272840416
+        ],
+        "total_saved_mean": 20617.515625
+      },
+      "swap64": {
+        "best_mean": 884.21875,
+        "better_draws": 64,
+        "bins_with_both_mean": 11.140625,
+        "bytes_better_draws": 0,
+        "fraction": 0.3910361708908755,
+        "masks": 64,
+        "mean_saving": 0.009764119632566494,
+        "range": [
+          0.008021468813765364,
+          0.01033533467714881
+        ],
+        "total_saved_mean": -26463.359375
+      }
+    },
+    "n": 1133
+  }
+}
