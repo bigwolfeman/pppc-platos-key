@@ -1,0 +1,50 @@
+{
+ "splits": {
+  "dev_in": {
+   "role_seed": 70000000,
+   "quads": 800
+  },
+  "dev_fresh": {
+   "role_seed": 70100000,
+   "quads": 800
+  },
+  "smoke_practice": {
+   "role_seed": 71000000,
+   "quads": 200
+  },
+  "smoke_fresh": {
+   "role_seed": 71100000,
+   "quads": 300
+  },
+  "smoke_in": {
+   "role_seed": 71200000,
+   "quads": 300
+  },
+  "practice": {
+   "role_seed": 72000000,
+   "quads": 2000
+  },
+  "test_in": {
+   "role_seed": 73000000,
+   "quads": 3000
+  },
+  "test_fresh": {
+   "role_seed": 74000000,
+   "quads": 6000
+  }
+ },
+ "families": {
+  "practice": [
+   "cpu",
+   "mem",
+   "io",
+   "balanced"
+  ],
+  "fresh": [
+   "cpu_mem",
+   "mem_io",
+   "cpu_io",
+   "pipeline"
+  ]
+ }
+}
