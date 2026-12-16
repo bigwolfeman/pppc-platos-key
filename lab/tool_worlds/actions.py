@@ -1,4 +1,4 @@
-"""Six real encodings of one file and exact decoder-side resource accounting.
+"""Six real encodings of one file and decoder-side resource estimates.
 
 Pseudocode:
     encode(data, a) = byte(a) + CODEC_a(data)
@@ -11,7 +11,7 @@ Pseudocode:
     decode_cost(blob) = (decoded digest, peak decoder memory in KiB)
         store: 0 KiB
         zlib, xz: tracemalloc peak while a streaming decoder with 256 byte output steps runs; the C
-                  libraries allocate through PyMem_RawMalloc, so tracemalloc sees every state byte
+                  library allocations visible to tracemalloc are counted; this is not measured total RSS
         bz2: the bzip2(1) manual formula 100000 + 4 * 100000 * level read from the stream header
              (the Python bz2 module does not use the traced allocator)
     world cost = shipped bytes + price * memory KiB         # no clock is used anywhere
