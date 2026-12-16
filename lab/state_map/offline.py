@@ -60,7 +60,7 @@ def teacher(out, archive, tiny):
         and m["bank"] == info["bank"],
         "prior bank",
     )
-    f, feat = source.inputs(archive / "trial", info, "practice", src, m)
+    f, feat = source.inputs(archive / "trial", src, m, info, "practice")
     x = np.vstack(feat["qwen"])
     y = typed(f)
     require(x.shape == (4096, 4096) and y.shape == (4096, 17), "source")
@@ -233,7 +233,7 @@ def main(cfg):
             result = grade(basepath, out, info, past, small)
         else:
             w = load(root / ("smoke" if tiny else "trial") / "teacher/map.npz", old["result"]["hash"])
-            forks, features = source.inputs(basepath, info, "practice" if stage == "fit" else "audit", src, meta)
+            forks, features = source.inputs(basepath, src, meta, info, "practice" if stage == "fit" else "audit")
             x = design(forks, features["qwen"], w)
             if stage == "fit":
                 result = fit(basepath, out, info, forks, x, small)
