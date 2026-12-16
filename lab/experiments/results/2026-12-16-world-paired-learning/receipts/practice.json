@@ -1,0 +1,122 @@
+{
+  "config": {
+    "bootstrap_draws": 10000,
+    "calibration_families": 150,
+    "candidates": [
+      {
+        "head": 1,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich ROI continuation"
+      },
+      {
+        "head": 0,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich net-rate continuation"
+      }
+    ],
+    "design_file": "lab/world_pairs/design.json",
+    "min_reversal_rate": 0.1,
+    "mode": "trial",
+    "pairs_per_family": 4,
+    "practice_pool": 48,
+    "practice_sizes": [
+      6,
+      12,
+      24,
+      48
+    ],
+    "primary_size": 24,
+    "root": "/home/austindewolfe/work/marathon-ZYvY/farm/ignored/world_pairs",
+    "seal": false,
+    "smoke": {
+      "pairs_per_family": 2,
+      "practice_pool": 6,
+      "practice_sizes": [
+        3,
+        6
+      ],
+      "primary_size": 6,
+      "streams": 2,
+      "test_large": 2,
+      "test_official": 2,
+      "test_synthetic": 4
+    },
+    "stage": "practice",
+    "streams": 32,
+    "test_large": 12,
+    "test_official": 16,
+    "test_synthetic": 40,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "practice_0.json": "c347f79081864c86f7ce05455c6fd37f934386f9e23957f3676d4e485b1c0539",
+    "practice_1.json": "98673c9624f3d18689f1c594e402b81ec4533b8848e62d03f54ff5de3511ee0f",
+    "practice_10.json": "259b017f7101d6b07e8eb102e08e001122bfd7d9cf6632c79dcaf4a304c41e66",
+    "practice_11.json": "b8ed37b498d1e343cc919b10756444bb74453fc6e3043962fe3cfee1779e7c07",
+    "practice_12.json": "deb244f33a48b6ee30283b2cd5facc4c47615aa7832e427690a342c5520d8aa9",
+    "practice_13.json": "26ac861c8cd8be5c1530618bf84d1ad2531eecb91bd84f4ea03f5e8d372bddfd",
+    "practice_14.json": "c644b5cbe3b9de9d984250380e0eff3cebb1af9f0fdc0d7904e33a4c98fdc667",
+    "practice_15.json": "d23379eaea080193f75bd0987e08e0e8ffbf510521b4abede673a4edd86f6809",
+    "practice_16.json": "f7ac05aa24c8f88ac0e381c5b1c35036f8577b2d7e8345229552ac4dc69c22cb",
+    "practice_17.json": "064e1b2290d51dbabe2379533376fe47a665e2df91d4f56dad181a20b044aea7",
+    "practice_18.json": "a823f6e65c22bc1c235bb6985e04e011a483092722c529bab3626e238b077ae4",
+    "practice_19.json": "7e778607912cfef9ec67369ec58f0fce413226e2755e47dbfb58af56a13eaeaa",
+    "practice_2.json": "13194a4f2fc643d267d24da367ab71407d5320bfcb5653c74ccf5709177341c6",
+    "practice_20.json": "0f6f38588f18a9499d05741a50436626c11a1ac4bdba1aeed46522748f362d1d",
+    "practice_21.json": "e11f31bda438f17924dc06fa881515ca08e77c6fd6971d2b3d521fe7649685d3",
+    "practice_22.json": "ce5f3636c705f2530795bf82d48c21ff0a58a6e43896134a040d11702c4af3cf",
+    "practice_23.json": "d9dd7547a173f86a2072bb269e954fa06362ee51922310da180ec974613a145e",
+    "practice_24.json": "1f2fb1b5890b67469813d4c65277deb8d2d052081d9e5444f2fae5d0b9d4bf15",
+    "practice_25.json": "e8b8fcea6f9e0a865b01a8ca256d2cebc4ec6cb1437869a6b5fdc448eae9674c",
+    "practice_26.json": "707abc5011fe73dd89aac4758cc1ffda1a76ebb73ebece3927bad71dabf2ca11",
+    "practice_27.json": "2268ccd9e500856ed8243edca142a494bbff8b53573f4e615f189e0af38fa37b",
+    "practice_28.json": "e5628a73a2beee74e15e688738f8f8111130dafe87cfc3f276aba31211e077fb",
+    "practice_29.json": "17d55de0d0005fd86fce8f7573fe11982a0215456b0737110a44071c387c910f",
+    "practice_3.json": "23be57755707e650a6d7329bdbc1710a8d6ce6654e9cbe5dd320fa7f785d795c",
+    "practice_30.json": "a2fc22ed8f2d48f5b7b17030ac9648157a9817d6a4a0972af961df80b08c9cd7",
+    "practice_31.json": "b4f0bcb0f77b11b573111f25a1d73ddac24d2d3a6f85a793ff715065fb3f1c1e",
+    "practice_4.json": "2026bbc3608b194ab5794e689a3a270b6c9059449f79bbb6be9606881c49c645",
+    "practice_5.json": "11d1c207a777d8ea575f745a803d86f01298d1e85dc83deb68526c70aa3db835",
+    "practice_6.json": "c2fff99dc41742644d62ef40ad04f3f3b21a63cb882bde125958df79f267e52d",
+    "practice_7.json": "6ee589d263388d40f162dd153772ac692d9b882ef701a5ac39e297181199695a",
+    "practice_8.json": "6c4b7c3e4b9d5f454f3646263249d02a4904fe69c087a3e5654876a996b17f90",
+    "practice_9.json": "c0455fb48033d74177b205fe96b3cf89faa406f99c694204542538ca7b4c8647",
+    "readers.json": "d442c34c530c2a9b959e009ce7de7d3030703b9eff95c9f3e10ee1fe6c8c7a1a"
+  },
+  "git": "fa9a66ce928e736012caf664102827776a3038a9",
+  "passed": true,
+  "previous": "e6bf50f8a84be863aefc858c7fde3c0d94d42b99b35fde9e136f45b504cf0bb3",
+  "result": {
+    "plays": 9216,
+    "readers": "4e64ac82850c452c3bd643af1fbfe8fcab1d1f9a533a09f83b611aecf3967433"
+  },
+  "seconds": 68.48598756594583
+}
