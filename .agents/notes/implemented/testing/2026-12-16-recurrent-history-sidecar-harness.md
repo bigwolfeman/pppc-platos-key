@@ -4,7 +4,7 @@ Status: implemented
 
 ## Problem
 
-The owner's paper (arXiv 2612.21961) contrasts trained and random hidden connectivity in low-rank recurrent networks. We needed one CPU test of that contrast on the Farm middle-fork choice, with active controls that separate a better nonlinear map from a benefit of history.
+The paper shared by the owner (arXiv 2612.21961) contrasts trained and random hidden connectivity in low-rank recurrent networks. We needed one CPU test of that contrast on the Farm middle-fork choice, with active controls that separate a better nonlinear map from a benefit of history.
 
 ## Decision
 

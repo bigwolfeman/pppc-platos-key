@@ -1,6 +1,6 @@
 # Recurrent history sidecar protocol
 
-[Precommitment](../experiments/planned/2026-12-16-recurrent-history-sidecar.md). CPU only, single thread, no W&B (waived), Hydra config `configs/latent_dynamics.yaml`.
+[Precommitment](../experiments/refuted/2026-12-16-recurrent-history-sidecar.md). CPU only, single thread, no W&B (waived), Hydra config `configs/latent_dynamics.yaml`.
 
 Frozen prior: the head-1 return-rate routine picks the anchor at the middle fork (`lab.farm_voice.actor.build(v, False)`). The sidecar scores the options at that fork from public fields only. It sees the 17 engine features of the candidate row and the chosen-action rows of earlier head-1 decisions (`lab.farm_search.engine.rollout(v, 1)`, indices below `f['ix']`). It sees no later outcome and no oracle.
 

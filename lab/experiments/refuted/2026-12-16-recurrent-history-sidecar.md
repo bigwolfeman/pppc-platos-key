@@ -5,14 +5,14 @@ Status: refuted
 Date proposed: 2026-12-16
 Date run: 2026-12-16
 Algorithm: none — finite gradient training of a tiny rank-2 recurrent network ([protocol](../../latent_dynamics/PROTOCOL.md))
-Owner: agent session be357bac (subagent of e78a556d)
+Owner: PPPC home · independent CPU trial
 Artifacts: [results/2026-12-16-recurrent-history-sidecar](../results/2026-12-16-recurrent-history-sidecar/)
 
 ## Question
 
 Does a rank-2 recurrent network that learns its own hidden connectivity score the middle Farm intervention better than the same network with random frozen hidden weights and only a trained readout, and is any gain due to the *history* of earlier planting decisions or only to a better nonlinear mapping of the current row?
 
-The idea is taken from the owner's paper "How learning shapes connectivity in low-rank recurrent neural networks" (arXiv 2612.21961): rank-R connectivity J = m nᵀ / N, trainable inputs u, factors m, n and readout v, compared against the random prior. This run is not a reproduction. It is finite-sample gradient training, not Bayesian equilibrium, and it makes no phase-transition claim.
+The idea is taken from the paper shared by the owner "How learning shapes connectivity in low-rank recurrent neural networks" (arXiv 2612.21961): rank-R connectivity J = m nᵀ / N, trainable inputs u, factors m, n and readout v, compared against the random prior. This run is not a reproduction. It is finite-sample gradient training, not Bayesian equilibrium, and it makes no phase-transition claim.
 
 ## Hypothesis
 
@@ -106,4 +106,4 @@ Internal learning in this sidecar buys a better nonlinear map of the current row
 ## Related
 
 - [Close calls versus committees](2026-12-16-close-calls-versus-committees.md), `lab/committee`, `lab/farm_voice/actor.py`
-- arXiv 2612.21961
+- [Schutzeichel et al., arXiv:2612.21961](https://arxiv.org/abs/2612.21961)

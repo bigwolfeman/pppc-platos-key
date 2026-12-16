@@ -1,0 +1,378 @@
+{
+  "hard": {
+    "arms": {
+      "input_readout": {
+        "gain": 606.1197916666666,
+        "profit_mean": 2657.2916666666665,
+        "reference_by_seed": [
+          46,
+          39,
+          46
+        ],
+        "relative_score": 0.7877295667359241
+      },
+      "input_readout_reset": {
+        "gain": 550.9830729166666,
+        "profit_mean": 2602.1549479166665,
+        "reference_by_seed": [
+          28,
+          33,
+          47
+        ],
+        "relative_score": 0.7741598881569757
+      },
+      "memoryless_mlp": {
+        "gain": 679.9088541666666,
+        "profit_mean": 2731.0807291666665,
+        "reference_by_seed": [
+          44,
+          47,
+          47
+        ],
+        "relative_score": 0.8098923007142943
+      },
+      "random_hidden": {
+        "gain": 622.0963541666666,
+        "profit_mean": 2673.2682291666665,
+        "reference_by_seed": [
+          43,
+          41,
+          49
+        ],
+        "relative_score": 0.7915425591624242
+      },
+      "random_hidden_reset": {
+        "gain": 612.4153645833334,
+        "profit_mean": 2663.5872395833335,
+        "reference_by_seed": [
+          27,
+          47,
+          45
+        ],
+        "relative_score": 0.7896963350841655
+      },
+      "recurrent_readout": {
+        "gain": 636.1653645833334,
+        "profit_mean": 2687.3372395833335,
+        "reference_by_seed": [
+          40,
+          47,
+          45
+        ],
+        "relative_score": 0.7955280941384458
+      },
+      "recurrent_readout_reset": {
+        "gain": 590.8854166666666,
+        "profit_mean": 2642.0572916666665,
+        "reference_by_seed": [
+          25,
+          47,
+          45
+        ],
+        "relative_score": 0.783715892100535
+      },
+      "trained_hidden": {
+        "gain": 575.33203125,
+        "profit_mean": 2626.50390625,
+        "reference_by_seed": [
+          42,
+          39,
+          45
+        ],
+        "relative_score": 0.7798531994747201
+      },
+      "trained_hidden_reset": {
+        "gain": 545.4231770833334,
+        "profit_mean": 2596.5950520833335,
+        "reference_by_seed": [
+          25,
+          24,
+          43
+        ],
+        "relative_score": 0.7724882452179657
+      }
+    },
+    "empty_history": 0,
+    "n": 256,
+    "versus": {
+      "input_readout": {
+        "better": 7,
+        "ci": [
+          -39.97412109374999,
+          -21.73795572916667
+        ],
+        "difference": -30.787760416666664,
+        "tied": 173,
+        "worse": 76
+      },
+      "input_readout_reset": {
+        "better": 151,
+        "ci": [
+          2.662760416666669,
+          46.368489583333314
+        ],
+        "difference": 24.348958333333336,
+        "tied": 40,
+        "worse": 65
+      },
+      "memoryless_mlp": {
+        "better": 10,
+        "ci": [
+          -119.32958984375001,
+          -90.26025390625
+        ],
+        "difference": -104.57682291666666,
+        "tied": 77,
+        "worse": 169
+      },
+      "random_hidden": {
+        "better": 13,
+        "ci": [
+          -56.32210286458333,
+          -36.926595052083336
+        ],
+        "difference": -46.76432291666667,
+        "tied": 93,
+        "worse": 150
+      },
+      "random_hidden_reset": {
+        "better": 29,
+        "ci": [
+          -53.21012369791667,
+          -20.82666015625
+        ],
+        "difference": -37.083333333333336,
+        "tied": 64,
+        "worse": 163
+      },
+      "recurrent_readout": {
+        "better": 15,
+        "ci": [
+          -71.88818359375001,
+          -49.83056640625
+        ],
+        "difference": -60.83333333333333,
+        "tied": 90,
+        "worse": 151
+      },
+      "recurrent_readout_reset": {
+        "better": 44,
+        "ci": [
+          -30.416829427083336,
+          -0.20182291666666916
+        ],
+        "difference": -15.553385416666668,
+        "tied": 71,
+        "worse": 141
+      },
+      "trained_hidden": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "tied": 256,
+        "worse": 0
+      },
+      "trained_hidden_reset": {
+        "better": 61,
+        "ci": [
+          4.361165364583332,
+          56.764811197916664
+        ],
+        "difference": 29.908854166666664,
+        "tied": 139,
+        "worse": 56
+      }
+    }
+  },
+  "standard": {
+    "arms": {
+      "input_readout": {
+        "gain": 249.03645833333334,
+        "profit_mean": 1107.5520833333333,
+        "reference_by_seed": [
+          83,
+          85,
+          75
+        ],
+        "relative_score": 1.011587278575495
+      },
+      "input_readout_reset": {
+        "gain": 217.95572916666666,
+        "profit_mean": 1076.4713541666667,
+        "reference_by_seed": [
+          61,
+          58,
+          75
+        ],
+        "relative_score": 0.9818410498045206
+      },
+      "memoryless_mlp": {
+        "gain": 251.875,
+        "profit_mean": 1110.390625,
+        "reference_by_seed": [
+          83,
+          83,
+          85
+        ],
+        "relative_score": 1.0139170911534803
+      },
+      "random_hidden": {
+        "gain": 238.203125,
+        "profit_mean": 1096.71875,
+        "reference_by_seed": [
+          73,
+          72,
+          79
+        ],
+        "relative_score": 1.0022857358743937
+      },
+      "random_hidden_reset": {
+        "gain": 229.90885416666666,
+        "profit_mean": 1088.4244791666667,
+        "reference_by_seed": [
+          71,
+          72,
+          80
+        ],
+        "relative_score": 0.9937004527125927
+      },
+      "recurrent_readout": {
+        "gain": 239.53125,
+        "profit_mean": 1098.046875,
+        "reference_by_seed": [
+          78,
+          71,
+          78
+        ],
+        "relative_score": 1.0027454738587824
+      },
+      "recurrent_readout_reset": {
+        "gain": 218.30729166666666,
+        "profit_mean": 1076.8229166666667,
+        "reference_by_seed": [
+          57,
+          68,
+          79
+        ],
+        "relative_score": 0.982759801371409
+      },
+      "trained_hidden": {
+        "gain": 249.140625,
+        "profit_mean": 1107.65625,
+        "reference_by_seed": [
+          83,
+          85,
+          76
+        ],
+        "relative_score": 1.0117668762766445
+      },
+      "trained_hidden_reset": {
+        "gain": 213.93229166666666,
+        "profit_mean": 1072.4479166666667,
+        "reference_by_seed": [
+          69,
+          52,
+          72
+        ],
+        "relative_score": 0.9796838902592034
+      }
+    },
+    "empty_history": 0,
+    "n": 128,
+    "versus": {
+      "input_readout": {
+        "better": 1,
+        "ci": [
+          0.0,
+          0.3125
+        ],
+        "difference": 0.10416666666666667,
+        "tied": 127,
+        "worse": 0
+      },
+      "input_readout_reset": {
+        "better": 70,
+        "ci": [
+          22.721354166666664,
+          39.83138020833333
+        ],
+        "difference": 31.184895833333332,
+        "tied": 47,
+        "worse": 11
+      },
+      "memoryless_mlp": {
+        "better": 5,
+        "ci": [
+          -4.8046875,
+          -0.6770833333333333
+        ],
+        "difference": -2.734375,
+        "tied": 104,
+        "worse": 19
+      },
+      "random_hidden": {
+        "better": 27,
+        "ci": [
+          1.5625000000000002,
+          21.171875
+        ],
+        "difference": 10.9375,
+        "tied": 90,
+        "worse": 11
+      },
+      "random_hidden_reset": {
+        "better": 53,
+        "ci": [
+          11.197916666666666,
+          28.04720052083333
+        ],
+        "difference": 19.231770833333332,
+        "tied": 65,
+        "worse": 10
+      },
+      "recurrent_readout": {
+        "better": 33,
+        "ci": [
+          2.5000000000000004,
+          16.953776041666657
+        ],
+        "difference": 9.609375,
+        "tied": 84,
+        "worse": 11
+      },
+      "recurrent_readout_reset": {
+        "better": 72,
+        "ci": [
+          23.255208333333332,
+          38.95833333333333
+        ],
+        "difference": 30.833333333333336,
+        "tied": 46,
+        "worse": 10
+      },
+      "trained_hidden": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "tied": 128,
+        "worse": 0
+      },
+      "trained_hidden_reset": {
+        "better": 63,
+        "ci": [
+          25.2734375,
+          45.65104166666666
+        ],
+        "difference": 35.20833333333333,
+        "tied": 54,
+        "worse": 11
+      }
+    }
+  }
+}
