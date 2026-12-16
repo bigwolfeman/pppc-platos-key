@@ -100,6 +100,7 @@ def run_learner(name, stream, cost, cfg, tmp, rng):
         chosen = [batch[i] for i in idx]
         costs = [cost[job_id(j)] for j in chosen]
         log["verif_ticks"] += sum(c[1 - decisions[i]]["ticks"] for i, c in zip(idx, costs))
+        log.setdefault("verified_ids", []).extend(job_id(j) for j in chosen)
         log["verified"] += len(idx)
         if name == "watch_shuffled":  # labels attached to the wrong jobs, verifier bypassed in this control only
             costs = costs[1:] + costs[:1]
@@ -193,6 +194,7 @@ def evaluate_stream(stream, cost, cfg, tmp):
                 served_ticks=lg["served_ticks"],
                 verif_ticks=lg["verif_ticks"],
                 verified=lg["verified"],
+                verified_ids=lg["verified_ids"],
                 promotions=lg["status"]["promotions"],
                 rejected=lg["status"]["rejected"],
                 snapshot_bytes=(lg["store"].root / "readers" / (lg["status"]["active"] + ".json")).stat().st_size

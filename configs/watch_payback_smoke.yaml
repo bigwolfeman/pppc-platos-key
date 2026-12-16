@@ -1,0 +1,21 @@
+mode: smoke
+seed_base: 20261223
+reserve:
+  - {seed: 20261218, streams: 3, practice: 12, test: 3}
+  - {seed: 20261216, streams: 48, practice: 20, test: 12}
+streams: 2
+practice_per_family: 10
+test_per_family: 4
+batch_size: 10
+targets_per_batch: 3
+min_gate: 6
+cpu_reps: 1
+out: ignored/watch_payback/smoke
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/sql_watch/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
