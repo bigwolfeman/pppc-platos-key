@@ -30,3 +30,19 @@ compute eigenvalue magnitudes of two-step Jacobian products at both endpoints
 ```
 
 Keep the original pairing and all three seeds. Report all outcomes. A small residual plus local contraction is numerical evidence about a particular fixed point of the driven two-step map, not a global theorem. Synthetic noise and constant forcing differ. No refit of network weights, no new training sequences.
+
+## What the interventions identified
+
+[Computed diagnostics](phase.json). At 4–8 distractors, the fully adaptive networks all gave 640/640 correct decisions. Exchanging the training-defined mean axis alone gave 0, 640 and 0 correct decisions for seeds 0, 1 and 2 respectively. In seed 1, absolute deviation along the perpendicular from its training mean, rather than its sign, separated the rules. A scalar nearest-centroid classifier on that absolute coordinate got 640/640; the corresponding signed classifier got 445/640. These classifiers used practice labels, not terminal test answers.
+
+| Intervene only on the centered perpendicular | Seed 0 correct /640 | Seed 1 | Seed 2 |
+|---|---:|---:|---:|
+| Exchange magnitude, keep sign | 640 | 0 | 640 |
+| Exchange sign, keep magnitude | 640 | 640 | 640 |
+| Reflect sign on each example | 640 | 640 | 640 |
+
+In seed 1 at the decision the minus-cue absolute projection spanned 0.499–0.573 and the plus-cue projection 0.000005–0.042. The last distractor flipped the sign in 320/320 minus and 277/320 plus sequences, so the sign is not itself a reliable rule code. These swaps intervene at decision time and isolate a coordinate sufficient to reverse the model here; they do not prove a unique representation, an oscillation frequency code, or that the whole trajectory must be exchanged.
+
+Under deterministic repeated blank distractors, seeds 0 and 2 approached distinct fixed points. At step 2,048, seed 1 instead occupied **the same two-cycle in opposite phases**. One-step residual about 1.165, two-step residual zero to recorded precision; two-step Jacobian radius 0.218. The separation by magnitude on the tested short delays thus should not be called a pair of permanent attractors. A finite temporal computation can look like a stable category over a short observation window. This is an exploratory mechanism check, not an asymptotic training theorem, a natural-work result or an illustration of the paper's Bayesian phase transition.
+
+Replay from root with project Python, `PYTHONPATH=.:src OMP_NUM_THREADS=1`, passing `lab/experiments/results/2026-12-16-delayed-rule-control` to `check.py` and no arguments to `phase.py` in this folder. `torch.load` uses weights-only mode.
