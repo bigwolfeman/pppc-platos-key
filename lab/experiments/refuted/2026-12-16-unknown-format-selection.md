@@ -1,6 +1,6 @@
 # Experiment: Unknown format selection
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC overnight · avoiding hard routing
@@ -31,3 +31,15 @@ seal both experiments before grading; compare cost with entire streams kept inta
 ```
 
 [Protocol](../../blind_bridge/PROTOCOL.md). CPU only, no extra extraction, same worlds and costs, no claim of independent replication.
+
+## Results
+
+[Details](../results/2026-12-16-unknown-format-selection/summary.md). Pooling without the test template beat selecting the nearest wrong calibration by 10.60 pp [8.09,13.05] excess cost but not the uncorrected reader. With all templates represented, centroid selection agreed with explicit routing 3,584/3,584 times and a pooled model had 3.15% excess vs 11.37% when the tested template was excluded.
+
+## Verdict
+
+can't tell — original minus held-out pooled regret −0.21 pp [−0.62,+0.16], 716 better and 654 worse among 3,584 presentations from 32 streams. Getting 60/665 vs 3/665 reversals right does not establish savings. Known-template retrieval is not evidence of reading arbitrary new styles.
+
+## Updated hypothesis
+
+Format recognition is easy here when every template has a prototype. Detecting absence of coverage, and acquiring calibration examples without external instructions, are the harder problems. A nearest match should not be used as proof of eligibility.
