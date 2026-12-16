@@ -1,0 +1,12 @@
+mode: smoke
+stage: fit
+seed: 0
+root: ignored/even_voice
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/even_voice/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
