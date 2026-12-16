@@ -1,0 +1,20 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/committee-Wpua/rule",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "curves.json": "7fb81d5f9ee511d9f3626e0046529f4d4df47aa3e3fc1d762765b0ac33c82174",
+    "models.pt": "d5a5c95b260edaf0f735734e227f83fc8722997401e8be39de7dfddff4215a47",
+    "result.json": "fd850d7a3bf20ea312b92cd195ee0ae04b475806afb57428452f8811762bed00",
+    "scores.npz": "d73b866a69a327b4403ce66c5ba74c5ef4f0188051cc12303bf81ada838cc3eb"
+  },
+  "git": "cd0bdf471fca1f7fae51170fdf8ac5f18a77ebf9",
+  "result": "eaeb7cd99546ff973a4d7bf4d39e72e80c89831a3823f7154b4071f9c21de1ee",
+  "scores": "d73b866a69a327b4403ce66c5ba74c5ef4f0188051cc12303bf81ada838cc3eb",
+  "time_s": 83.78370635793544
+}

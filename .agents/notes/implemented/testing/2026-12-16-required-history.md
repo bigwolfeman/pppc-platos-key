@@ -8,7 +8,7 @@ The [history-sidecar test](2026-12-16-recurrent-history-sidecar-harness.md) cann
 
 ## Decision
 
-Use an intentionally paired [delayed-rule control](../../../../lab/experiments/planned/2026-12-16-delayed-rule-control.md) with one changed cue, including explicit-rule and swapped-history checks. Keep the original learning settings.
+Use an intentionally paired [delayed-rule control](../../../../lab/experiments/successes/2026-12-16-delayed-rule-control.md) with one changed cue, including explicit-rule and swapped-history checks. Keep the original learning settings.
 
 ## Alternatives considered
 

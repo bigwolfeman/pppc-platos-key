@@ -1,0 +1,1611 @@
+{
+  "counts": {
+    "1": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            25,
+            2,
+            15
+          ],
+          "singles": [
+            89,
+            65,
+            79
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "10": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            2
+          ],
+          "singles": [
+            128,
+            128,
+            66
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            4,
+            1,
+            0
+          ],
+          "singles": [
+            68,
+            65,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            63,
+            64,
+            63
+          ],
+          "singles": [
+            127,
+            128,
+            127
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "11": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            0
+          ],
+          "singles": [
+            128,
+            128,
+            64
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            63,
+            64,
+            64
+          ],
+          "singles": [
+            127,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "12": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            0
+          ],
+          "singles": [
+            128,
+            128,
+            64
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            1,
+            0,
+            0
+          ],
+          "singles": [
+            65,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            63
+          ],
+          "singles": [
+            128,
+            128,
+            127
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "2": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            32,
+            0,
+            4
+          ],
+          "singles": [
+            96,
+            64,
+            68
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "3": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            23,
+            0,
+            0
+          ],
+          "singles": [
+            87,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "4": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            27,
+            0,
+            0
+          ],
+          "singles": [
+            91,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "5": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            15,
+            0,
+            0
+          ],
+          "singles": [
+            79,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "6": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            16,
+            0,
+            0
+          ],
+          "singles": [
+            80,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "7": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            5,
+            0,
+            0
+          ],
+          "singles": [
+            69,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "8": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            60
+          ],
+          "singles": [
+            128,
+            128,
+            124
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            6,
+            0,
+            0
+          ],
+          "singles": [
+            70,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "9": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            64,
+            64,
+            25
+          ],
+          "singles": [
+            128,
+            128,
+            89
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            1,
+            0,
+            0
+          ],
+          "singles": [
+            65,
+            64,
+            64
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            63,
+            64,
+            64
+          ],
+          "singles": [
+            127,
+            128,
+            128
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            64,
+            64,
+            64
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            64,
+            64,
+            64
+          ],
+          "singles": [
+            128,
+            128,
+            128
+          ]
+        }
+      },
+      "n_pairs": 64
+    },
+    "long": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            256,
+            256,
+            256
+          ],
+          "singles": [
+            512,
+            512,
+            512
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            256,
+            256,
+            27
+          ],
+          "singles": [
+            512,
+            512,
+            283
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            256,
+            256,
+            256
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            6,
+            1,
+            0
+          ],
+          "singles": [
+            262,
+            257,
+            256
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            253,
+            256,
+            254
+          ],
+          "singles": [
+            509,
+            512,
+            510
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            256,
+            256,
+            256
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            256,
+            256,
+            256
+          ],
+          "singles": [
+            512,
+            512,
+            512
+          ]
+        }
+      },
+      "n_pairs": 256
+    },
+    "primary": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            320,
+            320,
+            320
+          ],
+          "singles": [
+            640,
+            640,
+            640
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            320,
+            320,
+            316
+          ],
+          "singles": [
+            640,
+            640,
+            636
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            320,
+            320,
+            320
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            69,
+            0,
+            0
+          ],
+          "singles": [
+            389,
+            320,
+            320
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            320,
+            320,
+            320
+          ],
+          "singles": [
+            640,
+            640,
+            640
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            320,
+            320,
+            320
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            320,
+            320,
+            320
+          ],
+          "singles": [
+            640,
+            640,
+            640
+          ]
+        }
+      },
+      "n_pairs": 320
+    },
+    "short": {
+      "arms": {
+        "direct_cue": {
+          "pairs": [
+            192,
+            192,
+            192
+          ],
+          "singles": [
+            384,
+            384,
+            384
+          ]
+        },
+        "exchange": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            0,
+            0,
+            0
+          ]
+        },
+        "input_readout": {
+          "pairs": [
+            192,
+            192,
+            192
+          ],
+          "singles": [
+            384,
+            384,
+            384
+          ]
+        },
+        "memoryless_mlp": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            192,
+            192,
+            192
+          ]
+        },
+        "random_hidden": {
+          "pairs": [
+            80,
+            2,
+            19
+          ],
+          "singles": [
+            272,
+            193,
+            211
+          ]
+        },
+        "recurrent_readout": {
+          "pairs": [
+            192,
+            192,
+            192
+          ],
+          "singles": [
+            384,
+            384,
+            384
+          ]
+        },
+        "reset": {
+          "pairs": [
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            192,
+            192,
+            192
+          ]
+        },
+        "trained_hidden": {
+          "pairs": [
+            192,
+            192,
+            192
+          ],
+          "singles": [
+            384,
+            384,
+            384
+          ]
+        }
+      },
+      "n_pairs": 192
+    }
+  },
+  "differences": {
+    "long": {
+      "recurrent_readout-random_hidden": {
+        "excludes_zero": true,
+        "hi": 0.9934895833333333,
+        "lo": 0.9739583333333334,
+        "mean": 0.984375,
+        "n": 256
+      },
+      "trained_hidden-exchange": {
+        "excludes_zero": true,
+        "hi": 1.0,
+        "lo": 1.0,
+        "mean": 1.0,
+        "n": 256
+      },
+      "trained_hidden-memoryless_mlp": {
+        "excludes_zero": true,
+        "hi": 1.0,
+        "lo": 1.0,
+        "mean": 1.0,
+        "n": 256
+      },
+      "trained_hidden-random_hidden": {
+        "excludes_zero": true,
+        "hi": 0.9973958333333333,
+        "lo": 0.984375,
+        "mean": 0.9908854166666666,
+        "n": 256
+      }
+    },
+    "primary": {
+      "recurrent_readout-random_hidden": {
+        "excludes_zero": true,
+        "hi": 0.9427083333333334,
+        "lo": 0.9135416666666668,
+        "mean": 0.928125,
+        "n": 320
+      },
+      "trained_hidden-exchange": {
+        "excludes_zero": true,
+        "hi": 1.0,
+        "lo": 1.0,
+        "mean": 1.0,
+        "n": 320
+      },
+      "trained_hidden-memoryless_mlp": {
+        "excludes_zero": true,
+        "hi": 1.0,
+        "lo": 1.0,
+        "mean": 1.0,
+        "n": 320
+      },
+      "trained_hidden-random_hidden": {
+        "excludes_zero": true,
+        "hi": 0.9427083333333334,
+        "lo": 0.9135416666666668,
+        "mean": 0.928125,
+        "n": 320
+      }
+    },
+    "short": {
+      "recurrent_readout-random_hidden": {
+        "excludes_zero": true,
+        "hi": 0.8506944444444445,
+        "lo": 0.796875,
+        "mean": 0.8246527777777777,
+        "n": 192
+      },
+      "trained_hidden-exchange": {
+        "excludes_zero": true,
+        "hi": 1.0,
+        "lo": 1.0,
+        "mean": 1.0,
+        "n": 192
+      },
+      "trained_hidden-memoryless_mlp": {
+        "excludes_zero": true,
+        "hi": 1.0,
+        "lo": 1.0,
+        "mean": 1.0,
+        "n": 192
+      },
+      "trained_hidden-random_hidden": {
+        "excludes_zero": true,
+        "hi": 0.8506944444444445,
+        "lo": 0.796875,
+        "mean": 0.8246527777777777,
+        "n": 192
+      }
+    }
+  }
+}
