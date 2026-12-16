@@ -1,0 +1,170 @@
+{
+  "eligible": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "head": 1,
+  "name": "lean-vs-flush ROI continuation",
+  "per_plot": {
+    "hi": 93.75,
+    "hip": 117.1875,
+    "lo": 6.25
+  },
+  "rule": "reversal rate >= min; then best scripted both-correct closest to 0.5; else max reversal rate",
+  "table": [
+    {
+      "best_script": "expert3",
+      "best_script_both_correct": 0.43137254901960786,
+      "head": 1,
+      "name": "lean-vs-ample ROI continuation",
+      "pairs": 539,
+      "per_plot": {
+        "hi": 37.5,
+        "hip": 46.875,
+        "lo": 6.25
+      },
+      "reversal_rate": 0.19101123595505617,
+      "reversals": 102,
+      "scripts": {
+        "expert0": 42,
+        "expert1": 40,
+        "expert2": 42,
+        "expert3": 44,
+        "prior0": 0,
+        "prior1": 0,
+        "prior2": 0,
+        "prior3": 0
+      },
+      "verified": 534
+    },
+    {
+      "best_script": "expert1",
+      "best_script_both_correct": 0.4918032786885246,
+      "head": 1,
+      "name": "lean-vs-flush ROI continuation",
+      "pairs": 539,
+      "per_plot": {
+        "hi": 93.75,
+        "hip": 117.1875,
+        "lo": 6.25
+      },
+      "reversal_rate": 0.2297551789077213,
+      "reversals": 122,
+      "scripts": {
+        "expert0": 56,
+        "expert1": 60,
+        "expert2": 57,
+        "expert3": 57,
+        "prior0": 0,
+        "prior1": 0,
+        "prior2": 0,
+        "prior3": 0
+      },
+      "verified": 531
+    },
+    {
+      "best_script": "expert1",
+      "best_script_both_correct": 0.5483870967741935,
+      "head": 1,
+      "name": "thin-vs-rich ROI continuation",
+      "pairs": 575,
+      "per_plot": {
+        "hi": 75.0,
+        "hip": 93.75,
+        "lo": 9.375
+      },
+      "reversal_rate": 0.1631578947368421,
+      "reversals": 93,
+      "scripts": {
+        "expert0": 50,
+        "expert1": 51,
+        "expert2": 48,
+        "expert3": 47,
+        "prior0": 0,
+        "prior1": 0,
+        "prior2": 0,
+        "prior3": 0
+      },
+      "verified": 570
+    },
+    {
+      "best_script": "expert3",
+      "best_script_both_correct": 0.3394495412844037,
+      "head": 0,
+      "name": "lean-vs-ample net-rate continuation",
+      "pairs": 539,
+      "per_plot": {
+        "hi": 37.5,
+        "hip": 46.875,
+        "lo": 6.25
+      },
+      "reversal_rate": 0.20373831775700935,
+      "reversals": 109,
+      "scripts": {
+        "expert0": 35,
+        "expert1": 34,
+        "expert2": 36,
+        "expert3": 37,
+        "prior0": 0,
+        "prior1": 0,
+        "prior2": 0,
+        "prior3": 0
+      },
+      "verified": 535
+    },
+    {
+      "best_script": "expert1",
+      "best_script_both_correct": 0.391304347826087,
+      "head": 0,
+      "name": "lean-vs-flush net-rate continuation",
+      "pairs": 539,
+      "per_plot": {
+        "hi": 93.75,
+        "hip": 117.1875,
+        "lo": 6.25
+      },
+      "reversal_rate": 0.2161654135338346,
+      "reversals": 115,
+      "scripts": {
+        "expert0": 41,
+        "expert1": 45,
+        "expert2": 41,
+        "expert3": 43,
+        "prior0": 0,
+        "prior1": 0,
+        "prior2": 0,
+        "prior3": 0
+      },
+      "verified": 532
+    },
+    {
+      "best_script": "expert1",
+      "best_script_both_correct": 0.4897959183673469,
+      "head": 0,
+      "name": "thin-vs-rich net-rate continuation",
+      "pairs": 575,
+      "per_plot": {
+        "hi": 75.0,
+        "hip": 93.75,
+        "lo": 9.375
+      },
+      "reversal_rate": 0.17073170731707318,
+      "reversals": 98,
+      "scripts": {
+        "expert0": 45,
+        "expert1": 48,
+        "expert2": 40,
+        "expert3": 44,
+        "prior0": 0,
+        "prior1": 0,
+        "prior2": 0,
+        "prior3": 0
+      },
+      "verified": 574
+    }
+  ]
+}
