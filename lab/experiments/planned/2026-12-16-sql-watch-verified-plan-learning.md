@@ -68,3 +68,7 @@ Secondary readouts (descriptions, not predictions): CPU reductions, expert and t
 ## Related
 
 [Prior SQLite study](../../experiments/results/2026-12-16-sqlite-conditional-reader/summary.md), [stream design](../../stream_voice/README.md), [watcher README](../../sql_watch/README.md).
+
+### Amendment 2026-12-16 (after the first trial attempt; predictions unchanged)
+
+Two events. (1) A first launch of the trial crashed on stream 5 before writing any result: SQLite `sum()` of no rows is NULL and the independent Python check returned 0 (commit `243ea59` fixed the checker, before any result existed; the smoke run was unaffected because no smoke job matched zero rows). (2) The next run (attempt 1) completed and its results were read, but its last gate failed: the verifier's advisory bound on replayed CPU time (within 8x of the claimed CPU) rejected 2 genuine receipts out of roughly 2,000 genuine receipts per learning arm, through timing noise (stream 3 `watch`, stream 5 `watch_random`). A failed gate is a broken run, so the CPU bound is removed (CPU cannot be replayed exactly and was never a verification claim) and the trial is rerun once (attempt 2) with the same seeds and configs. Attempt 1's headline numbers were seen before the rerun, so the rerun is not blind; ticks are deterministic, so only the dropped receipts and CPU timings can differ. The failed attempt's per-stream results, analysis and tables are kept in `results/2026-12-16-sql-watch/trial-attempt-1-gate-failed/`; the verdict uses the rerun, and states both.
