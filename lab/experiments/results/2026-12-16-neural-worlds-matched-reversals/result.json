@@ -1,0 +1,2959 @@
+{
+ "config_digest": "1d52ca53a20b402f",
+ "gates": {
+  "identity_disjoint_all_splits": true,
+  "ledger_recheck": true,
+  "reload_vs_retrain_max_pred_diff": 0.0,
+  "peak_rss_mb": 1704.8359375
+ },
+ "budgets": {
+  "250": {
+   "test_fresh": {
+    "counts": {
+     "reversal": 673,
+     "stable": 5327,
+     "tied": 0
+    },
+    "arms": {
+     "neural/match_dod": {
+      "all_acc": 0.8261000000000001,
+      "reversal_both": 0.36285289747399707,
+      "stable_false_reversal": 0.10219635817533321,
+      "all_regret": 2.6094026936949257,
+      "init_reversal_both": [
+       0.35958395245170877,
+       0.34175334323922735,
+       0.399702823179792,
+       0.337295690936107,
+       0.37592867756315007
+      ]
+     },
+     "neural/match_ord": {
+      "all_acc": 0.8421166666666666,
+      "reversal_both": 0.35304606240713227,
+      "stable_false_reversal": 0.09100807208560166,
+      "all_regret": 2.0978785218302587,
+      "init_reversal_both": [
+       0.37592867756315007,
+       0.337295690936107,
+       0.3491827637444279,
+       0.3387815750371471,
+       0.3640416047548291
+      ]
+     },
+     "main/match_dod": {
+      "all_acc": 0.7019166666666666,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.456964311901921,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_ord": {
+      "all_acc": 0.7019166666666666,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.456964311901921,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_shuf": {
+      "all_acc": 0.7044166666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.566313637683581,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/match_dod": {
+      "all_acc": 0.77875,
+      "reversal_both": 0.27786032689450224,
+      "stable_false_reversal": 0.09968087103435329,
+      "all_regret": 4.266749213919828,
+      "init_reversal_both": [
+       0.27786032689450224
+      ]
+     },
+     "bilinear/match_ord": {
+      "all_acc": 0.7749166666666667,
+      "reversal_both": 0.274888558692422,
+      "stable_false_reversal": 0.09480007508916839,
+      "all_regret": 4.307502184073986,
+      "init_reversal_both": [
+       0.274888558692422
+      ]
+     },
+     "bilinear/match_shuf": {
+      "all_acc": 0.751,
+      "reversal_both": 0.2540861812778603,
+      "stable_false_reversal": 0.1317814905199925,
+      "all_regret": 5.524228673516267,
+      "init_reversal_both": [
+       0.2540861812778603
+      ]
+     },
+     "cubic/match_dod": {
+      "all_acc": 0.8396666666666667,
+      "reversal_both": 0.3298662704309064,
+      "stable_false_reversal": 0.08334897691008072,
+      "all_regret": 2.208007799707793,
+      "init_reversal_both": [
+       0.3298662704309064
+      ]
+     },
+     "cubic/match_ord": {
+      "all_acc": 0.8359166666666666,
+      "reversal_both": 0.30460624071322434,
+      "stable_false_reversal": 0.07940679556973906,
+      "all_regret": 2.2320119224149986,
+      "init_reversal_both": [
+       0.30460624071322434
+      ]
+     },
+     "cubic/match_shuf": {
+      "all_acc": 0.7975,
+      "reversal_both": 0.2526002971768202,
+      "stable_false_reversal": 0.08916838746010888,
+      "all_regret": 3.3387216852630432,
+      "init_reversal_both": [
+       0.2526002971768202
+      ]
+     },
+     "neural/rand_ord": {
+      "all_acc": 0.8506333333333334,
+      "reversal_both": 0.35809806835066865,
+      "stable_false_reversal": 0.08308616482072462,
+      "all_regret": 1.8516248254895642,
+      "init_reversal_both": [
+       0.37592867756315007,
+       0.37147102526002973,
+       0.3610698365527489,
+       0.3387815750371471,
+       0.34323922734026746
+      ]
+     },
+     "main/rand_ord": {
+      "all_acc": 0.6970833333333334,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.591800800681218,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/rand_dod": {
+      "all_acc": 0.6970833333333334,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.591800800681218,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/rand_ord": {
+      "all_acc": 0.7748333333333334,
+      "reversal_both": 0.26151560178306094,
+      "stable_false_reversal": 0.09573868969401164,
+      "all_regret": 4.207451347034482,
+      "init_reversal_both": [
+       0.26151560178306094
+      ]
+     },
+     "bilinear/rand_dod": {
+      "all_acc": 0.7795833333333333,
+      "reversal_both": 0.29271916790490343,
+      "stable_false_reversal": 0.10906701708278581,
+      "all_regret": 4.1883546241776255,
+      "init_reversal_both": [
+       0.29271916790490343
+      ]
+     },
+     "cubic/rand_ord": {
+      "all_acc": 0.8365,
+      "reversal_both": 0.27340267459138184,
+      "stable_false_reversal": 0.07865590388586446,
+      "all_regret": 2.1325422166980963,
+      "init_reversal_both": [
+       0.27340267459138184
+      ]
+     },
+     "cubic/rand_dod": {
+      "all_acc": 0.8260833333333333,
+      "reversal_both": 0.27340267459138184,
+      "stable_false_reversal": 0.07584006007133472,
+      "all_regret": 2.406565009623895,
+      "init_reversal_both": [
+       0.27340267459138184
+      ]
+     }
+    }
+   },
+   "test_in": {
+    "counts": {
+     "reversal": 397,
+     "stable": 2603,
+     "tied": 0
+    },
+    "arms": {
+     "neural/match_dod": {
+      "all_acc": 0.8528666666666667,
+      "reversal_both": 0.4513853904282116,
+      "stable_false_reversal": 0.09158663081060314,
+      "all_regret": 1.65484958486578,
+      "init_reversal_both": [
+       0.4357682619647355,
+       0.43828715365239296,
+       0.4609571788413098,
+       0.44080604534005036,
+       0.4811083123425693
+      ]
+     },
+     "neural/match_ord": {
+      "all_acc": 0.8619333333333334,
+      "reversal_both": 0.4367758186397984,
+      "stable_false_reversal": 0.0815981559738763,
+      "all_regret": 1.4611456745323976,
+      "init_reversal_both": [
+       0.4836272040302267,
+       0.4357682619647355,
+       0.4534005037783375,
+       0.3954659949622166,
+       0.4156171284634761
+      ]
+     },
+     "main/match_dod": {
+      "all_acc": 0.6748333333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.916039655311528,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_ord": {
+      "all_acc": 0.6748333333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.916039655311528,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_shuf": {
+      "all_acc": 0.6731666666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.981450162232834,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/match_dod": {
+      "all_acc": 0.7706666666666667,
+      "reversal_both": 0.29974811083123426,
+      "stable_false_reversal": 0.11294660007683442,
+      "all_regret": 3.7083121270360366,
+      "init_reversal_both": [
+       0.29974811083123426
+      ]
+     },
+     "bilinear/match_ord": {
+      "all_acc": 0.772,
+      "reversal_both": 0.28211586901763225,
+      "stable_false_reversal": 0.09642719938532462,
+      "all_regret": 3.643449610737861,
+      "init_reversal_both": [
+       0.28211586901763225
+      ]
+     },
+     "bilinear/match_shuf": {
+      "all_acc": 0.752,
+      "reversal_both": 0.27204030226700254,
+      "stable_false_reversal": 0.13292354975028814,
+      "all_regret": 4.578087880445021,
+      "init_reversal_both": [
+       0.27204030226700254
+      ]
+     },
+     "cubic/match_dod": {
+      "all_acc": 0.848,
+      "reversal_both": 0.40302267002518893,
+      "stable_false_reversal": 0.09066461774875144,
+      "all_regret": 1.6497142275121448,
+      "init_reversal_both": [
+       0.40302267002518893
+      ]
+     },
+     "cubic/match_ord": {
+      "all_acc": 0.8473333333333334,
+      "reversal_both": 0.3879093198992443,
+      "stable_false_reversal": 0.07606607760276604,
+      "all_regret": 1.638226364967158,
+      "init_reversal_both": [
+       0.3879093198992443
+      ]
+     },
+     "cubic/match_shuf": {
+      "all_acc": 0.8281666666666667,
+      "reversal_both": 0.3198992443324937,
+      "stable_false_reversal": 0.08797541298501729,
+      "all_regret": 2.0949316390864814,
+      "init_reversal_both": [
+       0.3198992443324937
+      ]
+     },
+     "neural/rand_ord": {
+      "all_acc": 0.8643666666666668,
+      "reversal_both": 0.4297229219143577,
+      "stable_false_reversal": 0.08121398386477142,
+      "all_regret": 1.3483383146680168,
+      "init_reversal_both": [
+       0.46851385390428213,
+       0.4080604534005038,
+       0.43073047858942065,
+       0.42065491183879095,
+       0.42065491183879095
+      ]
+     },
+     "main/rand_ord": {
+      "all_acc": 0.6758333333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.731210902743064,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/rand_dod": {
+      "all_acc": 0.6758333333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.731210902743064,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/rand_ord": {
+      "all_acc": 0.768,
+      "reversal_both": 0.2770780856423174,
+      "stable_false_reversal": 0.09220130618517096,
+      "all_regret": 3.715254636560301,
+      "init_reversal_both": [
+       0.2770780856423174
+      ]
+     },
+     "bilinear/rand_dod": {
+      "all_acc": 0.7751666666666667,
+      "reversal_both": 0.30982367758186397,
+      "stable_false_reversal": 0.10948905109489052,
+      "all_regret": 3.6511953597997198,
+      "init_reversal_both": [
+       0.30982367758186397
+      ]
+     },
+     "cubic/rand_ord": {
+      "all_acc": 0.8501666666666666,
+      "reversal_both": 0.380352644836272,
+      "stable_false_reversal": 0.08029197080291971,
+      "all_regret": 1.5848167777201843,
+      "init_reversal_both": [
+       0.380352644836272
+      ]
+     },
+     "cubic/rand_dod": {
+      "all_acc": 0.8463333333333334,
+      "reversal_both": 0.3929471032745592,
+      "stable_false_reversal": 0.09028044563964656,
+      "all_regret": 1.6428340768599994,
+      "init_reversal_both": [
+       0.3929471032745592
+      ]
+     }
+    }
+   }
+  },
+  "500": {
+   "test_fresh": {
+    "counts": {
+     "reversal": 673,
+     "stable": 5327,
+     "tied": 0
+    },
+    "arms": {
+     "neural/match_dod": {
+      "all_acc": 0.8508166666666666,
+      "reversal_both": 0.36790490341753346,
+      "stable_false_reversal": 0.08849258494462174,
+      "all_regret": 1.944202637031608,
+      "init_reversal_both": [
+       0.3863298662704309,
+       0.3387815750371471,
+       0.399702823179792,
+       0.37592867756315007,
+       0.3387815750371471
+      ]
+     },
+     "neural/match_ord": {
+      "all_acc": 0.8496666666666667,
+      "reversal_both": 0.3313521545319465,
+      "stable_false_reversal": 0.08000750891683875,
+      "all_regret": 1.866376633295254,
+      "init_reversal_both": [
+       0.3476968796433878,
+       0.362555720653789,
+       0.34026745913818723,
+       0.3135215453194651,
+       0.29271916790490343
+      ]
+     },
+     "main/match_dod": {
+      "all_acc": 0.7009166666666666,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.484743408027086,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_ord": {
+      "all_acc": 0.7009166666666666,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.484743408027086,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_shuf": {
+      "all_acc": 0.7045833333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.541807239961073,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/match_dod": {
+      "all_acc": 0.7835833333333333,
+      "reversal_both": 0.2689450222882615,
+      "stable_false_reversal": 0.09911770227144734,
+      "all_regret": 4.012920151495416,
+      "init_reversal_both": [
+       0.2689450222882615
+      ]
+     },
+     "bilinear/match_ord": {
+      "all_acc": 0.7785833333333333,
+      "reversal_both": 0.25705794947994054,
+      "stable_false_reversal": 0.08991927914398348,
+      "all_regret": 4.09291808218915,
+      "init_reversal_both": [
+       0.25705794947994054
+      ]
+     },
+     "bilinear/match_shuf": {
+      "all_acc": 0.7703333333333333,
+      "reversal_both": 0.2704309063893016,
+      "stable_false_reversal": 0.11488642763281397,
+      "all_regret": 4.621653878651598,
+      "init_reversal_both": [
+       0.2704309063893016
+      ]
+     },
+     "cubic/match_dod": {
+      "all_acc": 0.8460833333333333,
+      "reversal_both": 0.3224368499257058,
+      "stable_false_reversal": 0.07659095175520932,
+      "all_regret": 1.9508823436435636,
+      "init_reversal_both": [
+       0.3224368499257058
+      ]
+     },
+     "cubic/match_ord": {
+      "all_acc": 0.84325,
+      "reversal_both": 0.2986627043090639,
+      "stable_false_reversal": 0.07452599962455415,
+      "all_regret": 2.0226419000833555,
+      "init_reversal_both": [
+       0.2986627043090639
+      ]
+     },
+     "cubic/match_shuf": {
+      "all_acc": 0.8250833333333333,
+      "reversal_both": 0.31203566121842496,
+      "stable_false_reversal": 0.08334897691008072,
+      "all_regret": 2.592345022655076,
+      "init_reversal_both": [
+       0.31203566121842496
+      ]
+     },
+     "neural/rand_ord": {
+      "all_acc": 0.8564166666666667,
+      "reversal_both": 0.33343239227340266,
+      "stable_false_reversal": 0.07140979913647456,
+      "all_regret": 1.686307418954774,
+      "init_reversal_both": [
+       0.3343239227340267,
+       0.34323922734026746,
+       0.3491827637444279,
+       0.28826151560178304,
+       0.3521545319465082
+      ]
+     },
+     "main/rand_ord": {
+      "all_acc": 0.70175,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.423699107050094,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/rand_dod": {
+      "all_acc": 0.70175,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.423699107050094,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/rand_ord": {
+      "all_acc": 0.7775833333333333,
+      "reversal_both": 0.2600297176820208,
+      "stable_false_reversal": 0.09123333959076403,
+      "all_regret": 4.1181107679802125,
+      "init_reversal_both": [
+       0.2600297176820208
+      ]
+     },
+     "bilinear/rand_dod": {
+      "all_acc": 0.7835833333333333,
+      "reversal_both": 0.300148588410104,
+      "stable_false_reversal": 0.1041862211376009,
+      "all_regret": 3.9993652127945984,
+      "init_reversal_both": [
+       0.300148588410104
+      ]
+     },
+     "cubic/rand_ord": {
+      "all_acc": 0.8428333333333333,
+      "reversal_both": 0.28826151560178304,
+      "stable_false_reversal": 0.07565233715036605,
+      "all_regret": 2.0228340484844023,
+      "init_reversal_both": [
+       0.28826151560178304
+      ]
+     },
+     "cubic/rand_dod": {
+      "all_acc": 0.84225,
+      "reversal_both": 0.3313521545319465,
+      "stable_false_reversal": 0.07921907264877041,
+      "all_regret": 2.0940458683642054,
+      "init_reversal_both": [
+       0.3313521545319465
+      ]
+     }
+    }
+   },
+   "test_in": {
+    "counts": {
+     "reversal": 397,
+     "stable": 2603,
+     "tied": 0
+    },
+    "arms": {
+     "neural/match_dod": {
+      "all_acc": 0.8703333333333333,
+      "reversal_both": 0.4957178841309824,
+      "stable_false_reversal": 0.08751440645409143,
+      "all_regret": 1.3043954686657402,
+      "init_reversal_both": [
+       0.5062972292191436,
+       0.48614609571788414,
+       0.5289672544080605,
+       0.4811083123425693,
+       0.4760705289672544
+      ]
+     },
+     "neural/match_ord": {
+      "all_acc": 0.8694666666666665,
+      "reversal_both": 0.42418136020151137,
+      "stable_false_reversal": 0.07360737610449482,
+      "all_regret": 1.3010156857949027,
+      "init_reversal_both": [
+       0.44584382871536526,
+       0.4282115869017632,
+       0.4357682619647355,
+       0.3879093198992443,
+       0.42317380352644834
+      ]
+     },
+     "main/match_dod": {
+      "all_acc": 0.6715,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.971823215686381,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_ord": {
+      "all_acc": 0.6715,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.971823215686381,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_shuf": {
+      "all_acc": 0.6728333333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.960102724690531,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/match_dod": {
+      "all_acc": 0.7785,
+      "reversal_both": 0.29974811083123426,
+      "stable_false_reversal": 0.10718401844026124,
+      "all_regret": 3.4900415949116312,
+      "init_reversal_both": [
+       0.29974811083123426
+      ]
+     },
+     "bilinear/match_ord": {
+      "all_acc": 0.7715,
+      "reversal_both": 0.27204030226700254,
+      "stable_false_reversal": 0.0948905109489051,
+      "all_regret": 3.588534871761882,
+      "init_reversal_both": [
+       0.27204030226700254
+      ]
+     },
+     "bilinear/match_shuf": {
+      "all_acc": 0.7703333333333333,
+      "reversal_both": 0.2972292191435768,
+      "stable_false_reversal": 0.11294660007683442,
+      "all_regret": 3.832113424337828,
+      "init_reversal_both": [
+       0.2972292191435768
+      ]
+     },
+     "cubic/match_dod": {
+      "all_acc": 0.8516666666666667,
+      "reversal_both": 0.40554156171284633,
+      "stable_false_reversal": 0.0914329619669612,
+      "all_regret": 1.5853729204190894,
+      "init_reversal_both": [
+       0.40554156171284633
+      ]
+     },
+     "cubic/match_ord": {
+      "all_acc": 0.8486666666666667,
+      "reversal_both": 0.3602015113350126,
+      "stable_false_reversal": 0.08605455243949289,
+      "all_regret": 1.6073624855337967,
+      "init_reversal_both": [
+       0.3602015113350126
+      ]
+     },
+     "cubic/match_shuf": {
+      "all_acc": 0.8448333333333333,
+      "reversal_both": 0.3677581863979849,
+      "stable_false_reversal": 0.07837111025739531,
+      "all_regret": 1.7301246877184293,
+      "init_reversal_both": [
+       0.3677581863979849
+      ]
+     },
+     "neural/rand_ord": {
+      "all_acc": 0.8702666666666665,
+      "reversal_both": 0.4297229219143577,
+      "stable_false_reversal": 0.07475989243180944,
+      "all_regret": 1.2377810217196596,
+      "init_reversal_both": [
+       0.4282115869017632,
+       0.43073047858942065,
+       0.43073047858942065,
+       0.40554156171284633,
+       0.4534005037783375
+      ]
+     },
+     "main/rand_ord": {
+      "all_acc": 0.6755,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.815500001921796,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/rand_dod": {
+      "all_acc": 0.6755,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.815500001921796,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/rand_ord": {
+      "all_acc": 0.7725,
+      "reversal_both": 0.2795969773299748,
+      "stable_false_reversal": 0.09066461774875144,
+      "all_regret": 3.57733651522714,
+      "init_reversal_both": [
+       0.2795969773299748
+      ]
+     },
+     "bilinear/rand_dod": {
+      "all_acc": 0.7756666666666666,
+      "reversal_both": 0.31738035264483627,
+      "stable_false_reversal": 0.10411064156742221,
+      "all_regret": 3.7084223034117096,
+      "init_reversal_both": [
+       0.31738035264483627
+      ]
+     },
+     "cubic/rand_ord": {
+      "all_acc": 0.8505,
+      "reversal_both": 0.37531486146095716,
+      "stable_false_reversal": 0.08643872454859777,
+      "all_regret": 1.5347599779199628,
+      "init_reversal_both": [
+       0.37531486146095716
+      ]
+     },
+     "cubic/rand_dod": {
+      "all_acc": 0.8526666666666667,
+      "reversal_both": 0.4080604534005038,
+      "stable_false_reversal": 0.08643872454859777,
+      "all_regret": 1.5528843002691326,
+      "init_reversal_both": [
+       0.4080604534005038
+      ]
+     }
+    }
+   }
+  },
+  "1000": {
+   "test_fresh": {
+    "counts": {
+     "reversal": 673,
+     "stable": 5327,
+     "tied": 0
+    },
+    "arms": {
+     "neural/match_dod": {
+      "all_acc": 0.8588833333333333,
+      "reversal_both": 0.388410104011887,
+      "stable_false_reversal": 0.0756898817345598,
+      "all_regret": 1.712853636560657,
+      "init_reversal_both": [
+       0.46656760772659733,
+       0.35958395245170877,
+       0.3848439821693908,
+       0.3863298662704309,
+       0.3447251114413076
+      ]
+     },
+     "neural/match_ord": {
+      "all_acc": 0.8491333333333334,
+      "reversal_both": 0.3108469539375929,
+      "stable_false_reversal": 0.07099680871034354,
+      "all_regret": 1.8712584899119329,
+      "init_reversal_both": [
+       0.3224368499257058,
+       0.3075780089153046,
+       0.3031203566121842,
+       0.3075780089153046,
+       0.3135215453194651
+      ]
+     },
+     "neural/match_shuf": {
+      "all_acc": 0.8559333333333334,
+      "reversal_both": 0.3435364041604755,
+      "stable_false_reversal": 0.07287403792003004,
+      "all_regret": 1.7532737642143663,
+      "init_reversal_both": [
+       0.3610698365527489,
+       0.36701337295690933,
+       0.34323922734026746,
+       0.3135215453194651,
+       0.3328380386329866
+      ]
+     },
+     "neural/blind_match_dod": {
+      "all_acc": 0.7416166666666668,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 4.922894619978455,
+      "init_reversal_both": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "main/match_dod": {
+      "all_acc": 0.7000833333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.501183623657743,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_ord": {
+      "all_acc": 0.7000833333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.501183623657743,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_shuf": {
+      "all_acc": 0.7004166666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.5062497571525695,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/match_dod": {
+      "all_acc": 0.7855833333333333,
+      "reversal_both": 0.26448736998514116,
+      "stable_false_reversal": 0.09179650835366998,
+      "all_regret": 3.9188116962790795,
+      "init_reversal_both": [
+       0.26448736998514116
+      ]
+     },
+     "bilinear/match_ord": {
+      "all_acc": 0.7813333333333333,
+      "reversal_both": 0.24219910846953938,
+      "stable_false_reversal": 0.08747888117139102,
+      "all_regret": 3.987670164341315,
+      "init_reversal_both": [
+       0.24219910846953938
+      ]
+     },
+     "bilinear/match_shuf": {
+      "all_acc": 0.7746666666666666,
+      "reversal_both": 0.27191679049034173,
+      "stable_false_reversal": 0.09836681058757274,
+      "all_regret": 4.348455496190057,
+      "init_reversal_both": [
+       0.27191679049034173
+      ]
+     },
+     "cubic/match_dod": {
+      "all_acc": 0.84325,
+      "reversal_both": 0.30906389301634474,
+      "stable_false_reversal": 0.07452599962455415,
+      "all_regret": 1.9281964686809734,
+      "init_reversal_both": [
+       0.30906389301634474
+      ]
+     },
+     "cubic/match_ord": {
+      "all_acc": 0.8400833333333333,
+      "reversal_both": 0.2823179791976226,
+      "stable_false_reversal": 0.07527689130842875,
+      "all_regret": 2.0184948046689994,
+      "init_reversal_both": [
+       0.2823179791976226
+      ]
+     },
+     "cubic/match_shuf": {
+      "all_acc": 0.8346666666666667,
+      "reversal_both": 0.2897473997028232,
+      "stable_false_reversal": 0.08015768725361366,
+      "all_regret": 2.2160417595546056,
+      "init_reversal_both": [
+       0.2897473997028232
+      ]
+     },
+     "neural/rand_ord": {
+      "all_acc": 0.8570833333333333,
+      "reversal_both": 0.35096582466567605,
+      "stable_false_reversal": 0.07103435329453726,
+      "all_regret": 1.6933971321874852,
+      "init_reversal_both": [
+       0.3833580980683507,
+       0.34026745913818723,
+       0.40564635958395245,
+       0.31054977711738485,
+       0.3150074294205052
+      ]
+     },
+     "neural/rand_dod": {
+      "all_acc": 0.8508833333333333,
+      "reversal_both": 0.36909361069836555,
+      "stable_false_reversal": 0.08511357236718604,
+      "all_regret": 1.920630549377078,
+      "init_reversal_both": [
+       0.3684992570579495,
+       0.3818722139673105,
+       0.3967310549777117,
+       0.3610698365527489,
+       0.337295690936107
+      ]
+     },
+     "main/rand_ord": {
+      "all_acc": 0.7030833333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.395168875116627,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/rand_dod": {
+      "all_acc": 0.7030833333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.395168875116627,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/rand_ord": {
+      "all_acc": 0.7818333333333334,
+      "reversal_both": 0.2659732540861813,
+      "stable_false_reversal": 0.08916838746010888,
+      "all_regret": 3.9755186838233314,
+      "init_reversal_both": [
+       0.2659732540861813
+      ]
+     },
+     "bilinear/rand_dod": {
+      "all_acc": 0.78625,
+      "reversal_both": 0.2912332838038633,
+      "stable_false_reversal": 0.09667730429885489,
+      "all_regret": 3.9732544382366464,
+      "init_reversal_both": [
+       0.2912332838038633
+      ]
+     },
+     "cubic/rand_ord": {
+      "all_acc": 0.8431666666666666,
+      "reversal_both": 0.29569093610698366,
+      "stable_false_reversal": 0.07415055378261685,
+      "all_regret": 1.9835244849884348,
+      "init_reversal_both": [
+       0.29569093610698366
+      ]
+     },
+     "cubic/rand_dod": {
+      "all_acc": 0.8409166666666666,
+      "reversal_both": 0.3075780089153046,
+      "stable_false_reversal": 0.0739628308616482,
+      "all_regret": 2.0721245490923716,
+      "init_reversal_both": [
+       0.3075780089153046
+      ]
+     },
+     "fixed/oracle": {
+      "all_acc": 1.0,
+      "reversal_both": 1.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 0.0
+     },
+     "fixed/public_simulator": {
+      "all_acc": 0.8159166666666666,
+      "reversal_both": 0.5334323922734027,
+      "stable_false_reversal": 0.10212126900694575,
+      "all_regret": 4.25382972185901
+     },
+     "fixed/posted_formula": {
+      "all_acc": 0.6605833333333333,
+      "reversal_both": 0.31203566121842496,
+      "stable_false_reversal": 0.09536324385207434,
+      "all_regret": 12.37910851330116
+     },
+     "fixed/max_value_routine": {
+      "all_acc": 0.46708333333333335,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 22.936055467151125
+     },
+     "fixed/min_resource_routine": {
+      "all_acc": 0.5435833333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 13.251301526437327
+     },
+     "fixed/structural_fit": {
+      "all_acc": 0.9819166666666667,
+      "reversal_both": 0.8781575037147102,
+      "stable_false_reversal": 0.012577435704899569,
+      "all_regret": 0.02899276929960161
+     }
+    },
+    "contrasts": {
+     "both/reversal": {
+      "PRIMARY: neural/match_dod - neural/rand_ord": {
+       "n": 673,
+       "mean_diff": 0.037444279346211,
+       "lo": 0.014858841010401186,
+       "hi": 0.05973254086181278,
+       "better": 229,
+       "worse": 152,
+       "tied": 292
+      },
+      "objective on same matched data: neural/match_dod - neural/match_ord": {
+       "n": 673,
+       "mean_diff": 0.07756315007429421,
+       "lo": 0.05438335809806835,
+       "hi": 0.10014858841010402,
+       "better": 256,
+       "worse": 131,
+       "tied": 286
+      },
+      "matched sampling at ordinary loss: neural/match_ord - neural/rand_ord": {
+       "n": 673,
+       "mean_diff": -0.04011887072808321,
+       "lo": -0.05705794947994057,
+       "hi": -0.023179791976225855,
+       "better": 119,
+       "worse": 182,
+       "tied": 372
+      },
+      "DoD on random worlds: neural/rand_dod - neural/rand_ord": {
+       "n": 673,
+       "mean_diff": 0.01812778603268945,
+       "lo": -0.005943536404160473,
+       "hi": 0.04219910846953937,
+       "better": 241,
+       "worse": 204,
+       "tied": 228
+      },
+      "real vs shuffled pairing: neural/match_dod - neural/match_shuf": {
+       "n": 673,
+       "mean_diff": 0.04487369985141159,
+       "lo": 0.022585438335809806,
+       "hi": 0.06716196136701337,
+       "better": 232,
+       "worse": 162,
+       "tied": 279
+      },
+      "negative control: world-blind: neural/match_dod - neural/blind_match_dod": {
+       "n": 673,
+       "mean_diff": 0.388410104011887,
+       "lo": 0.3613670133729569,
+       "hi": 0.41545319465081726,
+       "better": 461,
+       "worse": 0,
+       "tied": 212
+      },
+      "vs bilinear same data: neural/match_dod - bilinear/match_dod": {
+       "n": 673,
+       "mean_diff": 0.12392273402674592,
+       "lo": 0.087369985141159,
+       "hi": 0.15928677563150076,
+       "better": 313,
+       "worse": 126,
+       "tied": 234
+      },
+      "vs main-effects linear same data: neural/match_dod - main/match_dod": {
+       "n": 673,
+       "mean_diff": 0.388410104011887,
+       "lo": 0.3613670133729569,
+       "hi": 0.41545319465081726,
+       "better": 461,
+       "worse": 0,
+       "tied": 212
+      },
+      "vs cubic ridge same data: neural/match_dod - cubic/match_dod": {
+       "n": 673,
+       "mean_diff": 0.07934621099554236,
+       "lo": 0.045765230312035665,
+       "hi": 0.11173848439821694,
+       "better": 278,
+       "worse": 139,
+       "tied": 256
+      },
+      "vs public simulator: neural/match_dod - fixed/public_simulator": {
+       "n": 673,
+       "mean_diff": -0.1450222882615156,
+       "lo": -0.18692421991084698,
+       "hi": -0.10222882615156018,
+       "better": 188,
+       "worse": 300,
+       "tied": 185
+      },
+      "vs structural fit: neural/match_dod - fixed/structural_fit": {
+       "n": 673,
+       "mean_diff": -0.4897473997028232,
+       "lo": -0.5251114413075779,
+       "hi": -0.4534918276374443,
+       "better": 56,
+       "worse": 509,
+       "tied": 108
+      },
+      "vs posted formula: neural/match_dod - fixed/posted_formula": {
+       "n": 673,
+       "mean_diff": 0.07637444279346212,
+       "lo": 0.03981426448736999,
+       "hi": 0.11292719167904904,
+       "better": 286,
+       "worse": 152,
+       "tied": 235
+      },
+      "structural fit vs public simulator: fixed/structural_fit - fixed/public_simulator": {
+       "n": 673,
+       "mean_diff": 0.3447251114413076,
+       "lo": 0.300148588410104,
+       "hi": 0.39078751857355126,
+       "better": 272,
+       "worse": 40,
+       "tied": 361
+      },
+      "bilinear objective: bilinear/match_dod - bilinear/match_ord": {
+       "n": 673,
+       "mean_diff": 0.022288261515601784,
+       "lo": 0.0014858841010401188,
+       "hi": 0.04309063893016345,
+       "better": 33,
+       "worse": 18,
+       "tied": 622
+      },
+      "main objective: main/match_dod - main/match_ord": {
+       "n": 673,
+       "mean_diff": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "better": 0,
+       "worse": 0,
+       "tied": 673
+      },
+      "cubic objective: cubic/match_dod - cubic/match_ord": {
+       "n": 673,
+       "mean_diff": 0.02674591381872214,
+       "lo": 0.004457652303120356,
+       "hi": 0.04903417533432392,
+       "better": 39,
+       "worse": 21,
+       "tied": 613
+      },
+      "bilinear sampling: bilinear/match_ord - bilinear/rand_ord": {
+       "n": 673,
+       "mean_diff": -0.0237741456166419,
+       "lo": -0.041604754829123326,
+       "hi": -0.005943536404160475,
+       "better": 11,
+       "worse": 27,
+       "tied": 635
+      },
+      "cubic sampling: cubic/match_ord - cubic/rand_ord": {
+       "n": 673,
+       "mean_diff": -0.01337295690936107,
+       "lo": -0.03714710252600297,
+       "hi": 0.010401188707280832,
+       "better": 28,
+       "worse": 37,
+       "tied": 608
+      }
+     },
+     "acc/all": {
+      "PRIMARY: neural/match_dod - neural/rand_ord": {
+       "n": 6000,
+       "mean_diff": 0.0018000000000000002,
+       "lo": -0.0017999999999999997,
+       "hi": 0.0054504166666666624,
+       "better": 862,
+       "worse": 894,
+       "tied": 4244
+      },
+      "objective on same matched data: neural/match_dod - neural/match_ord": {
+       "n": 6000,
+       "mean_diff": 0.009750000000000002,
+       "lo": 0.006033333333333334,
+       "hi": 0.013550416666666662,
+       "better": 957,
+       "worse": 826,
+       "tied": 4217
+      },
+      "matched sampling at ordinary loss: neural/match_ord - neural/rand_ord": {
+       "n": 6000,
+       "mean_diff": -0.00795,
+       "lo": -0.010416666666666666,
+       "hi": -0.005533333333333334,
+       "better": 558,
+       "worse": 777,
+       "tied": 4665
+      },
+      "DoD on random worlds: neural/rand_dod - neural/rand_ord": {
+       "n": 6000,
+       "mean_diff": -0.006199999999999998,
+       "lo": -0.010683333333333333,
+       "hi": -0.0014995833333333382,
+       "better": 956,
+       "worse": 1339,
+       "tied": 3705
+      },
+      "real vs shuffled pairing: neural/match_dod - neural/match_shuf": {
+       "n": 6000,
+       "mean_diff": 0.00295,
+       "lo": -0.0008999999999999992,
+       "hi": 0.006866666666666666,
+       "better": 983,
+       "worse": 923,
+       "tied": 4094
+      },
+      "negative control: world-blind: neural/match_dod - neural/blind_match_dod": {
+       "n": 6000,
+       "mean_diff": 0.11726666666666666,
+       "lo": 0.10921666666666666,
+       "hi": 0.12531666666666666,
+       "better": 2098,
+       "worse": 696,
+       "tied": 3206
+      },
+      "vs bilinear same data: neural/match_dod - bilinear/match_dod": {
+       "n": 6000,
+       "mean_diff": 0.07329999999999999,
+       "lo": 0.06481624999999999,
+       "hi": 0.08186666666666667,
+       "better": 1419,
+       "worse": 880,
+       "tied": 3701
+      },
+      "vs main-effects linear same data: neural/match_dod - main/match_dod": {
+       "n": 6000,
+       "mean_diff": 0.1588,
+       "lo": 0.14783333333333334,
+       "hi": 0.16945000000000002,
+       "better": 1834,
+       "worse": 742,
+       "tied": 3424
+      },
+      "vs cubic ridge same data: neural/match_dod - cubic/match_dod": {
+       "n": 6000,
+       "mean_diff": 0.015633333333333336,
+       "lo": 0.009850000000000001,
+       "hi": 0.021333749999999995,
+       "better": 937,
+       "worse": 912,
+       "tied": 4151
+      },
+      "vs public simulator: neural/match_dod - fixed/public_simulator": {
+       "n": 6000,
+       "mean_diff": 0.04296666666666667,
+       "lo": 0.03305,
+       "hi": 0.052800416666666655,
+       "better": 1307,
+       "worse": 1352,
+       "tied": 3341
+      },
+      "vs structural fit: neural/match_dod - fixed/structural_fit": {
+       "n": 6000,
+       "mean_diff": -0.12303333333333334,
+       "lo": -0.12945,
+       "hi": -0.11659958333333335,
+       "better": 129,
+       "worse": 1892,
+       "tied": 3979
+      },
+      "vs posted formula: neural/match_dod - fixed/posted_formula": {
+       "n": 6000,
+       "mean_diff": 0.19830000000000003,
+       "lo": 0.18603291666666666,
+       "hi": 0.21036666666666667,
+       "better": 2235,
+       "worse": 1022,
+       "tied": 2743
+      },
+      "structural fit vs public simulator: fixed/structural_fit - fixed/public_simulator": {
+       "n": 6000,
+       "mean_diff": 0.166,
+       "lo": 0.15708333333333332,
+       "hi": 0.175,
+       "better": 1480,
+       "worse": 127,
+       "tied": 4393
+      },
+      "bilinear objective: bilinear/match_dod - bilinear/match_ord": {
+       "n": 6000,
+       "mean_diff": 0.00425,
+       "lo": 0.0005833333333333334,
+       "hi": 0.007916666666666667,
+       "better": 220,
+       "worse": 177,
+       "tied": 5603
+      },
+      "main objective: main/match_dod - main/match_ord": {
+       "n": 6000,
+       "mean_diff": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "better": 0,
+       "worse": 0,
+       "tied": 6000
+      },
+      "cubic objective: cubic/match_dod - cubic/match_ord": {
+       "n": 6000,
+       "mean_diff": 0.0031666666666666666,
+       "lo": -0.00016666666666666666,
+       "hi": 0.006416666666666667,
+       "better": 181,
+       "worse": 148,
+       "tied": 5671
+      },
+      "bilinear sampling: bilinear/match_ord - bilinear/rand_ord": {
+       "n": 6000,
+       "mean_diff": -0.0005,
+       "lo": -0.0033333333333333335,
+       "hi": 0.0023333333333333335,
+       "better": 122,
+       "worse": 129,
+       "tied": 5749
+      },
+      "cubic sampling: cubic/match_ord - cubic/rand_ord": {
+       "n": 6000,
+       "mean_diff": -0.0030833333333333333,
+       "lo": -0.006166666666666667,
+       "hi": 2.083333333303017e-06,
+       "better": 132,
+       "worse": 167,
+       "tied": 5701
+      }
+     },
+     "regret/all": {
+      "PRIMARY: neural/match_dod - neural/rand_ord": {
+       "n": 6000,
+       "mean_diff": 0.019456504373171837,
+       "lo": -0.05314485265696578,
+       "hi": 0.08979326793945483,
+       "better": 937,
+       "worse": 881,
+       "tied": 4182
+      },
+      "objective on same matched data: neural/match_dod - neural/match_ord": {
+       "n": 6000,
+       "mean_diff": -0.15840485335127596,
+       "lo": -0.23627188258746806,
+       "hi": -0.08146217957583017,
+       "better": 871,
+       "worse": 979,
+       "tied": 4150
+      },
+      "matched sampling at ordinary loss: neural/match_ord - neural/rand_ord": {
+       "n": 6000,
+       "mean_diff": 0.17786135772444778,
+       "lo": 0.12930045190537148,
+       "hi": 0.22765604747799834,
+       "better": 807,
+       "worse": 564,
+       "tied": 4629
+      },
+      "DoD on random worlds: neural/rand_dod - neural/rand_ord": {
+       "n": 6000,
+       "mean_diff": 0.22723341718959272,
+       "lo": 0.13649475322397236,
+       "hi": 0.3168132264823951,
+       "better": 1407,
+       "worse": 965,
+       "tied": 3628
+      },
+      "real vs shuffled pairing: neural/match_dod - neural/match_shuf": {
+       "n": 6000,
+       "mean_diff": -0.04042012765370944,
+       "lo": -0.11032868956547279,
+       "hi": 0.029390708895393393,
+       "better": 964,
+       "worse": 1017,
+       "tied": 4019
+      },
+      "negative control: world-blind: neural/match_dod - neural/blind_match_dod": {
+       "n": 6000,
+       "mean_diff": -3.2100409834177976,
+       "lo": -3.4362772660888785,
+       "hi": -2.986504666867235,
+       "better": 750,
+       "worse": 2160,
+       "tied": 3090
+      },
+      "vs bilinear same data: neural/match_dod - bilinear/match_dod": {
+       "n": 6000,
+       "mean_diff": -2.2059580597184225,
+       "lo": -2.445964747010508,
+       "hi": -1.973846123380437,
+       "better": 933,
+       "worse": 1418,
+       "tied": 3649
+      },
+      "vs main-effects linear same data: neural/match_dod - main/match_dod": {
+       "n": 6000,
+       "mean_diff": -4.788329987097087,
+       "lo": -5.133075521608409,
+       "hi": -4.442966602101653,
+       "better": 812,
+       "worse": 1836,
+       "tied": 3352
+      },
+      "vs cubic ridge same data: neural/match_dod - cubic/match_dod": {
+       "n": 6000,
+       "mean_diff": -0.21534283212031646,
+       "lo": -0.3285568978484616,
+       "hi": -0.10118175643814319,
+       "better": 976,
+       "worse": 911,
+       "tied": 4113
+      },
+      "vs public simulator: neural/match_dod - fixed/public_simulator": {
+       "n": 6000,
+       "mean_diff": -2.540976085298354,
+       "lo": -2.8612947819026444,
+       "hi": -2.2322380649917006,
+       "better": 1442,
+       "worse": 1294,
+       "tied": 3264
+      },
+      "vs structural fit: neural/match_dod - fixed/structural_fit": {
+       "n": 6000,
+       "mean_diff": 1.6838608672610553,
+       "lo": 1.5824098876128192,
+       "hi": 1.7858933356384465,
+       "better": 1928,
+       "worse": 105,
+       "tied": 3967
+      },
+      "vs posted formula: neural/match_dod - fixed/posted_formula": {
+       "n": 6000,
+       "mean_diff": -10.666254876740503,
+       "lo": -11.30429258157021,
+       "hi": -10.048577495198723,
+       "better": 1115,
+       "worse": 2250,
+       "tied": 2635
+      },
+      "structural fit vs public simulator: fixed/structural_fit - fixed/public_simulator": {
+       "n": 6000,
+       "mean_diff": -4.224836952559409,
+       "lo": -4.527937288212136,
+       "hi": -3.9346220124918543,
+       "better": 128,
+       "worse": 1506,
+       "tied": 4366
+      },
+      "bilinear objective: bilinear/match_dod - bilinear/match_ord": {
+       "n": 6000,
+       "mean_diff": -0.06885846806223522,
+       "lo": -0.18698121037468282,
+       "hi": 0.050321712675754145,
+       "better": 179,
+       "worse": 223,
+       "tied": 5598
+      },
+      "main objective: main/match_dod - main/match_ord": {
+       "n": 6000,
+       "mean_diff": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "better": 0,
+       "worse": 0,
+       "tied": 6000
+      },
+      "cubic objective: cubic/match_dod - cubic/match_ord": {
+       "n": 6000,
+       "mean_diff": -0.09029833598802581,
+       "lo": -0.16146115057593186,
+       "hi": -0.019991050440777758,
+       "better": 149,
+       "worse": 181,
+       "tied": 5670
+      },
+      "bilinear sampling: bilinear/match_ord - bilinear/rand_ord": {
+       "n": 6000,
+       "mean_diff": 0.012151480517983577,
+       "lo": -0.0758341343427288,
+       "hi": 0.10254879910507994,
+       "better": 130,
+       "worse": 122,
+       "tied": 5748
+      },
+      "cubic sampling: cubic/match_ord - cubic/rand_ord": {
+       "n": 6000,
+       "mean_diff": 0.03497031968056445,
+       "lo": -0.032525570672543865,
+       "hi": 0.10162209792272758,
+       "better": 168,
+       "worse": 135,
+       "tied": 5697
+      }
+     },
+     "flip/stable": {
+      "PRIMARY: neural/match_dod - neural/rand_ord": {
+       "n": 5327,
+       "mean_diff": 0.004655528440022527,
+       "lo": 0.0004129904261310308,
+       "hi": 0.008973155622301485,
+       "better": 641,
+       "worse": 493,
+       "tied": 4193
+      },
+      "objective on same matched data: neural/match_dod - neural/match_ord": {
+       "n": 5327,
+       "mean_diff": 0.004693073024216257,
+       "lo": 0.00033790125774357105,
+       "hi": 0.008935611038107754,
+       "better": 642,
+       "worse": 495,
+       "tied": 4190
+      },
+      "matched sampling at ordinary loss: neural/match_ord - neural/rand_ord": {
+       "n": 5327,
+       "mean_diff": -3.7544584193730085e-05,
+       "lo": -0.0032663788248545145,
+       "hi": 0.0032288342406607846,
+       "better": 426,
+       "worse": 441,
+       "tied": 4460
+      },
+      "DoD on random worlds: neural/rand_dod - neural/rand_ord": {
+       "n": 5327,
+       "mean_diff": 0.014079219072648771,
+       "lo": 0.009123333959076404,
+       "hi": 0.018997559602027408,
+       "better": 911,
+       "worse": 552,
+       "tied": 3864
+      },
+      "real vs shuffled pairing: neural/match_dod - neural/match_shuf": {
+       "n": 5327,
+       "mean_diff": 0.0028158438145297537,
+       "lo": -0.0013891496151680117,
+       "hi": 0.00694574807584006,
+       "better": 616,
+       "worse": 600,
+       "tied": 4111
+      },
+      "negative control: world-blind: neural/match_dod - neural/blind_match_dod": {
+       "n": 5327,
+       "mean_diff": 0.0756898817345598,
+       "lo": 0.07084663037356861,
+       "hi": 0.08064576684813216,
+       "better": 1064,
+       "worse": 0,
+       "tied": 4263
+      },
+      "vs bilinear same data: neural/match_dod - bilinear/match_dod": {
+       "n": 5327,
+       "mean_diff": -0.016106626619110193,
+       "lo": -0.024403979725924535,
+       "hi": -0.0076215505913272,
+       "better": 859,
+       "worse": 476,
+       "tied": 3992
+      },
+      "vs main-effects linear same data: neural/match_dod - main/match_dod": {
+       "n": 5327,
+       "mean_diff": 0.0756898817345598,
+       "lo": 0.07084663037356861,
+       "hi": 0.08064576684813216,
+       "better": 1064,
+       "worse": 0,
+       "tied": 4263
+      },
+      "vs cubic ridge same data: neural/match_dod - cubic/match_dod": {
+       "n": 5327,
+       "mean_diff": 0.0011638821100056328,
+       "lo": -0.005556598460672046,
+       "hi": 0.007846818096489584,
+       "better": 807,
+       "worse": 373,
+       "tied": 4147
+      },
+      "vs public simulator: neural/match_dod - fixed/public_simulator": {
+       "n": 5327,
+       "mean_diff": -0.02643138727238596,
+       "lo": -0.03574244415243101,
+       "hi": -0.017533320818471934,
+       "better": 921,
+       "worse": 530,
+       "tied": 3876
+      },
+      "vs structural fit: neural/match_dod - fixed/structural_fit": {
+       "n": 5327,
+       "mean_diff": 0.06311244602966024,
+       "lo": 0.057743570489956826,
+       "hi": 0.06851886615355735,
+       "better": 1022,
+       "worse": 66,
+       "tied": 4239
+      },
+      "vs posted formula: neural/match_dod - fixed/posted_formula": {
+       "n": 5327,
+       "mean_diff": -0.019673362117514546,
+       "lo": -0.028421250234653646,
+       "hi": -0.010775295663600524,
+       "better": 930,
+       "worse": 492,
+       "tied": 3905
+      },
+      "structural fit vs public simulator: fixed/structural_fit - fixed/public_simulator": {
+       "n": 5327,
+       "mean_diff": -0.08954383330204618,
+       "lo": -0.09836681058757274,
+       "hi": -0.08109630185845691,
+       "better": 61,
+       "worse": 538,
+       "tied": 4728
+      },
+      "bilinear objective: bilinear/match_dod - bilinear/match_ord": {
+       "n": 5327,
+       "mean_diff": 0.004317627182278956,
+       "lo": -0.002064952130655153,
+       "hi": 0.010887929416181715,
+       "better": 166,
+       "worse": 143,
+       "tied": 5018
+      },
+      "main objective: main/match_dod - main/match_ord": {
+       "n": 5327,
+       "mean_diff": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "better": 0,
+       "worse": 0,
+       "tied": 5327
+      },
+      "cubic objective: cubic/match_dod - cubic/match_ord": {
+       "n": 5327,
+       "mean_diff": -0.0007508916838746011,
+       "lo": -0.006382579312934109,
+       "hi": 0.004880795945184907,
+       "better": 117,
+       "worse": 121,
+       "tied": 5089
+      },
+      "bilinear sampling: bilinear/match_ord - bilinear/rand_ord": {
+       "n": 5327,
+       "mean_diff": -0.0016895062887178525,
+       "lo": -0.006762718227895622,
+       "hi": 0.003379012577435705,
+       "better": 92,
+       "worse": 101,
+       "tied": 5134
+      },
+      "cubic sampling: cubic/match_ord - cubic/rand_ord": {
+       "n": 5327,
+       "mean_diff": 0.0011263375258119017,
+       "lo": -0.004129904261310306,
+       "hi": 0.006382579312934109,
+       "better": 110,
+       "worse": 104,
+       "tied": 5113
+      }
+     }
+    }
+   },
+   "test_in": {
+    "counts": {
+     "reversal": 397,
+     "stable": 2603,
+     "tied": 0
+    },
+    "arms": {
+     "neural/match_dod": {
+      "all_acc": 0.8798,
+      "reversal_both": 0.5153652392947103,
+      "stable_false_reversal": 0.08090664617748751,
+      "all_regret": 1.1152647773600506,
+      "init_reversal_both": [
+       0.5541561712846348,
+       0.47858942065491183,
+       0.5113350125944585,
+       0.48866498740554154,
+       0.5440806045340051
+      ]
+     },
+     "neural/match_ord": {
+      "all_acc": 0.8670333333333333,
+      "reversal_both": 0.4302267002518892,
+      "stable_false_reversal": 0.07522089896273532,
+      "all_regret": 1.2825338960352255,
+      "init_reversal_both": [
+       0.4433249370277078,
+       0.4508816120906801,
+       0.4080604534005038,
+       0.40302267002518893,
+       0.44584382871536526
+      ]
+     },
+     "neural/match_shuf": {
+      "all_acc": 0.8735,
+      "reversal_both": 0.4468513853904282,
+      "stable_false_reversal": 0.0759124087591241,
+      "all_regret": 1.200396521005896,
+      "init_reversal_both": [
+       0.4508816120906801,
+       0.4508816120906801,
+       0.44080604534005036,
+       0.4659949622166247,
+       0.4256926952141058
+      ]
+     },
+     "neural/blind_match_dod": {
+      "all_acc": 0.7350333333333334,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 4.834013382468492,
+      "init_reversal_both": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "main/match_dod": {
+      "all_acc": 0.6688333333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 7.0376443825693435,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_ord": {
+      "all_acc": 0.6688333333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 7.0376443825693435,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_shuf": {
+      "all_acc": 0.6678333333333333,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 7.072762257086887,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/match_dod": {
+      "all_acc": 0.7776666666666666,
+      "reversal_both": 0.29219143576826195,
+      "stable_false_reversal": 0.09950057625816365,
+      "all_regret": 3.5367461641932247,
+      "init_reversal_both": [
+       0.29219143576826195
+      ]
+     },
+     "bilinear/match_ord": {
+      "all_acc": 0.7738333333333334,
+      "reversal_both": 0.2795969773299748,
+      "stable_false_reversal": 0.0895121014214368,
+      "all_regret": 3.570865463838339,
+      "init_reversal_both": [
+       0.2795969773299748
+      ]
+     },
+     "bilinear/match_shuf": {
+      "all_acc": 0.7733333333333333,
+      "reversal_both": 0.2972292191435768,
+      "stable_false_reversal": 0.09604302727621974,
+      "all_regret": 3.688769037008971,
+      "init_reversal_both": [
+       0.2972292191435768
+      ]
+     },
+     "cubic/match_dod": {
+      "all_acc": 0.8566666666666667,
+      "reversal_both": 0.3979848866498741,
+      "stable_false_reversal": 0.08720706876680753,
+      "all_regret": 1.484488183590096,
+      "init_reversal_both": [
+       0.3979848866498741
+      ]
+     },
+     "cubic/match_ord": {
+      "all_acc": 0.8563333333333333,
+      "reversal_both": 0.3979848866498741,
+      "stable_false_reversal": 0.08259700345754899,
+      "all_regret": 1.4414944788913011,
+      "init_reversal_both": [
+       0.3979848866498741
+      ]
+     },
+     "cubic/match_shuf": {
+      "all_acc": 0.8525,
+      "reversal_both": 0.36523929471032746,
+      "stable_false_reversal": 0.07376104494813676,
+      "all_regret": 1.5470134487420175,
+      "init_reversal_both": [
+       0.36523929471032746
+      ]
+     },
+     "neural/rand_ord": {
+      "all_acc": 0.8689666666666667,
+      "reversal_both": 0.4201511335012595,
+      "stable_false_reversal": 0.07322320399538994,
+      "all_regret": 1.2233607228751522,
+      "init_reversal_both": [
+       0.4105793450881612,
+       0.4256926952141058,
+       0.4534005037783375,
+       0.3879093198992443,
+       0.42317380352644834
+      ]
+     },
+     "neural/rand_dod": {
+      "all_acc": 0.8681666666666666,
+      "reversal_both": 0.48866498740554154,
+      "stable_false_reversal": 0.08098348059930849,
+      "all_regret": 1.2941634831401772,
+      "init_reversal_both": [
+       0.473551637279597,
+       0.5037783375314862,
+       0.5062972292191436,
+       0.4811083123425693,
+       0.47858942065491183
+      ]
+     },
+     "main/rand_ord": {
+      "all_acc": 0.6721666666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.927946590606675,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/rand_dod": {
+      "all_acc": 0.6721666666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.927946590606675,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/rand_ord": {
+      "all_acc": 0.7738333333333334,
+      "reversal_both": 0.2871536523929471,
+      "stable_false_reversal": 0.08912792931233192,
+      "all_regret": 3.601535682045282,
+      "init_reversal_both": [
+       0.2871536523929471
+      ]
+     },
+     "bilinear/rand_dod": {
+      "all_acc": 0.7758333333333334,
+      "reversal_both": 0.2972292191435768,
+      "stable_false_reversal": 0.09719554360353438,
+      "all_regret": 3.6132574620033586,
+      "init_reversal_both": [
+       0.2972292191435768
+      ]
+     },
+     "cubic/rand_ord": {
+      "all_acc": 0.855,
+      "reversal_both": 0.3954659949622166,
+      "stable_false_reversal": 0.08144448713023435,
+      "all_regret": 1.4954440213107474,
+      "init_reversal_both": [
+       0.3954659949622166
+      ]
+     },
+     "cubic/rand_dod": {
+      "all_acc": 0.8578333333333333,
+      "reversal_both": 0.4332493702770781,
+      "stable_false_reversal": 0.08528620822128313,
+      "all_regret": 1.4753119630689144,
+      "init_reversal_both": [
+       0.4332493702770781
+      ]
+     },
+     "fixed/oracle": {
+      "all_acc": 1.0,
+      "reversal_both": 1.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 0.0
+     },
+     "fixed/public_simulator": {
+      "all_acc": 0.813,
+      "reversal_both": 0.5390428211586902,
+      "stable_false_reversal": 0.10641567422205148,
+      "all_regret": 3.9109408751703656
+     },
+     "fixed/posted_formula": {
+      "all_acc": 0.69,
+      "reversal_both": 0.3702770780856423,
+      "stable_false_reversal": 0.0968113714944295,
+      "all_regret": 9.237768915245477
+     },
+     "fixed/max_value_routine": {
+      "all_acc": 0.48383333333333334,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 19.755915056708655
+     },
+     "fixed/min_resource_routine": {
+      "all_acc": 0.5211666666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 13.51687077556057
+     },
+     "fixed/structural_fit": {
+      "all_acc": 0.9776666666666667,
+      "reversal_both": 0.853904282115869,
+      "stable_false_reversal": 0.013061851709565886,
+      "all_regret": 0.04620401201505355
+     }
+    },
+    "contrasts": {
+     "both/reversal": {
+      "PRIMARY: neural/match_dod - neural/rand_ord": {
+       "n": 397,
+       "mean_diff": 0.09521410579345087,
+       "lo": 0.0659823677581864,
+       "hi": 0.12493702770780855,
+       "better": 155,
+       "worse": 65,
+       "tied": 177
+      },
+      "objective on same matched data: neural/match_dod - neural/match_ord": {
+       "n": 397,
+       "mean_diff": 0.08513853904282115,
+       "lo": 0.054408060453400506,
+       "hi": 0.1163727959697733,
+       "better": 153,
+       "worse": 74,
+       "tied": 170
+      },
+      "matched sampling at ordinary loss: neural/match_ord - neural/rand_ord": {
+       "n": 397,
+       "mean_diff": 0.010075566750629723,
+       "lo": -0.010075566750629723,
+       "hi": 0.02972292191435768,
+       "better": 81,
+       "worse": 67,
+       "tied": 249
+      },
+      "DoD on random worlds: neural/rand_dod - neural/rand_ord": {
+       "n": 397,
+       "mean_diff": 0.06851385390428211,
+       "lo": 0.03828715365239294,
+       "hi": 0.09924433249370276,
+       "better": 142,
+       "worse": 87,
+       "tied": 168
+      },
+      "real vs shuffled pairing: neural/match_dod - neural/match_shuf": {
+       "n": 397,
+       "mean_diff": 0.06851385390428211,
+       "lo": 0.03677581863979849,
+       "hi": 0.10025188916876573,
+       "better": 146,
+       "worse": 82,
+       "tied": 169
+      },
+      "negative control: world-blind: neural/match_dod - neural/blind_match_dod": {
+       "n": 397,
+       "mean_diff": 0.5153652392947103,
+       "lo": 0.4760705289672544,
+       "hi": 0.5536523929471033,
+       "better": 298,
+       "worse": 0,
+       "tied": 99
+      },
+      "vs bilinear same data: neural/match_dod - bilinear/match_dod": {
+       "n": 397,
+       "mean_diff": 0.2231738035264484,
+       "lo": 0.17481108312342572,
+       "hi": 0.27204030226700254,
+       "better": 195,
+       "worse": 58,
+       "tied": 144
+      },
+      "vs main-effects linear same data: neural/match_dod - main/match_dod": {
+       "n": 397,
+       "mean_diff": 0.5153652392947103,
+       "lo": 0.4760705289672544,
+       "hi": 0.5536523929471033,
+       "better": 298,
+       "worse": 0,
+       "tied": 99
+      },
+      "vs cubic ridge same data: neural/match_dod - cubic/match_dod": {
+       "n": 397,
+       "mean_diff": 0.11738035264483627,
+       "lo": 0.07355163727959697,
+       "hi": 0.16171284634760705,
+       "better": 151,
+       "worse": 76,
+       "tied": 170
+      },
+      "vs public simulator: neural/match_dod - fixed/public_simulator": {
+       "n": 397,
+       "mean_diff": -0.023677581863979835,
+       "lo": -0.08110831234256925,
+       "hi": 0.03425692695214107,
+       "better": 132,
+       "worse": 140,
+       "tied": 125
+      },
+      "vs structural fit: neural/match_dod - fixed/structural_fit": {
+       "n": 397,
+       "mean_diff": -0.3385390428211587,
+       "lo": -0.38639798488664984,
+       "hi": -0.2891687657430731,
+       "better": 35,
+       "worse": 243,
+       "tied": 119
+      },
+      "vs posted formula: neural/match_dod - fixed/posted_formula": {
+       "n": 397,
+       "mean_diff": 0.145088161209068,
+       "lo": 0.09420654911838791,
+       "hi": 0.1964735516372796,
+       "better": 173,
+       "worse": 79,
+       "tied": 145
+      },
+      "structural fit vs public simulator: fixed/structural_fit - fixed/public_simulator": {
+       "n": 397,
+       "mean_diff": 0.3148614609571788,
+       "lo": 0.25692695214105793,
+       "hi": 0.37279596977329976,
+       "better": 152,
+       "worse": 27,
+       "tied": 218
+      },
+      "bilinear objective: bilinear/match_dod - bilinear/match_ord": {
+       "n": 397,
+       "mean_diff": 0.012594458438287154,
+       "lo": -0.015113350125944584,
+       "hi": 0.04030226700251889,
+       "better": 18,
+       "worse": 13,
+       "tied": 366
+      },
+      "main objective: main/match_dod - main/match_ord": {
+       "n": 397,
+       "mean_diff": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "better": 0,
+       "worse": 0,
+       "tied": 397
+      },
+      "cubic objective: cubic/match_dod - cubic/match_ord": {
+       "n": 397,
+       "mean_diff": 0.0,
+       "lo": -0.030226700251889168,
+       "hi": 0.030226700251889168,
+       "better": 18,
+       "worse": 18,
+       "tied": 361
+      },
+      "bilinear sampling: bilinear/match_ord - bilinear/rand_ord": {
+       "n": 397,
+       "mean_diff": -0.007556675062972292,
+       "lo": -0.030226700251889168,
+       "hi": 0.015113350125944584,
+       "better": 10,
+       "worse": 13,
+       "tied": 374
+      },
+      "cubic sampling: cubic/match_ord - cubic/rand_ord": {
+       "n": 397,
+       "mean_diff": 0.0025188916876574307,
+       "lo": -0.022670025188916875,
+       "hi": 0.027707808564231738,
+       "better": 13,
+       "worse": 12,
+       "tied": 372
+      }
+     },
+     "acc/all": {
+      "PRIMARY: neural/match_dod - neural/rand_ord": {
+       "n": 3000,
+       "mean_diff": 0.010833333333333334,
+       "lo": 0.005432499999999998,
+       "hi": 0.016266666666666665,
+       "better": 460,
+       "worse": 369,
+       "tied": 2171
+      },
+      "objective on same matched data: neural/match_dod - neural/match_ord": {
+       "n": 3000,
+       "mean_diff": 0.012766666666666666,
+       "lo": 0.007166666666666666,
+       "hi": 0.018533333333333332,
+       "better": 480,
+       "worse": 377,
+       "tied": 2143
+      },
+      "matched sampling at ordinary loss: neural/match_ord - neural/rand_ord": {
+       "n": 3000,
+       "mean_diff": -0.0019333333333333336,
+       "lo": -0.005200000000000001,
+       "hi": 0.0013999999999999998,
+       "better": 293,
+       "worse": 330,
+       "tied": 2377
+      },
+      "DoD on random worlds: neural/rand_dod - neural/rand_ord": {
+       "n": 3000,
+       "mean_diff": -0.0007999999999999993,
+       "lo": -0.0068,
+       "hi": 0.005300000000000001,
+       "better": 447,
+       "worse": 518,
+       "tied": 2035
+      },
+      "real vs shuffled pairing: neural/match_dod - neural/match_shuf": {
+       "n": 3000,
+       "mean_diff": 0.006299999999999999,
+       "lo": 0.0007333333333333333,
+       "hi": 0.011666666666666667,
+       "better": 470,
+       "worse": 406,
+       "tied": 2124
+      },
+      "negative control: world-blind: neural/match_dod - neural/blind_match_dod": {
+       "n": 3000,
+       "mean_diff": 0.14476666666666668,
+       "lo": 0.1320666666666667,
+       "hi": 0.15686666666666665,
+       "better": 1081,
+       "worse": 332,
+       "tied": 1587
+      },
+      "vs bilinear same data: neural/match_dod - bilinear/match_dod": {
+       "n": 3000,
+       "mean_diff": 0.10213333333333333,
+       "lo": 0.08983333333333333,
+       "hi": 0.1145,
+       "better": 773,
+       "worse": 378,
+       "tied": 1849
+      },
+      "vs main-effects linear same data: neural/match_dod - main/match_dod": {
+       "n": 3000,
+       "mean_diff": 0.21096666666666666,
+       "lo": 0.1952,
+       "hi": 0.22716749999999997,
+       "better": 1058,
+       "worse": 343,
+       "tied": 1599
+      },
+      "vs cubic ridge same data: neural/match_dod - cubic/match_dod": {
+       "n": 3000,
+       "mean_diff": 0.023133333333333336,
+       "lo": 0.0152,
+       "hi": 0.031400000000000004,
+       "better": 454,
+       "worse": 397,
+       "tied": 2149
+      },
+      "vs public simulator: neural/match_dod - fixed/public_simulator": {
+       "n": 3000,
+       "mean_diff": 0.0668,
+       "lo": 0.05266666666666667,
+       "hi": 0.0809,
+       "better": 705,
+       "worse": 597,
+       "tied": 1698
+      },
+      "vs structural fit: neural/match_dod - fixed/structural_fit": {
+       "n": 3000,
+       "mean_diff": -0.09786666666666667,
+       "lo": -0.1064,
+       "hi": -0.08956666666666667,
+       "better": 68,
+       "worse": 828,
+       "tied": 2104
+      },
+      "vs posted formula: neural/match_dod - fixed/posted_formula": {
+       "n": 3000,
+       "mean_diff": 0.1898,
+       "lo": 0.17336666666666667,
+       "hi": 0.20579999999999998,
+       "better": 1058,
+       "worse": 443,
+       "tied": 1499
+      },
+      "structural fit vs public simulator: fixed/structural_fit - fixed/public_simulator": {
+       "n": 3000,
+       "mean_diff": 0.16466666666666666,
+       "lo": 0.15166666666666667,
+       "hi": 0.17733749999999995,
+       "better": 759,
+       "worse": 81,
+       "tied": 2160
+      },
+      "bilinear objective: bilinear/match_dod - bilinear/match_ord": {
+       "n": 3000,
+       "mean_diff": 0.003833333333333333,
+       "lo": -0.0013333333333333333,
+       "hi": 0.009,
+       "better": 105,
+       "worse": 93,
+       "tied": 2802
+      },
+      "main objective: main/match_dod - main/match_ord": {
+       "n": 3000,
+       "mean_diff": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "better": 0,
+       "worse": 0,
+       "tied": 3000
+      },
+      "cubic objective: cubic/match_dod - cubic/match_ord": {
+       "n": 3000,
+       "mean_diff": 0.0003333333333333333,
+       "lo": -0.004333333333333333,
+       "hi": 0.005166666666666667,
+       "better": 86,
+       "worse": 85,
+       "tied": 2829
+      },
+      "bilinear sampling: bilinear/match_ord - bilinear/rand_ord": {
+       "n": 3000,
+       "mean_diff": 0.0,
+       "lo": -0.003833333333333333,
+       "hi": 0.003833333333333333,
+       "better": 58,
+       "worse": 58,
+       "tied": 2884
+      },
+      "cubic sampling: cubic/match_ord - cubic/rand_ord": {
+       "n": 3000,
+       "mean_diff": 0.0013333333333333333,
+       "lo": -0.0026666666666666666,
+       "hi": 0.005166666666666667,
+       "better": 69,
+       "worse": 61,
+       "tied": 2870
+      }
+     },
+     "regret/all": {
+      "PRIMARY: neural/match_dod - neural/rand_ord": {
+       "n": 3000,
+       "mean_diff": -0.10809594551510181,
+       "lo": -0.18921654291635207,
+       "hi": -0.028858645752953948,
+       "better": 390,
+       "worse": 465,
+       "tied": 2145
+      },
+      "objective on same matched data: neural/match_dod - neural/match_ord": {
+       "n": 3000,
+       "mean_diff": -0.16726911867517513,
+       "lo": -0.25340700215168893,
+       "hi": -0.08333904183693137,
+       "better": 391,
+       "worse": 488,
+       "tied": 2121
+      },
+      "matched sampling at ordinary loss: neural/match_ord - neural/rand_ord": {
+       "n": 3000,
+       "mean_diff": 0.05917317316007333,
+       "lo": 0.009331752590416052,
+       "hi": 0.10907468705480514,
+       "better": 337,
+       "worse": 307,
+       "tied": 2356
+      },
+      "DoD on random worlds: neural/rand_dod - neural/rand_ord": {
+       "n": 3000,
+       "mean_diff": 0.07080276026502504,
+       "lo": -0.023713231814168314,
+       "hi": 0.1671607005014268,
+       "better": 553,
+       "worse": 458,
+       "tied": 1989
+      },
+      "real vs shuffled pairing: neural/match_dod - neural/match_shuf": {
+       "n": 3000,
+       "mean_diff": -0.08513174364584564,
+       "lo": -0.17546788924864992,
+       "hi": 0.002472478096119577,
+       "better": 421,
+       "worse": 478,
+       "tied": 2101
+      },
+      "negative control: world-blind: neural/match_dod - neural/blind_match_dod": {
+       "n": 3000,
+       "mean_diff": -3.7187486051084417,
+       "lo": -4.057931817580316,
+       "hi": -3.384100496868315,
+       "better": 338,
+       "worse": 1127,
+       "tied": 1535
+      },
+      "vs bilinear same data: neural/match_dod - bilinear/match_dod": {
+       "n": 3000,
+       "mean_diff": -2.4214813868331744,
+       "lo": -2.7307658773020944,
+       "hi": -2.124228130582248,
+       "better": 398,
+       "worse": 771,
+       "tied": 1831
+      },
+      "vs main-effects linear same data: neural/match_dod - main/match_dod": {
+       "n": 3000,
+       "mean_diff": -5.922379605209293,
+       "lo": -6.435512905455935,
+       "hi": -5.418296996294639,
+       "better": 368,
+       "worse": 1068,
+       "tied": 1564
+      },
+      "vs cubic ridge same data: neural/match_dod - cubic/match_dod": {
+       "n": 3000,
+       "mean_diff": -0.36922340623004585,
+       "lo": -0.5039234682595823,
+       "hi": -0.23987155511831915,
+       "better": 417,
+       "worse": 446,
+       "tied": 2137
+      },
+      "vs public simulator: neural/match_dod - fixed/public_simulator": {
+       "n": 3000,
+       "mean_diff": -2.7956760978103157,
+       "lo": -3.202435617873289,
+       "hi": -2.4001022278898057,
+       "better": 629,
+       "worse": 707,
+       "tied": 1664
+      },
+      "vs structural fit: neural/match_dod - fixed/structural_fit": {
+       "n": 3000,
+       "mean_diff": 1.0690607653449966,
+       "lo": 0.9694229142685804,
+       "hi": 1.172477751760831,
+       "better": 838,
+       "worse": 65,
+       "tied": 2097
+      },
+      "vs posted formula: neural/match_dod - fixed/posted_formula": {
+       "n": 3000,
+       "mean_diff": -8.122504137885425,
+       "lo": -8.838609932057045,
+       "hi": -7.408075725045377,
+       "better": 467,
+       "worse": 1068,
+       "tied": 1465
+      },
+      "structural fit vs public simulator: fixed/structural_fit - fixed/public_simulator": {
+       "n": 3000,
+       "mean_diff": -3.8647368631553127,
+       "lo": -4.253389464597414,
+       "hi": -3.4855073883193084,
+       "better": 84,
+       "worse": 784,
+       "tied": 2132
+      },
+      "bilinear objective: bilinear/match_dod - bilinear/match_ord": {
+       "n": 3000,
+       "mean_diff": -0.03411929964511401,
+       "lo": -0.1797568713791672,
+       "hi": 0.11501729094879719,
+       "better": 94,
+       "worse": 107,
+       "tied": 2799
+      },
+      "main objective: main/match_dod - main/match_ord": {
+       "n": 3000,
+       "mean_diff": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "better": 0,
+       "worse": 0,
+       "tied": 3000
+      },
+      "cubic objective: cubic/match_dod - cubic/match_ord": {
+       "n": 3000,
+       "mean_diff": 0.04299370469879521,
+       "lo": -0.03159638653754182,
+       "hi": 0.12033740978709472,
+       "better": 86,
+       "worse": 88,
+       "tied": 2826
+      },
+      "bilinear sampling: bilinear/match_ord - bilinear/rand_ord": {
+       "n": 3000,
+       "mean_diff": -0.030670218206943385,
+       "lo": -0.14296125272174026,
+       "hi": 0.07448230820103051,
+       "better": 59,
+       "worse": 59,
+       "tied": 2882
+      },
+      "cubic sampling: cubic/match_ord - cubic/rand_ord": {
+       "n": 3000,
+       "mean_diff": -0.05394954241944624,
+       "lo": -0.12502574678599407,
+       "hi": 0.015992966143196424,
+       "better": 62,
+       "worse": 69,
+       "tied": 2869
+      }
+     },
+     "flip/stable": {
+      "PRIMARY: neural/match_dod - neural/rand_ord": {
+       "n": 2603,
+       "mean_diff": 0.00768344218209758,
+       "lo": 0.0013830195927775639,
+       "hi": 0.014060699193238569,
+       "better": 301,
+       "worse": 218,
+       "tied": 2084
+      },
+      "objective on same matched data: neural/match_dod - neural/match_ord": {
+       "n": 2603,
+       "mean_diff": 0.00568574721475221,
+       "lo": -0.00107568190549366,
+       "hi": 0.012524010756819056,
+       "better": 291,
+       "worse": 238,
+       "tied": 2074
+      },
+      "matched sampling at ordinary loss: neural/match_ord - neural/rand_ord": {
+       "n": 2603,
+       "mean_diff": 0.00199769496734537,
+       "lo": -0.0026892047637341538,
+       "hi": 0.006838263542066845,
+       "better": 201,
+       "worse": 194,
+       "tied": 2208
+      },
+      "DoD on random worlds: neural/rand_dod - neural/rand_ord": {
+       "n": 2603,
+       "mean_diff": 0.007760276603918557,
+       "lo": 0.0014598540145985405,
+       "hi": 0.014060699193238569,
+       "better": 348,
+       "worse": 236,
+       "tied": 2019
+      },
+      "real vs shuffled pairing: neural/match_dod - neural/match_shuf": {
+       "n": 2603,
+       "mean_diff": 0.004994237418363427,
+       "lo": -0.0013830195927775648,
+       "hi": 0.01137149442950442,
+       "better": 285,
+       "worse": 260,
+       "tied": 2058
+      },
+      "negative control: world-blind: neural/match_dod - neural/blind_match_dod": {
+       "n": 2603,
+       "mean_diff": 0.08090664617748751,
+       "lo": 0.07291586630810604,
+       "hi": 0.0892047637341529,
+       "better": 474,
+       "worse": 0,
+       "tied": 2129
+      },
+      "vs bilinear same data: neural/match_dod - bilinear/match_dod": {
+       "n": 2603,
+       "mean_diff": -0.01859393008067614,
+       "lo": -0.03127160968113715,
+       "hi": -0.005532078371110256,
+       "better": 383,
+       "worse": 238,
+       "tied": 1982
+      },
+      "vs main-effects linear same data: neural/match_dod - main/match_dod": {
+       "n": 2603,
+       "mean_diff": 0.08090664617748751,
+       "lo": 0.07291586630810604,
+       "hi": 0.0892047637341529,
+       "better": 474,
+       "worse": 0,
+       "tied": 2129
+      },
+      "vs cubic ridge same data: neural/match_dod - cubic/match_dod": {
+       "n": 2603,
+       "mean_diff": -0.006300422589320015,
+       "lo": -0.01652132155205532,
+       "hi": 0.003997310795236239,
+       "better": 327,
+       "worse": 189,
+       "tied": 2087
+      },
+      "vs public simulator: neural/match_dod - fixed/public_simulator": {
+       "n": 2603,
+       "mean_diff": -0.025509028044563967,
+       "lo": -0.039108720706876675,
+       "hi": -0.01167883211678832,
+       "better": 399,
+       "worse": 264,
+       "tied": 1940
+      },
+      "vs structural fit: neural/match_dod - fixed/structural_fit": {
+       "n": 2603,
+       "mean_diff": 0.06784479446792163,
+       "lo": 0.05916250480215138,
+       "hi": 0.07652708413369189,
+       "better": 455,
+       "worse": 28,
+       "tied": 2120
+      },
+      "vs posted formula: neural/match_dod - fixed/posted_formula": {
+       "n": 2603,
+       "mean_diff": -0.015904725316941988,
+       "lo": -0.028966577026507876,
+       "hi": -0.002919708029197081,
+       "better": 407,
+       "worse": 235,
+       "tied": 1961
+      },
+      "structural fit vs public simulator: fixed/structural_fit - fixed/public_simulator": {
+       "n": 2603,
+       "mean_diff": -0.0933538225124856,
+       "lo": -0.1060315021129466,
+       "hi": -0.08029197080291971,
+       "better": 34,
+       "worse": 277,
+       "tied": 2292
+      },
+      "bilinear objective: bilinear/match_dod - bilinear/match_ord": {
+       "n": 2603,
+       "mean_diff": 0.009988474836726853,
+       "lo": 0.000768344218209758,
+       "hi": 0.01920860545524395,
+       "better": 87,
+       "worse": 61,
+       "tied": 2455
+      },
+      "main objective: main/match_dod - main/match_ord": {
+       "n": 2603,
+       "mean_diff": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "better": 0,
+       "worse": 0,
+       "tied": 2603
+      },
+      "cubic objective: cubic/match_dod - cubic/match_ord": {
+       "n": 2603,
+       "mean_diff": 0.004610065309258548,
+       "lo": -0.0034575489819439107,
+       "hi": 0.013061851709565886,
+       "better": 66,
+       "worse": 54,
+       "tied": 2483
+      },
+      "bilinear sampling: bilinear/match_ord - bilinear/rand_ord": {
+       "n": 2603,
+       "mean_diff": 0.000384172109104879,
+       "lo": -0.006530925854782943,
+       "hi": 0.0072992700729927005,
+       "better": 43,
+       "worse": 42,
+       "tied": 2518
+      },
+      "cubic sampling: cubic/match_ord - cubic/rand_ord": {
+       "n": 2603,
+       "mean_diff": 0.001152516327314637,
+       "lo": -0.006146753745678064,
+       "hi": 0.008835958509412217,
+       "better": 51,
+       "worse": 48,
+       "tied": 2504
+      }
+     }
+    }
+   }
+  },
+  "2000": {
+   "test_fresh": {
+    "counts": {
+     "reversal": 673,
+     "stable": 5327,
+     "tied": 0
+    },
+    "arms": {
+     "neural/match_dod": {
+      "all_acc": 0.8687666666666667,
+      "reversal_both": 0.42882615156017834,
+      "stable_false_reversal": 0.07959451849070771,
+      "all_regret": 1.5050859639735512,
+      "init_reversal_both": [
+       0.46953937592867756,
+       0.38781575037147104,
+       0.43833580980683506,
+       0.4086181277860327,
+       0.4398216939078752
+      ]
+     },
+     "neural/match_ord": {
+      "all_acc": 0.8532999999999998,
+      "reversal_both": 0.3221396731054978,
+      "stable_false_reversal": 0.06975783743195045,
+      "all_regret": 1.7476521360446338,
+      "init_reversal_both": [
+       0.3135215453194651,
+       0.3075780089153046,
+       0.3476968796433878,
+       0.34026745913818723,
+       0.3016344725111441
+      ]
+     },
+     "main/match_dod": {
+      "all_acc": 0.70225,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.438736823924485,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_ord": {
+      "all_acc": 0.70225,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.438736823924485,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_shuf": {
+      "all_acc": 0.6994166666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.598058419129993,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/match_dod": {
+      "all_acc": 0.78625,
+      "reversal_both": 0.274888558692422,
+      "stable_false_reversal": 0.09048244790688943,
+      "all_regret": 3.889261514260691,
+      "init_reversal_both": [
+       0.274888558692422
+      ]
+     },
+     "bilinear/match_ord": {
+      "all_acc": 0.7809166666666667,
+      "reversal_both": 0.2511144130757801,
+      "stable_false_reversal": 0.08109630185845691,
+      "all_regret": 3.9715790992342983,
+      "init_reversal_both": [
+       0.2511144130757801
+      ]
+     },
+     "bilinear/match_shuf": {
+      "all_acc": 0.7821666666666667,
+      "reversal_both": 0.2838038632986627,
+      "stable_false_reversal": 0.09142106251173268,
+      "all_regret": 4.124192510611442,
+      "init_reversal_both": [
+       0.2838038632986627
+      ]
+     },
+     "cubic/match_dod": {
+      "all_acc": 0.8485833333333334,
+      "reversal_both": 0.31946508172362553,
+      "stable_false_reversal": 0.07415055378261685,
+      "all_regret": 1.8297784273032454,
+      "init_reversal_both": [
+       0.31946508172362553
+      ]
+     },
+     "cubic/match_ord": {
+      "all_acc": 0.8423333333333334,
+      "reversal_both": 0.2867756315007429,
+      "stable_false_reversal": 0.07677867467617797,
+      "all_regret": 1.9740837602945673,
+      "init_reversal_both": [
+       0.2867756315007429
+      ]
+     },
+     "cubic/match_shuf": {
+      "all_acc": 0.8523333333333334,
+      "reversal_both": 0.33580980683506684,
+      "stable_false_reversal": 0.07339966209874225,
+      "all_regret": 1.8040161271079322,
+      "init_reversal_both": [
+       0.33580980683506684
+      ]
+     },
+     "neural/rand_ord": {
+      "all_acc": 0.8609666666666665,
+      "reversal_both": 0.34056463595839526,
+      "stable_false_reversal": 0.06739252862774545,
+      "all_regret": 1.6121586561049686,
+      "init_reversal_both": [
+       0.32838038632986627,
+       0.34323922734026746,
+       0.35661218424962854,
+       0.3476968796433878,
+       0.32689450222882616
+      ]
+     },
+     "main/rand_ord": {
+      "all_acc": 0.7029166666666666,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.3877835165658015,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/rand_dod": {
+      "all_acc": 0.7029166666666666,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.3877835165658015,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/rand_ord": {
+      "all_acc": 0.7815,
+      "reversal_both": 0.26448736998514116,
+      "stable_false_reversal": 0.08522620611976722,
+      "all_regret": 3.982363090982187,
+      "init_reversal_both": [
+       0.26448736998514116
+      ]
+     },
+     "bilinear/rand_dod": {
+      "all_acc": 0.7875,
+      "reversal_both": 0.2838038632986627,
+      "stable_false_reversal": 0.09386146048432513,
+      "all_regret": 3.9298237140594137,
+      "init_reversal_both": [
+       0.2838038632986627
+      ]
+     },
+     "cubic/rand_ord": {
+      "all_acc": 0.8441666666666666,
+      "reversal_both": 0.29569093610698366,
+      "stable_false_reversal": 0.07696639759714662,
+      "all_regret": 1.942285842617347,
+      "init_reversal_both": [
+       0.29569093610698366
+      ]
+     },
+     "cubic/rand_dod": {
+      "all_acc": 0.84575,
+      "reversal_both": 0.3313521545319465,
+      "stable_false_reversal": 0.07227332457293036,
+      "all_regret": 1.9598921428421279,
+      "init_reversal_both": [
+       0.3313521545319465
+      ]
+     }
+    }
+   },
+   "test_in": {
+    "counts": {
+     "reversal": 397,
+     "stable": 2603,
+     "tied": 0
+    },
+    "arms": {
+     "neural/match_dod": {
+      "all_acc": 0.8826666666666667,
+      "reversal_both": 0.509823677581864,
+      "stable_false_reversal": 0.08144448713023435,
+      "all_regret": 1.0505286554628719,
+      "init_reversal_both": [
+       0.4760705289672544,
+       0.48614609571788414,
+       0.5314861460957179,
+       0.5012594458438288,
+       0.5541561712846348
+      ]
+     },
+     "neural/match_ord": {
+      "all_acc": 0.8673666666666666,
+      "reversal_both": 0.4161209068010076,
+      "stable_false_reversal": 0.07268536304264311,
+      "all_regret": 1.271891219855865,
+      "init_reversal_both": [
+       0.4181360201511335,
+       0.4332493702770781,
+       0.3954659949622166,
+       0.4256926952141058,
+       0.4080604534005038
+      ]
+     },
+     "main/match_dod": {
+      "all_acc": 0.6711666666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.97844579217184,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_ord": {
+      "all_acc": 0.6711666666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.97844579217184,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/match_shuf": {
+      "all_acc": 0.6681666666666667,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 7.036478431690836,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/match_dod": {
+      "all_acc": 0.777,
+      "reversal_both": 0.27455919395465994,
+      "stable_false_reversal": 0.10142143680368805,
+      "all_regret": 3.508162268389132,
+      "init_reversal_both": [
+       0.27455919395465994
+      ]
+     },
+     "bilinear/match_ord": {
+      "all_acc": 0.7733333333333333,
+      "reversal_both": 0.26700251889168763,
+      "stable_false_reversal": 0.09066461774875144,
+      "all_regret": 3.534167892262337,
+      "init_reversal_both": [
+       0.26700251889168763
+      ]
+     },
+     "bilinear/match_shuf": {
+      "all_acc": 0.7721666666666667,
+      "reversal_both": 0.2695214105793451,
+      "stable_false_reversal": 0.10026892047637341,
+      "all_regret": 3.641669212335044,
+      "init_reversal_both": [
+       0.2695214105793451
+      ]
+     },
+     "cubic/match_dod": {
+      "all_acc": 0.8635,
+      "reversal_both": 0.3929471032745592,
+      "stable_false_reversal": 0.08336534767575873,
+      "all_regret": 1.3514157710755241,
+      "init_reversal_both": [
+       0.3929471032745592
+      ]
+     },
+     "cubic/match_ord": {
+      "all_acc": 0.86,
+      "reversal_both": 0.3954659949622166,
+      "stable_false_reversal": 0.07376104494813676,
+      "all_regret": 1.3946556589491295,
+      "init_reversal_both": [
+       0.3954659949622166
+      ]
+     },
+     "cubic/match_shuf": {
+      "all_acc": 0.8616666666666667,
+      "reversal_both": 0.380352644836272,
+      "stable_false_reversal": 0.07222435651171726,
+      "all_regret": 1.3464374847630178,
+      "init_reversal_both": [
+       0.380352644836272
+      ]
+     },
+     "neural/rand_ord": {
+      "all_acc": 0.8736666666666667,
+      "reversal_both": 0.43727959697733004,
+      "stable_false_reversal": 0.072992700729927,
+      "all_regret": 1.1738751145735962,
+      "init_reversal_both": [
+       0.45843828715365237,
+       0.43073047858942065,
+       0.4332493702770781,
+       0.4256926952141058,
+       0.43828715365239296
+      ]
+     },
+     "main/rand_ord": {
+      "all_acc": 0.6735,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.881000793286686,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "main/rand_dod": {
+      "all_acc": 0.6735,
+      "reversal_both": 0.0,
+      "stable_false_reversal": 0.0,
+      "all_regret": 6.881000793286686,
+      "init_reversal_both": [
+       0.0
+      ]
+     },
+     "bilinear/rand_ord": {
+      "all_acc": 0.7711666666666667,
+      "reversal_both": 0.26700251889168763,
+      "stable_false_reversal": 0.09450633883980022,
+      "all_regret": 3.645495358099569,
+      "init_reversal_both": [
+       0.26700251889168763
+      ]
+     },
+     "bilinear/rand_dod": {
+      "all_acc": 0.7795,
+      "reversal_both": 0.30982367758186397,
+      "stable_false_reversal": 0.09719554360353438,
+      "all_regret": 3.5193343707257845,
+      "init_reversal_both": [
+       0.30982367758186397
+      ]
+     },
+     "cubic/rand_ord": {
+      "all_acc": 0.86,
+      "reversal_both": 0.40302267002518893,
+      "stable_false_reversal": 0.08029197080291971,
+      "all_regret": 1.4230874069885666,
+      "init_reversal_both": [
+       0.40302267002518893
+      ]
+     },
+     "cubic/rand_dod": {
+      "all_acc": 0.8673333333333333,
+      "reversal_both": 0.4332493702770781,
+      "stable_false_reversal": 0.08106031502112947,
+      "all_regret": 1.326681290966134,
+      "init_reversal_both": [
+       0.4332493702770781
+      ]
+     }
+    }
+   }
+  }
+ },
+ "structural_fit": {
+  "h": [
+   0.20000000000000007,
+   -0.19999999999999996,
+   0.20000000000000007
+  ],
+  "kappa": 1.5,
+  "mse": 7.1007555762362236
+ },
+ "seconds": 706.8761913776398
+}
