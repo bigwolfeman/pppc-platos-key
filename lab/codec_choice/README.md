@@ -1,0 +1,10 @@
+# Test a transferred tool selector
+
+Run `python -m lab.codec_transfer.demo 512 8192 65536` with NumPy from the repository root. It ranks zlib, bzip2 and xz from file lengths, without opening any file you own or running a compressor on it. `size` is the existing `GapStore` with only length features, `runner` the same estimator trained on a different comparison distribution, and `table` a simple matched lookup. This is a demonstration of verified decision learning, not a general-purpose recommendation to replace a compressor or an LM test.
+
+- [CPython](../experiments/refuted/2026-12-16-lossless-tool-routing.md): adding byte statistics hurt mean encoded fraction on unseen documentation.
+- [Django](../experiments/refuted/2026-12-16-unseen-project-routing.md): the richer policy did not clearly beat the simple calibration table on another project's code.
+- [Go](../experiments/refuted/2026-12-16-matched-feedback-tool-choice.md): the matched empirical table edged out the 51-coefficient size reader. On 2,414 source files the difference was just 2,778 bytes. Avoid mistaking the benefits of feedback for evidence that a more complex estimator is necessary.
+- [Which comparison?](../spikes/coverage-transfer/NOTES.md) Holding rival counts fixed, changing the association between file size and rival dramatically affected the reader trained against the deterministic alternative. The exact sensitivity test is retrospective. Do not generalize its swap rate to unrelated domains.
+
+The size reader chose a smallest encoding on 5,125/6,335 held-out files (ties count), saving 1,055,764 bytes vs zlib on those inputs with a one-byte codec tag in every arm. Unweighted per-file ratio and aggregate bytes need not agree. No speed advantage is implied. The training target and serving action are separate: retain the ordinary best available policy for use, but allow broader safe alternatives for **verified practice**. Uniform selection was a strong low-cost baseline on these datasets. The older cross-domain retention proposal is parked; the active question here is acquisition on new work.

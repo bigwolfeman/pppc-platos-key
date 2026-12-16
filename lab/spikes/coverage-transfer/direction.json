@@ -1,0 +1,68 @@
+{
+  "cpython/docs": {
+    "bytes_saved_vs_uniform_mean": 1473.8125,
+    "direction": 0.3515464329527208,
+    "direction_better_than_draws": 4,
+    "runner": 0.3624564632847355,
+    "uniform": 0.3514829986853242
+  },
+  "cpython/python": {
+    "bytes_saved_vs_uniform_mean": 3685.125,
+    "direction": 0.32140761117479477,
+    "direction_better_than_draws": 24,
+    "runner": 0.32829106029358057,
+    "uniform": 0.32167452460527657
+  },
+  "d3_gap": {
+    "direction": 0.9639796904064442,
+    "least_tried": 0.9739127530908285,
+    "runner": 0.7912047564249869,
+    "uniform": 0.9668112416791688
+  },
+  "d3_sign": {
+    "direction": 0.9732942938879547,
+    "least_tried": 0.9609275681066265,
+    "runner": 0.7894161237140227,
+    "uniform": 0.9618116439408493
+  },
+  "d5_gap": {
+    "direction": 0.740424497394585,
+    "least_tried": 0.7459791776644551,
+    "runner": 0.6235106310970324,
+    "uniform": 0.7438502109270568
+  },
+  "d5_sign": {
+    "direction": 0.7406478558516532,
+    "least_tried": 0.7392798430545046,
+    "runner": 0.6402713802069007,
+    "uniform": 0.7394520738467849
+  },
+  "django/docs": {
+    "bytes_saved_vs_uniform_mean": -713.5625,
+    "direction": 0.43465285071060955,
+    "direction_better_than_draws": 5,
+    "runner": 0.44652276214283027,
+    "uniform": 0.43445004702521917
+  },
+  "django/python": {
+    "bytes_saved_vs_uniform_mean": -845.75,
+    "direction": 0.3662923446501814,
+    "direction_better_than_draws": 4,
+    "runner": 0.3784309594966755,
+    "uniform": 0.3661798945638001
+  },
+  "go/source": {
+    "bytes_saved_vs_uniform_mean": 4932.84375,
+    "direction": 0.441464850448834,
+    "direction_better_than_draws": 23,
+    "runner": 0.4499759064536342,
+    "uniform": 0.44166566610322594
+  },
+  "go/tests": {
+    "bytes_saved_vs_uniform_mean": 8932.03125,
+    "direction": 0.39085365714512244,
+    "direction_better_than_draws": 24,
+    "runner": 0.400800290523442,
+    "uniform": 0.39165361955527206
+  }
+}
