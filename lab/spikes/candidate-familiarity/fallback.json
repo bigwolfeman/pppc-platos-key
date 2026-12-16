@@ -1,0 +1,72 @@
+{
+  "filtered-learned-novel=False": {
+    "better": 0,
+    "mean": 0.0,
+    "n": 88,
+    "worse": 0
+  },
+  "filtered-learned-novel=None": {
+    "better": 96,
+    "mean": 0.004949824502589855,
+    "n": 512,
+    "worse": 39
+  },
+  "filtered-learned-novel=True": {
+    "better": 96,
+    "mean": 0.005977146569165108,
+    "n": 424,
+    "worse": 39
+  },
+  "filtered_average": 0.6796130649407066,
+  "mean-filtered-novel=False": {
+    "better": 24,
+    "mean": 0.022539939479818482,
+    "n": 88,
+    "worse": 7
+  },
+  "mean-filtered-novel=None": {
+    "better": 178,
+    "mean": 0.03615936622402362,
+    "n": 512,
+    "worse": 42
+  },
+  "mean-filtered-novel=True": {
+    "better": 154,
+    "mean": 0.03898603969923601,
+    "n": 424,
+    "worse": 35
+  },
+  "mean-learned-novel=False": {
+    "better": 24,
+    "mean": 0.022539939479818482,
+    "n": 88,
+    "worse": 7
+  },
+  "mean-learned-novel=None": {
+    "better": 247,
+    "mean": 0.041109190726613475,
+    "n": 512,
+    "worse": 57
+  },
+  "mean-learned-novel=True": {
+    "better": 223,
+    "mean": 0.044963186268401116,
+    "n": 424,
+    "worse": 50
+  },
+  "menus": {
+    "0": 88,
+    "1": 237,
+    "2": 187
+  },
+  "new_choices": {
+    "filtered": 0,
+    "learned": 135,
+    "mean": 0,
+    "static_crop": 0
+  },
+  "new_triples": {
+    "carambola": 279,
+    "coffee_bean": 332
+  }
+}
