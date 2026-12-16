@@ -1,0 +1,50 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/committee-Wpua/cheap-run",
+    "seed": 0,
+    "stage": "practice",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "assignments.jsonl": "5ed0b701266a0f136117312d171fec18c6b05e08cd47aa2e02edadf94001dfd7",
+    "feedback.json": "64f3525a852b5507e642e7b23a39504ab771ba68505fa5a1af4689832378052e",
+    "readers.npy": "20a7aa7b2fa1d365e9b5f055361ec1ec62ffa1fa0b55127338200e418d103dea"
+  },
+  "git": "f9062dc576cc9826e26ec95e28fbddaa3e58502e",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "3b5ab9752f560818de528c609def84dfeae7dad988693d6a4bff56c19be8adf4",
+  "result": {
+    "actual_plays": 5468,
+    "checkpoint_shape": [
+      24,
+      4,
+      6,
+      17
+    ],
+    "logical_plays_per_arm": 1536,
+    "streams": 24,
+    "timing_cpu_s": {
+      "close": 0.16244109699999643,
+      "geometry": 0.180290693999964,
+      "nomination": 0.1663689110000084,
+      "normalized": 0.15144398700001638,
+      "short": 0.07672845100000014,
+      "uniform": 0.056113045999999556,
+      "update": 1.0362993350000087,
+      "update_close": 0.06800568399998452,
+      "update_geometry": 0.07331791600000903,
+      "update_normalized": 0.054800916999999005,
+      "update_short": 0.05204672099998919,
+      "update_uniform": 0.1337251929999963,
+      "update_vote": 0.6183009950000058,
+      "verify": 4.67787488899999,
+      "vote": 0.4028515010000048
+    },
+    "windows": 32
+  },
+  "seconds": 11.357907978002913
+}

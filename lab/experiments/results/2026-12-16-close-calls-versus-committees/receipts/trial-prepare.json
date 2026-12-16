@@ -1,0 +1,30 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/committee-Wpua/cheap-run",
+    "seed": 0,
+    "stage": "prepare",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "exam.json": "315618fe80e0966a7ea4d6622ff0e63e0b84061513f907faaa19c1fd457efa92",
+    "questions.json": "b32249cda0f7e8c1b280adedc11b9e83452709969db4575c03d6765daf2cbb25",
+    "train.json": "13f7aac744bc5b5419d7e7c2de9f2571edb16983593f31a60b2b5db96cd27d1b"
+  },
+  "git": "f9062dc576cc9826e26ec95e28fbddaa3e58502e",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": null,
+  "result": {
+    "counts": {
+      "exam": 2304,
+      "questions": 2304,
+      "train": 6144
+    },
+    "no_choice_audit": 0,
+    "split": "17913bce4b71f7f1ad78c80b9d200a0182ce1a28ae594eca9195134962368444"
+  },
+  "seconds": 18.062804082990624
+}

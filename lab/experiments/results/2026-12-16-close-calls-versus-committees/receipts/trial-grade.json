@@ -1,0 +1,25 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/committee-Wpua/cheap-run",
+    "seed": 0,
+    "stage": "grade",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "hashes.json": "b35a67c0f0e2ca7b64ac43d508ac8b50ec3800976816c7bc27f74549a310376b",
+    "result.json": "63fa5f2a5ad67b4fff23188e113ec12fe558ddc35ae43b94cda6a4a52b1d14c7",
+    "rows.json": "47c777a9bb04dac8bbbb45616b2d8e2c762825f1d0fd700cc0b1226c863a1b2e"
+  },
+  "git": "f9062dc576cc9826e26ec95e28fbddaa3e58502e",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "66f0084df0ce8ca89dc78ecf94e64bc597cb48f027229dbc8bf7f558bbd30dd4",
+  "result": {
+    "n": 2304,
+    "plays": 21677
+  },
+  "seconds": 25.73061397706624
+}

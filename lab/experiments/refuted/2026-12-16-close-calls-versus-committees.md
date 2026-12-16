@@ -1,6 +1,6 @@
 # Experiment: Close calls versus committees
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC home · cost of acquisition
@@ -33,3 +33,15 @@ seal all new choices and compare held-out action returns by stream; measure acqu
 ```
 
 [Protocol and gates](../../close_call/PROTOCOL.md). This numerical CPU test measures learning, not long-term retention, official RSI, language-model training or unrestricted planning.
+
+## Results
+
+[Timing, counts and learning curves](../results/2026-12-16-close-calls-versus-committees/summary.md). At 32 comparisons voting improved relative score by +0.00375 [−0.00239, +0.01002] vs uniform, 110 better, 79 worse. Both reached 243/1,536 references. Voting exceeded the shortest-difference control by +0.01732 [0.00563, 0.03110], 473 better, 164 worse. Choosing the smallest gap divided by difference length gave a higher observed d5 mean at eight comparisons (0.74407 vs 0.71733 vote and 0.69006 uniform), not the registered endpoint.
+
+## Verdict
+
+can't tell: d5 vote minus single-reader close-call after 32 verified gaps was +0.00598 [−0.00126, +0.01331]. 174 better, 95 worse, 1,267 tied, across 13 better streams, ten worse and one tied. No proof of equivalence. Voter updates and selection together cost about 4.4 times as much as the single close-call policy here.
+
+## Updated hypothesis
+
+For small budgets a score margin may need to be normalized by how different the actions are in the first place. Test **Normalized early acquisition** on new slates using both frozen language representations and the numerical features; the early observation may not transfer.
