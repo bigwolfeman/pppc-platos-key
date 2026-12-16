@@ -211,7 +211,7 @@ def grade(cfg: Any, out: Path, c: dict[str, Any], prior: dict[str, Any]) -> dict
         p = key[(r["stream"], r["family"], r["k"])]
         require(p["options"] == r["options"], "pair mismatch")
         r["preds"] = p["preds"]
-    arms = sorted(rows[0]["preds"])
+    arms = sorted(a for a in rows[0]["preds"] if not a.startswith("swap_"))
     n = len(streams)
     counts = stats.per_stream(rows, arms, n)
     primary = int(c["primary_size"])
