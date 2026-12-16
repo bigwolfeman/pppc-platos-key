@@ -15,6 +15,14 @@ caps:
     django_mo: 300
     go_asm: 300
     go_testprog: 300
+  followup:
+    cpython_c: 200
+    cpython_h: 200
+    django_web: 200
+    go_binary: 150
+    django_testpy: 300
+    cpython_dectest: 100
+    go_golden: 200
   smoke:
     smoke_tools: 50
     smoke_pcbuild: 50

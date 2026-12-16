@@ -64,3 +64,15 @@ Committed before any encoding: `results/2026-12-16-tool-worlds-trial/manifest.js
 ## Smoke record (before the trial)
 
 Smoke ran on the disjoint smoke families (100 calibration, 50 test files, 7 groups): every gate passed, 46 of 50 test files were verified reversals, all six actions encoded and decoded, and no price amendment was needed. Smoke outcomes are not evidence for the question and no chooser, price or rule changed after seeing them. Receipts and the portable smoke rows are in `results/2026-12-16-tool-worlds-smoke/`.
+
+## Follow-up (registered after the trial verdict, before any follow-up encoding)
+
+Question and predictions: [fresh families, fresh prices](../experiments/planned/2026-12-16-tool-worlds-fresh-prices.md). Same code, same 750 calibration files (the run refuses to start if they differ from the trial's), same choosers, same statistic, same gates. Changes: new test families that no earlier study or this study's trial and smoke measured (content digests of the trial and smoke manifests are excluded in addition to the 7,001 older ones, and a test group may not hold calibration files), a different test price grid, and one extra chooser.
+
+| Role | Family | Files | Units |
+|---|---|---:|---:|
+| test | Django `tests/**/*.py` | 300 | 116 dirs |
+| test | CPython `Lib/**/*.decTest` | 100 | 26 prefixes |
+| test | Go `src/**` golden, input, expect, sng, json, md and similar fixtures | 200 | 29 dirs |
+
+Test prices `0.005, 0.05, 0.5, 5, 50, 500` (training prices unchanged, so every follow-up test price is unseen and 500 lies far beyond training). Extra chooser `gap_world_scaled`: `gap_world` with each regression target clipped to [-1, 1]; nothing else changes. Sealed manifest digest `5b33a56dadfaaf63564a085a197b48f5d650eaf8a03ea543fc561881af59f006` (600 test and 750 calibration rows; no paths, no bytes). Smoke is not rerun because no gate-relevant code changed besides the new chooser and price table, which unit tests cover. Run: `lab/tool_worlds/execute.sh ARCHIVES ROOT followup`.

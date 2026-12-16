@@ -40,10 +40,13 @@ PAIRS = (
     ("decomposed", "gap_world"),
     ("decomposed", "fixed_zlib_sized"),
     ("gap_world", "size_table"),
+    ("gap_world_scaled", "gap_world"),
+    ("gap_world_scaled", "size_table"),
+    ("decomposed", "gap_world_scaled"),
     ("size_table", "price_only"),
     ("size_table", "freq_table"),
 )
-KEY = ("decomposed", "decomposed_size", "size_table", "gap_world", "price_only")
+KEY = ("decomposed", "decomposed_size", "size_table", "gap_world", "gap_world_scaled", "price_only")
 
 
 def jdump(obj) -> str:
@@ -133,6 +136,12 @@ def stage_prepare(cfg, base):
     gtst = {r["group"] for r in rows if r["role"] == "test"}
     if cal & tst or gcal & gtst:
         raise ValueError("calibration and test overlap in digests or groups")
+    if cfg["mode"] == "followup":
+        trial = read_gz(HERE / cfg["results"] / "2026-12-16-tool-worlds-trial" / "manifest.json.gz")
+        if cal != {r["id"] for r in trial if r["role"] == "calibrate"}:
+            raise ValueError("follow-up calibration files differ from the sealed trial calibration files")
+        if tst & {r["id"] for r in trial}:
+            raise ValueError("follow-up test files were already used in the trial")
     rows.sort(key=lambda r: (r["role"], r["order"]))
     (base / "manifest.raw.json").write_text(jdump(rows))
     public = [{k: v for k, v in r.items() if k != "path"} for r in rows]
@@ -177,14 +186,14 @@ def stage_choose(cfg, base):
     test.sort(key=lambda r: r["order"])
     X = np.array([feats[r["id"]] for r in test])
     n = np.array([r["n"] for r in test], float)
-    prices = list(TEST_PRICES) + [policies.REGRESSION_PRICE]
+    prices = list(policies.PRICES[cfg["mode"]]) + [policies.REGRESSION_PRICE]
     picks = {}
     for k in list(cfg["budgets"]) + ["full"]:
         part = cal if k == "full" else cal[: int(k)]
         if k != "full" and int(k) >= len(cal):
             continue
         D = to_data(part)
-        for name, chooser in policies.build(D, cfg["seed"]).items():
+        for name, chooser in policies.build(D, cfg["seed"], extra=cfg["mode"] == "followup").items():
             picks[f"{name}|{k}"] = {repr(r): chooser.pick(X, n, r).tolist() for r in prices}
     write_gz(base / "picks.json.gz", {"ids": [r["id"] for r in test], "picks": picks})
     receipt(base, "choose", calibrate=digest(prev), picks=file_sha(base / "picks.json.gz"), files=len(test))
@@ -202,7 +211,7 @@ def stage_grade(cfg, base):
         out[r["id"]] = {"id": r["id"], "group": r["group"], "family": r["family"], "n": len(data), **measure(data)}
     rows = [out[i] for i in sealed["ids"]]
     write_gz(base / "graded.json.gz", rows)
-    res = analyze(rows, sealed["picks"])
+    res = analyze(rows, sealed["picks"], policies.PRICES[cfg["mode"]])
     (base / "result.json").write_text(jdump(res))
     receipt(base, "grade", choose=digest(prev), graded=file_sha(base / "graded.json.gz"), result=digest(res), files=len(rows))
     print(render(res))
@@ -220,7 +229,7 @@ def _opt(D, r):
     return c <= c.min(1, keepdims=True) + 1e-12
 
 
-def analyze(rows, picks):
+def analyze(rows, picks, test_prices=TEST_PRICES):
     """Pure scoring of graded rows against sealed picks (also used by tests on fabricated rows)."""
     D = Data(
         np.array([r["n"] for r in rows], float),
@@ -230,7 +239,7 @@ def analyze(rows, picks):
         [r["group"] for r in rows],
     )
     N = len(D)
-    prices = list(TEST_PRICES)
+    prices = list(test_prices)
     if not np.allclose(cost(D, 1.0)[:, 0], 1.0):
         raise ValueError("store must cost exactly the input length plus one byte")
     full = {k.split("|")[0]: v for k, v in picks.items() if k.endswith("|full")}
@@ -258,6 +267,8 @@ def analyze(rows, picks):
     table["oracle"]["priced_total"] = {repr(r): float((D.B + r * D.M).min(1).sum()) for r in prices}
     comparisons = []
     for treat, ctrl in PAIRS:
+        if treat not in norm or ctrl not in norm:
+            continue
         diff_by_price = {r: (norm[ctrl][r] - norm[treat][r]) for r in prices}
         d = np.mean([diff_by_price[r] for r in prices], axis=0)
         wins = int(sum((diff_by_price[r] > 1e-12).sum() for r in prices))
@@ -353,15 +364,15 @@ def render(res) -> str:
     return "\n".join(L)
 
 
-def slow_saving(rows, treat, ctrl):
+def slow_saving(rows, treat, ctrl, prices=TEST_PRICES):
     """Independent pure-Python mean saving from portable rows: no NumPy, no Data class, no sealed file."""
     total = 0.0
     for r in rows:
         s = r["n"] + 1.0
-        for price in TEST_PRICES:
+        for price in prices:
             a, b = r["picks"][ctrl][repr(price)], r["picks"][treat][repr(price)]
             total += ((r["b"][a] + price * r["m"][a]) - (r["b"][b] + price * r["m"][b])) / s
-    return total / (len(rows) * len(TEST_PRICES))
+    return total / (len(rows) * len(prices))
 
 
 def stage_report(cfg, base):
@@ -380,11 +391,12 @@ def stage_report(cfg, base):
     write_gz(out / "rows.json.gz", rows)
     write_gz(out / "calibration.json.gz", read_gz(base / "calibrate.json.gz"))
     write_gz(out / "manifest.json.gz", read_gz(base / "manifest.json.gz"))
-    res = analyze(graded, sealed["picks"])
+    prices = policies.PRICES[cfg["mode"]]
+    res = analyze(graded, sealed["picks"], prices)
     if digest(res) != prev["result"]:
         raise ValueError("re-scored result differs from the grade receipt")
     for c in res["comparisons"]:
-        slow = slow_saving(read_gz(out / "rows.json.gz"), c["treatment"], c["control"])
+        slow = slow_saving(read_gz(out / "rows.json.gz"), c["treatment"], c["control"], prices)
         if abs(slow - c["mean"]) > 1e-12:
             raise ValueError(f"portable rows disagree on {c['treatment']} vs {c['control']}")
     for stage in STAGES[:4]:

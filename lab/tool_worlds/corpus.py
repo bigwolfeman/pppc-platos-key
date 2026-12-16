@@ -39,7 +39,17 @@ FAMILIES = {
         "go_testprog": "test",
     },
     "smoke": {"smoke_tools": "calibrate", "smoke_pcbuild": "calibrate", "smoke_gotext": "test"},
+    "followup": {
+        "cpython_c": "calibrate",
+        "cpython_h": "calibrate",
+        "django_web": "calibrate",
+        "go_binary": "calibrate",
+        "django_testpy": "test",
+        "cpython_dectest": "test",
+        "go_golden": "test",
+    },
 }
+GO_GOLDEN = {".golden", ".input", ".expect", ".expect-noinput", ".sng", ".base64", ".rules", ".json", ".md", ".nexts", ".conf", ".sh", ".gox"}
 OLD_RESULTS = (
     "2026-12-16-lossless-tool-routing",
     "2026-12-16-unseen-project-routing",
@@ -64,10 +74,14 @@ def classify(name: str):
             return "cpython_c", "/".join(parts[:2]) if len(parts) > 2 else first
         if first in ("Include", "Modules", "Objects", "Python") and ext == ".h" and len(parts) > 1:
             return "cpython_h", "/".join(parts[:2]) if len(parts) > 2 else first
+        if first == "Lib" and ext == ".decTest":
+            return "cpython_dectest", "decTest/" + leaf[:2]
         if first == "Tools" and ext == ".py":
             return "smoke_tools", "/".join(parts[:2]) if len(parts) > 2 else first
         if first == "PCbuild" and ext in (".vcxproj", ".filters", ".props"):
             return "smoke_pcbuild", first
+    if root == "Django-5.1.4" and first == "tests" and ext == ".py":
+        return "django_testpy", "tests/" + parts[1] if len(parts) > 2 else "tests"
     if root == "Django-5.1.4" and first == "django":
         if ext in (".html", ".js", ".css", ".svg"):
             return "django_web", "/".join(parts[1:-1][:3])
@@ -80,6 +94,8 @@ def classify(name: str):
             return "go_asm", "/".join(parts[:-1])
         if first == "src" and ext in GO_BINARY:
             return "go_binary", "/".join(parts[:-1])
+        if first == "src" and ext in GO_GOLDEN:
+            return "go_golden", "/".join(parts[:-1])
         if first == "src" and ext == ".txt":
             return "smoke_gotext", "/".join(parts[:-1])
         if first == "test" and ext == ".go":
@@ -104,6 +120,17 @@ def old_digests(results_dir: Path) -> set[str]:
     return seen
 
 
+def tool_world_digests(results_dir: Path) -> set[str]:
+    """Digests sealed in this study's own manifests (trial and smoke)."""
+    seen = set()
+    for name in ("2026-12-16-tool-worlds-trial", "2026-12-16-tool-worlds-smoke"):
+        path = results_dir / name / "manifest.json.gz"
+        if path.exists():
+            with gzip.open(path, "rt") as f:
+                seen.update(r["id"] for r in json.load(f))
+    return seen
+
+
 def prepare(root: Path, mode: str, caps: dict, results_dir: Path | None = None, fixture=None):
     """Return (rows, bank, report). bank maps digest to bytes and must stay in ignored memory/disk.
 
@@ -111,6 +138,8 @@ def prepare(root: Path, mode: str, caps: dict, results_dir: Path | None = None, 
     """
     families = FAMILIES[mode]
     excluded = old_digests(results_dir) if results_dir else set()
+    # follow-up test files must also be new to this study; its calibration files repeat the trial's on purpose
+    test_excluded = excluded | (tool_world_digests(results_dir) if results_dir and mode == "followup" else set())
     found = {k: [] for k in families}
 
     def consider(name, size, read):
@@ -138,12 +167,17 @@ def prepare(root: Path, mode: str, caps: dict, results_dir: Path | None = None, 
                     if m.isfile() and LOW <= m.size <= HIGH and classify(m.name):
                         consider(m.name, m.size, lambda m=m, t=t: t.extractfile(m).read())
     rows, bank, report, taken = [], {}, {}, set(excluded)
+    cal_groups = set()
     for fam, role in families.items():
-        count, dup, old = 0, 0, 0
+        count, dup, old, shared = 0, 0, 0, 0
+        excluded_here = test_excluded if role == "test" else excluded
         for order, group, data, rel in sorted(found[fam], key=lambda x: x[0]):
             h = sha(data)
-            if h in excluded:
+            if h in excluded_here:
                 old += 1
+                continue
+            if role == "test" and group in cal_groups:
+                shared += 1  # a test group may not also hold calibration files
                 continue
             if h in taken:
                 dup += 1
@@ -152,9 +186,11 @@ def prepare(root: Path, mode: str, caps: dict, results_dir: Path | None = None, 
                 break
             taken.add(h)
             bank[h] = data
+            if role == "calibrate":
+                cal_groups.add(group)
             rows.append({"id": h, "family": fam, "role": role, "group": group, "n": len(data), "order": order, "path": rel})
             count += 1
-        report[fam] = {"eligible": len(found[fam]), "kept": count, "duplicate_skipped": dup, "old_skipped": old}
+        report[fam] = {"eligible": len(found[fam]), "kept": count, "duplicate_skipped": dup, "old_skipped": old, "shared_group_skipped": shared}
         if count < caps[fam]:
             raise ValueError(f"family {fam} has {count} < cap {caps[fam]}")
     return rows, bank, report

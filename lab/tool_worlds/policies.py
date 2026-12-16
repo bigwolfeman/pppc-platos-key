@@ -9,6 +9,7 @@ Pseudocode (c_ia(r) = (bytes_ia + r * memKiB_ia) / (n_i + 1); store costs exactl
     decomposed(cols)    ridge predicts bytes_ia/s_i from features[cols]; memory is the per-bin mean of
                         calibration memory; argmin_a [bytes_hat + r * mem_hat / s_i]
     decomposed_perm     decomposed with content columns shuffled across calibration files
+    gap_world_scaled    follow-up only: gap_world with every target clipped to [-1, 1] (store costs exactly 1)
     gap_world           ridge on kron(features, [1, t, t^2]) with t = log10(r + 0.01) / 2 predicts
                         c_ia(r) - c_i,anchor(r) for every non-anchor action, fitted at TRAIN_PRICES;
                         choose the anchor unless a predicted gap is negative
@@ -29,6 +30,8 @@ from lab.tool_worlds.features import BINS, N_CONTENT, N_SIZE, size_bin
 
 TRAIN_PRICES = (0.0, 0.03, 0.3, 3.0, 30.0)
 TEST_PRICES = (0.01, 0.1, 1.0, 10.0, 100.0)
+FOLLOWUP_PRICES = (0.005, 0.05, 0.5, 5.0, 50.0, 500.0)
+PRICES = {"smoke": TEST_PRICES, "trial": TEST_PRICES, "followup": FOLLOWUP_PRICES}
 REGRESSION_PRICE = 0.0
 ANCHOR = 1
 LAMBDAS = (0.1, 1.0, 10.0, 100.0)
@@ -180,11 +183,13 @@ def psi(r: float) -> np.ndarray:
 
 
 class GapWorld:
-    def __init__(self, D: Data):
+    def __init__(self, D: Data, clip: float | None = None):
         rows, targets, groups = [], [], []
         for r in TRAIN_PRICES:
             c = cost(D, r)
             gap = c - c[:, [ANCHOR]]
+            if clip is not None:
+                gap = np.clip(gap, -clip, clip)
             for i in range(len(D)):
                 rows.append(np.kron(D.X[i], psi(r)))
                 targets.append(gap[i])
@@ -198,7 +203,7 @@ class GapWorld:
         return first_min(g)
 
 
-def build(D: Data, seed: int = 0) -> dict:
+def build(D: Data, seed: int = 0, extra: bool = False) -> dict:
     """Every deployable chooser, fitted on the calibration set D."""
     size_cols = list(range(N_SIZE))
     all_cols = list(range(N_SIZE + N_CONTENT))
@@ -211,6 +216,8 @@ def build(D: Data, seed: int = 0) -> dict:
     out["decomposed_size"] = Decomposed(D, size_cols)
     out["decomposed_perm"] = Decomposed(D, all_cols, content_slice, seed)
     out["gap_world"] = GapWorld(D)
+    if extra:
+        out["gap_world_scaled"] = GapWorld(D, clip=1.0)
     return out
 
 

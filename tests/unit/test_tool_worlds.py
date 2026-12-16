@@ -218,3 +218,38 @@ def test_group_interval_resamples_whole_groups():
     assert stats.verdict([-0.1, 0.1]) == "includes zero"
     with pytest.raises(ValueError):
         stats.group_interval([1.0], ["a", "b"])
+
+
+def test_followup_classes_and_price_tables():
+    assert corpus.classify("Django-5.1.4/tests/admin_views/test_a.py") == ("django_testpy", "tests/admin_views")
+    assert corpus.classify("Python-3.12.8/Lib/test/decimaltestdata/abs.decTest") == ("cpython_dectest", "decTest/ab")
+    assert corpus.classify("go/src/cmd/cover/testdata/a.golden") == ("go_golden", "src/cmd/cover/testdata")
+    assert corpus.classify("Django-5.1.4/tests/a.py")[0] == "django_testpy"
+    for mode, fams in corpus.FAMILIES.items():
+        assert policies.PRICES[mode]
+        assert not set(policies.PRICES[mode]) & set(policies.TRAIN_PRICES)
+    roles = corpus.FAMILIES["followup"]
+    trial = corpus.FAMILIES["trial"]
+    assert {f for f, r in roles.items() if r == "calibrate"} == {f for f, r in trial.items() if r == "calibrate"}
+    assert not {f for f, r in roles.items() if r == "test"} & set(trial)
+
+
+def test_test_group_may_not_hold_calibration_files(tmp_path):
+    fx = [
+        ("go/src/x/testdata/a.png", noise(300, 1)),
+        ("go/src/x/testdata/a.golden", text(300, 2)),
+        ("go/src/y/b.golden", text(400, 3)),
+    ]
+    caps = dict.fromkeys(corpus.FAMILIES["followup"], 0) | {"go_binary": 1, "go_golden": 1}
+    rows, _, rep = corpus.prepare(tmp_path, "followup", caps, None, fixture=fx)
+    assert rep["go_golden"]["shared_group_skipped"] == 1
+    assert [r["group"] for r in rows if r["role"] == "test"] == ["src/y"]
+    assert {r["role"] for r in rows} == {"calibrate", "test"}
+
+
+def test_clipped_gap_targets_are_bounded():
+    D = constructed(60)
+    raw, bounded = policies.GapWorld(D), policies.GapWorld(D, clip=1.0)
+    ratio = np.abs(bounded.model.W).max() / np.abs(raw.model.W).max()
+    assert ratio < 1.0
+    assert "gap_world_scaled" in policies.build(D, 0, extra=True) and "gap_world_scaled" not in policies.build(D, 0)
