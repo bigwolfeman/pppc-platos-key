@@ -1,0 +1,19 @@
+{
+ "clock_cpu_s": {
+  "choose": 0.08160135999999873,
+  "grade": 0.07902262600000043,
+  "practice_labels": 0.04596813700000002,
+  "prepare": 0.08668256399999974,
+  "train": 9.621793528
+ },
+ "files": {
+  "decisions.json.gz": "caa2362db1d951db9c14978455e0e5eac505ae3a69dbf8233bd6d7d4719cdda3",
+  "result.json.gz": "e51f977d115ec6b5d82cf0671fe79f6f615e67de5db8c2a381a24ca0ff203bd1"
+ },
+ "git": "06a5a3df323ddc9030b9f06273d2cb5988a3833f",
+ "passed": true,
+ "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+ "seal": "da6b35ae3ef3edd952a1d4d423395a7527f0bda58476801b4f4be6471a1cd636",
+ "sealed_before_grade": 1797390435.4500933,
+ "seconds_wall": 10.170601497055031
+}
