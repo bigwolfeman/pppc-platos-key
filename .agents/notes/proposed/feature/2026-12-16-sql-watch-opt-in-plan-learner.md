@@ -16,7 +16,7 @@ A neural reader over prompts (rejected by the older study for this task). A lear
 
 ## Acceptance criteria
 
-The [experiment](../../../../lab/experiments/planned/2026-12-16-sql-watch-verified-plan-learning.md) is filed with its verdict; unit tests in `tests/unit/test_sql_watch*.py` pass without network or ignored checkouts; forged, replayed, tampered and shuffled receipts are rejected; a clean store rebuilt from receipts reproduces the identical snapshot.
+The [experiment](../../../../lab/experiments/successes/2026-12-16-sql-watch-verified-plan-learning.md) is filed with its verdict; unit tests in `tests/unit/test_sql_watch*.py` pass without network or ignored checkouts; forged, replayed, tampered and shuffled receipts are rejected; a clean store rebuilt from receipts reproduces the identical snapshot.
 
 ## Risks
 

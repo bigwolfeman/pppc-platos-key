@@ -192,7 +192,7 @@ def test_cpu_metric_store_is_separate(tmp_path):
 
 
 def test_sqlite_is_never_given_arbitrary_text():
-    for fam, (tpl, idx, _) in W.TEMPLATES.items():
+    for tpl, idx, _ in W.TEMPLATES.values():
         assert "'" not in tpl and ";" not in tpl and ";" not in idx
         assert sqlite3.complete_statement(tpl.format(ix="NOT INDEXED") + ";")
 
