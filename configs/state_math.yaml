@@ -1,3 +1,4 @@
+fixture: false
 mode: smoke
 stage: fit
 seed: 0
