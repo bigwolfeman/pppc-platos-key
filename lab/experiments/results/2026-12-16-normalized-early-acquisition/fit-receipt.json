@@ -1,0 +1,14 @@
+{
+  "bank": "53ea0b4bdf5ff37199a65a19ecf039d991d5cf56639a6b531dabab0a29786f7f",
+  "previous": null,
+  "result": {
+    "bytes": 23560230,
+    "feedback": "1a65890f1cf7b9271757a1c0f82b9728eb3cdcc4a0df3b31a27b21815c46e8cb",
+    "logical_per_selector": 512,
+    "plays": 2188,
+    "requests": "01dc29deb41a4596e7ba5e30e57779181b68ec19ed0a39ba8a965d81ff2ad1c3",
+    "weights": "fc64811c20dc8769c0c126688d8ac56860228e002d9ea62eb1c1bd61817b1c34"
+  },
+  "seconds": 5.294110927963629,
+  "stage": "fit"
+}

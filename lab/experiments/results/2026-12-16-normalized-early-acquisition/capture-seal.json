@@ -1,0 +1,79 @@
+{
+  "bank": "ab1ad366d9bf122dc649ddb0092a75624f1763fb1c6ba1c13a7f4af148fa2fe7",
+  "files": {
+    "audit.pt": "4106124d70c24536a696c2399be4d7e98c946593a9d1bb4046938424d6e2baaa",
+    "practice.pt": "a933e53442749efce4c2d17311c2be574e9796eea3075881a028fe9ae6fd3e47",
+    "start.json": "889b3a48a4c122bfe50a99932be962289df90450f80b16f55f0391b741f9b20c"
+  },
+  "git": "1bac0d32b2efc63dd77f0093817f9ca62af7cb69",
+  "gpu": "NVIDIA L40S",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "mode": "capture",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "passed": true,
+  "peak": 19446928896,
+  "previous": "72539f6f6e0dc3c981b6c0888e9c4304ec419de3762ea503d2f2fe6839c33945",
+  "roles": {
+    "audit": {
+      "cost": {
+        "batches": 363,
+        "calls": 363,
+        "layers": [
+          7,
+          15,
+          23
+        ],
+        "padded": 2172033,
+        "pools": [
+          "crop_body_mean",
+          "last_token"
+        ],
+        "prefills": 5807,
+        "repeat": false,
+        "rows": 5807,
+        "seconds": 346.173,
+        "tokens": 2171941
+      },
+      "inputs": "f332b66993b67dd1aa05da43978b0b4c3f6c881819e797bfc1f9e5ad23228737"
+    },
+    "practice": {
+      "cost": {
+        "batches": 256,
+        "calls": 256,
+        "layers": [
+          7,
+          15,
+          23
+        ],
+        "padded": 1324096,
+        "pools": [
+          "crop_body_mean",
+          "last_token"
+        ],
+        "prefills": 4096,
+        "repeat": false,
+        "rows": 4096,
+        "seconds": 210.961,
+        "tokens": 1323940
+      },
+      "inputs": "f59918ae140c8e23427c79e3ee75534df1333cabe89e61b8e77a1dc9efce0afc"
+    }
+  },
+  "seconds": 564.3703607350001,
+  "setup_seconds": 51.21101316200003,
+  "total": 47719186432,
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "bank": "53ea0b4bdf5ff37199a65a19ecf039d991d5cf56639a6b531dabab0a29786f7f",
+  "previous": "5818eb0be7427ad65b4019fb8b31c4b9daf9fbfe95b1c863a6ddc1a2faba80ad",
+  "result": {
+    "n": 512,
+    "seal": "e59e29fedd967b9c4301effd5be9a260124aadc11142ebb5d9df52bbfe928cdf"
+  },
+  "seconds": 1.551569689065218,
+  "stage": "choose"
+}
