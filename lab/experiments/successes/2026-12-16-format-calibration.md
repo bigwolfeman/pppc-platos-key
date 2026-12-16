@@ -1,6 +1,6 @@
 # Experiment: Unrewarded format calibration
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC overnight · semantic coordinates
@@ -32,3 +32,15 @@ run two actual SQLite plans, check exact answers, compare all costs and both sid
 ```
 
 [Detailed protocol](../../format_bridge/PROTOCOL.md). Locked after prior results, before new capture. No claims about free form decoding.
+
+## Results
+
+[Tables and receipts](../results/2026-12-16-format-calibration/summary.md). On seven new styles the affine correction solved both sides of 349/665 reversal presentations vs 93 offset and 3 uncorrected. These are 95 unique reversals in repeated styles. On the earlier failed rendering, now with fresh workloads, 60/95 vs 0 uncorrected, +63.16 pp [+51.76,+73.96]. Shuffled anchors lost by +14.84 pp [12.54,17.35] excess cost. The deterministic cost heuristic got all 512 workloads right, so prefer that for this environment.
+
+## Verdict
+
+supported — affine saved 2.76 pp [2.07,3.47] mean fractional excess instructions vs offset alone across 32 whole streams. Decisions improved on 730/3,584 presentations and worsened on 294, leaving 2,560 ties. This is a conditional result with paired calibration and known format. A compact record format was worse in mean cost than the offset.
+
+## Updated hypothesis
+
+A change in rendering can mix operational coordinates without destroying all their information. Learning the correspondence to an already useful reader can help without new rewards, but only after obtaining examples of that format. Test coverage before activating a specific calibration.

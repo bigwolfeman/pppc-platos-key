@@ -1,0 +1,31 @@
+{
+  "config": {
+    "mode": "smoke_grade",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/marathon-ZYvY/bridge",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "cost.npz": "7945e68bfd93f6631c00f7075b581754d0e4ca4fcecfacba478a07d560eba0f0",
+    "result.json": "5e0195d526b5a4479416abafafb065545dd19e80fbcbb3f6e5a9c542d9908789"
+  },
+  "git": "53fadba35cd969043e0907f86056146e4a91783d",
+  "previous": "dd550c1f4423d2e21b902ba7c61e369decc44337aa8508d4763b963e62dfb5eb",
+  "result": {
+    "digest": "8d7735a7381c5d72ff6620ec4b45c00093129fa9348e7f9303cee667badec8b6",
+    "plans": 32
+  },
+  "seconds": 0.2530269220005721
+}

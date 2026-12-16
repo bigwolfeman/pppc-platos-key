@@ -1,6 +1,6 @@
 # Reward-free alignment on a fixed family of renderers
 
-2026-12-16 UTC. [Prediction](../experiments/planned/2026-12-16-format-calibration.md), [parent SQL design](../query_voice/PROTOCOL.md), [exploratory basis](../spikes/format-drift/NOTES.md). Infer context in the same four operational coordinates, then apply independent input calibration before the fixed profit-gap readout. All effects conditional on a single frozen model, fixed templates, single calibration set and the 32 readers; generalization to other templates needs a new test. No parent mutation, learning on evaluation outcomes or external data.
+2026-12-16 UTC. [Prediction](../experiments/successes/2026-12-16-format-calibration.md), [parent SQL design](../query_voice/PROTOCOL.md), [exploratory basis](../spikes/format-drift/NOTES.md). Infer context in the same four operational coordinates, then apply independent input calibration before the fixed profit-gap readout. All effects conditional on a single frozen model, fixed templates, single calibration set and the 32 readers; generalization to other templates needs a new test. No parent mutation, learning on evaluation outcomes or external data.
 
 ```
 freeze two-view layer-15 source map and 32 cost vectors at query_voice e73dedb, exact checksum gate
