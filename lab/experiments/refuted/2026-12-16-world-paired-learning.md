@@ -78,4 +78,4 @@ What this does not support: the matched design improving the reader. What it als
 
 ## Updated hypothesis
 
-Paired sampling of cash did not teach reversals to this low-capacity reader. A guess, untested: with two cash levels only a linear cash term is identified, while a reversal depends on how cash interacts with plot filling, which the scripted estimates encode. The next question is whether outcome supervision adds anything once a closed-form estimate exists: [Supervision versus context features](../planned/2026-12-16-supervision-versus-context-features.md).
+Paired sampling of cash did not teach reversals to this low-capacity reader. A guess, untested: with two cash levels only a linear cash term is identified, while a reversal depends on how cash interacts with plot filling, which the scripted estimates encode. The next question is whether outcome supervision adds anything once a closed-form estimate exists: [Supervision versus context features](2026-12-16-supervision-versus-context-features.md).

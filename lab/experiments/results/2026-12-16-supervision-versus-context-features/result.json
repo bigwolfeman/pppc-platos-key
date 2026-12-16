@@ -1,0 +1,1520 @@
+{
+  "arms": [
+    "expert0",
+    "expert1",
+    "expert2",
+    "expert3",
+    "independent_corrected_P24",
+    "matched_centered_P24",
+    "matched_corrected_P24",
+    "prior0",
+    "prior1",
+    "prior2",
+    "prior3",
+    "random_context_P24",
+    "script_best_expert_P24",
+    "shuffled_centered_P24"
+  ],
+  "primary": {
+    "a": 0.3812375249500998,
+    "b": 0.5109780439121756,
+    "difference": -0.12974051896207578,
+    "draws_omitted": 0,
+    "draws_used": 10000,
+    "interval": [
+      -0.1682886600916901,
+      -0.09191891441891441
+    ],
+    "streams": 32
+  },
+  "primary_size": 24,
+  "strata": {
+    "all": {
+      "contrasts": {
+        "corrected_vs_uncorrected_learned": {
+          "arms": [
+            "matched_corrected_P24",
+            "matched_centered_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.430993690851735,
+            "b": 0.2969242902208202,
+            "difference": 0.13406940063091483,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.09419920065351237,
+              0.18033439490445857
+            ],
+            "streams": 32
+          }
+        },
+        "independent_corrected_vs_best_expert": {
+          "arms": [
+            "independent_corrected_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.43809148264984227,
+            "b": 0.6328864353312302,
+            "difference": -0.19479495268138797,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.2447169933760828,
+              -0.14918883382862622
+            ],
+            "streams": 32
+          }
+        },
+        "main_corrected_vs_best_expert": {
+          "arms": [
+            "matched_corrected_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.430993690851735,
+            "b": 0.6328864353312302,
+            "difference": -0.20189274447949523,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.24889094764378747,
+              -0.15596275946497065
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_best_expert": {
+          "arms": [
+            "matched_centered_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.2969242902208202,
+            "b": 0.6328864353312302,
+            "difference": -0.33596214511041006,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.38336574969553694,
+              -0.2889748458624276
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_random_context": {
+          "arms": [
+            "matched_centered_P24",
+            "random_context_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.2969242902208202,
+            "b": 0.13722397476340695,
+            "difference": 0.15970031545741323,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.10628961624266735,
+              0.21225549197139212
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_shuffled": {
+          "arms": [
+            "matched_centered_P24",
+            "shuffled_centered_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.2969242902208202,
+            "b": 0.16246056782334384,
+            "difference": 0.13446372239747634,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.06669201768070725,
+              0.20078589329084356
+            ],
+            "streams": 32
+          }
+        },
+        "matched_vs_independent_corrected": {
+          "arms": [
+            "matched_corrected_P24",
+            "independent_corrected_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.430993690851735,
+            "b": 0.43809148264984227,
+            "difference": -0.007097791798107267,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.06247724639895831,
+              0.04708710175910228
+            ],
+            "streams": 32
+          }
+        }
+      },
+      "counts": {
+        "expert0": {
+          "both_correct_reversals": 1620.0,
+          "false_reversals": 973.0,
+          "pairs": 8293.0,
+          "regret_sum": 1309.3955721315174,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 12.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4138.0,
+          "verified": 8016.0,
+          "world_correct": 20391.0,
+          "world_decisions": 24365.0
+        },
+        "expert1": {
+          "both_correct_reversals": 1620.0,
+          "false_reversals": 1142.0,
+          "pairs": 8293.0,
+          "regret_sum": 1415.2095091353838,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 31.0,
+          "small_reversal_flips": 3.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 3931.0,
+          "verified": 8016.0,
+          "world_correct": 20146.0,
+          "world_decisions": 24365.0
+        },
+        "expert2": {
+          "both_correct_reversals": 1577.0,
+          "false_reversals": 1001.0,
+          "pairs": 8293.0,
+          "regret_sum": 1398.2207946617418,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 16.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4086.0,
+          "verified": 8016.0,
+          "world_correct": 20209.0,
+          "world_decisions": 24365.0
+        },
+        "expert3": {
+          "both_correct_reversals": 1630.0,
+          "false_reversals": 958.0,
+          "pairs": 8293.0,
+          "regret_sum": 1315.9728061296728,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 13.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4135.0,
+          "verified": 8016.0,
+          "world_correct": 20432.0,
+          "world_decisions": 24365.0
+        },
+        "independent_corrected_P24": {
+          "both_correct_reversals": 1111.0,
+          "false_reversals": 951.0,
+          "pairs": 8293.0,
+          "regret_sum": 1482.3338529278399,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 267.0,
+          "small_reversal_flips": 5.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4171.0,
+          "verified": 8016.0,
+          "world_correct": 19299.0,
+          "world_decisions": 24365.0
+        },
+        "matched_centered_P24": {
+          "both_correct_reversals": 753.0,
+          "false_reversals": 751.0,
+          "pairs": 8293.0,
+          "regret_sum": 1639.7059000345848,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 262.0,
+          "small_reversal_flips": 3.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4274.0,
+          "verified": 8016.0,
+          "world_correct": 18604.0,
+          "world_decisions": 24365.0
+        },
+        "matched_corrected_P24": {
+          "both_correct_reversals": 1093.0,
+          "false_reversals": 1001.0,
+          "pairs": 8293.0,
+          "regret_sum": 1554.2610042995482,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 267.0,
+          "small_reversal_flips": 4.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4106.0,
+          "verified": 8016.0,
+          "world_correct": 19078.0,
+          "world_decisions": 24365.0
+        },
+        "prior0": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 8293.0,
+          "regret_sum": 2083.6701791019354,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4580.0,
+          "verified": 8016.0,
+          "world_correct": 18641.0,
+          "world_decisions": 24365.0
+        },
+        "prior1": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 8293.0,
+          "regret_sum": 2539.1954729383397,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4541.0,
+          "verified": 8016.0,
+          "world_correct": 16982.0,
+          "world_decisions": 24365.0
+        },
+        "prior2": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 8293.0,
+          "regret_sum": 2352.1929517513263,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4661.0,
+          "verified": 8016.0,
+          "world_correct": 17253.0,
+          "world_decisions": 24365.0
+        },
+        "prior3": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 8293.0,
+          "regret_sum": 2535.109830369017,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4557.0,
+          "verified": 8016.0,
+          "world_correct": 17071.0,
+          "world_decisions": 24365.0
+        },
+        "random_context_P24": {
+          "both_correct_reversals": 348.0,
+          "false_reversals": 989.0,
+          "pairs": 8293.0,
+          "regret_sum": 2439.3388868678494,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 1670.0,
+          "small_reversal_flips": 17.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 3948.0,
+          "verified": 8016.0,
+          "world_correct": 17022.0,
+          "world_decisions": 24365.0
+        },
+        "script_best_expert_P24": {
+          "both_correct_reversals": 1605.0,
+          "false_reversals": 995.0,
+          "pairs": 8293.0,
+          "regret_sum": 1341.6191634918177,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 18.0,
+          "small_reversal_flips": 2.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 4104.0,
+          "verified": 8016.0,
+          "world_correct": 20325.0,
+          "world_decisions": 24365.0
+        },
+        "shuffled_centered_P24": {
+          "both_correct_reversals": 412.0,
+          "false_reversals": 3421.0,
+          "pairs": 8293.0,
+          "regret_sum": 6008.309159821165,
+          "regret_worlds": 24879.0,
+          "reversals": 2536.0,
+          "small_false_flips": 341.0,
+          "small_reversal_flips": 1.0,
+          "small_reversals": 81.0,
+          "small_stable": 7986.0,
+          "stable": 5480.0,
+          "stable_both_correct": 1133.0,
+          "verified": 8016.0,
+          "world_correct": 10802.0,
+          "world_decisions": 24365.0
+        }
+      }
+    },
+    "large": {
+      "contrasts": {
+        "corrected_vs_uncorrected_learned": {
+          "arms": [
+            "matched_corrected_P24",
+            "matched_centered_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.35294117647058826,
+            "b": 0.2973856209150327,
+            "difference": 0.05555555555555558,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.006389776357827502,
+              0.10749185667752442
+            ],
+            "streams": 32
+          }
+        },
+        "independent_corrected_vs_best_expert": {
+          "arms": [
+            "independent_corrected_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.3202614379084967,
+            "b": 0.43790849673202614,
+            "difference": -0.11764705882352944,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.15825332533253325,
+              -0.08026704240472357
+            ],
+            "streams": 32
+          }
+        },
+        "main_corrected_vs_best_expert": {
+          "arms": [
+            "matched_corrected_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.35294117647058826,
+            "b": 0.43790849673202614,
+            "difference": -0.08496732026143788,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.1174496644295302,
+              -0.05214648987829984
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_best_expert": {
+          "arms": [
+            "matched_centered_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.2973856209150327,
+            "b": 0.43790849673202614,
+            "difference": -0.14052287581699346,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.1952881463643053,
+              -0.08783624925866307
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_random_context": {
+          "arms": [
+            "matched_centered_P24",
+            "random_context_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.2973856209150327,
+            "b": 0.16339869281045752,
+            "difference": 0.13398692810457516,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.07361400348961561,
+              0.19528619528619529
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_shuffled": {
+          "arms": [
+            "matched_centered_P24",
+            "shuffled_centered_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.2973856209150327,
+            "b": 0.13725490196078433,
+            "difference": 0.16013071895424835,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.08868307978167461,
+              0.2305391378626033
+            ],
+            "streams": 32
+          }
+        },
+        "matched_vs_independent_corrected": {
+          "arms": [
+            "matched_corrected_P24",
+            "independent_corrected_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.35294117647058826,
+            "b": 0.3202614379084967,
+            "difference": 0.032679738562091554,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.0032260674391899015,
+              0.0725552050473186
+            ],
+            "streams": 32
+          }
+        }
+      },
+      "counts": {
+        "expert0": {
+          "both_correct_reversals": 129.0,
+          "false_reversals": 190.0,
+          "pairs": 1535.0,
+          "regret_sum": 169.85741121867005,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 9.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 937.0,
+          "verified": 1522.0,
+          "world_correct": 3747.0,
+          "world_decisions": 4579.0
+        },
+        "expert1": {
+          "both_correct_reversals": 162.0,
+          "false_reversals": 261.0,
+          "pairs": 1535.0,
+          "regret_sum": 192.39112579410818,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 22.0,
+          "small_reversal_flips": 3.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 862.0,
+          "verified": 1522.0,
+          "world_correct": 3696.0,
+          "world_decisions": 4579.0
+        },
+        "expert2": {
+          "both_correct_reversals": 132.0,
+          "false_reversals": 188.0,
+          "pairs": 1535.0,
+          "regret_sum": 155.1542557900055,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 12.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 942.0,
+          "verified": 1522.0,
+          "world_correct": 3767.0,
+          "world_decisions": 4579.0
+        },
+        "expert3": {
+          "both_correct_reversals": 128.0,
+          "false_reversals": 203.0,
+          "pairs": 1535.0,
+          "regret_sum": 184.35233381018162,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 10.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 915.0,
+          "verified": 1522.0,
+          "world_correct": 3709.0,
+          "world_decisions": 4579.0
+        },
+        "independent_corrected_P24": {
+          "both_correct_reversals": 98.0,
+          "false_reversals": 184.0,
+          "pairs": 1535.0,
+          "regret_sum": 141.55923808870017,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 30.0,
+          "small_reversal_flips": 3.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 960.0,
+          "verified": 1522.0,
+          "world_correct": 3777.0,
+          "world_decisions": 4579.0
+        },
+        "matched_centered_P24": {
+          "both_correct_reversals": 91.0,
+          "false_reversals": 146.0,
+          "pairs": 1535.0,
+          "regret_sum": 139.1703540265363,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 33.0,
+          "small_reversal_flips": 3.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 1002.0,
+          "verified": 1522.0,
+          "world_correct": 3797.0,
+          "world_decisions": 4579.0
+        },
+        "matched_corrected_P24": {
+          "both_correct_reversals": 108.0,
+          "false_reversals": 185.0,
+          "pairs": 1535.0,
+          "regret_sum": 139.45080830773674,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 30.0,
+          "small_reversal_flips": 3.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 958.0,
+          "verified": 1522.0,
+          "world_correct": 3783.0,
+          "world_decisions": 4579.0
+        },
+        "prior0": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 1535.0,
+          "regret_sum": 256.59071232524263,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 987.0,
+          "verified": 1522.0,
+          "world_correct": 3523.0,
+          "world_decisions": 4579.0
+        },
+        "prior1": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 1535.0,
+          "regret_sum": 262.27085810528587,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 1000.0,
+          "verified": 1522.0,
+          "world_correct": 3400.0,
+          "world_decisions": 4579.0
+        },
+        "prior2": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 1535.0,
+          "regret_sum": 214.48722934370033,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 1040.0,
+          "verified": 1522.0,
+          "world_correct": 3524.0,
+          "world_decisions": 4579.0
+        },
+        "prior3": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 1535.0,
+          "regret_sum": 221.5984118076513,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 1026.0,
+          "verified": 1522.0,
+          "world_correct": 3478.0,
+          "world_decisions": 4579.0
+        },
+        "random_context_P24": {
+          "both_correct_reversals": 50.0,
+          "false_reversals": 220.0,
+          "pairs": 1535.0,
+          "regret_sum": 262.0148239007481,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 280.0,
+          "small_reversal_flips": 8.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 878.0,
+          "verified": 1522.0,
+          "world_correct": 3469.0,
+          "world_decisions": 4579.0
+        },
+        "script_best_expert_P24": {
+          "both_correct_reversals": 134.0,
+          "false_reversals": 198.0,
+          "pairs": 1535.0,
+          "regret_sum": 168.76540492825973,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 13.0,
+          "small_reversal_flips": 2.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 928.0,
+          "verified": 1522.0,
+          "world_correct": 3749.0,
+          "world_decisions": 4579.0
+        },
+        "shuffled_centered_P24": {
+          "both_correct_reversals": 42.0,
+          "false_reversals": 775.0,
+          "pairs": 1535.0,
+          "regret_sum": 784.904647120336,
+          "regret_worlds": 4605.0,
+          "reversals": 306.0,
+          "small_false_flips": 69.0,
+          "small_reversal_flips": 1.0,
+          "small_reversals": 39.0,
+          "small_stable": 1483.0,
+          "stable": 1216.0,
+          "stable_both_correct": 249.0,
+          "verified": 1522.0,
+          "world_correct": 2004.0,
+          "world_decisions": 4579.0
+        }
+      }
+    },
+    "official": {
+      "contrasts": {
+        "corrected_vs_uncorrected_learned": {
+          "arms": [
+            "matched_corrected_P24",
+            "matched_centered_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.49104234527687296,
+            "b": 0.30863192182410426,
+            "difference": 0.1824104234527687,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.11538461538461542,
+              0.25523020974403543
+            ],
+            "streams": 32
+          }
+        },
+        "independent_corrected_vs_best_expert": {
+          "arms": [
+            "independent_corrected_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.510586319218241,
+            "b": 0.7809446254071661,
+            "difference": -0.2703583061889251,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.3518974688497499,
+              -0.19502307058964097
+            ],
+            "streams": 32
+          }
+        },
+        "main_corrected_vs_best_expert": {
+          "arms": [
+            "matched_corrected_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.49104234527687296,
+            "b": 0.7809446254071661,
+            "difference": -0.2899022801302932,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.37096807435576956,
+              -0.21260939503737894
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_best_expert": {
+          "arms": [
+            "matched_centered_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.30863192182410426,
+            "b": 0.7809446254071661,
+            "difference": -0.4723127035830619,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.5467747894485937,
+              -0.3951413982717989
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_random_context": {
+          "arms": [
+            "matched_centered_P24",
+            "random_context_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.30863192182410426,
+            "b": 0.13029315960912052,
+            "difference": 0.17833876221498374,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.10040724900254439,
+              0.2574261408441729
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_shuffled": {
+          "arms": [
+            "matched_centered_P24",
+            "shuffled_centered_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.30863192182410426,
+            "b": 0.1978827361563518,
+            "difference": 0.11074918566775246,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.013831262204219883,
+              0.2083009111465815
+            ],
+            "streams": 32
+          }
+        },
+        "matched_vs_independent_corrected": {
+          "arms": [
+            "matched_corrected_P24",
+            "independent_corrected_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.49104234527687296,
+            "b": 0.510586319218241,
+            "difference": -0.019543973941368087,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.10633203546051048,
+              0.06655844133349781
+            ],
+            "streams": 32
+          }
+        }
+      },
+      "counts": {
+        "expert0": {
+          "both_correct_reversals": 974.0,
+          "false_reversals": 173.0,
+          "pairs": 2041.0,
+          "regret_sum": 112.876682224442,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 386.0,
+          "verified": 1835.0,
+          "world_correct": 5039.0,
+          "world_decisions": 5743.0
+        },
+        "expert1": {
+          "both_correct_reversals": 924.0,
+          "false_reversals": 186.0,
+          "pairs": 2041.0,
+          "regret_sum": 131.9126575059703,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 370.0,
+          "verified": 1835.0,
+          "world_correct": 4970.0,
+          "world_decisions": 5743.0
+        },
+        "expert2": {
+          "both_correct_reversals": 937.0,
+          "false_reversals": 163.0,
+          "pairs": 2041.0,
+          "regret_sum": 150.9148592795462,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 385.0,
+          "verified": 1835.0,
+          "world_correct": 4942.0,
+          "world_decisions": 5743.0
+        },
+        "expert3": {
+          "both_correct_reversals": 996.0,
+          "false_reversals": 148.0,
+          "pairs": 2041.0,
+          "regret_sum": 97.47214076087218,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 410.0,
+          "verified": 1835.0,
+          "world_correct": 5157.0,
+          "world_decisions": 5743.0
+        },
+        "independent_corrected_P24": {
+          "both_correct_reversals": 627.0,
+          "false_reversals": 179.0,
+          "pairs": 2041.0,
+          "regret_sum": 470.93587841331504,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 94.0,
+          "small_reversal_flips": 1.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 337.0,
+          "verified": 1835.0,
+          "world_correct": 3986.0,
+          "world_decisions": 5743.0
+        },
+        "matched_centered_P24": {
+          "both_correct_reversals": 379.0,
+          "false_reversals": 176.0,
+          "pairs": 2041.0,
+          "regret_sum": 727.1898338143749,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 125.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 222.0,
+          "verified": 1835.0,
+          "world_correct": 3180.0,
+          "world_decisions": 5743.0
+        },
+        "matched_corrected_P24": {
+          "both_correct_reversals": 603.0,
+          "false_reversals": 214.0,
+          "pairs": 2041.0,
+          "regret_sum": 525.8194150725593,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 96.0,
+          "small_reversal_flips": 1.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 295.0,
+          "verified": 1835.0,
+          "world_correct": 3812.0,
+          "world_decisions": 5743.0
+        },
+        "prior0": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 2041.0,
+          "regret_sum": 523.446803270223,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 524.0,
+          "verified": 1835.0,
+          "world_correct": 4142.0,
+          "world_decisions": 5743.0
+        },
+        "prior1": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 2041.0,
+          "regret_sum": 907.5215242702543,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 436.0,
+          "verified": 1835.0,
+          "world_correct": 2966.0,
+          "world_decisions": 5743.0
+        },
+        "prior2": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 2041.0,
+          "regret_sum": 985.3916080840713,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 407.0,
+          "verified": 1835.0,
+          "world_correct": 2778.0,
+          "world_decisions": 5743.0
+        },
+        "prior3": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 2041.0,
+          "regret_sum": 916.4572617824174,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 424.0,
+          "verified": 1835.0,
+          "world_correct": 2970.0,
+          "world_decisions": 5743.0
+        },
+        "random_context_P24": {
+          "both_correct_reversals": 160.0,
+          "false_reversals": 149.0,
+          "pairs": 2041.0,
+          "regret_sum": 923.8850901048654,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 531.0,
+          "small_reversal_flips": 2.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 291.0,
+          "verified": 1835.0,
+          "world_correct": 2782.0,
+          "world_decisions": 5743.0
+        },
+        "script_best_expert_P24": {
+          "both_correct_reversals": 959.0,
+          "false_reversals": 167.0,
+          "pairs": 2041.0,
+          "regret_sum": 126.4693566244321,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 387.0,
+          "verified": 1835.0,
+          "world_correct": 5010.0,
+          "world_decisions": 5743.0
+        },
+        "shuffled_centered_P24": {
+          "both_correct_reversals": 243.0,
+          "false_reversals": 352.0,
+          "pairs": 2041.0,
+          "regret_sum": 941.5351408254883,
+          "regret_worlds": 6123.0,
+          "reversals": 1228.0,
+          "small_false_flips": 72.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 14.0,
+          "small_stable": 1861.0,
+          "stable": 607.0,
+          "stable_both_correct": 151.0,
+          "verified": 1835.0,
+          "world_correct": 2823.0,
+          "world_decisions": 5743.0
+        }
+      }
+    },
+    "synthetic": {
+      "contrasts": {
+        "corrected_vs_uncorrected_learned": {
+          "arms": [
+            "matched_corrected_P24",
+            "matched_centered_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.3812375249500998,
+            "b": 0.282435129740519,
+            "difference": 0.09880239520958084,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.06275671266957702,
+              0.136101017809133
+            ],
+            "streams": 32
+          }
+        },
+        "independent_corrected_vs_best_expert": {
+          "arms": [
+            "independent_corrected_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.3852295409181637,
+            "b": 0.5109780439121756,
+            "difference": -0.1257485029940119,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.17044334975369457,
+              -0.08266087376699546
+            ],
+            "streams": 32
+          }
+        },
+        "main_corrected_vs_best_expert": {
+          "arms": [
+            "matched_corrected_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.3812375249500998,
+            "b": 0.5109780439121756,
+            "difference": -0.12974051896207578,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.1682886600916901,
+              -0.09191891441891441
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_best_expert": {
+          "arms": [
+            "matched_centered_P24",
+            "script_best_expert_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.282435129740519,
+            "b": 0.5109780439121756,
+            "difference": -0.22854291417165662,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.2692337461300309,
+              -0.18678941773285096
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_random_context": {
+          "arms": [
+            "matched_centered_P24",
+            "random_context_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.282435129740519,
+            "b": 0.1377245508982036,
+            "difference": 0.1447105788423154,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.09699748062015505,
+              0.19222913812615405
+            ],
+            "streams": 32
+          }
+        },
+        "matched_centered_vs_shuffled": {
+          "arms": [
+            "matched_centered_P24",
+            "shuffled_centered_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.282435129740519,
+            "b": 0.12674650698602793,
+            "difference": 0.15568862275449105,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              0.10122578856653851,
+              0.21159919359030527
+            ],
+            "streams": 32
+          }
+        },
+        "matched_vs_independent_corrected": {
+          "arms": [
+            "matched_corrected_P24",
+            "independent_corrected_P24"
+          ],
+          "both_correct_on_reversals": {
+            "a": 0.3812375249500998,
+            "b": 0.3852295409181637,
+            "difference": -0.003992015968063867,
+            "draws_omitted": 0,
+            "draws_used": 10000,
+            "interval": [
+              -0.04146022491056442,
+              0.03313840155945419
+            ],
+            "streams": 32
+          }
+        }
+      },
+      "counts": {
+        "expert0": {
+          "both_correct_reversals": 517.0,
+          "false_reversals": 610.0,
+          "pairs": 4717.0,
+          "regret_sum": 1026.6614786884052,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 3.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 2815.0,
+          "verified": 4659.0,
+          "world_correct": 11605.0,
+          "world_decisions": 14043.0
+        },
+        "expert1": {
+          "both_correct_reversals": 534.0,
+          "false_reversals": 695.0,
+          "pairs": 4717.0,
+          "regret_sum": 1090.905725835305,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 9.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 2699.0,
+          "verified": 4659.0,
+          "world_correct": 11480.0,
+          "world_decisions": 14043.0
+        },
+        "expert2": {
+          "both_correct_reversals": 508.0,
+          "false_reversals": 650.0,
+          "pairs": 4717.0,
+          "regret_sum": 1092.1516795921898,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 4.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 2759.0,
+          "verified": 4659.0,
+          "world_correct": 11500.0,
+          "world_decisions": 14043.0
+        },
+        "expert3": {
+          "both_correct_reversals": 506.0,
+          "false_reversals": 607.0,
+          "pairs": 4717.0,
+          "regret_sum": 1034.1483315586188,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 3.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 2810.0,
+          "verified": 4659.0,
+          "world_correct": 11566.0,
+          "world_decisions": 14043.0
+        },
+        "independent_corrected_P24": {
+          "both_correct_reversals": 386.0,
+          "false_reversals": 588.0,
+          "pairs": 4717.0,
+          "regret_sum": 869.8387364258244,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 143.0,
+          "small_reversal_flips": 1.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 2874.0,
+          "verified": 4659.0,
+          "world_correct": 11536.0,
+          "world_decisions": 14043.0
+        },
+        "matched_centered_P24": {
+          "both_correct_reversals": 283.0,
+          "false_reversals": 429.0,
+          "pairs": 4717.0,
+          "regret_sum": 773.3457121936733,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 104.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 3050.0,
+          "verified": 4659.0,
+          "world_correct": 11627.0,
+          "world_decisions": 14043.0
+        },
+        "matched_corrected_P24": {
+          "both_correct_reversals": 382.0,
+          "false_reversals": 602.0,
+          "pairs": 4717.0,
+          "regret_sum": 888.9907809192521,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 141.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 2853.0,
+          "verified": 4659.0,
+          "world_correct": 11483.0,
+          "world_decisions": 14043.0
+        },
+        "prior0": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 4717.0,
+          "regret_sum": 1303.6326635064697,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 3069.0,
+          "verified": 4659.0,
+          "world_correct": 10976.0,
+          "world_decisions": 14043.0
+        },
+        "prior1": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 4717.0,
+          "regret_sum": 1369.4030905627994,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 3105.0,
+          "verified": 4659.0,
+          "world_correct": 10616.0,
+          "world_decisions": 14043.0
+        },
+        "prior2": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 4717.0,
+          "regret_sum": 1152.3141143235548,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 3214.0,
+          "verified": 4659.0,
+          "world_correct": 10951.0,
+          "world_decisions": 14043.0
+        },
+        "prior3": {
+          "both_correct_reversals": 0.0,
+          "false_reversals": 0.0,
+          "pairs": 4717.0,
+          "regret_sum": 1397.054156778948,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 0.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 3107.0,
+          "verified": 4659.0,
+          "world_correct": 10623.0,
+          "world_decisions": 14043.0
+        },
+        "random_context_P24": {
+          "both_correct_reversals": 138.0,
+          "false_reversals": 620.0,
+          "pairs": 4717.0,
+          "regret_sum": 1253.4389728622352,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 859.0,
+          "small_reversal_flips": 7.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 2779.0,
+          "verified": 4659.0,
+          "world_correct": 10771.0,
+          "world_decisions": 14043.0
+        },
+        "script_best_expert_P24": {
+          "both_correct_reversals": 512.0,
+          "false_reversals": 630.0,
+          "pairs": 4717.0,
+          "regret_sum": 1046.3844019391256,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 5.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 2789.0,
+          "verified": 4659.0,
+          "world_correct": 11566.0,
+          "world_decisions": 14043.0
+        },
+        "shuffled_centered_P24": {
+          "both_correct_reversals": 127.0,
+          "false_reversals": 2294.0,
+          "pairs": 4717.0,
+          "regret_sum": 4281.86937187534,
+          "regret_worlds": 14151.0,
+          "reversals": 1002.0,
+          "small_false_flips": 200.0,
+          "small_reversal_flips": 0.0,
+          "small_reversals": 28.0,
+          "small_stable": 4642.0,
+          "stable": 3657.0,
+          "stable_both_correct": 733.0,
+          "verified": 4659.0,
+          "world_correct": 5975.0,
+          "world_decisions": 14043.0
+        }
+      }
+    }
+  },
+  "streams": 32,
+  "tally_main_synthetic": {
+    "both": 325,
+    "neither": 433,
+    "only_a": 57,
+    "only_b": 187
+  }
+}

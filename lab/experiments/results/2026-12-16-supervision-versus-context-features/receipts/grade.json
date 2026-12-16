@@ -1,0 +1,104 @@
+{
+  "config": {
+    "bootstrap_draws": 10000,
+    "calibration_families": 150,
+    "candidates": [
+      {
+        "head": 1,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich ROI continuation"
+      },
+      {
+        "head": 0,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich net-rate continuation"
+      }
+    ],
+    "design_file": "lab/world_pairs/design.json",
+    "experiment": "followup",
+    "min_reversal_rate": 0.1,
+    "mode": "trial",
+    "pairs_per_family": 4,
+    "practice_pool": 48,
+    "practice_sizes": [
+      6,
+      12,
+      24,
+      48
+    ],
+    "primary_size": 24,
+    "root": "/home/austindewolfe/work/marathon-ZYvY/farm/ignored/world_pairs_followup",
+    "seal": false,
+    "smoke": {
+      "pairs_per_family": 2,
+      "practice_pool": 6,
+      "practice_sizes": [
+        3,
+        6
+      ],
+      "primary_size": 6,
+      "streams": 2,
+      "test_large": 2,
+      "test_official": 2,
+      "test_synthetic": 4
+    },
+    "stage": "grade",
+    "streams": 32,
+    "test_large": 12,
+    "test_official": 16,
+    "test_synthetic": 40,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "result.json": "8f3dc44c0842dd5bcaad1b2789ca6073b26b99f07f5501539d61d16f643d70a8",
+    "rows.jsonl.gz": "9ccf000802d96c481ef2807bb49044e9cfd7b278faea75aae60e1e6c897eb534"
+  },
+  "git": "dc16940be99f632f05091184f9ec12f31335a010",
+  "passed": true,
+  "previous": "ca0f4b04741a69772c023a0e325b159f1543ef6721cbeb2aa0cdf57fcaef057b",
+  "result": {
+    "pairs": 8293,
+    "primary": {
+      "a": 0.3812375249500998,
+      "b": 0.5109780439121756,
+      "difference": -0.12974051896207578,
+      "draws_omitted": 0,
+      "draws_used": 10000,
+      "interval": [
+        -0.1682886600916901,
+        -0.09191891441891441
+      ],
+      "streams": 32
+    },
+    "result": "ef564236d0f3ab57a9d7921a80b34c6601b6732ce6c335b4f24e0558b1e8076c"
+  },
+  "seconds": 39.0049541919725
+}

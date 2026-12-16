@@ -1,0 +1,123 @@
+{
+  "config": {
+    "bootstrap_draws": 10000,
+    "calibration_families": 150,
+    "candidates": [
+      {
+        "head": 1,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich ROI continuation"
+      },
+      {
+        "head": 0,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich net-rate continuation"
+      }
+    ],
+    "design_file": "lab/world_pairs/design.json",
+    "experiment": "followup",
+    "min_reversal_rate": 0.1,
+    "mode": "trial",
+    "pairs_per_family": 4,
+    "practice_pool": 48,
+    "practice_sizes": [
+      6,
+      12,
+      24,
+      48
+    ],
+    "primary_size": 24,
+    "root": "/home/austindewolfe/work/marathon-ZYvY/farm/ignored/world_pairs_followup",
+    "seal": false,
+    "smoke": {
+      "pairs_per_family": 2,
+      "practice_pool": 6,
+      "practice_sizes": [
+        3,
+        6
+      ],
+      "primary_size": 6,
+      "streams": 2,
+      "test_large": 2,
+      "test_official": 2,
+      "test_synthetic": 4
+    },
+    "stage": "practice",
+    "streams": 32,
+    "test_large": 12,
+    "test_official": 16,
+    "test_synthetic": 40,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "practice_0.json": "f4ead44beb9664f37720bd8781415724dd60fdb3d5d154567844f602cd2eda8b",
+    "practice_1.json": "2ee29109a917dae162905e65e04b39675a521954126f548b60d1bac1394a5724",
+    "practice_10.json": "506068642c90383cb676f173a35ff4a66b6e70eb03d1ff7f4c8b0ff167f1fa9b",
+    "practice_11.json": "e7e2c6b9abbb264bae6a0d191ad35da5ad3bb3e5d5f320fa3075e0ff727bec40",
+    "practice_12.json": "def45af431c8e4946e87e6850a8040f28c0306b0fa75e853ac5973f7b0e2c1a1",
+    "practice_13.json": "fde83170beae6fb8a10b91e392e34949f5afaeb4dc17192c4b6169291db36d1f",
+    "practice_14.json": "3fc1011596cd1b028b33018cdaf3d19c0365babc7a68a7398fc940e783756c9b",
+    "practice_15.json": "f718d1b6e2dff9eaf790afc1e48e55863c42c74cfd4574d3bea060f9b71ae8bf",
+    "practice_16.json": "13f80a5ad4873693ae12f6113c9d631c547135201a1fecb20c091b37390af12d",
+    "practice_17.json": "e9630e3c2fe2cbacaae57260300facd0ced8087097ebb95cb94cdee19e715bae",
+    "practice_18.json": "9b4a277592de3244e102f8074f17e55e20e1d6078357446223613f58f2af1742",
+    "practice_19.json": "6f1a3209c801225a6fefbeb42ad18303fa95a409eb2657948812d4811ba4c3b7",
+    "practice_2.json": "548399a5a08c7fba1676cd1a0aae89774864b1620dada475312070566bcf3f67",
+    "practice_20.json": "27c966e139e5c9591b6b022eb330340620682c76b4ba9f0cf880c41d2c695352",
+    "practice_21.json": "8c08757d26cb6323baa0228b2b0b9dce65bb1caf7cc0ddbe5ecfca9f148c66c0",
+    "practice_22.json": "04c9aef707d1820f16d7f7c7622e154e618b3cb4c7ba9c17d80f02d37dad6913",
+    "practice_23.json": "c002778dd7bf497227bb4a56e14590acdebbe63dfeb7fffd77a4556a72db4cec",
+    "practice_24.json": "5f87291d32766bae2280cb8958315a4257a837534836171665c355c330ebd240",
+    "practice_25.json": "1ecc86f5b5104273c0288e054881d8270f1cea2520c9442d63bda2611ed2c3d2",
+    "practice_26.json": "576a1936f4bb80a20e290f13d6f1e29b6a694715f2ea80227a73f811cbcee5c1",
+    "practice_27.json": "8775c110e1186139a5f0fe9c0342db81d8331f5015431fddf16d1b0843c44bbe",
+    "practice_28.json": "48636e83ce82d8678dc7617c57bc9c8304aeedae7962a29c7cf4780045286f6e",
+    "practice_29.json": "94d3ee78e223a608ca493186b875a27443c312d8078ab8c9ec0c9ed61e00fc15",
+    "practice_3.json": "2bfd8ef59cc4789686bee59486ea7d3def70eb63aff71766f87f13879d610b83",
+    "practice_30.json": "7344b2a0edd2bb920a2cc1c901097bc7f0db88ff31b07402414e9a31a686600a",
+    "practice_31.json": "8b00c35b7bbc41f7ae2ccb017f2d2497dbf130b56cc16cfabbdacb051a9c4ad1",
+    "practice_4.json": "a80af77030a9b5defa4b8ecb0b633193ecdc27bed52d4464d15fe164bba1bbea",
+    "practice_5.json": "55b6f0b2352b62ca759b7e25ab016b16e1cabcf656cf94eafd937c8e283925e0",
+    "practice_6.json": "62135f67a91537df1b46e976baf7ba4ad2e6780745aa69ab87ad6fa127394d18",
+    "practice_7.json": "51c1e17faa1aa352bbde4eb7ebf75cb7a6b6320ba9c757ffa10ab7238041ec02",
+    "practice_8.json": "1381e5a139b8ea1ffe74fd585c876d45e0bc263bcadddd5496fba6539234d691",
+    "practice_9.json": "16f8d8e13a10caa6f197fa02873ab69c18d6eb6b29a0dca71754eea4b7008d03",
+    "readers.json": "9704506c8c59e631464962eb9d9e070ca89d3ed04879cf8badd743d1f936565f"
+  },
+  "git": "dc16940be99f632f05091184f9ec12f31335a010",
+  "passed": true,
+  "previous": "3a7060e8f51e491f53e5032c2bc8da47780ae0bef4aaf930363d485ecfb6cef8",
+  "result": {
+    "plays": 9216,
+    "readers": "2c8e7b1873f18cab1253b21aa9907fdc663f60a4d09f45beb2a8064e0750efdb"
+  },
+  "seconds": 27.380588109022938
+}
