@@ -52,10 +52,11 @@ class Hidden:
 
     h: tuple = (0.0, 0.0, 0.0)
     kappa: float = 1.0
+    kmin: int = 2  # io demand at or above which the overrun applies
 
 
 PUBLIC = Hidden()
-TRUE = Hidden(h=(0.5, -0.2, 0.35), kappa=1.5)
+TRUE = Hidden(h=(0.2, -0.1, 0.15), kappa=1.5, kmin=3)
 
 
 @dataclass(frozen=True)
@@ -84,7 +85,7 @@ class World:
 
 def effective_duration(batch, j, hidden):
     d = batch.d[j]
-    if hidden.kappa != 1.0 and batch.q[j][2] >= 2:
+    if hidden.kappa != 1.0 and batch.q[j][2] >= hidden.kmin:
         return int(math.ceil(hidden.kappa * d - 1e-9))
     return d
 

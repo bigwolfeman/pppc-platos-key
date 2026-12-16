@@ -8,7 +8,7 @@ A **case** is two candidate job batches A and B (5 jobs each, a dependency DAG) 
 
 - Public job descriptors: duration, demand on three resources (cpu, memory, io, 0..3 units), value, nominal deadline, predecessors.
 - Public world: posted price per resource unit-time (0.6..3.0), capacity per resource (3,4,5), deadline scale tau (0.8..1.4).
-- Hidden mechanics, identical in every world and never stated in a descriptor: a per-resource surcharge on posted prices h=(+0.50,-0.20,+0.35) and a 1.5x duration overrun for jobs with io demand >= 2. The strongest scripted control (public simulator) is the same executor without them. Practice outcomes are the only route to this information.
+- Hidden mechanics, identical in every world and never stated in a descriptor: a per-resource surcharge on posted prices h=(+0.20,-0.10,+0.15) and a 1.5x duration overrun for jobs with io demand >= 3 (values per the amendment below). The strongest scripted control (public simulator) is the same executor without them. Practice outcomes are the only route to this information.
 - A **matched world** differs from the base world in exactly one of seven constraints (3 prices by factor >=1.7, 3 capacities, deadline scale by >=0.25). A **random world** is an independent draw.
 - A **reversal pair** is a case whose verified winner differs between the base and matched world. A **stable pair** keeps the winner. Ties (|diff|<1e-9) are excluded and counted.
 
@@ -70,3 +70,9 @@ Training (smoke, disjoint): all arm losses fall below half of their first value;
 Trial: identity disjointness, ledger recheck on samples, reload-versus-retrain prediction match, memory.
 
 Stop rule: any gate failure aborts the trial; fix, document an amendment, rerun smoke. The trial runs once; no seeds or arms are added after test outcomes. Smoke and dev never touch test roles.
+
+## Amendment 1 · 2026-12-16 · environment hidden strength (before any learned-reader measurement)
+
+First dev qualification (comparators only, no learned reader, test roles untouched) failed the headroom gate: with h=(+0.50,-0.20,+0.35) and overrun at io demand >= 2 the public simulator got reversal both-correct 0.143 (in-family dev) and 0.328 (fresh dev), accuracy about 0.66, below the 0.50 floor and too weak to be called a strong scripted control. Changed only the hidden mechanics, tried three candidates in a fixed order on the dev split, kept the first meeting all gates: h=(+0.20,-0.10,+0.15), kappa 1.5, overrun at io demand >= 3. Candidate 1 (+0.25,-0.10,+0.15) gave 0.477 on dev-in, so was rejected; candidate 2 gave 0.523 dev-in and 0.560 dev-fresh. Predictions are unaffected. Environment constants in `world.py` (`TRUE`) and this file are the locked values; the test fixtures and golden profit were updated in the same commit.
+
+Dev re-qualification with the amended mechanics (comparators only): reversal share of non-tied quads 88/800 in-family and 75/800 fresh-family, every intervention kind has reversals (capacity 2-9%, price 11-22%, deadline 10%); public simulator reversal both-correct 0.523 / 0.560, accuracy 0.809 / 0.818; posted formula 0.273 / 0.333 reversal both-correct; both fixed routines exactly 0. All environment gates pass. Also fixed in the same commit: the structural-fit comparator now carries the true overrun threshold (it previously defaulted to the old one, a bug caught by its constructed-fixture test).

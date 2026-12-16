@@ -48,14 +48,14 @@ def test_late_revenue_decays_linearly_to_zero_over_window():
 
 
 def test_hidden_mechanics_change_only_what_the_posted_rules_omit():
-    b = job_batch([2], [(0, 0, 2)], [20], [10], [()])
+    b = job_batch([2], [(0, 0, 3)], [40], [10], [()])
     pub, _ = W.simulate(b, WORLD, W.PUBLIC)
     true, led = W.simulate(b, WORLD, W.TRUE)
     assert led == [(0, 0, 3)]  # ceil(1.5 * 2)
-    assert pub == pytest.approx(20 - 3.0 * 2 * 2)
-    assert true == pytest.approx(20 - 3.0 * (1.35) * 2 * 3)
-    # a job with low io demand is unaffected by the overrun
-    c = job_batch([2], [(1, 0, 1)], [20], [10], [()])
+    assert pub == pytest.approx(40 - 3.0 * 3 * 2)
+    assert true == pytest.approx(40 - 3.0 * 1.15 * 3 * 3)
+    # a job below the io-demand threshold is unaffected by the overrun
+    c = job_batch([2], [(1, 0, 2)], [20], [10], [()])
     assert W.simulate(c, WORLD, W.TRUE)[1] == [(0, 0, 2)]
 
 
@@ -102,7 +102,7 @@ def test_golden_profit_regression():
     assert W.profit(q.A, q.w, W.TRUE) == pytest.approx(GOLDEN_PROFIT, abs=1e-9)
 
 
-GOLDEN_PROFIT = -64.67228530674625  # frozen regression value of the first implementation
+GOLDEN_PROFIT = -41.69474315681322  # frozen regression value (after the dev-gate amendment)
 
 
 def test_families_are_role_disjoint():

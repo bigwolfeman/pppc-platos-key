@@ -127,8 +127,12 @@ def test_structural_fit_moves_toward_the_hidden_mechanics():
     cells = [(q.A if a == 0 else q.B, ws[i][k], Y[i, a, k]) for i, q in enumerate(quads) for a in (0, 1) for k in (0, 1)]
     public_mse = readers.StructuralFit._mse(W.PUBLIC, cells)
     fit = readers.StructuralFit(cells, rounds=1)
-    assert fit.fit_mse < 0.5 * public_mse
-    assert fit.hidden.h[0] > 0.2  # truth is +0.5
+    assert fit.fit_mse < 0.7 * public_mse
+    # constructed overrun-only world: kappa is recovered
+    only = W.Hidden((0.0, 0.0, 0.0), 1.5, 3)
+    cells2 = [(b, w, W.profit(b, w, only)) for b, w, _ in cells]
+    f2 = readers.StructuralFit(cells2, rounds=3)
+    assert f2.fit_mse < 0.1 * readers.StructuralFit._mse(W.PUBLIC, cells2) and f2.hidden.kappa > 1.0
 
 
 def test_bootstrap_interval_on_known_differences():

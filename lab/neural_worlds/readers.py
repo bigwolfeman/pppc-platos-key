@@ -224,7 +224,7 @@ class MinResourceTime(Comparator):
 class StructuralFit(Comparator):
     """Informed white-box control: the exact executor with fitted hidden parameters (surcharge h, overrun kappa).
 
-    It assumes the true mechanism class, so it is an upper-reference for acquiring the hidden information."""
+    It assumes the true mechanism class (including the overrun threshold), so it is an upper-reference for acquiring the hidden information."""
 
     name = "structural_fit"
     H_GRID = tuple(np.linspace(-0.6, 1.0, 9))
@@ -232,19 +232,19 @@ class StructuralFit(Comparator):
 
     def __init__(self, cells, rounds=3):
         """cells: list of (batch, world, y)."""
-        self.hidden = W.Hidden((0.0, 0.0, 0.0), 1.0)
+        self.hidden = W.Hidden((0.0, 0.0, 0.0), 1.0, W.TRUE.kmin)
         best = self._mse(self.hidden, cells)
         for _ in range(rounds):
             for k in range(W.R):
                 for g in self.H_GRID:
                     h = list(self.hidden.h)
                     h[k] = float(g)
-                    cand = W.Hidden(tuple(h), self.hidden.kappa)
+                    cand = W.Hidden(tuple(h), self.hidden.kappa, W.TRUE.kmin)
                     m = self._mse(cand, cells)
                     if m < best - 1e-12:
                         best, self.hidden = m, cand
             for kap in self.K_GRID:
-                cand = W.Hidden(self.hidden.h, kap)
+                cand = W.Hidden(self.hidden.h, kap, W.TRUE.kmin)
                 m = self._mse(cand, cells)
                 if m < best - 1e-12:
                     best, self.hidden = m, cand
