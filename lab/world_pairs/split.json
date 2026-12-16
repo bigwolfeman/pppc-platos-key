@@ -1,4 +1,12 @@
 {
+  "followup_smoke": {
+    "design": "f7196ad7e9db9ed6ac464e18fbb67940f74f0ec73545c9b76307559394da3335",
+    "streams": "3c3fc351deb29055258b5511dcf6ad60762638674a6bb9569f89cf9acb7b88ea"
+  },
+  "followup_trial": {
+    "design": "f7196ad7e9db9ed6ac464e18fbb67940f74f0ec73545c9b76307559394da3335",
+    "streams": "3860c33a56ab01e263ce87ae8dbec4d548e8990cb698811b1031ad8649610da6"
+  },
   "smoke": {
     "design": "f7196ad7e9db9ed6ac464e18fbb67940f74f0ec73545c9b76307559394da3335",
     "streams": "9565470cea3caed3595d791b9ba4effe0dbfde62a5fd465231bcd4306db07696"
