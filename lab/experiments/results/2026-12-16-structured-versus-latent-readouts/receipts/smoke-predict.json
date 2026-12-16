@@ -1,0 +1,33 @@
+{
+  "config": {
+    "mode": "smoke_predict",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/state-map-A2lv",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "choices.json": "c25bcfb1492a6b0e71fe1ba0df9249068010fbe514967966752789d62b4ebf26",
+    "values.npz": "a424366e65035fa55a26d41faabc0ecd5079481633362a843c73b0fb39be0bf3"
+  },
+  "git": "32a783b9176fbca8c7af11783653363b0a3e71c5",
+  "previous": "454682672c8e4e61b80700fe90bf5d30d426875cd458a3be5a08bd6e1719dd97",
+  "result": {
+    "features": "a424366e65035fa55a26d41faabc0ecd5079481633362a843c73b0fb39be0bf3",
+    "n": 4,
+    "seal": "42ea445fa535b32b9ec9ca0550b573565f643eae60a273eb44faa44ddb7450ba"
+  },
+  "seconds": 0.03465817903634161,
+  "stage": "predict"
+}

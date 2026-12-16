@@ -1,6 +1,6 @@
 # Experiment: Structured versus latent readouts
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC home · operational state
@@ -37,3 +37,15 @@ No investment is authorized by this plan. Before measurement lock a fresh worklo
 ### Execution lock · 2026-12-16 03:55 UTC
 
 [Detailed study](../../state_map/PROTOCOL.md). Test the representation mechanism on the pinned public game first, not a claim about unrestricted work. Same first prediction. Use crossed known-action pairs within each held-out stream for the second secondary diagnostic, not counterfactual labels in the reader. Earlier practice prompts and activations may teach observable quantities only. No feedback from any earlier evaluation case. One small separately capped extraction, no parent training.
+
+## Results
+
+[Tables, field diagnostics, replay and costs](../results/2026-12-16-structured-versus-latent-readouts/summary.md). The 17-coordinate translator beat matched random width and raw frozen activations. Of 512 new trials, 50 reached the reference vs 23 random and 33 full. With the exact parser 49 reached it, but 204 vs 84 scored as highly as the best available plan and the parser had higher mean profit. Swapping estimated context on opposed-winner pairs changed only 142 of 5,310 choices; the original contexts did not improve them. This failed secondary prediction matters.
+
+## Verdict
+
+supported — learned minus random +0.03337 mean relative score [95% paired stream interval +0.01089, +0.05573]; 263 improved, 186 worse, 63 tied over 512. Also +0.02509 [+0.00822, +0.04256] versus raw features. The map makes a useful linear prior, not demonstrated recovery of the causal state. It had additional public feature supervision, not just eight labels from scratch.
+
+## Updated hypothesis
+
+Train an operational basis without rewards when observations are plentiful, but expect transfer to depend on repeated action identities. Before another schema, isolate how well it handles new candidates and matched cases with genuine reversals. If exact action data exist, use them directly.

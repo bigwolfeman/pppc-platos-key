@@ -1,0 +1,2818 @@
+[
+  {
+    "hashes": [
+      "e4968a3acedabd30f3500d10d9ea75423613c8e469500a46eedefaa6c1b68dcd",
+      "f1a4baf82042dae63821a9de8a0473223bfa57ee307be5a40d8be6e9f8d223df"
+    ],
+    "id": "farm-d3-c0-s10100020",
+    "profit": [
+      1100,
+      1020
+    ]
+  },
+  {
+    "hashes": [
+      "5159e5910a49f1d2be72a6ac55ed0f9a8f72fa5daefee07afe498f21bda69ccd",
+      "440f1425ff1f01dc6e764294327b6eeb5a2162e1dce97e826f18bca4f4012ee3"
+    ],
+    "id": "farm-d3-c1-s10100024",
+    "profit": [
+      800,
+      500
+    ]
+  },
+  {
+    "hashes": [
+      "0533449acdc91ceaa7931d61e3f0320c4345d8251c35e18b8c2ac91401dd6fc4",
+      "d283cb36746a1ad202d8c5d1cf0623699addfb5a6a4ea9232cb6f475e0ab79bf"
+    ],
+    "id": "farm-d3-c2-s10100029",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "a6d7b80e8544f5a490c3970500e265456beb8e70e8e8563855576028df734c7d",
+      "5e445ee9e950f31e8fd91e2f9d96c2e00b511ad7676cbd13ee17b9d6e0dedac7"
+    ],
+    "id": "farm-d3-c3-s10100035",
+    "profit": [
+      1040,
+      1000
+    ]
+  },
+  {
+    "hashes": [
+      "6adc160da812b85fde9683ff35d6d77f99266e5df5669a6c52daeb8173d0a048",
+      "e84f0075b4c65b64de4f42afeb7c8d4c14c3847a05ad47f48c10210f21d9dac1"
+    ],
+    "id": "farm-d3-c4-s10100039",
+    "profit": [
+      1040,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "d76a51fb4d926c30327f95cb326cf389c297412eea0b7d5cfa2c5414d65bdbab",
+      "998af16eec27102aa46e6eb261c01eac67cb9c201312b7dbb4a3093d34467d76"
+    ],
+    "id": "farm-d3-c5-s10100041",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "2c938544346b3811f08515af3f50fa0100c1b7560a1f17a8b6c5284b85db110f",
+      "6332cba428337d90790961e44c761d31b7d0818c861bc5404080957bd68e4599"
+    ],
+    "id": "farm-d3-c6-s10100049",
+    "profit": [
+      800,
+      645
+    ]
+  },
+  {
+    "hashes": [
+      "b54ec2e5c808a07e87993795562765709ee635e503063ae18732be0bd304b248",
+      "506adb156a502e7998485bc443c58574a9582e97ea10415b7cb6d8af5dcb23a5"
+    ],
+    "id": "farm-d3-c7-s10100050",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "7787e58a89816a041f50e29fe83863d1c7e27a639d9d71f061e640ad247d07e1",
+      "87565d2db18d6991d74e4f08f772846353f2bd1f9781077d949c9eef0a42dc3a"
+    ],
+    "id": "farm-d3-c8-s10100051",
+    "profit": [
+      800,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "b266fff79fdeb5e23537049c58db2e1a8cf333f759e5cfecccd6c394ca0390ac",
+      "519092e0a7bd38eedf7ee5f32296d409369d28ddca07710521b327345ba59eb9"
+    ],
+    "id": "farm-d3-c9-s10100052",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "29ecb704573539ed8a3571c3eaf033f68c617e79d7d0f30a3ca5616e2275243c",
+      "2ba13f06a029f4aa7452e893adb221f694946694879fe76e694429e3ed9e43f1"
+    ],
+    "id": "farm-d3-c10-s10100054",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "c5e525dc1dca04a502857f8fab4fb2fbb36c29e79f6a41cb8c8c007c7095cbbd",
+      "6097ffc955c922514db348f1dcf4e0086318b2f0e1fd21f7307b36f53b9f518e"
+    ],
+    "id": "farm-d3-c11-s10100056",
+    "profit": [
+      1100,
+      860
+    ]
+  },
+  {
+    "hashes": [
+      "13324c3f14dd875102ce1793fd70f89865c382e3cc24220e74b66d43f76c4ad2",
+      "23d6ed69034cbbce826e33beb45768355c895d93a1a9e43dccd21bc675a0b67e"
+    ],
+    "id": "farm-d3-c12-s10100061",
+    "profit": [
+      1040,
+      1150
+    ]
+  },
+  {
+    "hashes": [
+      "c3062e4cfdb3000aa9316fe205e1290dcf7fc8380d4f7570fae2ff03c083ff9b",
+      "aa4107207404cb60d7bb63948fb666f681238aba816a50abc7328eafb975365d"
+    ],
+    "id": "farm-d3-c13-s10100075",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "20db35c248a18999585d0155427e42f1d30c049e805b7543113445284431233a",
+      "475033b519444cb7c4a4e35d5cd24db0e69c8f737bafe37a35edecdafd3a6cfb"
+    ],
+    "id": "farm-d3-c14-s10100077",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "d235b5446e21f90420ab47d83cb27876b364c7137f1a90124da00a5b5f59b07f",
+      "18db6c1e20de7602e05deb224c3915600f8dec7fa9ded136986f8b6d5ee1618f"
+    ],
+    "id": "farm-d3-c15-s10100083",
+    "profit": [
+      630,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "3ea4a4409ec3726d88b25bd3ab5e32d69c0b8aa1375b2a09b24bef5a3145327d",
+      "45e9424d867d9609f078f4538fc75fb783904bdce2a80288c0c3a805942b5d36"
+    ],
+    "id": "farm-d3-c16-s10100084",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "161ebc652e707d8676dbc2a6668080fb6ea2ad454cf2eb69943c3b44c1295b67",
+      "838eae54ed17e2e512f4a75bded0fe3bcadf10c6fa065f0e5698480c63cb23b6"
+    ],
+    "id": "farm-d3-c17-s10100089",
+    "profit": [
+      1040,
+      1300
+    ]
+  },
+  {
+    "hashes": [
+      "6f4815c85db28949ca019f279ac1ba39002bc42c13a525aee451d755f198b428",
+      "d536a9a03e14a3edea2098bd6719472e51739ecf6c70b45073a220ef1f10284d"
+    ],
+    "id": "farm-d3-c18-s10100091",
+    "profit": [
+      1040,
+      1200
+    ]
+  },
+  {
+    "hashes": [
+      "5d5f1d04e1c15b6202fabec45f4a372824e4628b3a7a2b1686aca074262c286c",
+      "7c1acdaac5cf3c0d360a4b1027642db43b7eea1d460c4af6ffb60b4df4d105f2"
+    ],
+    "id": "farm-d3-c19-s10100093",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "9048e175a3e00ff753ef45cf98ebe698343c38d947b32292a91ac589dea1fac0",
+      "029197eefeb1d53087e9f6fe60addbd11327069a21ccbf1c81d225c396869c34"
+    ],
+    "id": "farm-d3-c20-s10100094",
+    "profit": [
+      720,
+      1030
+    ]
+  },
+  {
+    "hashes": [
+      "0a4c2cc9278a855c0fd9f6c4122ab8b9a097537427542acc0265d95605ff0aad",
+      "4d4a577f94791d78f5a190c5c9a0da63ce1e77807c623c5323f07e17f0b2d252"
+    ],
+    "id": "farm-d3-c21-s10100097",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "ae35aa692010ad1e27d7a3da0dfa07788bd4531d9c2b87e789c64573ec71b1e1",
+      "7bdc8441931a085c9fb9236509dbe70a28a7d38da257e123ba310939faa30581"
+    ],
+    "id": "farm-d3-c22-s10100099",
+    "profit": [
+      1040,
+      1000
+    ]
+  },
+  {
+    "hashes": [
+      "b591ee4ccb2afb2642ad47ab5adbd0764e4734ca09e8e8504a9b9a66e6b48c47",
+      "49a689052d6ed2f0356167d2c52361151c8341b3e24f2bc5d2798f8879000554"
+    ],
+    "id": "farm-d3-c23-s10100101",
+    "profit": [
+      1040,
+      1300
+    ]
+  },
+  {
+    "hashes": [
+      "aab0f4abfab95c4b7dc14835993e9a422c4e7e5899ca8424df12133548a4c205",
+      "8fee17b2b581db2790094607199566597ff09d252f87bd420b59723d0ba19577"
+    ],
+    "id": "farm-d3-c24-s10100104",
+    "profit": [
+      1130,
+      1130
+    ]
+  },
+  {
+    "hashes": [
+      "a80b7cd94fbc018b67eb6e353461dd96d890f78802cb2da3d5fdde1f5c122b30",
+      "2cfbe4f1d68982e897dd71a3591daf314cdd4631f9872b4cbaa9223cdec115dd"
+    ],
+    "id": "farm-d3-c25-s10100105",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "7e46dc4a352a43cda247af4d127b278fa8ac28e770298e1a034041ba8dd9c578",
+      "be9b08ac8aca5c4e44af9fb6f85a9a859b1016effad4fd9269e15ea51e14ad65"
+    ],
+    "id": "farm-d3-c26-s10100107",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "c41835a6a453e927d5995d844f567b71104f7c7dc07f0fbe0aa491df9956014b",
+      "e99712656a9291854d7ffdc58d54486cf0423403c65f5386b325ad4b0daab22f"
+    ],
+    "id": "farm-d3-c27-s10100112",
+    "profit": [
+      800,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "0bcae345ec12123dc04c745c4f034a50b53857f349c7ad4df0a4d5c4cbd84747",
+      "7b4f0d1d242faf126653a466fac90ec98c2118b2a52b676c5c018e7689b4d7c3"
+    ],
+    "id": "farm-d3-c28-s10100114",
+    "profit": [
+      1100,
+      650
+    ]
+  },
+  {
+    "hashes": [
+      "7bf1911cbf3adb32152a45bb4dac140f53d157048185d4bec7cbc7d35db830f3",
+      "8954d254a65b3f905c913e4b0bb2ed4b0821d5c05a979f12eb43cd3818ce67b5"
+    ],
+    "id": "farm-d3-c29-s10100116",
+    "profit": [
+      800,
+      540
+    ]
+  },
+  {
+    "hashes": [
+      "dcd4bddb90ca6dd991dbb39a91f08c8b6ec501b011745780fcf1c16c3688df33",
+      "14c2c8a5badc95547c72da972461ffe3a8635691a98c23bb968616d01d874c36"
+    ],
+    "id": "farm-d3-c30-s10100117",
+    "profit": [
+      720,
+      1210
+    ]
+  },
+  {
+    "hashes": [
+      "95e82ea1125c6c219574aa80d66c5133470b96e62d9f85b7cc10b290d9a0ac24",
+      "12bfa380272aae3e50da400ff11fd778693eee70bcc1c341eeef40b91ee2a744"
+    ],
+    "id": "farm-d3-c31-s10100118",
+    "profit": [
+      720,
+      720
+    ]
+  },
+  {
+    "hashes": [
+      "b39300e368a98bc1b68d01f83d1a18415654f6fdc9fc393dcd232ca1104b7be9",
+      "5b67781b0629c9ac6f1905e61f43bc4ab51e715bfd2a3f10e0ee98bf89caf078"
+    ],
+    "id": "farm-d3-c32-s10100120",
+    "profit": [
+      720,
+      720
+    ]
+  },
+  {
+    "hashes": [
+      "716e2a312837a81a2544a0ac863a0271cd8a286df2b1c6b58b0f2106b813e741",
+      "a821481c040e7b3c79ec99150871b83537acd34e4c62ca8342926ff80b107369"
+    ],
+    "id": "farm-d3-c33-s10100127",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "682fa5770612eb7f2ba43604dd27625f7e56ff82500bba602915bdcca9520d16",
+      "aac7a3ff7049b362d881b7b4dd1715198ee031c965f57e3af11d07302ba24429"
+    ],
+    "id": "farm-d3-c34-s10100128",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "c473b42b1faf5e638ea505b7c52e55c9703e976d09bb54d1e2d9ddb2734ea11f",
+      "d43b53717e2c66ac85ce3549fbe33c4b79a2a4b0a0450b83800098a3e71e2562"
+    ],
+    "id": "farm-d3-c35-s10100144",
+    "profit": [
+      720,
+      720
+    ]
+  },
+  {
+    "hashes": [
+      "50ff86a517d704698067d868a136ed4e360fbf9f97d2cfdfc91ad1b90871235c",
+      "9dc9b95f76b7c0e4c3c6208e74268e0deae86039ebf431fe5c34c3b0334ab854"
+    ],
+    "id": "farm-d3-c36-s10100149",
+    "profit": [
+      1130,
+      1130
+    ]
+  },
+  {
+    "hashes": [
+      "73ed6629da09a941401c8c508d980ee65a68ba27eef68e7a4ff4b4f47a227828",
+      "0b5baefd629d89f00dd237787dd1d2c5dee7ec2797265f90a9568e6d1914c4d6"
+    ],
+    "id": "farm-d3-c37-s10100150",
+    "profit": [
+      1100,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "9d361aa5a23c7138ec3ac950ea1f5dd46da77a05e9c187d764a862bce4bd3d60",
+      "cd4892bf38f59cc6c8ef71595cebe7181f8d05b73efcbf08dac13a16c8c4306d"
+    ],
+    "id": "farm-d3-c38-s10100151",
+    "profit": [
+      1040,
+      880
+    ]
+  },
+  {
+    "hashes": [
+      "2efeb5c7467af7a5bacd147f833bc6afa4fd329a92fb5216d11c552036a2c29f",
+      "15d7832e1e9c55866d7d9b696d9447a4e917c95aad2728afad475a192c15a112"
+    ],
+    "id": "farm-d3-c39-s10100163",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "1f6127ee5270b0a079892c605d03b82278877d0caaf883dce1f58d1335010141",
+      "4fc7a302902f77988ba127e024553edbf92fa3186cdb4a3511f87c4752a3ead0"
+    ],
+    "id": "farm-d3-c40-s10100167",
+    "profit": [
+      1130,
+      1130
+    ]
+  },
+  {
+    "hashes": [
+      "a01af17a96949d350adb5a022bed1832bf0e6b95331071c00b2951327b6759f8",
+      "a7c6ca7f64c479383e1aac601f7d9b39185aead31590bb67f2bac607aafd5808"
+    ],
+    "id": "farm-d3-c41-s10100169",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "fdcbc1dc2e0936786845792cf376763ca22b23e6d1a7c6d715492e27f5b6e120",
+      "40f935f2f468d1fe33e75344c0e5ae98780b5f5084d684ea7aa89b65495c1680"
+    ],
+    "id": "farm-d3-c42-s10100172",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "6ebf70fa1164d8be28852b2daf51cbf34831cf2665069121bca30b1b6742ad83",
+      "5520fac660fe0a3b32dc0a0dca7c5afe93921075068d4aa01acacd7612d9d9e1"
+    ],
+    "id": "farm-d3-c43-s10100174",
+    "profit": [
+      720,
+      1210
+    ]
+  },
+  {
+    "hashes": [
+      "84677606887e41c72f9c860c633ff2b23243a2e2bce54a1bb82a41cdd63270eb",
+      "92d3bd74b67746698691ce6aaf582f7b548f7561664fb1baf02c4856c289b127"
+    ],
+    "id": "farm-d3-c44-s10100175",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "9042508b3fd10fc12b5454594337ab7d02178628d8e241b056678e053568233f",
+      "7c6ea56744e39b5a93f6a34d913d9468daac5c0174fcb7a9270cd93593050617"
+    ],
+    "id": "farm-d3-c45-s10100176",
+    "profit": [
+      630,
+      440
+    ]
+  },
+  {
+    "hashes": [
+      "d45339f44f186304d8a47b0fef433d071b3032f956a81ed6b7776d6ee351dfe4",
+      "2fd29c9ed989f3df35159cff92923ded11c2862e9f50b1c47a1964d93929792e"
+    ],
+    "id": "farm-d3-c46-s10100178",
+    "profit": [
+      800,
+      730
+    ]
+  },
+  {
+    "hashes": [
+      "5112848d6ebf931dd2d04b3fc8d3b166c119770b791e83912addaae4a859bdf0",
+      "f52478974a49596c4c65f6e63e49ce741bc2d918b5d1feca8a0e3abb6850e7df"
+    ],
+    "id": "farm-d3-c47-s10100187",
+    "profit": [
+      1100,
+      860
+    ]
+  },
+  {
+    "hashes": [
+      "0efbbd5be65fd166cc17733b17a906e865a07a2f779010fd7ce25962dc9c1106",
+      "05d32b48b00a994db6b7222eae3d41cfb45b52801130ab606199b6a266dedf71"
+    ],
+    "id": "farm-d3-c48-s10100192",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "0dbd77555f67710c190ded6258fb47e3094adbc1a542b9642f2853fb22efe004",
+      "5d19ec2cf987ad5a6cd096b83885c5f705130ac8bde0050798cd1ba724ebfa3f"
+    ],
+    "id": "farm-d3-c49-s10100204",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "6f4cf4eff9dd09d5aac3c7a5e3e0c265e7f6ca7184177632fa402a63c9892737",
+      "65b2b708cfe3cd4f75d2762000079eec2b8f5483d6173c4a8ef06259d5e1dbc4"
+    ],
+    "id": "farm-d3-c50-s10100211",
+    "profit": [
+      1040,
+      1300
+    ]
+  },
+  {
+    "hashes": [
+      "e426848965c0a6173bb44e6ce1dc420ff8eb10b3e4f50d664ffac82252ae57dd",
+      "ffac08ad160fb2d3c41a2dcc0baf41442584f5eef4111e97b341e1d18f4cadaa"
+    ],
+    "id": "farm-d3-c51-s10100212",
+    "profit": [
+      630,
+      440
+    ]
+  },
+  {
+    "hashes": [
+      "ce9a9eb82c7f78b7d58dd3869643ebcf07a61f55940922510f0b9dad71f44967",
+      "83b6ba7f43d13da5e97ee9a61405ae521ef5cd848bcbd71c896a58bd221e51b6"
+    ],
+    "id": "farm-d3-c52-s10100213",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "487031cb5c405538763a46cdc39e850c28ab1300c972dcc9987f6193702d8338",
+      "502f4d2da0aa63c1052a0cc8ed69d8ecf97382d5632dbae9ce739cfed3db8b74"
+    ],
+    "id": "farm-d3-c53-s10100216",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "e453d6a6798d199a2ebc6ebb2f2cb52e3dba3811e07ed5593565fd4c4bf274a8",
+      "7c94024575c0a5110f77499b88e41941fbc3302ae611d55eaca3b4ca0e8b1019"
+    ],
+    "id": "farm-d3-c54-s10100217",
+    "profit": [
+      1100,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "89d0293c193be26732e4468769449d124437536a300936d183de184e667ee2f9",
+      "f48fa5d0bed2c7ab0d9c2ccd8df87f82485af66883d0768fc88418fe2f333ce3"
+    ],
+    "id": "farm-d3-c55-s10100222",
+    "profit": [
+      1130,
+      830
+    ]
+  },
+  {
+    "hashes": [
+      "9e72212bc27a6f6c75ddde180567638cd3cbbf4fb5e0d8c27a4ca394a38a693d",
+      "625334a4a55ecf25d7a68454f813d1dce32439caf875185fd781df5a1c671dbf"
+    ],
+    "id": "farm-d3-c56-s10100224",
+    "profit": [
+      1040,
+      1000
+    ]
+  },
+  {
+    "hashes": [
+      "bfd4b4724cb4b56b21a71f6ab3aaeb5bd64dff41c0eef63e8a2e4da27f492322",
+      "db31831d32312b79ec444c5ab971d5644373f11583be6ce1d00dbc632e4e0f4e"
+    ],
+    "id": "farm-d3-c57-s10100227",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "18c1ab3b702c4f064ae9294211e2bb2ef7f6866f55a1d7184949ca359cefd503",
+      "ed9f8b7674886de80cb93cb26ecb33932359ff3b81dc2c5d607dc255a40da09d"
+    ],
+    "id": "farm-d3-c58-s10100230",
+    "profit": [
+      1040,
+      1300
+    ]
+  },
+  {
+    "hashes": [
+      "1b1c7f17e881548cfb7a27a1b828f3f18ea4c2f0e0837e0434628eb49f69905b",
+      "51930428f72537395b18e3157faacf45f7c56f758496e7a4449a106837f0219d"
+    ],
+    "id": "farm-d3-c59-s10100234",
+    "profit": [
+      800,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "315f86d3ad379e6a82ff4e0315c1c5f6c5ab9cd06d32d16da45a52013853178e",
+      "28549c587a6d2b7cdf622974f65fb3f55772b73055a42ccc963718c280757802"
+    ],
+    "id": "farm-d3-c60-s10100237",
+    "profit": [
+      720,
+      720
+    ]
+  },
+  {
+    "hashes": [
+      "259e3914069f8196b3b0eeb52034c7cd84db7f7a3bf830a83a138e2d641f284e",
+      "a23607c29074c68ace3b20e59d1afd1edb84ff3ccd71dbed89dacb29f74fbb0d"
+    ],
+    "id": "farm-d3-c61-s10100239",
+    "profit": [
+      720,
+      1030
+    ]
+  },
+  {
+    "hashes": [
+      "9c3c018f96d3a0b925e9caf98791c74e7e8be356a464f6f7e0e711b7c1269c67",
+      "312a44e31b55e25fe8950edbc78ba3346bd00c8a842bd6436d7dac61f3c6a456"
+    ],
+    "id": "farm-d3-c62-s10100240",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "06b52eb9ca9897005f1f260731c41f8e05a3f0e4914588cba33d42cb917246eb",
+      "c88b2a269f275fc7a11a3511f5c67fd6084df1463599a32173197ad9b5007e4d"
+    ],
+    "id": "farm-d3-c63-s10100243",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "41efe7caad9e0d5300b443c0cdaac01eacb19dc9083e7520a1146d893e5182a7",
+      "2147368cb8ed457bfc03fefdac5974db7df216fbe6021ab78fce13ed4ab8434e"
+    ],
+    "id": "farm-d3-c64-s10100248",
+    "profit": [
+      800,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "b00d6db80a3badf4a68bbf6df50b907c8f9faeb5e5646f427c2280033c1410bf",
+      "4ef61bee009168f7affc0970bdea48abb399c2034f03571425423c833dec944b"
+    ],
+    "id": "farm-d3-c65-s10100249",
+    "profit": [
+      720,
+      1210
+    ]
+  },
+  {
+    "hashes": [
+      "0bb9e3bb29460215aa31ebb5d1f29e2aeac4aaaad23ef34269c03a933420461d",
+      "123639c64fff0d840ebbdb6be7c9c0faa4d9fb60ed4cbf0e021bfcea36d7ca65"
+    ],
+    "id": "farm-d3-c66-s10100256",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "c63aa017dbb911d7e25e5b463b8af6db5dfe1e3d512a2d4d37f8c75becc97cbb",
+      "9509881884e43acd14ac1207c33780593cf79d6bb9ebc2695b321d7b313c7f1e"
+    ],
+    "id": "farm-d3-c67-s10100262",
+    "profit": [
+      720,
+      1090
+    ]
+  },
+  {
+    "hashes": [
+      "f89410a63a22db8b0a62cbf32756cabfe5b5754ebbe078880bac816c8bce1c7e",
+      "f73d214e20b1d613e68149dee29e445fb4dd9fe54a177aff2a3c28987efe38eb"
+    ],
+    "id": "farm-d3-c68-s10100263",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "0b81791f0ac220c5bb28535e606d38a389a89af2c409ad2a28513befb04d916c",
+      "054119c748f14437ec48bdc92e4827e8a82c82c8205ffbd04a6488dfa7f141c3"
+    ],
+    "id": "farm-d3-c69-s10100265",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "7f6af9b561795ae2c130c680f19b64382e48bc59baefd40fb1758453ab43fd3b",
+      "ec9eb7c9261a5129402c871d6cc0d52f2dbf6479b09c6a32350c1742f4cad542"
+    ],
+    "id": "farm-d3-c70-s10100272",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "68b887c40885a8754e86a2e82f23cd98fa5f1d506d99c7a14b141f7bb45d910e",
+      "c045425c807daf8b289e4f7dcb8888cc61a672001b64a8bc53a13a97f7e10466"
+    ],
+    "id": "farm-d3-c71-s10100275",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "e16201b0feb725f977e7c77974bbf381b6b4464b0907ba249d1034e08b486fb3",
+      "1d82d5f62c7c887171a8fa0ef3c2b951195ebb3ab2cadca23850a70b27fd44f9"
+    ],
+    "id": "farm-d3-c72-s10100292",
+    "profit": [
+      1040,
+      1150
+    ]
+  },
+  {
+    "hashes": [
+      "18d80c0a398c95e049d4cd546c72825db1cca927c8787aff3a03498f96779d57",
+      "80f7926a5aedc733f4911a6bb177dbcb749f271a240f04efbd1e6ddbea10fec0"
+    ],
+    "id": "farm-d3-c73-s10100293",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "c04451f4fd53bd924fa3de3401c93bfec8430e11d0e61977084cd429ba8ad3e5",
+      "500f4aa667f2ff0691863df6ff563ef15347485dce400ea190188cbbf6ee20e8"
+    ],
+    "id": "farm-d3-c74-s10100294",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "094f19cdfdfc88a1e4c91900de12a4f472012f1f170fa6af07fe2a6ea3a6e8b0",
+      "8a1e28854138fff398004308af8ee3dbdda011f36a2744b780f5dc9864b692e7"
+    ],
+    "id": "farm-d3-c75-s10100295",
+    "profit": [
+      630,
+      590
+    ]
+  },
+  {
+    "hashes": [
+      "6b1e0bc707836694472ab1afe434b87bc362f1392bd8d75cc7c827a14b0a776d",
+      "605546f79419a7400ac05e9aabcb3fc45bc2572b8c7cdac98ad7dac3a02534dc"
+    ],
+    "id": "farm-d3-c76-s10100307",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "254a7305f6ec056b48e99d60e741492cdd04bce6185146382c51677f53b9a904",
+      "e3249b4196e691cc6103b353f819252502cfe70954d1a00444b8e5e5a235da67"
+    ],
+    "id": "farm-d3-c77-s10100309",
+    "profit": [
+      1040,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "ff02b1ef8277baebca00c2c4fe1d0eec0f9f235808a29cd003db8921e70e4b29",
+      "2f9ce36496a6a83a549001990b6c27c36ee0935e9f29dcb23a8167bbde4768b8"
+    ],
+    "id": "farm-d3-c78-s10100311",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "5a66d878b6defbb666cec43a43322fd8ec386ac4e6aca6512cdd12df78dd0a13",
+      "a58d3a594c0d7f6dd7299ccccaeded310dab8f4f6cab5ffea2d16ddb566362ff"
+    ],
+    "id": "farm-d3-c79-s10100314",
+    "profit": [
+      1040,
+      1000
+    ]
+  },
+  {
+    "hashes": [
+      "2365dd199f46bfa705631e080ddc9488080cbf6b88245bd0de8fcc6ca563f7ab",
+      "e40d4a6d987404efd6895120c069e0fa87a07f8ddbc32a969cebc4ca42773bd8"
+    ],
+    "id": "farm-d3-c80-s10100315",
+    "profit": [
+      800,
+      730
+    ]
+  },
+  {
+    "hashes": [
+      "6edbaae8b8650ba0833cb08a53c87c37fc3cdd22506aae0c3304eb9c44e1db56",
+      "2b25a2107b613575c118adf7b832f25676f765b6c4846b8a6f7acd736a2361a4"
+    ],
+    "id": "farm-d3-c81-s10100321",
+    "profit": [
+      720,
+      1090
+    ]
+  },
+  {
+    "hashes": [
+      "0a965b20dfd8188cd3f168fe5db2f049bc49194d6e3d90f485ef7001dd1bb625",
+      "bf3a23f8b74df12f5ea8dea3631c4ee028f91bccb67b5bb78d86f88012502f9c"
+    ],
+    "id": "farm-d3-c82-s10100323",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "b5e4c416ee7b016074c66129c38b5ffeaee82adb17ac9da79e62e6911db84841",
+      "1e9a65bef66ea2a6f703c8d5e8c6ac3d2011e4e12669ea1a1dd3f03a321f701a"
+    ],
+    "id": "farm-d3-c83-s10100326",
+    "profit": [
+      1040,
+      880
+    ]
+  },
+  {
+    "hashes": [
+      "2dcf6ac38f62ee0ae096099dd47b2f82989c70003fdba30fe8b700c140d1596e",
+      "4ebf90fddabdbd71cdd7d84ececfaf6a7a1de340157c8963f1afc79bbccc1bda"
+    ],
+    "id": "farm-d3-c84-s10100333",
+    "profit": [
+      800,
+      645
+    ]
+  },
+  {
+    "hashes": [
+      "2326dc9ce8ab1bc74c7d6892b3a37e3187a180f017de3f62534e3bef87a1f53e",
+      "45a373111c4da7d5d2459cc592e3f55259c6f7fdb5482e6bb11a88cd454074a4"
+    ],
+    "id": "farm-d3-c85-s10100334",
+    "profit": [
+      820,
+      620
+    ]
+  },
+  {
+    "hashes": [
+      "2f2cf61eb983e858800262ef974ff00fd357be47adb98900598f02f3a880bb11",
+      "26409712680220baa4f21f76ba473278657d3c217cfe78d6a5c4c39a3beb847c"
+    ],
+    "id": "farm-d3-c86-s10100335",
+    "profit": [
+      1040,
+      880
+    ]
+  },
+  {
+    "hashes": [
+      "103c1d15990806ebfe5ab4ba3e0f66b9ff1bb7320fcd70851516ea6d8a28ee0d",
+      "4443d730a2703e9dd77d41fb723f1fb1f01f940d7419ef730cc7a19e00ea6962"
+    ],
+    "id": "farm-d3-c87-s10100340",
+    "profit": [
+      1040,
+      1020
+    ]
+  },
+  {
+    "hashes": [
+      "4566231e86b46f76c96106383306dcb6105fe237132a58058effa41829ae4330",
+      "169ad6c4e92936e25597f3e2fea3cd23d134a65819fd8402b3ec7a41d0aaf02d"
+    ],
+    "id": "farm-d3-c88-s10100341",
+    "profit": [
+      720,
+      1030
+    ]
+  },
+  {
+    "hashes": [
+      "fb1b2de471d87a00f6842772ee2720c3f6c50b6d51f7b1e3d1f901478de80b08",
+      "d0c2162deb486dcbe40b6792d68c8f7a2bea65c931b498796720c7154be70edd"
+    ],
+    "id": "farm-d3-c89-s10100349",
+    "profit": [
+      1100,
+      580
+    ]
+  },
+  {
+    "hashes": [
+      "251b86bfb5e7ebe69b72d48294019c829e2d1201053411f55c4e3b6e90153387",
+      "fef277565d16417f6ac74bea8b58ef5a48e86f2c585702d9a1f4995ba55dee4c"
+    ],
+    "id": "farm-d3-c90-s10100351",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "1249d7362b9d50c9a1febcfd761814d527ce6236c14956a8558c1d8e28676887",
+      "5d4904ff2f4d3d8b27143acb1a0930be81145cf8442b1a8d75c21dd6281cfcd6"
+    ],
+    "id": "farm-d3-c91-s10100354",
+    "profit": [
+      800,
+      500
+    ]
+  },
+  {
+    "hashes": [
+      "a047413123488a01709b2c37645bd631d270aa7ca2716b3124d8972ffa4f628c",
+      "c998e118d6bbed7f9725f2b7d53d69c9d314f31098100b1671a2373d08901f09"
+    ],
+    "id": "farm-d3-c92-s10100356",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "b276e83e9e3e6f02bf5f74f0e827839472c638331d18ded8cdc6aa973bd4ce8f",
+      "a0ec61be06ff59c6e345712dc91dcc9ef8fa6f0dc38847119b58ee9fbccb4258"
+    ],
+    "id": "farm-d3-c93-s10100360",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "b3ac92b67c697d10ed49ab1db54e9dc8072003389789ba8c14b26ed4bf65cf34",
+      "076782c5fd1238fa54dfe30464b084bba55bf69e785c5853d700c361edf7fd98"
+    ],
+    "id": "farm-d3-c94-s10100368",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "2003701fcea87bdf7e441db78c9db5d458035123251591424884a5c38af3118f",
+      "ff39c66cf58f050fc46ef414a2481079637043cccf120f5e687021d5296ef63e"
+    ],
+    "id": "farm-d3-c95-s10100369",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "c4c46cb1cb226d4a931b3bf23597ea4b525e6d10f096587928e06091814c155d",
+      "b288bca704d82c1d6f3fdb1ba2b2cfeeb658f8e06d576ca2ed1e8bcecb433ccd"
+    ],
+    "id": "farm-d3-c96-s10100371",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "dd3fac2a1703c2ec3eb412827c388e566b0b33f6a6dd37d0f5da7b27ad3e17f8",
+      "266af7d13dd5c2834b8726a2257f390042676e0fdc2562c3d1bf90fbd370a4ea"
+    ],
+    "id": "farm-d3-c97-s10100375",
+    "profit": [
+      1100,
+      1020
+    ]
+  },
+  {
+    "hashes": [
+      "4033809b5267def893548a1df9b4ba0e131466f1f57027d30590e4c199782d54",
+      "0ff47f711530e6cd8dab9da82181ac1d9d8d5b05af27b9514100f8b4b0598251"
+    ],
+    "id": "farm-d3-c98-s10100376",
+    "profit": [
+      1040,
+      1360
+    ]
+  },
+  {
+    "hashes": [
+      "ef557dd83a85be8fae25dbdf70b76f725ab296f8c1223b6974c9920b8d2bc63a",
+      "c4283044d9c219a160037c30b022e62456d4ae6a7483c82f36f0d2d8b7222da3"
+    ],
+    "id": "farm-d3-c99-s10100378",
+    "profit": [
+      580,
+      440
+    ]
+  },
+  {
+    "hashes": [
+      "d07900c288ba258aa9808c76483ce193002dec207906414e57c22e5f80578ed0",
+      "e4f083f3a17cc22c9a4be2ef8e913046a6d601a713dcd8c6aca16756baa7b302"
+    ],
+    "id": "farm-d3-c100-s10100379",
+    "profit": [
+      1100,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "fe4589d42fce233ece570d7d124446705ddb9dfc0a3612257f8d238838a3c944",
+      "6a3194cb91660ac11085e4ae16e30943f0d7e8ee18f65b3470b18df3be4df4a7"
+    ],
+    "id": "farm-d3-c101-s10100382",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "f55407bd00af8c2b68e3493d88806a15188743347ff16ca0a0added5ee5954fb",
+      "10e433ae3cefc1c270747b101c81868188de9a6c60408e9722462f34ca13956a"
+    ],
+    "id": "farm-d3-c102-s10100385",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "cbae8de98d473f34f1461a7b8fe1d4877e815ff8ef296ac45c28aa39e05b9efa",
+      "1b8899678d144ed591ed6d5c5ea6dc55a6c3a1a8621328a4a9f3f10cabbe50a2"
+    ],
+    "id": "farm-d3-c103-s10100388",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "2eede61f3ff1c304b174d8dcc2126d51ea3221ec7c1a19af3dfed22f0eeb36df",
+      "86c99876f6bccfb7efe8a938681db21713dd414043adbf76de7e0cd4edc743ba"
+    ],
+    "id": "farm-d3-c104-s10100393",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "12ae688231bf0264f306576292d5dfda8c0ae5ba240ab3ca3ce8a608dc5f2703",
+      "3030de9060ebe24e8021ea118507171c2c06a4140d71a9624f77e159891a4760"
+    ],
+    "id": "farm-d3-c105-s10100396",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "f184113993336ca0b253db8f41ffd6c88bbc022cf48c10629b1d448c0ff26302",
+      "f4f960a392388a12ad603d51909bf220d62362a1708c526fe3727a2ae5a037bc"
+    ],
+    "id": "farm-d3-c106-s10100398",
+    "profit": [
+      1040,
+      1360
+    ]
+  },
+  {
+    "hashes": [
+      "2c9620684885a4d9d1b43dac326e296d8db9b80e2eb5fee7d23cdc03841e54f3",
+      "c5842cbd609f107fb3232072aadaca5cc4687f6c0b07afc2bfbdef8dff3a0c5d"
+    ],
+    "id": "farm-d3-c107-s10100399",
+    "profit": [
+      1130,
+      1025
+    ]
+  },
+  {
+    "hashes": [
+      "7065cb1565d3a2a170be6d579a10b94a798b9a1bb47ab97600f14f2fb76969f6",
+      "edee7cacaf444044e457cc278c91ee0d711410923c646523914c76f0efcc8677"
+    ],
+    "id": "farm-d3-c108-s10100401",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "8c9cf57e6c9effaa669eecff4db6923980a146fb2df1f73f28e466d604dc821b",
+      "be80b27f341780732b5a06efc58a9e846579e086cd058b37432cdd9a2fcc75cb"
+    ],
+    "id": "farm-d3-c109-s10100404",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "3b6067967baf22876189c4ae34396b244b14bc9b96adcbaeb4ff301608f431c2",
+      "d3d09ffad116e3d526e1f2372b8c75bd58d1c0f216cf353b7700774435ccc136"
+    ],
+    "id": "farm-d3-c110-s10100406",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "0f6b9a399f6b12df003ba4cf728e9e8c534fc348ee4fcbb63da15177e517ca21",
+      "78cec0d1320abd2e905380c7c9fd38d5c5e171796ba63b6fb8aa55699fc5e921"
+    ],
+    "id": "farm-d3-c111-s10100407",
+    "profit": [
+      800,
+      790
+    ]
+  },
+  {
+    "hashes": [
+      "820acc092b297ce757df25464f535d81fba9f59b8d9dcf61855d56c3c69c167d",
+      "55352b7e4fa3e2f6c54df203b9e205effffd66847267f497fc7ff28ff0d2e7ea"
+    ],
+    "id": "farm-d3-c112-s10100415",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "1256e590eea9ab46bba32925344277bc80277f36d54a35e39bb3dda16fa7872e",
+      "bd8a82a68aa9f76e0f83f7904fb2de6bd7b66b1e6f98aaba3f4b12285536ea0e"
+    ],
+    "id": "farm-d3-c113-s10100416",
+    "profit": [
+      1040,
+      1150
+    ]
+  },
+  {
+    "hashes": [
+      "66a04b98a3bdc14354791febcf53e6544b5e3966033612b60aea47e44d4de5a6",
+      "e217567d5af8970fb0b2d53d0510fc85dc53df04e3297bfc0f991a385cd48d23"
+    ],
+    "id": "farm-d3-c114-s10100420",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "0ad024c16b58265e7bda589ca19d2f58584f6efcf94aefb48f332297a6f69ee2",
+      "11560a94631e2daba8d87244d6846fabdc91f98806f318a5586d3339dfba1364"
+    ],
+    "id": "farm-d3-c115-s10100422",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "23549ec054a4c86878ade6547e89741a1e7554b991b6dddce21702792dc8a761",
+      "07898eda92b73f859603553cd1654ea2044115cf7844859c5d30b172b42ef759"
+    ],
+    "id": "farm-d3-c116-s10100426",
+    "profit": [
+      1130,
+      1130
+    ]
+  },
+  {
+    "hashes": [
+      "fe4b03061548c88f2552fe3a58068504a692c9b688a374fd15f046ce12161534",
+      "eb394d819f2d7aab740756ebd589ff12912e6cc56bc007a99d56b06140dbf3f7"
+    ],
+    "id": "farm-d3-c117-s10100429",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "05bf84c73b3fb0c482917a45911d00724b401ae6bd4fe9f42d44e36a35caeefc",
+      "b946534f935dad1f38b3bcb0f024d1224681eb2776f04294431ed7cdf2c58c95"
+    ],
+    "id": "farm-d3-c118-s10100430",
+    "profit": [
+      800,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "be6ab5e03d0f8337e9dc274a4df5b1d662e187ba46c24f0ca09eac4d3c5f7efb",
+      "de9b28164ce808b77c8a88197d0a41f501a887e896891335cca6c621ac702402"
+    ],
+    "id": "farm-d3-c119-s10100434",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "37795d86a5fb7933ff82fdf36bdbe577b4a794c5222f723dc4a93544148bdcb5",
+      "d7b59cfee56268eb7c4cb4747ad6753c3e73458d8c253c532260ab3b229668c2"
+    ],
+    "id": "farm-d3-c120-s10100435",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "6c77d7838b3277e7fb1c293ee931943912fe5e557df1acd384b21ef4321fe45a",
+      "8dc788ab6ea8d49dfd68a0bdb24a496cd8a6a9e28171a4d8750793c902a090a3"
+    ],
+    "id": "farm-d3-c121-s10100436",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "69d40ac534eb9a4d6db9f8ed2542d3be93d2c07f35d93a29ee28e59a3f8436ac",
+      "aa52357d55bcdcdd88e65060a8b500e2a9d32d0ad30753e1fe80d5e54cd63d71"
+    ],
+    "id": "farm-d3-c122-s10100440",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "15ee87bc916aeb56f40d95c34baae28d6a666514c878c53a49bee13c9630703c",
+      "88921c48e9740570e159b9e51c455e5f387b4cf964c004b05fd380456390c72c"
+    ],
+    "id": "farm-d3-c123-s10100443",
+    "profit": [
+      1100,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "4d3e2a17de9fee74dd3f537e987bdff81a3ff768ec91a758b5910c59638c7f35",
+      "10121d28995fd01218cdb6bdf8aa56e16c6d87e38b2018e16d4c9f83a24ac7ef"
+    ],
+    "id": "farm-d3-c124-s10100444",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "6716556c74517528c264582784ced8f09ea0b9dbc809f8468386c7249825912e",
+      "1fdb3fc7b6c5ecbf4d3b04a2a79a0a3fa5b8131b2c85b9b0e198dd566e2e31c2"
+    ],
+    "id": "farm-d3-c125-s10100445",
+    "profit": [
+      1130,
+      1145
+    ]
+  },
+  {
+    "hashes": [
+      "52fd2f56501189c241b950d5bc2b1bce16032cc96bd05da1d0ecc0e27f9c4b98",
+      "c5be22d62510eceb939363ef86d75ac2def33a9625b99ea750b855ebdb0c5400"
+    ],
+    "id": "farm-d3-c126-s10100447",
+    "profit": [
+      720,
+      720
+    ]
+  },
+  {
+    "hashes": [
+      "423e4d96d988f8a534280bd1945e53769eb3e8734496baec9dcf41bd21e9068a",
+      "6b311b1d0335bb2a60e3c4d04177e1eb5d1c071e6b5af17696ff57641d8d6e44"
+    ],
+    "id": "farm-d3-c127-s10100449",
+    "profit": [
+      800,
+      910
+    ]
+  },
+  {
+    "hashes": [
+      "570699466df80f43106ba99dde688490caf5ed66ca7fe34ebb2fa00aee0651c2",
+      "4451fc74f92e472734a8475a7bd7b707148b636659f5235088716e03415cde5b"
+    ],
+    "id": "farm-d3-c128-s10100450",
+    "profit": [
+      450,
+      430
+    ]
+  },
+  {
+    "hashes": [
+      "4983de06427a034a9e7c2e3358074ce5f8581ca22060c8805c2ad4e947c69500",
+      "40983950afbe0e7a34a153e08b1221552b15c35700653915a51d1cbd82800ea9"
+    ],
+    "id": "farm-d3-c129-s10100452",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "bbfb45cc977a9a1cd60e409cacc0acba06f28bf137a04abec616b488b40fc21e",
+      "846378e32005c3106901f8fbac7670f6466dea3638635b817a9931613d38f184"
+    ],
+    "id": "farm-d3-c130-s10100456",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "739e2965beb15ffc87e1b2aa1ab4ca0c4a06659c08c89aad33b6dea24d444559",
+      "864fb00e3207500202902ff5a833aa9b666f78a98241c981e3ce62bf319a84e6"
+    ],
+    "id": "farm-d3-c131-s10100460",
+    "profit": [
+      800,
+      910
+    ]
+  },
+  {
+    "hashes": [
+      "fea155266e1fe1e5a0d4d322b776cf43e0c0dcd0ce86aaa7d54e1a30a60553b1",
+      "2a550c0884cc34995b756eb84de62fb094f847985d42deb3df80d9e8560822bb"
+    ],
+    "id": "farm-d3-c132-s10100463",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "a533cbf1c15a90beaa563ac83ab05785036335f16e9e9d551138e8f2b4b54505",
+      "8a9b6dcb3bd304725bff67b591e7edd91d3c4e27abac4f17b27b75a408c296be"
+    ],
+    "id": "farm-d3-c133-s10100469",
+    "profit": [
+      1100,
+      1020
+    ]
+  },
+  {
+    "hashes": [
+      "af587db7fca479d90d91a88fb94299da783d3a6c72d668ff41a4291cfe82a581",
+      "dd9fba69fb36fc7ac9eeb9fd75ad55c25875cec51aa8e61d22d83f542a3c4ed9"
+    ],
+    "id": "farm-d3-c134-s10100471",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "9dd557734793d7d1b3451a7d665ea1880cef6b5a650384e6d4acb3f80bc38bf8",
+      "608cbe69b784410d0092d388fd8586a39a1fafac75fde048e304fd6316f8a340"
+    ],
+    "id": "farm-d3-c135-s10100476",
+    "profit": [
+      800,
+      910
+    ]
+  },
+  {
+    "hashes": [
+      "f3c7b6e5e544fee881956ba974a5e55d8aed23f02b6da76c6eb22337aee46296",
+      "72a4fc46fe94ad4591ff0e17097b53ed586494abca4183bd81d3ec688a3f7fa8"
+    ],
+    "id": "farm-d3-c136-s10100477",
+    "profit": [
+      720,
+      1090
+    ]
+  },
+  {
+    "hashes": [
+      "15509131d48c5d53241d821b4bd95a407c248ad8938e3f4fe2c706e710846717",
+      "801c7d13eb80b9f2b1899a89e86552448180625e80c71189e50e0225e86e4dfd"
+    ],
+    "id": "farm-d3-c137-s10100482",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "95883399b9b0c2b30a1f7d6ebae3244c52fe6355b1ae6e24c1b401b558e56c5c",
+      "8d9e10ac2bf9a12dd55afb7ca38953a7bd7aeb0c67ec6c628a8c1734e7cbcc33"
+    ],
+    "id": "farm-d3-c138-s10100483",
+    "profit": [
+      1040,
+      1150
+    ]
+  },
+  {
+    "hashes": [
+      "5eab25f0be8d637c9b5c1f7b159de9aca5e56c47c181f3bcbfa3a8190d8db12c",
+      "44d4bac1833c8d06e48df7d3966ac12785064b764bbf6f0463dc4ff7e9fa047a"
+    ],
+    "id": "farm-d3-c139-s10100485",
+    "profit": [
+      1040,
+      1360
+    ]
+  },
+  {
+    "hashes": [
+      "32f738f337a9f225629cc521e162a5beb440186afc36521cc45fb76b7daa6b6e",
+      "72e2825c4ec061a88511cae7ab6f477c8bd00a525a8a8e712fbc85b657d7420f"
+    ],
+    "id": "farm-d3-c140-s10100490",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "03d02f1f4bc430da57208a97ec3d09ffa133d50ebf1b7c20b339e210ad437ed8",
+      "fa609afa026b70856bd6b7b4f999575c443d1a12826481d177994d9fb01ff05a"
+    ],
+    "id": "farm-d3-c141-s10100491",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "0fa8b5775df4154446c79b2b758a3fc3b00630482bdd88362e8dda70263d929c",
+      "1905457cb1c15d362b1ed7adf7a26abb52991e689f293d471d80b359a7a5ccc6"
+    ],
+    "id": "farm-d3-c142-s10100492",
+    "profit": [
+      1040,
+      880
+    ]
+  },
+  {
+    "hashes": [
+      "e5525403d918271a5bf6d04ab37d82850d263db87a49f50924e30fc2d73231e9",
+      "e190162a7031457b556171a06b6a84635c9d2591052dae27c36b8899820e1bd2"
+    ],
+    "id": "farm-d3-c143-s10100497",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "0c6c2af8eeb7624bfcb39b86b8a805ea8eacae0140673e9201fb79d4b7fc8cef",
+      "c06aa7f2a18cea6009f3b7cc8a3805537db6430253338577b80ff7b79cc46aa7"
+    ],
+    "id": "farm-d3-c144-s10100499",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "e72e0e976d73115ff0d8ef608c6440d32d0075abdd311b8eb057055f6090c96f",
+      "2215232a3b82cd9b3f8cbe6fb434c3d3b5b0a1229e88dd0f19bfcde00f4e8c4f"
+    ],
+    "id": "farm-d3-c145-s10100500",
+    "profit": [
+      1100,
+      860
+    ]
+  },
+  {
+    "hashes": [
+      "10ccf41bfe65c5ec5670e6dcad588070822d5e2dc5eabe838221474d6e4a63c4",
+      "0963a5440df2af539f6a73cf46479795f9d98d4b5f4fd274511685594e14b05c"
+    ],
+    "id": "farm-d3-c146-s10100501",
+    "profit": [
+      800,
+      710
+    ]
+  },
+  {
+    "hashes": [
+      "d6b89d3e427fd6b34905aa7d4675d47121e940e331f592ac24683c8afd77f427",
+      "dd24f6fde69544c84bde70f899eec74e21db49d5b5081e0354d8ef214c77c054"
+    ],
+    "id": "farm-d3-c147-s10100507",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "9a81e16d9925f827a9e80d7614087136a89483d26519bcb3ff719f43cb05b945",
+      "e4c657771814cf1e68fb1b681831f055654f8d8cb054d37dceab44cd98b9b155"
+    ],
+    "id": "farm-d3-c148-s10100508",
+    "profit": [
+      720,
+      1030
+    ]
+  },
+  {
+    "hashes": [
+      "58510085c111c7c9cb04ba5ec96419de64216206ab642c2677c70aced75307fb",
+      "25e10ad96526279728d95a13a5e9b7f394fae68984b951206c2ffa3ba4a084bc"
+    ],
+    "id": "farm-d3-c149-s10100509",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "0a70484ea590b6a41b8a40e0ca10e3071b7b891f0fb71ed814bf931f6d8f574a",
+      "59d2c55e3e2a779f786504569c9285f7d358ac6e6511bb7176b6de1c4756135e"
+    ],
+    "id": "farm-d3-c150-s10100511",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "c3b6cc1e18ff176ef26ea934fba4073ebd1560b77c64aa1ddff00abdd2ff09e5",
+      "1bff4b54cee34faf10fc19469070b228afc0e44a98ca4c57e1ecd3be5a724e30"
+    ],
+    "id": "farm-d3-c151-s10100517",
+    "profit": [
+      720,
+      1030
+    ]
+  },
+  {
+    "hashes": [
+      "62aace7941453a6267fa6325da1e809529880fd96209a75b9a7d4a87a095dbf0",
+      "6cd20c14a32716c644f40c5be148bf0c0128d9fb7c6d25f8206a3c9de01433ea"
+    ],
+    "id": "farm-d3-c152-s10100521",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "a20cecf25bd51f351f59805659f1478f501cfd7a1a2194d90476b14836ef0c76",
+      "021314f252a5cac40f238242bfddd1b5849af7b093e151ab04019860645c38c9"
+    ],
+    "id": "farm-d3-c153-s10100522",
+    "profit": [
+      720,
+      720
+    ]
+  },
+  {
+    "hashes": [
+      "ce0e434793ab2334d57a2a6783ca45d6c4b0c3ee521c8b97bcfe7921c6e5f0c3",
+      "21b7fb61e6e7ee3bc7d72e03b83dc8087a02203a199dc908f7d4fa37cea99e34"
+    ],
+    "id": "farm-d3-c154-s10100526",
+    "profit": [
+      1040,
+      1360
+    ]
+  },
+  {
+    "hashes": [
+      "4c99a568c03a507a12456b3d65fc392b54f25d88859b247a0255ba3565b96d90",
+      "91abba97a95c052af702bf4076a79b9551c330cefca1def8c50dc11193692d54"
+    ],
+    "id": "farm-d3-c155-s10100528",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "de89e1e75835187c084d85021e036c9ef0a8bdc4360ce617111095c00f99e0ad",
+      "66fd6f62299cf5faa27b6146d8860424fba291cd33323baf73712979e8bb6478"
+    ],
+    "id": "farm-d3-c156-s10100534",
+    "profit": [
+      1040,
+      1200
+    ]
+  },
+  {
+    "hashes": [
+      "f79190340bfda81a22e631e398b3f25acf752ec900a61d2ce3526c466aaf37ee",
+      "8de7b3e24ca40d9daccbf59c81c41d4c79c9647bd81a137ede7308ee01b18dcb"
+    ],
+    "id": "farm-d3-c157-s10100538",
+    "profit": [
+      630,
+      590
+    ]
+  },
+  {
+    "hashes": [
+      "f8757a104ceec83d49d094a9ea04a65d979505795e8b37082a9e5eaa0696069d",
+      "520cfcde2aeabbaa173472cb13c8f27ca9b281f92fdc1d728dbe4ae5d0422a45"
+    ],
+    "id": "farm-d3-c158-s10100539",
+    "profit": [
+      720,
+      1090
+    ]
+  },
+  {
+    "hashes": [
+      "eafafcdad6eb284a878d9eca91d2750132ff3e2f809a7c363586ec3d5265ead1",
+      "3ab09b65209a235f8d267d29cd7292f311bf90b74c088c3d88d81581b8bc0146"
+    ],
+    "id": "farm-d3-c159-s10100542",
+    "profit": [
+      1040,
+      1200
+    ]
+  },
+  {
+    "hashes": [
+      "64f5f61073c9c3bc0399149c93a85d752c542fccb51345ce2ba489807951719a",
+      "f36539da564d29859bb379283d5a0c84c129e1214dcd280ea25ae3914b9ef20c"
+    ],
+    "id": "farm-d3-c160-s10100547",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "00cdf066f294f36fff01ac3ca6c21c8341221d5dd93c638d4d8a92144f944431",
+      "043eac8722584809188780a56fad6d0d10b59a34cec1e22db5b34e67f27b0df2"
+    ],
+    "id": "farm-d3-c161-s10100559",
+    "profit": [
+      1100,
+      860
+    ]
+  },
+  {
+    "hashes": [
+      "f31b4f8b42f928be11aaa8fe4d49b3ba5d51a9d7a878b33d4d970191b3aace1f",
+      "391bb54181c35da26190d1a72babf5c8ca2e06d2ba64f8fee86a86c5bef1e10e"
+    ],
+    "id": "farm-d3-c162-s10100565",
+    "profit": [
+      800,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "baf6c066e9c7fb6203c165e95d50c4f818dc5a6333b1117b6ed28a2a1fc340d1",
+      "a7096c943ee9db1d07a12393be7e1ed74d0709cbb012f0b6dedff32acb268b74"
+    ],
+    "id": "farm-d3-c163-s10100574",
+    "profit": [
+      1100,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "3998d1bc78ac8a53380ce77e9416f9f2c0d5d4434b9244c1c465d1c64fbfbbee",
+      "5f5fc0145aff2bb2fcc5b9630457c8eab2d37bc8d22be9decde6cda3736e54f0"
+    ],
+    "id": "farm-d3-c164-s10100575",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "978b8b8a72f3f68047dfed06d0348d0004ae8102f13abbb0aa90e713bd57448e",
+      "440c36d53089b244efd0f887a8b5487f37fb826e43ad7b1e7388a15dbb94feac"
+    ],
+    "id": "farm-d3-c165-s10100578",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "85c9673ea4093d4ba7129c291b08a7cc3f2202085a68f64794f9158c52a6a3cd",
+      "a224fca9862538a1ffd9f24f3a6a222874f771057f2836d5b8b599f5429cede8"
+    ],
+    "id": "farm-d3-c166-s10100584",
+    "profit": [
+      1100,
+      580
+    ]
+  },
+  {
+    "hashes": [
+      "f4fb5d28cb0922c814d08ef925392bad5a2388e6f849c34157064f6bcfdcd19e",
+      "c005364d785d6483ac16c3fe4e59a491f9e3c0df5e7361baff87a464d6973c6d"
+    ],
+    "id": "farm-d3-c167-s10100586",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "c1756a968743abde6860425ebd1512eae99b4d1177022acffdf8a71cfc440673",
+      "9bfa3f2fc4e97bf456a5a5b45c3c220b759b5ccea3e829b2d0883912bf8527f4"
+    ],
+    "id": "farm-d3-c168-s10100591",
+    "profit": [
+      1100,
+      860
+    ]
+  },
+  {
+    "hashes": [
+      "a1bb2f537d6c52efbb94b90f1fec9819fd1b0b6b2355a77358a9caf4c80c1fac",
+      "b0793e92693868a2dd7982f193e3bba77e37e59d66bd0aa93df9b298e973a2e3"
+    ],
+    "id": "farm-d3-c169-s10100592",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "84fa897f96039dbbb59443367ae34356b4de9612e54f9edecf72fba88b2b7d02",
+      "b870761a4b8ff0f4a7385b0fe04164bf1de25697933c1120cae69dfef04e99a6"
+    ],
+    "id": "farm-d3-c170-s10100593",
+    "profit": [
+      1130,
+      830
+    ]
+  },
+  {
+    "hashes": [
+      "ad48efd5da606add2709cc671aa9142cfd5f5907277775681533f4cfaa7f91a6",
+      "aaf49fcaed23952a93070e213768efe345b539cd36085e5871ddd5c514c880c3"
+    ],
+    "id": "farm-d3-c171-s10100598",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "674a2cf253e9ef066d7dfbf49f57a71718507a2377f9ca26f8edec05e8669c13",
+      "e9da1b22a88cad58b2c92a1a6377af2552753c3a8a3ef2bf72673508f5ebba22"
+    ],
+    "id": "farm-d3-c172-s10100604",
+    "profit": [
+      720,
+      1210
+    ]
+  },
+  {
+    "hashes": [
+      "be95ff24513562fa1a8230448f8b28fa7fae27c23b4a48cbe4f2d9e7fc0b1e8d",
+      "35873be862293f6e5299d8ca326a1d5a6a514ebe0aea230e7afac2e8e9a5e2ca"
+    ],
+    "id": "farm-d3-c173-s10100607",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "78ccb869b5fda9e4e5f8d9fcde4218f8f5e7de305d4a1e22a269420005f4df00",
+      "9c83ca5285c72e46a1b2cde65f506d62fbd3799bdd8e0cb04c082d6488c74360"
+    ],
+    "id": "farm-d3-c174-s10100617",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "2e83a3e17fba036c453806f438df0d3255478a9681a0d16ccf6965f15179f26a",
+      "3e3a13245a758f0a35d7e5d236eb80a6e9e148c9b7a41c813ebf2b4d18b1b905"
+    ],
+    "id": "farm-d3-c175-s10100618",
+    "profit": [
+      1040,
+      1150
+    ]
+  },
+  {
+    "hashes": [
+      "68a90db12511a3396b6cab803f32f0084d3290e73a6f9bfa5632cd6cb0b027d9",
+      "be9f55d984b11a956de0b23fae7d065445063b822b43df121482cb787a7d981d"
+    ],
+    "id": "farm-d3-c176-s10100621",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "32bbdc9b574ae9c5a5748bcd115a3dcfa84d759c9da501d4378d5d0d4c1cab6a",
+      "d767697d2fad94656dc15d93cb3b66d2e52042dd90fd2ec5347a55edad32b0fb"
+    ],
+    "id": "farm-d3-c177-s10100622",
+    "profit": [
+      720,
+      750
+    ]
+  },
+  {
+    "hashes": [
+      "bca2027b8ea201c02b7e0c612bcd20bbebd2f257c53c75be49fc13b098928da5",
+      "f68c9942b27bab146793ee1f1f74aefb1acfdcffa5db734686bd510e2c1cdd50"
+    ],
+    "id": "farm-d3-c178-s10100628",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "e1d270e47fed93fb5e8a3afb9a2105da0c52c8aa95545711ac3d3ac17a4a1d11",
+      "8970e08065ef76e5880c08fcc6b0a810f4f23cf3d48f179da3c9e7a903acbca0"
+    ],
+    "id": "farm-d3-c179-s10100635",
+    "profit": [
+      1040,
+      880
+    ]
+  },
+  {
+    "hashes": [
+      "de8a7c5d2fe8981d671a3304dc4be0652121cca2a30232b233e23b012a0adf3a",
+      "90caa5f2bb695978c460701dc8543ddc9a64738d8f9256ca570efaeb76cf0f88"
+    ],
+    "id": "farm-d3-c180-s10100642",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "710f1a55ccc8c0011a4f9ed76a0aff7e03f011cadd9a52508e6fef862343aa58",
+      "e5e57deed5fa4871158004cc1dd64d6b170c32fe59e6ae0f185c0bff422939ac"
+    ],
+    "id": "farm-d3-c181-s10100649",
+    "profit": [
+      450,
+      430
+    ]
+  },
+  {
+    "hashes": [
+      "2d987cc1e7af0251bd19399f9684b7e3d15d83be53800eb0dd9839babd4ba795",
+      "67e902a461a79de9bacd8334d1a12a8a64a85db613db92ea0248c844fab95e7b"
+    ],
+    "id": "farm-d3-c182-s10100652",
+    "profit": [
+      1040,
+      1150
+    ]
+  },
+  {
+    "hashes": [
+      "184f5f4433ed3a9acbc2f51b85e9da9e1818c7844cc2d032c801eb8da12ed73b",
+      "538186570c43026f51383e1f966753f94230022c80ffc1a984c6eebc18756c91"
+    ],
+    "id": "farm-d3-c183-s10100654",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "afaf99235ab21d6829c3982277dcf1a6026bd874e66302863ebd5fbc23cae8af",
+      "72f7dd1f6af3bbd68c8d6eeb77867e95b8f1173b1e7018d602caf575abb0e37b"
+    ],
+    "id": "farm-d3-c184-s10100655",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "e699751cfbfc264ff71ced7a3724345abb561201ffba1c989a7c517d18bed65e",
+      "93ed6f90db14676d4d24ad0bf9b32dd5ee5ded6c9ddcea441e0468ddbe7424b8"
+    ],
+    "id": "farm-d3-c185-s10100657",
+    "profit": [
+      720,
+      1030
+    ]
+  },
+  {
+    "hashes": [
+      "c30502a0382469035dee3e2eb0ab66eba0665892d20a6cd99e4fc36db04467fb",
+      "d7fbfe72f2a89fc0a3ada395ca844ec67aa26f49500ae3ce4cf8d6178cc0aace"
+    ],
+    "id": "farm-d3-c186-s10100659",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "38f1c6a618e259787d5bb7b806257a64e432c937b2fbfcfcb85c02679b4b28db",
+      "f12f9e392aee964f57f2b4e4c0d2aa70d9baa742ab2e6a6821e83400ba73eed2"
+    ],
+    "id": "farm-d3-c187-s10100661",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "3312431bb4e3851d6383605fae929a378fb4d54c6d6ffaa5c0c00b8349907123",
+      "ca931e942f405b0a10ce544fa77defb16bd0c2d1f4f70fb8656737091f94f796"
+    ],
+    "id": "farm-d3-c188-s10100663",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "5c2dcca901a3c47500fe75b812ed13b2f08e4b2342afbb97ce029be364a54bc2",
+      "972210fb0451ca8c966130c233b4d91f4204501213066b395e2c747225916532"
+    ],
+    "id": "farm-d3-c189-s10100664",
+    "profit": [
+      720,
+      1030
+    ]
+  },
+  {
+    "hashes": [
+      "7292430fef5a2720dfc711a757722c46f0c161ca6a0bcc535d62eda3d9d848bc",
+      "351d8139729bce30c66ca656c7ed855fb4b34abc0416e03cf7580e550e8c1653"
+    ],
+    "id": "farm-d3-c190-s10100667",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "94e5865d249463a9da7955ed97156eb3dfc8081d917d802f543d8d618a61ff47",
+      "ee6430a17acfa67306a72c8d185af4046796a0b603e0638fc39cf01b49fbc8ea"
+    ],
+    "id": "farm-d3-c191-s10100671",
+    "profit": [
+      1040,
+      1200
+    ]
+  },
+  {
+    "hashes": [
+      "65e90156d4ec0fc657c54c8e0b552531ec9b7d6eaed72dedfd62d22d7c65b9f0",
+      "da91810b287a31d5239c66568b91ff07db09ff47f765206890cb329114ff7bf4"
+    ],
+    "id": "farm-d3-c192-s10100677",
+    "profit": [
+      1100,
+      650
+    ]
+  },
+  {
+    "hashes": [
+      "bb3677069c0b38f0794daaf5f9bbafbfa885ff8e8bbcef525a9624bfca0db551",
+      "59275e857a4fb33c476bad81e81bef712666fcd09e4d77deecd2f725139f3261"
+    ],
+    "id": "farm-d3-c193-s10100680",
+    "profit": [
+      800,
+      580
+    ]
+  },
+  {
+    "hashes": [
+      "ffa2b8ce1d34129ffa24e4e5f4acf394dd52ded1a3f6f0358cfcaf8917c84818",
+      "a281d8ff2788358e06da9ea7bf4b17298b11627da6cedf8975e38f0bbdb04dfb"
+    ],
+    "id": "farm-d3-c194-s10100681",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "2eb2bab821451310b0d5af70df2a41bb59347800ada0f88bbbaba45ff8ca6ee2",
+      "29685c20aa093beb28da5a0343e1b43c6c86d02e35dd0db7bb14d26b55511673"
+    ],
+    "id": "farm-d3-c195-s10100686",
+    "profit": [
+      800,
+      600
+    ]
+  },
+  {
+    "hashes": [
+      "96109578272522446ef95398fc6acc62d5c19220e1b9df11591027771a19b2e2",
+      "3b2dd1cac1806e461c7ed87642dc9d70aebcc0b464ec183bc70f48cbb2075ea5"
+    ],
+    "id": "farm-d3-c196-s10100689",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "b200934b5d49550bb799da786913a7cfb61bc3b5f824bb949441b62864bc792e",
+      "26d4be57650527698045dae43c825cf2b3a2e5c08566ce122fe7449c66bb7d68"
+    ],
+    "id": "farm-d3-c197-s10100690",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "d35907d59409f0be833726a17eecda346b77db30fb710c903b284a552ac305eb",
+      "2312025862513b5854970112a7979df8219bf68e049cc166b21f873aaa01dbb4"
+    ],
+    "id": "farm-d3-c198-s10100692",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "e4ab26820286782c885e48ac1158216a97c96d833617f0e1e14a187a067e1f66",
+      "6aaa867fb475e48bdecce18252595b1a42d0d7453c05660d3e7d9dde8cb88215"
+    ],
+    "id": "farm-d3-c199-s10100693",
+    "profit": [
+      1130,
+      1130
+    ]
+  },
+  {
+    "hashes": [
+      "e64f8b7bb492e231f820c24c91c6073c5d1dd916b78ee4803cb19a2d5fef8b90",
+      "b7f9b2c1c5c34eb8652d4391476e2566ef6d68017e6edf684f9d258d0019efb9"
+    ],
+    "id": "farm-d3-c200-s10100694",
+    "profit": [
+      1130,
+      845
+    ]
+  },
+  {
+    "hashes": [
+      "ba3ed8fab1389bb38ba076f7452c704f42a76f0efc0ecb93c4337c767dbcb780",
+      "e48ec49228b8147845bd97151736452cc985633b7430957fba7b4e1419c982fb"
+    ],
+    "id": "farm-d3-c201-s10100695",
+    "profit": [
+      1040,
+      1020
+    ]
+  },
+  {
+    "hashes": [
+      "6fa3c2f21292b4e134e95f02aad806d3e04a6f4f5666c6248e9e67cc7a67fa58",
+      "be532216fc37063ff064a7f1f11b258df96526962e3f65668025000388618ce3"
+    ],
+    "id": "farm-d3-c202-s10100697",
+    "profit": [
+      720,
+      1210
+    ]
+  },
+  {
+    "hashes": [
+      "b0990dc0dc6c742dff016c79dec435baafdf6656ce3335cec1f0f8f61143c95e",
+      "ae91f8c84fcea60a226aadbdc894650b3aacbc534245e56c1078e595691d1a93"
+    ],
+    "id": "farm-d3-c203-s10100702",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "324c2541f9340aeda40a13677f64c45648bcae2b8cbb693829e566c5d3ddf9e3",
+      "10bfcb4c995123c6487804841284e905475653698c56317eaa25816e896226a5"
+    ],
+    "id": "farm-d3-c204-s10100708",
+    "profit": [
+      1040,
+      880
+    ]
+  },
+  {
+    "hashes": [
+      "06d75ac795d5ad7904c4860fb6027517b17481ef3b7e73b202d12abc0ebb7b49",
+      "1c80adb83d3549862272ec10ca9bed8560b4b2f82d790c287a58dc20e8acd683"
+    ],
+    "id": "farm-d3-c205-s10100714",
+    "profit": [
+      720,
+      720
+    ]
+  },
+  {
+    "hashes": [
+      "3a2397064b51380b61e67ca8815aada6842e3c5fa2b81b66916b5d8a6525dbb0",
+      "1fe77b3485bdef0a729b91f4a21b4fc7693f81fac621ef273b8c402caa133309"
+    ],
+    "id": "farm-d3-c206-s10100717",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "b7169273d8e6eaf87f9e7ef63b2eaa1de8bd7f2b57e5d1d113717b307a580601",
+      "0d2efba1cde9463422ecca85975fd449d4ddd425fac05b7fe32ef0756cdcbf88"
+    ],
+    "id": "farm-d3-c207-s10100719",
+    "profit": [
+      800,
+      645
+    ]
+  },
+  {
+    "hashes": [
+      "644e3d9d5f31abacfe2045d7fd9525b40c92dccc3d9cbf63f479d90a3dcd4d78",
+      "ebe1ce271852b923844a6afe909561d55fd0aa6aa646800576db5384d0611a22"
+    ],
+    "id": "farm-d3-c208-s10100722",
+    "profit": [
+      1040,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "34e10af1bba428b485206fb33ec6062a2a868d8d4ba637517bc62eb19279dfd9",
+      "6e1adb674406342e75f5ff5a15d50fd2842df78832fd65b5d53b621a906b9c79"
+    ],
+    "id": "farm-d3-c209-s10100726",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "e248d5a28d905312df800e13ff6be78183a2a7deb979dba055426cfa6318ba25",
+      "ba03306d13a30b46f5a557f40671f60c209ca9c9190c2fa34cb71ac1a7b71c17"
+    ],
+    "id": "farm-d3-c210-s10100727",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "996d5732fdb701eaa94d9e8c1e6e169926efb910ddb6bd1b4c56923aecb315dd",
+      "815fcdcca8ca39166992c6dc616d28de194f02499b63eb7e3db30e17c203fd2d"
+    ],
+    "id": "farm-d3-c211-s10100730",
+    "profit": [
+      1130,
+      845
+    ]
+  },
+  {
+    "hashes": [
+      "5abbf5aaf7e89be46a2a48c74871753ea5e4b9bc393fda1b57f21f2d86390c38",
+      "26f89dd1b2fe3685c3fce33eefe1d2c94184e0a7f516c49dc731056eae54a2f1"
+    ],
+    "id": "farm-d3-c212-s10100733",
+    "profit": [
+      1100,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "55007421792a4dcaa440de5b2e69e6b09757c4f9fe34a7d21817677593899360",
+      "af23f9f94ffe5e056bfd26c53268a1e3bc2902f77ce3e2eff868eec605a06db8"
+    ],
+    "id": "farm-d3-c213-s10100737",
+    "profit": [
+      720,
+      720
+    ]
+  },
+  {
+    "hashes": [
+      "9e3b18dcb94b35cc82e5e3c031300e52283ad886e33d24531d2a65ed815649ce",
+      "8dc92610ad8251096b21744fea1d5543215fe757dd4663e26004d8905710da35"
+    ],
+    "id": "farm-d3-c214-s10100738",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "720f8e46c8141bedcee8ea84b286e517945ae4efad47dbbb5eba85f31bc4177d",
+      "ef87cb86fa63b610ef6ed2857d01759d06b40f70d73968db39119ff0884f855c"
+    ],
+    "id": "farm-d3-c215-s10100745",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "4a3ce6ea3869eac968471999c2085d25ea0a4a7619f27d8c671b14d1b19daf34",
+      "b18f9b54924d3173cf4a49a3894cf4528e3b14b29bbe34779edd52339469cbbc"
+    ],
+    "id": "farm-d3-c216-s10100747",
+    "profit": [
+      1040,
+      1150
+    ]
+  },
+  {
+    "hashes": [
+      "caed19feb5f6414c03ac4205acb669c80ff3a8e2abf39632ba3478a83d7103d5",
+      "74edfe3f692baed9d167ffcccfc3b1369d4d3198b881ac4811b2e1abfcf3f071"
+    ],
+    "id": "farm-d3-c217-s10100751",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "0761292f316fd7269ff7a9d709a3a35fd769778fc76a2017a591ec18b3087064",
+      "0032522068c92b0ed54b895bf9026f60fd3b099e18212fe63d1f3e7422046f02"
+    ],
+    "id": "farm-d3-c218-s10100753",
+    "profit": [
+      1040,
+      1300
+    ]
+  },
+  {
+    "hashes": [
+      "73b8f5c194b1e1236219820363c24ae425a2659736f4fb83bf73d358cee056d6",
+      "866876f5980951a89ce85d2697aa0a1306f9efdb90b5c723a3ef53263c8c7600"
+    ],
+    "id": "farm-d3-c219-s10100767",
+    "profit": [
+      720,
+      1030
+    ]
+  },
+  {
+    "hashes": [
+      "ef5d15ed2b9e1291f1583fc07d8a23bfd51a0f6c70d4f0275c26724198e3c675",
+      "ee78fed90ef22360ce90e2818a020e00b72217f5081dfbf1c5ee56f226364820"
+    ],
+    "id": "farm-d3-c220-s10100770",
+    "profit": [
+      1040,
+      1300
+    ]
+  },
+  {
+    "hashes": [
+      "0e43800923d39a6241c0113d3eaa3cd18817fecf649a3481a49b185683db394b",
+      "b31762773a58ba97d60021173719872956ce0acc7d2328a4d866099b5ec7b8cc"
+    ],
+    "id": "farm-d3-c221-s10100771",
+    "profit": [
+      720,
+      1210
+    ]
+  },
+  {
+    "hashes": [
+      "1c2770400c41e12f2b9b879f3cb515c8f51b63ba39ce7871bef9ed365d0f6226",
+      "54470d578668145807cc30e2c9ecd3ef5d5077b681f02b606d6a90a18a002faf"
+    ],
+    "id": "farm-d3-c222-s10100775",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "aac3d31d2513b6991e5d33f59ce654d601d8df9e4208cde25ca0b125c0ddd223",
+      "654906f3664de9da55ca0e4a12c53d6073daaf09275e0804d93d50b4ec6d114e"
+    ],
+    "id": "farm-d3-c223-s10100784",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "7bce2a0bdd68fa1b9b946e6e879697d6205c2e2af262233ae17d4929c8b0cfc9",
+      "0797bab68af73d399afa66d8f394469ed65fbd8dd8887d069b0a025d44141e87"
+    ],
+    "id": "farm-d3-c224-s10100785",
+    "profit": [
+      800,
+      600
+    ]
+  },
+  {
+    "hashes": [
+      "6922ec26aaac014dd58e69844781f3fa8a09ca0b5544cb473c49a99c4b4f6067",
+      "ec023a513fdc000fb683d8c85dfcb3d4c1f26ccfb8ff583e2270bb9c95333644"
+    ],
+    "id": "farm-d3-c225-s10100788",
+    "profit": [
+      1040,
+      880
+    ]
+  },
+  {
+    "hashes": [
+      "aa646a9f9f46198fcca69134ba96f37f9b2718c0a57cc975f99b7d529a7d4e6c",
+      "b61bfcda21b945d7bda1ebc2ec5e0499d61b26bb768324a3966d3f0460de6d93"
+    ],
+    "id": "farm-d3-c226-s10100793",
+    "profit": [
+      1040,
+      1150
+    ]
+  },
+  {
+    "hashes": [
+      "9fb5d30c021a569433dbb5adef93e4dee7d2d519e6a60d203de67719e283ab6d",
+      "e38ada6f53e504b5b80f137a56e0b447feb6c28787db3c1b058afc6db32061cc"
+    ],
+    "id": "farm-d3-c227-s10100795",
+    "profit": [
+      720,
+      1090
+    ]
+  },
+  {
+    "hashes": [
+      "9fdb8da2697ec89706fd1e3e973b17b371383f9c82e8b65bc1d2c7750d1fbe0f",
+      "5432c7c36d710d455adf3a5c6a9bf500f1888abcf6a7732711e685ac9b6701cf"
+    ],
+    "id": "farm-d3-c228-s10100798",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "f4ff63f910d2fb7074c95772be406ef0ba0a28ead5a92257b2618cf7f30c442e",
+      "1429e0948b8ffd89da5530263463ad60b8bc35dc71d8d91c93be2e7234e3c00e"
+    ],
+    "id": "farm-d3-c229-s10100799",
+    "profit": [
+      720,
+      1210
+    ]
+  },
+  {
+    "hashes": [
+      "e2d22ab68efabba314e69145b398d57ed9caae44768c7caa598c0a8bea3c2540",
+      "6086260131c0dafaba04e0e7c6959bb81923146ea533a69169400f38940697b3"
+    ],
+    "id": "farm-d3-c230-s10100805",
+    "profit": [
+      720,
+      1210
+    ]
+  },
+  {
+    "hashes": [
+      "7ed807e06eb6ba06ab59cbb5106d9b9da30e312337779feb81deb239429ee362",
+      "f655247716f97e98690308c0e5ae6a7ffeb849e7ee5fba24436c401a818f7382"
+    ],
+    "id": "farm-d3-c231-s10100807",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "ed4323e0a5343e3987918e1a2d34886df98a8e8918adbdce8d2b52509a11ec1d",
+      "f86204f64216ffac596395431c71adc7fbcc7365de6bea4d1b11060682b6bc04"
+    ],
+    "id": "farm-d3-c232-s10100810",
+    "profit": [
+      800,
+      500
+    ]
+  },
+  {
+    "hashes": [
+      "efe9543a2988710f7e20396ce3eaac0c5602d7290341440e9117a4e98c021607",
+      "418646ad219d88c5ca271078e0b748ec67afa667dfbc10433a7e9e2572836f65"
+    ],
+    "id": "farm-d3-c233-s10100812",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "501cc54ae03ea4e1a51625dee2aa82cb2f4712878e91a98ca58b9b81f3ee6039",
+      "4e3af28207142c3b62ceddbc0f3c443e2b11396681cdd4edd352192072f94166"
+    ],
+    "id": "farm-d3-c234-s10100817",
+    "profit": [
+      720,
+      1090
+    ]
+  },
+  {
+    "hashes": [
+      "89dcc65d8dd1877769a468ffcd9800a97100123339b7f6dbb6e47ad9fd9d19a6",
+      "93d286fb2de1ffb0253da2f823c150fe93628b7ad9ee6004268f579c27410608"
+    ],
+    "id": "farm-d3-c235-s10100823",
+    "profit": [
+      1130,
+      1130
+    ]
+  },
+  {
+    "hashes": [
+      "b61dee593de5b085cf1ad661807fc13ae316fc1f6e0459b690425093d43fc7a7",
+      "fbd773abfd1b84bfe69b66f4182fce9104cce9fdb0dd0f5748a1421e2908e74e"
+    ],
+    "id": "farm-d3-c236-s10100824",
+    "profit": [
+      630,
+      595
+    ]
+  },
+  {
+    "hashes": [
+      "8b9f30b9f7325ed0069884461406af3d441e55b68cf9b2211ce2b2e5eeb095f3",
+      "9356e71a0d7f01385f1db7513a8b8cee99b4ed2519d4bd9674aa1523f0e9e761"
+    ],
+    "id": "farm-d3-c237-s10100828",
+    "profit": [
+      1130,
+      845
+    ]
+  },
+  {
+    "hashes": [
+      "04fc7b7d9d1d7ca8074809e22bb4540496995cc8f5ab4a61c32ba22ceaf43ead",
+      "b4a133321d0d995ee81913aeb566d5db3929e7b7a8a6b825e9fd46c5e6aa42ce"
+    ],
+    "id": "farm-d3-c238-s10100835",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "a3ee7de54de430283c073eee18763ce5278a6987c552ca74facb38c9a83b0880",
+      "f4c3251d94821363b08cf423c6efe44b8c6a5fc4a740ecb9e927aaced0489e97"
+    ],
+    "id": "farm-d3-c239-s10100838",
+    "profit": [
+      1040,
+      800
+    ]
+  },
+  {
+    "hashes": [
+      "c9b99da68a63502cdf4aa9a82b36aa753e7fc1fd2e7c936bd70df8e2c81f6031",
+      "e697514b016ea8ee3638d99054fefb11e2039cb5a663d4cf7b66d18c62d46b0a"
+    ],
+    "id": "farm-d3-c240-s10100839",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "9006f944322d2ba6176bb81af21563c1761a394b22a33be49a35b21c2f965c8f",
+      "ac5fb834b1ff9cf4c393e1fdc619c054945dec857e396d16373c1a3f6338635b"
+    ],
+    "id": "farm-d3-c241-s10100840",
+    "profit": [
+      720,
+      740
+    ]
+  },
+  {
+    "hashes": [
+      "b365b195d7c04313a6d298aa1bbe9acee4c101391bc8b7c0b13bf885dcad8eac",
+      "4cd676439b61f4ada6cfa5259ed9a4c9a41df9d47db65cea481a95f65ed24a56"
+    ],
+    "id": "farm-d3-c242-s10100842",
+    "profit": [
+      1040,
+      1300
+    ]
+  },
+  {
+    "hashes": [
+      "64865303b420939db2da45195cbb6b724406162a3e79e523c237c2e4b2ba03bb",
+      "d601a6ccc1c039d97be29ae76081d2869a003fc93062378507f8b4b85c4c787f"
+    ],
+    "id": "farm-d3-c243-s10100847",
+    "profit": [
+      720,
+      1120
+    ]
+  },
+  {
+    "hashes": [
+      "21f1b642e4564a6e64fcc10fbd164b089344ff4ace76d1a99915c58dcc71b146",
+      "c8c0bff85eb9fc5b7e7386ed4c68ac3a9378540ccd8b66e3c34c3162d9c53ae8"
+    ],
+    "id": "farm-d3-c244-s10100852",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "9494085c6bf11a2f901e75a7a4ffffe10c82bb640c6c38dfd2fcc5a547463815",
+      "4680e88acf2c701a2b26fec0285b6045d4baf6d2cd576557a4d72371338695db"
+    ],
+    "id": "farm-d3-c245-s10100854",
+    "profit": [
+      720,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "3a53df789dbb73df30680a9e0a7282277e7c54e4ea73fa0b5ffc62e6db1f0c2a",
+      "c36d0abf59bd2eeb7a38443a3b3380d1cf785b682d631a542e90051bc8eea769"
+    ],
+    "id": "farm-d3-c246-s10100859",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "2ce78c94293e46757a84dd9e84cfd983d380f30ed53a3624af4e749af382df68",
+      "6cb6fddab6d1d9af8d01f9fca831df8f1a5df97e1088bd4dcef8fea1d9497040"
+    ],
+    "id": "farm-d3-c247-s10100867",
+    "profit": [
+      1040,
+      1360
+    ]
+  },
+  {
+    "hashes": [
+      "da4bee9908bbcee37eca3dddd50ccfa3aacde1b1b7e5a792df38e5a3e7de3282",
+      "8dcd0b8f11d1f6189a0cfbeda076c77466844377844aafda956b9a9797bfe4bb"
+    ],
+    "id": "farm-d3-c248-s10100869",
+    "profit": [
+      1100,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "e971313cae04d981039683effa9e874f355d12fd233610335ecd477476003495",
+      "ef00ff32699475be10b2bbfe4f57662306cbeb028f82e8891c7d2a60bbb64027"
+    ],
+    "id": "farm-d3-c249-s10100873",
+    "profit": [
+      720,
+      940
+    ]
+  },
+  {
+    "hashes": [
+      "a8324e276c34efbc9394e9acbd10ce5100a7dc7f6c394e707cb973995b9078d9",
+      "caf36bfc2d1572be3448fc6290cd666b6bba3f57a5f70e4668ea7e269e6179bd"
+    ],
+    "id": "farm-d3-c250-s10100878",
+    "profit": [
+      720,
+      900
+    ]
+  },
+  {
+    "hashes": [
+      "36a3824d24962d651c70d7548f9933ec494c04ccd22a579963ad7fab90809ed7",
+      "11cb295021d0ecf9c88d6be622a7667cfc9b5cd129b4412dc48afc9f7a697061"
+    ],
+    "id": "farm-d3-c251-s10100883",
+    "profit": [
+      720,
+      690
+    ]
+  },
+  {
+    "hashes": [
+      "2b2685f076fecd74ed9089746afb02cd3bce25a66e4f81dab8bfde8d0616419a",
+      "b1f2cc756b6860362ef722d823f9a0136b41fa567c7873511a131ea1b419c493"
+    ],
+    "id": "farm-d3-c252-s10100885",
+    "profit": [
+      800,
+      600
+    ]
+  },
+  {
+    "hashes": [
+      "ad5e7ab310d03047abd30194ff8f03cfbff20b16c4b5651fd209ceacb6867922",
+      "9582e0968c8ddf4e0a24faa3ab309310470b47414422293ff14de0210c14c88a"
+    ],
+    "id": "farm-d3-c253-s10100886",
+    "profit": [
+      720,
+      875
+    ]
+  },
+  {
+    "hashes": [
+      "fea95670c7b0ff546e264069249df77a7ad75bde74695548d1500a95f5bf891c",
+      "1a46e0de83e58d53592d485fbcac2898da8adb04cfba6d72cd9969077d4e54b8"
+    ],
+    "id": "farm-d3-c254-s10100888",
+    "profit": [
+      1040,
+      700
+    ]
+  },
+  {
+    "hashes": [
+      "e318aa76bf3047bbe3f77a01128c3ee95e566067f220c71eb72d13f0d7cf008d",
+      "919c3c3a28c7461f4171a3aa5fc851ba7991464006c3930a0e31c2346ebfe513"
+    ],
+    "id": "farm-d3-c255-s10100897",
+    "profit": [
+      1130,
+      845
+    ]
+  }
+]

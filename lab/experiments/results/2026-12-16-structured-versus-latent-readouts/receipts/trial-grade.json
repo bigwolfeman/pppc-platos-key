@@ -1,0 +1,34 @@
+{
+  "config": {
+    "mode": "trial_grade",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/state-map-A2lv",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "hashes.json": "2ec8cb62be03c30b74d90999b3033c294501cc7e1c60c6022596c4c437349fae",
+    "result.json": "8e18e404b3552e818d61a8e567bad510ed708d36ce0c34cb9a0bd4e164a2472c",
+    "rows.json": "57e7af4e3606b1f8236a1dff1da70fb4ee3066030592d9a5975e7b70fb0d1715",
+    "swaps.json": "03312bcaebbf535f057ead764fb66ef2517f6347b648291575fa343054f32734"
+  },
+  "git": "32a783b9176fbca8c7af11783653363b0a3e71c5",
+  "previous": "42e0e7f3a79b9a7976793706237240a7fadc644dff16690276595791a1f687d9",
+  "result": {
+    "plays": 5850,
+    "result": "d4c8169aead7d0cab88ecb91eda129956a9cf5ea10d352a5726e99c7946da8c8"
+  },
+  "seconds": 8.446642408962362,
+  "stage": "grade"
+}

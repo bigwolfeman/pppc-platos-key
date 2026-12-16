@@ -1,6 +1,6 @@
 """CPU NumPy state maps: frozen-encoder activations -> 17 public engineered fields. FP64 ridge, no sklearn.
 
-Plan: lab/experiments/planned/2026-12-16-structured-versus-latent-readouts.md
+Plan: lab/experiments/successes/2026-12-16-structured-versus-latent-readouts.md
 
 fit(x, y)                           x [2n, dim], y [2n, 17]; rows 2j and 2j+1 are the two crops of world j
   xm, ym = column means;  Xc = x - xm;  Yc = y - ym

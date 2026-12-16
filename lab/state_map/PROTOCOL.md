@@ -1,6 +1,6 @@
 # Translate a situation, not an answer
 
-[Question and predictions](../experiments/planned/2026-12-16-structured-versus-latent-readouts.md). 2026-12-16 UTC, before measuring any new outcome. Is the layer-15 readout data hungry because it has to both identify the facts and rank the options? A linear translation plus linear readout is still linear in the original representation. It learns a prior over directions, not extra expressiveness. Explicitly test whether the learned directions transfer when amounts and horizons change. An exact parser is competitive and cheap on this format.
+[Question and predictions](../experiments/successes/2026-12-16-structured-versus-latent-readouts.md). 2026-12-16 UTC, before measuring any new outcome. Is the layer-15 readout data hungry because it has to both identify the facts and rank the options? A linear translation plus linear readout is still linear in the original representation. It learns a prior over directions, not extra expressiveness. Explicitly test whether the learned directions transfer when amounts and horizons change. An exact parser is competitive and cheap on this format.
 
 ```
 fit a frozen coordinate map from earlier ungraded-for-this-purpose candidate text states to 17 visible features

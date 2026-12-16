@@ -1,0 +1,31 @@
+{
+  "config": {
+    "mode": "trial_teacher",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/state-map-A2lv",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "map.npz": "d1375c265b3263b4ccfe5236ad98d042ac06fbbe7bba9b90b8d8ff221a9ef4a7"
+  },
+  "git": "32a783b9176fbca8c7af11783653363b0a3e71c5",
+  "previous": null,
+  "result": {
+    "hash": "d1375c265b3263b4ccfe5236ad98d042ac06fbbe7bba9b90b8d8ff221a9ef4a7",
+    "rows": 4096,
+    "source": "a933e53442749efce4c2d17311c2be574e9796eea3075881a028fe9ae6fd3e47"
+  },
+  "seconds": 4.867866412969306,
+  "stage": "teacher"
+}
