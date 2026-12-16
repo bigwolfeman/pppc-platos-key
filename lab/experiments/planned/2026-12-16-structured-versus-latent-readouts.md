@@ -33,3 +33,7 @@ seal choices before execution; report signal accuracy, task reward and causal ca
 ```
 
 No investment is authorized by this plan. Before measurement lock a fresh workload, stream split, action sets, matched privacy and verification boundaries, budget, fit and control details, seed count and statistics. This concerns acquiring a new decision, not preserving previous skills. Do not claim cost effectiveness without comparing direct structured input with no language-model calls.
+
+### Execution lock · 2026-12-16 03:55 UTC
+
+[Detailed study](../../state_map/PROTOCOL.md). Test the representation mechanism on the pinned public game first, not a claim about unrestricted work. Same first prediction. Use crossed known-action pairs within each held-out stream for the second secondary diagnostic, not counterfactual labels in the reader. Earlier practice prompts and activations may teach observable quantities only. No feedback from any earlier evaluation case. One small separately capped extraction, no parent training.
