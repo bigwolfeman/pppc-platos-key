@@ -6,11 +6,14 @@ from pathlib import Path
 import numpy as np
 import pytest
 
+from lab.field_views.farm import UPSTREAM
 from lab.world_pairs import stats, study, worlds
 
 
 @pytest.fixture(scope="module")
 def bench():
+    if not UPSTREAM.is_dir():
+        pytest.skip("optional pinned benchmark missing")
     return worlds.planner()[1].FarmBenchmark([0])
 
 
@@ -40,6 +43,7 @@ def test_hand_computed_profits_through_official_executor(tmp_path, bench):
             assert r["profit"] == profit and r["initial"] == cash and r["final"] == cash + profit
 
 
+@pytest.mark.skipif(not UPSTREAM.is_dir(), reason="optional pinned benchmark missing")
 def test_world_changes_only_cash_id_and_reference(tmp_path):
     task = tiny(tmp_path, {"a": A, "b": B})
     w = worlds.world(task, 20, "lo")
@@ -75,6 +79,7 @@ def test_reversal_exists_and_flips_with_cash_only(bench):
     assert stats.win(prof["lo"]) == 0 and stats.win(prof["hi"]) == 1, prof
 
 
+@pytest.mark.skipif(not UPSTREAM.is_dir(), reason="optional pinned benchmark missing")
 def test_draw_catalog_is_fresh_numeric_and_positive():
     rng = worlds.rng_for("practice", 0, 0)
     taken = set(worlds.official_triples())
@@ -86,6 +91,7 @@ def test_draw_catalog_is_fresh_numeric_and_positive():
     assert again == crops  # deterministic
 
 
+@pytest.mark.skipif(not UPSTREAM.is_dir(), reason="optional pinned benchmark missing")
 def test_draw_pairs_eligible_in_every_richer_world_and_deterministic():
     rng = worlds.rng_for("practice", 1, 1)
     crops = worlds.draw_catalog(rng, 8, set(worlds.official_triples()))
@@ -115,6 +121,8 @@ CFG = {
 
 @pytest.fixture(scope="module")
 def built():
+    if not UPSTREAM.is_dir():
+        pytest.skip("optional pinned benchmark missing")
     return study.build(CFG, DESIGN, smoke=True)
 
 
@@ -216,3 +224,35 @@ def test_shuffled_arm_uses_another_slots_outcomes(bench, built):
     _, _, y1, _, _, _, _ = followup.arrays(s, outcomes, 3, "matched", "expert0", perm=perm)
     assert y0.shape == y1.shape and not np.array_equal(y0, y1)
     np.testing.assert_array_equal(y1[:4], y0[4:8])  # slot 0 now carries slot 1's four outcomes
+
+
+@pytest.mark.parametrize(
+    "study,a,b,total",
+    [
+        ("world-paired-learning", "matched_centered_P24", "independent_centered_P24", 939),
+        ("supervision-versus-context-features", "matched_corrected_P24", "script_best_expert_P24", 1002),
+    ],
+)
+def test_portable_reversal_counts(study, a, b, total):
+    import gzip
+
+    folder = Path(__file__).resolve().parents[2] / "lab/experiments/results" / ("2026-12-16-" + study)
+    counts = [0, 0]
+    n = 0
+    streams = set()
+    with gzip.open(folder / "rows.jsonl.gz") as f:
+        for line in f:
+            t = json.loads(line)
+            if t["stratum"] != "synthetic":
+                continue
+            pair = [t["profits"][k] for k in ("lo", "hi")]
+            if (pair[0][0] - pair[0][1]) * (pair[1][0] - pair[1][1]) >= 0:
+                continue
+            n += 1
+            streams.add(t["stream"])
+            target = "".join(str(int(v > u)) for u, v in pair)
+            for j, k in enumerate((a, b)):
+                counts[j] += t["preds"][k][:2] == target
+    data = json.loads((folder / "result.json").read_text())["primary"]
+    assert (n, len(streams)) == (total, 32)
+    assert [v / n for v in counts] == [data["a"], data["b"]]

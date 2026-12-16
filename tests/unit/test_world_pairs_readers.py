@@ -3,6 +3,7 @@
 import numpy as np
 import pytest
 
+from lab.field_views.farm import UPSTREAM
 from lab.world_pairs import readers, stats
 
 
@@ -89,6 +90,7 @@ def test_choose_prefers_first_on_ties():
     assert readers.choose(np.array([1.0, 1.0])) == 0 and readers.choose(np.array([0.0, 1.0])) == 1
 
 
+@pytest.mark.skipif(not UPSTREAM.is_dir(), reason="optional pinned benchmark missing")
 def test_script_scores_cover_all_heads():
     from lab.world_pairs import study, worlds
 
