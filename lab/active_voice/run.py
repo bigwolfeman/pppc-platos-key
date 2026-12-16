@@ -44,7 +44,7 @@ def write_features(e, bank, out, phase):
     return meta
 
 
-def fixture(root):
+def fixture(root, writer=write_features):
     import runpy
     from dataclasses import replace
 
@@ -57,14 +57,14 @@ def fixture(root):
     out = root / "gpujob/farm_voice/smoke"
     out.mkdir(parents=True, exist_ok=False)
     h = frozen_hash(host)
-    m = write_features(e, read(root / "smoke/bank.json"), out, "smoke")
+    m = writer(e, read(root / "smoke/bank.json"), out, "smoke")
     require(h == frozen_hash(host), "mutation")
     m.update(passed=True, fixture=True)
     write_json(out / "manifest.json", m)
     print("fixture ok")
 
 
-def live(cfg, root, here=HERE):
+def live(cfg, root, here=HERE, writer=write_features, encoder=encodings, gates=None):
     from platokey.models import load
 
     stage = cfg.mode
@@ -98,10 +98,10 @@ def live(cfg, root, here=HERE):
         and frozen_hash(host) == BASE,
         "wrong host",
     )
-    require(encodings(host.tok, bank) == lock[stage]["encoding"], "tokenizer drift")
+    require(encoder(host.tok, bank) == lock[stage]["encoding"], "tokenizer drift")
     torch.cuda.reset_peak_memory_stats()
     at = time.monotonic()
-    m = write_features(e, bank, out, stage)
+    m = writer(e, bank, out, stage)
     torch.cuda.synchronize()
     elapsed = time.monotonic() - at
     peak = torch.cuda.max_memory_allocated()
@@ -121,7 +121,7 @@ def live(cfg, root, here=HERE):
         passed=True,
     )
     if stage == "smoke":
-        m["gates"] = ["repeat", "zero", "prefix", "spread", "pin", "resume", "budget"]
+        m["gates"] = gates or ["repeat", "zero", "prefix", "spread", "pin", "resume", "budget"]
         m["estimate"] = round(
             350
             + elapsed
@@ -134,7 +134,7 @@ def live(cfg, root, here=HERE):
     print("complete", stage, round(elapsed, 2), round(peak / 2**30, 2), flush=True)
 
 
-def execute(cfg, here=HERE):
+def execute(cfg, here=HERE, writer=write_features, encoder=encodings, gates=None):
     host = cfg.models.host
     root = Path(cfg.root).resolve()
     require(
@@ -146,7 +146,7 @@ def execute(cfg, here=HERE):
         "config",
     )
     if cfg.mode == "fixture":
-        return fixture(root)
+        return fixture(root, writer)
     if cfg.mode in ("lock", "check"):
         from transformers import AutoTokenizer
 
@@ -158,7 +158,7 @@ def execute(cfg, here=HERE):
             require(info["bank"] == digest(bank), "inputs")
             for k, h in info["hashes"].items():
                 require(digest(read(root / name / (k + ".json"))) == h, "metadata")
-            info["encoding"] = encodings(tok, bank)
+            info["encoding"] = encoder(tok, bank)
             lock[stage] = info
             print(stage, info["encoding"])
             write_json(root / "gpujob" / (stage + ".json"), bank)
@@ -169,7 +169,7 @@ def execute(cfg, here=HERE):
         require(read(path) == lock, "lock mismatch")
         return
     require(cfg.mode in ("smoke", "capture"), "mode")
-    live(cfg, root, here)
+    live(cfg, root, here, writer, encoder, gates)
 
 
 @hydra.main(version_base="1.3", config_path=str(ROOT / "configs"), config_name="active_voice")
