@@ -120,13 +120,15 @@ def expected(job):
     f = job["family"]
     t = param(job)
     if f == "sum_eq":
-        return sum(v for a, _, v in data if a == 1)
+        vals = [v for a, _, v in data if a == 1]
+        return sum(vals) if vals else None
     if f == "exists_limit":
         return int(any(a == 1 for a, _, _ in data))
     if f == "count_range":
         return sum(1 for _, b, _ in data if b < t)
     if f == "cover2_sum":
-        return sum(v for a, b, v in data if a == 1 and b < t)
+        vals = [v for a, b, v in data if a == 1 and b < t]
+        return sum(vals) if vals else None  # SQLite sum() of no rows is NULL, not 0
     return [v for _, b, v in sorted((x for x in data if x[0] == 1), key=lambda x: x[1])[:t]]
 
 
