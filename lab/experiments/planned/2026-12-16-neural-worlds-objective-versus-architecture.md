@@ -40,6 +40,10 @@ grade reversal both-correct; paired whole-case bootstrap; difference of gains be
 
 Same environment constants, same hyperparameters as locked for the first study, no tuning for this follow-up. Interval: 10,000 whole-case draws, `default_rng(0)`; initializations averaged within case. No new comparators beyond oracle and public simulator. Code: `stages.followup`, `configs/neural_worlds.yaml`.
 
+### Amendment 1 · 2026-12-16 · after the disjoint pipeline smoke, before the full run
+
+The smoke (80 practice and 200 test quads at disjoint role seeds 77000000 and 78000000, 30 steps, one initialization) ran end to end with peak memory 724 MB. The gate "loss below half" cannot apply to the additive reader under DoD, which cannot fit an interaction term, so it is restated: every reader's loss must fall, and the interaction and late-fusion readers at the ordinary objective must fall below half. Predictions unchanged.
+
 ## Related
 
 [Matched-world reversal learning](../successes/2026-12-16-neural-worlds-matched-reversals.md).
