@@ -1,0 +1,22 @@
+# Plain YAML for lab/tool_worlds/run.py (key=value overrides). Hydra and W&B are waived for this local CPU study.
+mode: smoke
+stage: prepare
+seed: 0
+root: ignored/tool-worlds
+archives: null   # directory holding the three pinned public archives (read as data only)
+results: lab/experiments/results
+caps:
+  trial:
+    cpython_c: 200
+    cpython_h: 200
+    django_web: 200
+    go_binary: 150
+    django_po: 300
+    django_mo: 300
+    go_asm: 300
+    go_testprog: 300
+  smoke:
+    smoke_tools: 50
+    smoke_pcbuild: 50
+    smoke_gotext: 50
+budgets: [50, 100, 200, 400]
