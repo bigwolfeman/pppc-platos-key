@@ -1,6 +1,6 @@
 # Experiment: Disagreement guided practice
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC home · sparse acquisition
@@ -35,3 +35,15 @@ verify full schedules and compare mean profits and relative scores using stream-
 ```
 
 [Protocol, feedback constraints and gates](../../committee/PROTOCOL.md). This is a new task schedule in a public game, not an official benchmark submission, an LLM run or a test of forgetting.
+
+## Results
+
+[Complete acquisition curve and grades](../results/2026-12-16-disagreement-guided-practice/summary.md). On the 1,536 harder decisions, choosing the situation by vote but leaving the rival random improved on uniform by +0.01935 [0.01181, 0.02840], 222 better and 11 worse. Choosing only the rival gave +0.00946 [−0.00043, 0.01799], 186 better and 58 worse, inconclusive. Joint selection versus situation-only was +0.00018 [−0.00340, 0.00360]. Maximizing predicted gap standard deviation lost to uniform by 0.09549. The direction-coverage control gave the highest observed harder mean; the interval against joint selection included zero.
+
+## Verdict
+
+supported: both choices by disagreement versus uniform after 32 verified pairs yielded +0.01953 [0.01244, 0.02793] mean d5 relative score. 225 tasks improved, 23 worsened and 1,288 tied. 21 streams were better, two worse and one tied. Reference successes were 245/1,536 versus 236/1,536. The inference unit is a whole stream, not an individual fork.
+
+## Updated hypothesis
+
+Disagreement over which action wins can guide practice on a tight budget. The results do not show that an ensemble is necessary: seeking small predicted differences or unusual directions might work just as well. Compare a single-reader margin and label-free alternatives on new opportunities before spending on a larger encoder.

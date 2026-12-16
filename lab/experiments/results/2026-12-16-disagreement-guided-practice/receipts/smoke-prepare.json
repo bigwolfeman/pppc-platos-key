@@ -1,0 +1,30 @@
+{
+  "config": {
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/committee-Wpua/run",
+    "seed": 0,
+    "stage": "prepare",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "exam.json": "73305576f88d09f6de93cd6b241f2ec9ca092a96023e2953ae0e6c7376d8f2c1",
+    "questions.json": "36528385294262b5b3c824c81f19968c8448d76d2e85636b042ba07517065234",
+    "train.json": "e39f054ce144e2063577719e7c98cd2ec87c815f92f348dd18e1e6ae5f1d7d39"
+  },
+  "git": "6d3dc191b51f538a910e57340fc64effb5fa76da",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": null,
+  "result": {
+    "counts": {
+      "exam": 8,
+      "questions": 8,
+      "train": 32
+    },
+    "no_choice_audit": 0,
+    "split": "088a211198c006ba2bdd04263d517ce210faaf0165368f66ff74b2e433cd2553"
+  },
+  "seconds": 1.0125852059572935
+}

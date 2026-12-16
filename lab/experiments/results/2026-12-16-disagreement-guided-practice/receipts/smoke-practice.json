@@ -1,0 +1,44 @@
+{
+  "config": {
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/committee-Wpua/run",
+    "seed": 0,
+    "stage": "practice",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "assignments.jsonl": "7db25192057c2753a4130f1ba4b13ba2775c0f91f6908ef49d26ac1b5fe79798",
+    "feedback.json": "ee949f674b5fd4e5716f9078d491f6dd89636b165d60d75c8004f018ad7da740",
+    "readers.npy": "460b4e1590528192cae66356185cd109e85371739dc50fcbe4cd281406248846"
+  },
+  "git": "6d3dc191b51f538a910e57340fc64effb5fa76da",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "2dab916145cff00f48a2094dbf86536d5424898376f4e0d800fecc4e2b3ba3d1",
+  "result": {
+    "actual_plays": 25,
+    "checkpoint_shape": [
+      1,
+      1,
+      6,
+      17
+    ],
+    "logical_plays_per_arm": 8,
+    "streams": 1,
+    "timing_cpu_s": {
+      "direct_uniform": 0.007563314999999904,
+      "geometry": 0.0038499300000000014,
+      "joint": 0.004031556000000158,
+      "rival": 0.0041328870000000295,
+      "spread": 0.004003650000000025,
+      "task": 0.004459672000000081,
+      "uniform": 0.004863194000000015,
+      "update": 0.016879878999999987,
+      "verify": 0.01979145900000001
+    },
+    "windows": 4
+  },
+  "seconds": 0.15497392206452787
+}

@@ -1,0 +1,24 @@
+{
+  "config": {
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/committee-Wpua/run",
+    "seed": 0,
+    "stage": "grade",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "hashes.json": "287e018664e267952a8e797277bf94e881f368d59c88aed6237cc18e547447b3",
+    "rows.json": "5f41a8129af29bad74775a9cc34c8655397f29af506cd9610c9be56bb0275772"
+  },
+  "git": "6d3dc191b51f538a910e57340fc64effb5fa76da",
+  "passed": true,
+  "pin": "569438708d3de1989ba9cbcd0667bf79d2cc5d30",
+  "previous": "83e5df92e419d169f5828a846ed1d0aa85e7f03670fad89bd0ee85ba38e7ff28",
+  "result": {
+    "n": 8,
+    "plays": 54
+  },
+  "seconds": 0.12057400005869567
+}
