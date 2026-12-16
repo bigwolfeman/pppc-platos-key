@@ -60,3 +60,7 @@ One trial, no revision after grading. A follow-up is allowed only if the main ve
 ## Sealed manifests
 
 Committed before any encoding: `results/2026-12-16-tool-worlds-trial/manifest.json.gz` (1,950 rows: digest, family, role, group, size, path hash; no path, no bytes), prepare digest `046dd06b83c6baacb46529e84eb21f7cc70f6849350ae77b380de5cb66248663`, and the smoke manifest, digest `6ce0b819c6fab4a2621176efecde164689bd56a86c47b0a77fcd1992478bdb35`. The prepare stage only lists and hashes members; it calls no encoder. Run order: `lab/tool_worlds/execute.sh ARCHIVES ROOT smoke`, then `trial`.
+
+## Smoke record (before the trial)
+
+Smoke ran on the disjoint smoke families (100 calibration, 50 test files, 7 groups): every gate passed, 46 of 50 test files were verified reversals, all six actions encoded and decoded, and no price amendment was needed. Smoke outcomes are not evidence for the question and no chooser, price or rule changed after seeing them. Receipts and the portable smoke rows are in `results/2026-12-16-tool-worlds-smoke/`.
