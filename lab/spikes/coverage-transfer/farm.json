@@ -1,0 +1,186 @@
+{
+  "d3_gap": {
+    "coverage": {
+      "better": 32,
+      "mean_change": 0.18270799666584148,
+      "n": 32,
+      "ordered_pairs": 56.125,
+      "range": [
+        0.17070145712189305,
+        0.1899408702065343
+      ],
+      "score": 0.9739127530908285,
+      "tied": 0,
+      "worse": 0
+    },
+    "random": {
+      "better": 32,
+      "mean_change": 0.17560648525418182,
+      "n": 32,
+      "ordered_pairs": 48.375,
+      "range": [
+        0.1589039194506332,
+        0.18692097687452847
+      ],
+      "score": 0.9668112416791688,
+      "tied": 0,
+      "worse": 0
+    },
+    "runner": {
+      "better": 0,
+      "mean_change": 0.0,
+      "n": 1,
+      "ordered_pairs": 24.0,
+      "range": [
+        0.0,
+        0.0
+      ],
+      "score": 0.7912047564249869,
+      "tied": 1,
+      "worse": 0
+    },
+    "swap": {
+      "n": 0,
+      "reason": "no feasible assignments",
+      "score": null
+    }
+  },
+  "d3_sign": {
+    "coverage": {
+      "better": 32,
+      "mean_change": 0.1715114443926037,
+      "n": 32,
+      "ordered_pairs": 56.125,
+      "range": [
+        0.14190451390508824,
+        0.19094048537449718
+      ],
+      "score": 0.9609275681066265,
+      "tied": 0,
+      "worse": 0
+    },
+    "random": {
+      "better": 32,
+      "mean_change": 0.17239552022682658,
+      "n": 32,
+      "ordered_pairs": 48.375,
+      "range": [
+        0.15468376372641876,
+        0.18721633835965729
+      ],
+      "score": 0.9618116439408493,
+      "tied": 0,
+      "worse": 0
+    },
+    "runner": {
+      "better": 0,
+      "mean_change": 0.0,
+      "n": 1,
+      "ordered_pairs": 24.0,
+      "range": [
+        0.0,
+        0.0
+      ],
+      "score": 0.7894161237140227,
+      "tied": 1,
+      "worse": 0
+    },
+    "swap": {
+      "n": 0,
+      "reason": "no feasible assignments",
+      "score": null
+    }
+  },
+  "d5_gap": {
+    "coverage": {
+      "better": 32,
+      "mean_change": 0.12246854656742269,
+      "n": 32,
+      "ordered_pairs": 56.125,
+      "range": [
+        0.1190718122833024,
+        0.1269889355603404
+      ],
+      "score": 0.7459791776644551,
+      "tied": 0,
+      "worse": 0
+    },
+    "random": {
+      "better": 32,
+      "mean_change": 0.12033957983002444,
+      "n": 32,
+      "ordered_pairs": 48.375,
+      "range": [
+        0.11545223608914068,
+        0.12714424347124098
+      ],
+      "score": 0.7438502109270568,
+      "tied": 0,
+      "worse": 0
+    },
+    "runner": {
+      "better": 0,
+      "mean_change": 0.0,
+      "n": 1,
+      "ordered_pairs": 24.0,
+      "range": [
+        0.0,
+        0.0
+      ],
+      "score": 0.6235106310970324,
+      "tied": 1,
+      "worse": 0
+    },
+    "swap": {
+      "n": 0,
+      "reason": "no feasible assignments",
+      "score": null
+    }
+  },
+  "d5_sign": {
+    "coverage": {
+      "better": 32,
+      "mean_change": 0.09900846284760398,
+      "n": 32,
+      "ordered_pairs": 56.125,
+      "range": [
+        0.0899475045670542,
+        0.11214655647541774
+      ],
+      "score": 0.7392798430545046,
+      "tied": 0,
+      "worse": 0
+    },
+    "random": {
+      "better": 32,
+      "mean_change": 0.0991806936398843,
+      "n": 32,
+      "ordered_pairs": 48.375,
+      "range": [
+        0.08944451888011126,
+        0.10952583334951849
+      ],
+      "score": 0.7394520738467849,
+      "tied": 0,
+      "worse": 0
+    },
+    "runner": {
+      "better": 0,
+      "mean_change": 0.0,
+      "n": 1,
+      "ordered_pairs": 24.0,
+      "range": [
+        0.0,
+        0.0
+      ],
+      "score": 0.6402713802069007,
+      "tied": 1,
+      "worse": 0
+    },
+    "swap": {
+      "n": 0,
+      "reason": "no feasible assignments",
+      "score": null
+    }
+  }
+}

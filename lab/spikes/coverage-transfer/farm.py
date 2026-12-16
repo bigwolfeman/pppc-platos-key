@@ -123,6 +123,9 @@ def grade(base, out, h):
             for name in ["runner", "swap", "random", "coverage"]:
                 ix = np.array(v["arms"]) == name
                 u = values[ix]
+                if len(u) == 0:
+                    tab[name] = {"n": 0, "score": None, "reason": "no feasible assignments"}
+                    continue
                 delta = (u - values[0]).mean(1)
                 tab[name] = {
                     "n": len(u),
@@ -141,6 +144,7 @@ def grade(base, out, h):
                 [
                     (k, r["n"], round(r["score"], 6), r["better"], r["worse"], round(r["ordered_pairs"], 1))
                     for k, r in tab.items()
+                    if r["n"]
                 ],
             )
     write_json(HERE / "farm.json", result)

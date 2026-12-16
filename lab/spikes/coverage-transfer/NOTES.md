@@ -61,3 +61,18 @@ seal test choices and then count outcome changes separately at d3 and d5
 ```
 
 Report number of feasible swaps, improved/tied/worse mean returns vs runner-up, fraction of gap recovered, and distinct ordered comparisons. Changes in action counts are forbidden within the swap test but allowed for coverage-first and uniform. This is a falsification check on the proposed explanation, not a new confirmation of a known preferred method.
+
+## Farm result and an identification limit
+
+There were **zero feasible exchanges**. The first grade call assumed the set would be nonempty and stopped computing an empty range. It was corrected to return a count of zero and no estimate; choices were not changed (SHA256 `97f3253785837d82b65d23e31e10cf684cae1a1cfb3df2967c4852432264ae93`). Every crop has a single rate, with alphabetic tie-break. With the anchor fixed, the runner-up is the highest-ranked remaining eligible crop. For two different rivals, the lower-ranked one's farm cannot accept the higher-ranked one as a legal non-anchor replacement: otherwise it would already have selected that rival. The same reasoning rules out a nontrivial cycle conserving all counts. This means there is no direct fixed-frequency Farm test, not that it yielded a zero effect.
+
+[Replay comparisons](farm.json) on the previously scored frozen 9B features, 171 practice decisions, same sign and numeric-gap objective definitions. All 32 archived uniform sign choices and the runner-up sign choices were reproduced. The rate runner-up covered 24 ordered anchor/rival pairs. Uniform covered 48.4 on average; least-tried rival per anchor covered 56.1. Both exploratory policies beat the runner-up in mean score in every one of the 32 draws on each difficulty and each objective. This comparison does not match rival counts or training-data difficulty.
+
+| Cohort and loss | Runner-up | Uniform mean | Least tried mean | Least tried beat uniform, same seed |
+|---|---:|---:|---:|---:|
+| d3 sign | 0.78942 | 0.96181 | 0.96093 | 17/32 |
+| d3 difference | 0.79121 | 0.96681 | 0.97391 | 27/32 |
+| d5 sign | 0.64027 | 0.73945 | 0.73928 | 16/32 |
+| d5 difference | 0.62351 | 0.74385 | 0.74598 | 23/32 |
+
+No reliable broad advantage of least-tried over uniform is established. These are overlapping replays, not independent benchmark samples. More observed pair types need not mean higher returns. Try **avoiding systematic exclusion**, not maximizing raw variety as an end in itself. A new experiment would need to lock its candidate sets and coverage rule before scoring.
