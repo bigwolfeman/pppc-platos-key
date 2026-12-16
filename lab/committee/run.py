@@ -92,20 +92,29 @@ def route(agents, menus, anchors, stream, e):
     return selection, baseline, timing
 
 
-def practice(root, tasks, small):
+def practice(
+    root,
+    tasks,
+    small,
+    *,
+    arms=policy.ARMS,
+    router=route,
+    shared_key="direct_uniform",
+    factory=lambda k, s: policy.Committee(s),
+):
     module, game = cohort.pinned()
     bench = module.FarmBenchmark([0])
     n = 4 if small else 32
     streams = 1 if small else 24
     require(len(tasks) == n * 8 * streams, "wrong stream size")
     checkpoints = [4] if small else list(stats.CHECKPOINTS)
-    readers = np.zeros((streams, len(checkpoints), len(policy.ARMS), 17))
+    readers = np.zeros((streams, len(checkpoints), len(arms), 17))
     logs = []
     calls = 0
-    timer = {k: 0.0 for k in (*policy.ARMS, "direct_uniform", "verify", "update")}
+    timer = {k: 0.0 for k in (*arms, shared_key, "verify", "update", *("update_" + k for k in arms))}
     with (root / "assignments.jsonl").open("x") as log:
         for s in range(streams):
-            agents = {k: policy.Committee(s) for k in policy.ARMS}
+            agents = {k: factory(k, s) for k in arms}
             for e in range(n):
                 i = (s * n + e) * 8
                 block = tasks[i : i + 8]
@@ -113,8 +122,8 @@ def practice(root, tasks, small):
                 ts = [b["task"] for b in block]
                 v = [public(game, t) for t in ts]
                 forks, menus, anchors = map(list, zip(*(event(q) for q in v), strict=True))
-                sel, base, times = route(agents, menus, anchors, s, e)
-                timer["direct_uniform"] += base
+                sel, base, times = router(agents, menus, anchors, s, e)
+                timer[shared_key] += base
                 for k, z in times.items():
                     timer[k] += z
                 rec = {"stream": s, "event": e, "worlds": [f["task"] for f in forks], "decisions": sel}
@@ -134,10 +143,12 @@ def practice(root, tasks, small):
                     t = choice["task"]
                     pair = [choice["anchor"], choice["rival"]]
                     reward = [cache[t, j][0] for j in pair]
+                    started = time.process_time()
                     require(
                         agents[arm].teach(menus[t][pair], reward, e, verified=True) == 1 and agents[arm].count == e + 1,
                         "update count",
                     )
+                    timer["update_" + arm] += time.process_time() - started
                     logs.append(
                         {
                             "stream": s,
@@ -151,7 +162,7 @@ def practice(root, tasks, small):
                     )
                 timer["update"] += time.process_time() - st
                 if e + 1 in checkpoints:
-                    for j, k in enumerate(policy.ARMS):
+                    for j, k in enumerate(arms):
                         reader = agents[k].reader()
                         require(reader.count == e + 1, "reader count")
                         readers[s, checkpoints.index(e + 1), j] = reader.w
@@ -171,7 +182,7 @@ def practice(root, tasks, small):
     }
 
 
-def choose(root, questions, weights, small):
+def choose(root, questions, weights, small, *, arms=policy.ARMS):
     require(
         weights.shape == ((1, 1, 6, 17) if small else (24, 4, 6, 17)) and np.isfinite(weights).all(), "invalid readers"
     )
@@ -181,7 +192,7 @@ def choose(root, questions, weights, small):
         s = q["stream"]
         f, x, anchor = event(q["public"])
         z = weights[s] @ x.T
-        picks = {arm: np.argmax(z[:, i], axis=1).tolist() for i, arm in enumerate(policy.ARMS)}
+        picks = {arm: np.argmax(z[:, i], axis=1).tolist() for i, arm in enumerate(arms)}
         picks["rate"] = [anchor] * len(z)
         frozen.append({"id": f["task"], "stream": s, "d": q["public"]["difficulty"], "picks": picks, "fork": digest(f)})
     require(len(frozen) == len({r["id"] for r in frozen}) == (8 if small else 2304), "coverage")
@@ -189,7 +200,7 @@ def choose(root, questions, weights, small):
     return {"seal": digest(frozen), "count": len(frozen)}
 
 
-def grade(root, tasks, frozen, small):
+def grade(root, tasks, frozen, small, *, evaluate=stats.compare):
     module, game = cohort.pinned()
     bench = module.FarmBenchmark([0])
     rows = []
@@ -207,12 +218,11 @@ def grade(root, tasks, frozen, small):
     write_json(root / "rows.json", rows)
     write_json(root / "hashes.json", hashes)
     if not small:
-        write_json(root / "result.json", stats.compare(rows))
+        write_json(root / "result.json", evaluate(rows))
     return {"n": len(rows), "plays": sum(len(k) for k in hashes)}
 
 
-@hydra.main(version_base="1.3", config_path=str(ROOT / "configs"), config_name="committee")
-def main(cfg):
+def execute(cfg, *, prepare=data.prepare, train=practice, select=choose, score=grade):
     base = Path(cfg.root).resolve()
     mode = cfg.mode
     small = mode == "smoke"
@@ -257,11 +267,11 @@ def main(cfg):
 
     out.mkdir(exist_ok=False, parents=True)
     if stage == "prepare":
-        result = data.prepare(out, mode)
+        result = prepare(out, mode)
     elif stage == "practice":
-        result = practice(out, read(artifact("prepare", "train.json")), small)
+        result = train(out, read(artifact("prepare", "train.json")), small)
     elif stage == "choose":
-        result = choose(
+        result = select(
             out,
             read(artifact("prepare", "questions.json")),
             np.load(artifact("practice", "readers.npy"), allow_pickle=False),
@@ -270,7 +280,7 @@ def main(cfg):
     else:
         frozen = read(artifact("choose", "decisions.json"))
         require(digest(frozen) == past["choose"]["result"]["seal"], "unsealed")
-        result = grade(out, read(artifact("prepare", "exam.json")), frozen, small)
+        result = score(out, read(artifact("prepare", "exam.json")), frozen, small)
     r = {
         "previous": prev,
         "git": git,
@@ -283,6 +293,11 @@ def main(cfg):
     }
     write_json(out / "receipt.json", r)
     print(mode, stage, round(r["seconds"], 2), result, flush=True)
+
+
+@hydra.main(version_base="1.3", config_path=str(ROOT / "configs"), config_name="committee")
+def main(cfg):
+    execute(cfg)
 
 
 if __name__ == "__main__":

@@ -66,7 +66,7 @@ def _fields(obj: object, fields: frozenset, what: str) -> Mapping:
     return obj
 
 
-def _validate(rows: Sequence[Mapping]) -> list[dict]:
+def _validate(rows: Sequence[Mapping], arm_names=ARMS) -> list[dict]:
     if not isinstance(rows, Sequence) or isinstance(rows, (str, bytes)):
         raise TypeError("rows must be a list of dicts")
     seen, out, counts = set(), [], {}
@@ -93,7 +93,7 @@ def _validate(rows: Sequence[Mapping]) -> list[dict]:
             if o["status"] != "completed":
                 raise ValueError(f"{r['id']} outcome {j}: status must be 'completed'")
             outs.append((float(score), profit, o["success"]))
-        picks = _fields_exact_arms(r["picks"], r["id"], len(outs))
+        picks = _fields_exact_arms(r["picks"], r["id"], len(outs), arm_names)
         counts[(stream, d)] = counts.get((stream, d), 0) + 1
         out.append({"id": r["id"], "stream": stream, "d": d, "outs": outs, "picks": picks})
     for s in range(N_STREAMS):
@@ -103,11 +103,11 @@ def _validate(rows: Sequence[Mapping]) -> list[dict]:
     return out
 
 
-def _fields_exact_arms(picks: object, rid: str, n_actions: int) -> dict[str, list[int]]:
-    if not isinstance(picks, Mapping) or set(picks) != set(ARMS):
-        raise ValueError(f"{rid}: picks arms must be exactly {list(ARMS)}")
+def _fields_exact_arms(picks: object, rid: str, n_actions: int, arm_names=ARMS) -> dict[str, list[int]]:
+    if not isinstance(picks, Mapping) or set(picks) != set(arm_names):
+        raise ValueError(f"{rid}: picks arms must be exactly {list(arm_names)}")
     out = {}
-    for arm in ARMS:
+    for arm in arm_names:
         p = picks[arm]
         if not isinstance(p, list) or len(p) != len(CHECKPOINTS):
             raise ValueError(f"{rid} {arm}: picks must be a list of {len(CHECKPOINTS)} indices")
@@ -139,9 +139,9 @@ def _stream_means(values: np.ndarray, stream: np.ndarray) -> np.ndarray:
     return sums / np.bincount(stream, minlength=N_STREAMS)
 
 
-def compare(rows: Sequence[Mapping]) -> dict:
+def compare(rows: Sequence[Mapping], *, arm_names=ARMS, comparisons=CONTRASTS, primary=PRIMARY, factorial=True) -> dict:
     """Validate rows and return the per-(d, checkpoint) tables, paired contrasts and interaction."""
-    data = _validate(rows)
+    data = _validate(rows, arm_names)
     draws = np.random.default_rng(SEED).integers(0, N_STREAMS, (DRAWS, N_STREAMS))
     cells = []
     for d in DEPTHS:
@@ -150,7 +150,7 @@ def compare(rows: Sequence[Mapping]) -> dict:
         best = [max(o[0] for o in r["outs"]) for r in sub]
         oracle = [min(j for j, o in enumerate(r["outs"]) if o[0] == b) for r, b in zip(sub, best)]
         for c, cp in enumerate(CHECKPOINTS):
-            idx = {arm: [r["picks"][arm][c] for r in sub] for arm in ARMS}
+            idx = {arm: [r["picks"][arm][c] for r in sub] for arm in arm_names}
             idx["oracle"] = oracle
             val = {
                 col: {
@@ -171,12 +171,12 @@ def compare(rows: Sequence[Mapping]) -> dict:
                 for col, v in val.items()
             }
             contrasts = []
-            for a, b in CONTRASTS:
+            for a, b in comparisons:
                 sa, sb = val[a]["score"], val[b]["score"]
                 ga, gb = val[a]["success"], val[b]["success"]
                 entry = {
                     "name": f"{a}-{b}",
-                    "primary": (d, cp, a, b) == PRIMARY,
+                    "primary": (d, cp, a, b) == primary,
                     "n": len(sub),
                     "task_wins": int((sa > sb).sum()),
                     "task_losses": int((sa < sb).sum()),
@@ -188,18 +188,22 @@ def compare(rows: Sequence[Mapping]) -> dict:
                 for m in METRICS:
                     entry[m] = _metric(_stream_means(val[a][m] - val[b][m], stream), draws)
                 contrasts.append(entry)
-            inter = {
-                m: _metric(
-                    _stream_means(val["joint"][m] - val["task"][m] - val["rival"][m] + val["uniform"][m], stream),
-                    draws,
-                )
-                for m in METRICS
-            }
+            inter = (
+                {
+                    m: _metric(
+                        _stream_means(val["joint"][m] - val["task"][m] - val["rival"][m] + val["uniform"][m], stream),
+                        draws,
+                    )
+                    for m in METRICS
+                }
+                if factorial
+                else None
+            )
             cells.append({"d": d, "checkpoint": cp, "arms": arms, "contrasts": contrasts, "interaction": inter})
     return {
         "streams": list(range(N_STREAMS)),
         "draws": DRAWS,
         "seed": SEED,
-        "interaction_formula": "joint - task - rival + uniform (descriptive)",
+        "interaction_formula": "joint - task - rival + uniform (descriptive)" if factorial else None,
         "cells": cells,
     }

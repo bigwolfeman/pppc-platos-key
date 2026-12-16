@@ -13,7 +13,7 @@ HERE = Path(__file__).parent
 BLOCKS = [("train", 3, 9000000, 32, 256), ("standard", 3, 9100000, 4, 32), ("hard", 5, 9200000, 4, 64)]
 
 
-def allocate():
+def allocate(blocks=BLOCKS, excluded=()):
     crops = list(read(cohort.farm.UPSTREAM / "benches/farm/crop_data.json"))
 
     def key(d, s):
@@ -33,8 +33,9 @@ def allocate():
         for s in range(start, end):
             used.update(key(d, s) for d in (3, 5))
     used.update(k for group in read(cohort.ROOT / "lab/one_dream/split.json").values() for _, k in group)
+    used.update(excluded)
     out = {"smoke": {}, "trial": {}}
-    for name, d, start, small, large in BLOCKS:
+    for name, d, start, small, large in blocks:
         seq = []
         for s in range(start, start + 90000):
             k = key(d, s)
@@ -50,14 +51,14 @@ def allocate():
     return out
 
 
-def prepare(out, mode):
+def prepare(out, mode, *, blocks=BLOCKS, here=HERE, allocator=allocate):
     bench, game = cohort.pinned()
-    plan = read(HERE / "split.json")
-    require(allocate() == plan, "catalog drift")
+    plan = read(here / "split.json")
+    require(allocator() == plan, "catalog drift")
     files = {"train": [], "questions": [], "exam": []}
     ids = set()
     nosignal = 0
-    for name, d, _, small, large in BLOCKS:
+    for name, d, _, small, large in blocks:
         seeds, keys = zip(*plan[mode][name], strict=True)
         per = small if mode == "smoke" else large
         tasks = bench.FarmBenchmark(seeds).construct(d)
