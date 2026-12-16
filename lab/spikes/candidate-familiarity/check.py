@@ -13,7 +13,7 @@ from lab.voice_transfer.prepare import read, require
 
 
 def fold(t):
-    return int.from_bytes(hashlib.sha256(("%d,%d,%d" % t).encode()).digest(), "big") % 5
+    return int.from_bytes(hashlib.sha256((",".join(map(str, t))).encode()).digest(), "big") % 5
 
 
 def source(root, here, role):
@@ -39,7 +39,7 @@ def ridge(x, y):
 
 def run(old, new):
     x, y, f, keys = source(old, base.source.HERE, "practice")
-    q, t, practice, k = source(new, base.HERE, "practice")
+    q, _, _, k = source(new, base.HERE, "practice")
     r, u, audit, h = source(new, base.HERE, "audit")
     allx = np.vstack([q, r])
     ls = k + h
@@ -50,7 +50,8 @@ def run(old, new):
     pred = maps.apply(weights, allx)["learned"]
     a = maps.apply(weights, x)["learned"]
     centers = {key: a[[s == key for s in keys]].mean(0) for key in known}
-    mean = np.stack([centers.get(key, a.mean(0)) if key not in centers else centers[key] for key in ls])
+    fallback = a.mean(0)
+    mean = np.stack([centers.get(key, fallback) for key in ls])
     z = {
         "learned": pred,
         "mean": mean,
