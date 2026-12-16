@@ -1,6 +1,6 @@
 # Experiment: Unseen project routing
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC home · transfer to new work
@@ -32,3 +32,15 @@ compare decoded bytes and achieved sizes within files; resample whole package fa
 ```
 
 [Shared protocol](../../codec_choice/PROTOCOL.md). A new test corpus conditional on the same training draw. Not an aggregate across publishers, not a new fit or a retention test.
+
+## Results
+
+[Results and counts](../results/2026-12-16-unseen-project-routing/summary.md). On Django package code, content chose a smallest codec on 585/725 files vs the 128-file table's 603/725. Content also trailed the trained size-only model by 0.0418 percentage points [0.0172, 0.0659]. On documentation the content policy beat the calibrated bins by 0.0539 [0.0004, 0.1560] percentage points, 88 smaller and 44 larger.
+
+## Verdict
+
+can't tell: on package code the content policy saved −0.0222 percentage points [−0.0487, +0.0100] versus calibrated bins, 52 smaller, 74 larger and 599 ties. The total cost was 470 extra bytes. Neither this interval nor the small net total establishes equivalence.
+
+## Updated hypothesis
+
+The 51-value size vector is a better candidate here. The next experiment, **Matched feedback tool choice**, tests it against a simple table that also gets all 538 assigned comparisons on an independent Go release.
