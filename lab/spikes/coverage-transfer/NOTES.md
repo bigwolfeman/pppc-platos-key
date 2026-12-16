@@ -38,3 +38,26 @@ independently check the original and selected masks via actual GapMemory.observe
 ```
 
 Only previously stored trial sizes, zero new corpus calls, single CPU thread. No repeated fitting on evaluation labels; they are used only for counting, after the swap rule was fixed.
+
+## Enumeration result
+
+[Exhaustive result](exhaustive.json): 63,215/63,336 possible one-exchange assignments improved the file-weighted mean fraction in all six file groups; 62,283 improved the total byte count in all six. On Go source the mean change over exchanges was 0.3691 percentage points saved; on CPython docs 0.2423 pp. The method agreed on every choice with the 64 earlier randomized one-exchange policies. Per-group byte totals and per-file averages are different objectives. This is a finite, retrospective calculation, not 63,336 independent tests. It starts at a specific policy that systematically omits one rival in every size range. It does not establish that a specific alternative is safe or that all real tasks are similar.
+
+## Check in a second task before interpreting
+
+Post hoc on the archived [Farm one-alternative comparison](../one-more-action/NOTES.md). Its previously scored cohort and the runner-up's loss to uniform are known. No new benchmark or model calls.
+
+```
+use same 171 forks, original anchor, same layer 15 and prior runner-up tie ordering
+for every two different farms' training forks whose runner-up crops differ:
+    swap these two crop identities if both are available in the other fork and neither is its anchor
+    keep all other assignments; verify histogram exactly and never use grades to decide eligibility
+fit independently using sign with tie skipping and gap/1000 with ties retained
+also try 32 uniform masks (same choices as original seeds 0..31) and a coverage policy:
+    process practice forks in order, choose least-tried rival for this anchor, breaking ties uniformly
+    count exposure whether or not the feedback is tied; never inspect the outcome to select a rival
+use the exact scaled ridge objective via Gram matrices; check direct fit, original and 32 uniform sign readers
+seal test choices and then count outcome changes separately at d3 and d5
+```
+
+Report number of feasible swaps, improved/tied/worse mean returns vs runner-up, fraction of gap recovered, and distinct ordered comparisons. Changes in action counts are forbidden within the swap test but allowed for coverage-first and uniform. This is a falsification check on the proposed explanation, not a new confirmation of a known preferred method.

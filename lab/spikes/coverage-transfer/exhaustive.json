@@ -1,0 +1,140 @@
+{
+  "all_six_improve_bytes": 62283,
+  "all_six_improve_fraction": 63215,
+  "assignments": 63336,
+  "matched_samples": 64,
+  "results": {
+    "cpython/docs": {
+      "bytes": {
+        "average": 4851.791366679297,
+        "improved": 63217,
+        "range": [
+          -456.0,
+          73424.0
+        ],
+        "tied": 117,
+        "worse": 2
+      },
+      "fraction": {
+        "average": 0.002423197995809523,
+        "improved": 63217,
+        "range": [
+          -0.0006683000714627692,
+          0.009656915531234737
+        ],
+        "tied": 117,
+        "worse": 2
+      }
+    },
+    "cpython/python": {
+      "bytes": {
+        "average": 4902.9174245294935,
+        "improved": 63221,
+        "range": [
+          -792.0,
+          23707.0
+        ],
+        "tied": 93,
+        "worse": 22
+      },
+      "fraction": {
+        "average": 0.0025322809304251436,
+        "improved": 63221,
+        "range": [
+          -0.0006023962780129517,
+          0.0073207973126423135
+        ],
+        "tied": 93,
+        "worse": 22
+      }
+    },
+    "django/docs": {
+      "bytes": {
+        "average": 5826.587564734116,
+        "improved": 63215,
+        "range": [
+          -2179.0,
+          43226.0
+        ],
+        "tied": 32,
+        "worse": 89
+      },
+      "fraction": {
+        "average": 0.0042060221571968495,
+        "improved": 63215,
+        "range": [
+          -0.0025733282021467977,
+          0.011249176206945221
+        ],
+        "tied": 32,
+        "worse": 89
+      }
+    },
+    "django/python": {
+      "bytes": {
+        "average": 7749.754389288872,
+        "improved": 63221,
+        "range": [
+          -1182.0,
+          45150.0
+        ],
+        "tied": 22,
+        "worse": 93
+      },
+      "fraction": {
+        "average": 0.004959413722475721,
+        "improved": 63221,
+        "range": [
+          -0.00117435477016546,
+          0.01199129632325447
+        ],
+        "tied": 22,
+        "worse": 93
+      }
+    },
+    "go/source": {
+      "bytes": {
+        "average": 16899.92374005305,
+        "improved": 63226,
+        "range": [
+          -3749.0,
+          59738.0
+        ],
+        "tied": 2,
+        "worse": 108
+      },
+      "fraction": {
+        "average": 0.0036911273926109513,
+        "improved": 63226,
+        "range": [
+          -0.001107473651005192,
+          0.008539788834189845
+        ],
+        "tied": 2,
+        "worse": 108
+      }
+    },
+    "go/tests": {
+      "bytes": {
+        "average": 9380.059350132626,
+        "improved": 62291,
+        "range": [
+          -5156.0,
+          27835.0
+        ],
+        "tied": 4,
+        "worse": 1041
+      },
+      "fraction": {
+        "average": 0.0047000909214148226,
+        "improved": 63223,
+        "range": [
+          -0.001770307215197751,
+          0.01125621899909988
+        ],
+        "tied": 4,
+        "worse": 109
+      }
+    }
+  }
+}
