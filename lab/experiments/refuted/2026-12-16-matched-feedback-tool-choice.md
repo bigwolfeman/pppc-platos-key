@@ -1,6 +1,6 @@
 # Experiment: Matched feedback tool choice
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC home · out-of-project acquisition
@@ -32,3 +32,15 @@ check each round trip and compare by complete package resampling; report time an
 ```
 
 [Data, controls, gates and costs](../../codec_transfer/PROTOCOL.md). Leave out the earlier cross-stream question. CPU only. Since the candidate was chosen after the first study, this is new evidence on Go only.
+
+## Results
+
+[Matched-reader results](../results/2026-12-16-matched-feedback-tool-choice/summary.md). The learner picked a smallest output 2,029/2,414 times on Go source versus 2,022 for the matched table, but the table saved more. The reader saved +0.0363 percentage points [0.0116, 0.0586] versus sign labels (while **costing** 2,152 total bytes), and +0.8379 [0.6926, 0.9830] versus the runner-up design. The latter was 1,042 smaller, 240 larger and 1,132 tied.
+
+## Verdict
+
+not supported: the frozen size-only reader saved −0.01317 percentage points [−0.02438, −0.00233] versus the matched table on Go source. Thirty smaller, 46 larger and 2,338 ties; 2,778 extra bytes. The difference is detectable in this sample but small in absolute terms.
+
+## Updated hypothesis
+
+The quality of the practice contrasts may matter more than the estimator here. The matched table wins the main comparison; no reason to pay additional modeling cost for the observed size regimes. A fixed-frequency allocation check can separate the global action mix from the states where alternatives were tried.

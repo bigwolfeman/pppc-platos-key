@@ -1,0 +1,25 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/codec-bxNX",
+    "seed": 0,
+    "stage": "choose",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "picks.json": "0a0ccb10f2f915c91182805d9aa1c05ad5f5aa0178d903e673426d26a4ccd2a2"
+  },
+  "git": "9afa8d5430e4d2a4e120d0432cea41151cba6a18",
+  "numpy": "2.5.5",
+  "passed": true,
+  "previous": "f0736157591a087c212a8f78814b6003aa7df05365ec74d431aff2280ac00a23",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "result": {
+    "count": 3547,
+    "seal": "b38e1429336060d325a9f17bd5f026a675233e34bac4f9aa80f231fbcf2994e0"
+  },
+  "seconds": 1.7818968819919974,
+  "zlib": "1.3"
+}
