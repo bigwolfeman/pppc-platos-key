@@ -1,0 +1,41 @@
+# World-paired decision learning. Hydra stages in lab/world_pairs/run.py. W&B waived (mode stays disabled).
+mode: smoke
+stage: prepare
+root: ignored/world_pairs
+seal: false
+design_file: lab/world_pairs/design.json
+streams: 32
+practice_pool: 48
+practice_sizes: [6, 12, 24, 48]
+primary_size: 24
+test_synthetic: 40
+test_large: 12
+test_official: 16
+pairs_per_family: 4
+bootstrap_draws: 10000
+calibration_families: 150
+min_reversal_rate: 0.10
+smoke:
+  streams: 2
+  practice_pool: 6
+  practice_sizes: [3, 6]
+  primary_size: 6
+  test_synthetic: 4
+  test_large: 2
+  test_official: 2
+  pairs_per_family: 2
+candidates:
+  - {name: lean-vs-ample ROI continuation, lo: 6.25, hi: 37.5, head: 1}
+  - {name: lean-vs-flush ROI continuation, lo: 6.25, hi: 93.75, head: 1}
+  - {name: thin-vs-rich ROI continuation, lo: 9.375, hi: 75.0, head: 1}
+  - {name: lean-vs-ample net-rate continuation, lo: 6.25, hi: 37.5, head: 0}
+  - {name: lean-vs-flush net-rate continuation, lo: 6.25, hi: 93.75, head: 0}
+  - {name: thin-vs-rich net-rate continuation, lo: 9.375, hi: 75.0, head: 0}
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/world_pairs/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
