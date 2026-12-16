@@ -1,1 +1,10 @@
-{}
+{
+  "smoke": {
+    "design": "f7196ad7e9db9ed6ac464e18fbb67940f74f0ec73545c9b76307559394da3335",
+    "streams": "9565470cea3caed3595d791b9ba4effe0dbfde62a5fd465231bcd4306db07696"
+  },
+  "trial": {
+    "design": "f7196ad7e9db9ed6ac464e18fbb67940f74f0ec73545c9b76307559394da3335",
+    "streams": "87a8d86e0eb800e595e2425783302cdda2c2b0b4affb83acae0970fec7181032"
+  }
+}
