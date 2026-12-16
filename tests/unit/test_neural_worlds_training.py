@@ -146,3 +146,23 @@ def test_config_loads_and_override_works():
     assert CFG.wandb.mode == "disabled" and int(CFG.inits) >= 3
     assert int(run.load_cfg(["inits=7"]).inits) == 7
     assert set(CFG.alpha) == set(run.LINEAR_KINDS)
+
+
+def test_architecture_variants_and_dod_weight():
+    quads, ws, Y, J, Wv = tiny(20)
+    cls = run.classify(Y)
+    params = {}
+    for arch in ("interaction", "late_fusion", "additive"):
+        r = readers.fit_neural(J, Wv, Y, "mean_dod", 0, 20, 3e-3, arch=arch, lam=16.0)
+        params[arch] = sum(x.numel() for x in r.net.parameters())
+        h = [x[1] for x in r.history]
+        assert h[-1] < h[0]
+    assert params["interaction"] > params["additive"] > 0 and len({*params.values()}) == 3
+    # an additive batch-plus-world model cannot reverse: same decision in both worlds
+    r = readers.fit_neural(J, Wv, Y, "mean_dod", 0, 20, 3e-3, arch="additive")
+    assert run.rate(run.grade(run.grid_predict(r, quads, ws), Y)["both"], cls == "reversal") == 0.0
+    # lam changes the loss; lam=0 equals ordinary
+    f = np.random.default_rng(0).normal(size=(10, 2, 2))
+    y = np.random.default_rng(1).normal(size=(10, 2, 2))
+    assert objectives.loss(f, y, "mean_dod", np, lam=0.0) == pytest.approx(objectives.loss(f, y, "ordinary", np))
+    assert objectives.loss(f, y, "mean_dod", np, lam=16.0) > objectives.loss(f, y, "mean_dod", np, lam=4.0)

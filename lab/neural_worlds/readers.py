@@ -30,16 +30,26 @@ HIDDEN = 32
 
 
 class Net(nn.Module):
-    def __init__(self):
+    """arch: interaction (world enters every job encoder), late_fusion (world meets the pooled batch only in
+    the head), additive (batch effect + world effect, no interaction possible: negative architecture control)."""
+
+    def __init__(self, arch="interaction"):
         super().__init__()
-        self.job = nn.Sequential(
-            nn.Linear(features.JOB_DIM + features.WORLD_DIM, HIDDEN), nn.GELU(), nn.Linear(HIDDEN, HIDDEN), nn.GELU()
-        )
-        self.head = nn.Sequential(nn.Linear(HIDDEN + features.WORLD_DIM, 32), nn.GELU(), nn.Linear(32, 1))
+        self.arch = arch
+        wd = features.WORLD_DIM if arch == "interaction" else 0
+        self.job = nn.Sequential(nn.Linear(features.JOB_DIM + wd, HIDDEN), nn.GELU(), nn.Linear(HIDDEN, HIDDEN), nn.GELU())
+        if arch == "additive":
+            self.head = nn.Sequential(nn.Linear(HIDDEN, 32), nn.GELU(), nn.Linear(32, 1))
+            self.world = nn.Sequential(nn.Linear(features.WORLD_DIM, 32), nn.GELU(), nn.Linear(32, 1))
+        else:
+            self.head = nn.Sequential(nn.Linear(HIDDEN + features.WORLD_DIM, 32), nn.GELU(), nn.Linear(32, 1))
 
     def forward(self, J, Wv):
         n, k, _ = J.shape
-        h = self.job(torch.cat([J, Wv[:, None, :].expand(n, k, Wv.shape[1])], dim=2)).mean(dim=1)
+        x = torch.cat([J, Wv[:, None, :].expand(n, k, Wv.shape[1])], dim=2) if self.arch == "interaction" else J
+        h = self.job(x).mean(dim=1)
+        if self.arch == "additive":
+            return (self.head(h) + self.world(Wv)).squeeze(1)
         return self.head(torch.cat([h, Wv], dim=1)).squeeze(1)
 
 
@@ -55,9 +65,10 @@ def _grid(J, Wv):
 
 
 class NeuralReader:
-    def __init__(self, seed, blind=False):
+    def __init__(self, seed, blind=False, arch="interaction"):
         torch.manual_seed(seed)
-        self.net = Net()
+        self.net = Net(arch)
+        self.arch = arch
         self.seed, self.blind = seed, blind
         self.ymean, self.ystd = 0.0, 1.0
         self.history = []
@@ -71,7 +82,7 @@ class NeuralReader:
         return out.numpy().astype(np.float64) * self.ystd + self.ymean
 
     def state(self):
-        return {"net": self.net.state_dict(), "ymean": self.ymean, "ystd": self.ystd, "seed": self.seed, "blind": self.blind}
+        return {"net": self.net.state_dict(), "ymean": self.ymean, "ystd": self.ystd, "seed": self.seed, "blind": self.blind, "arch": self.arch}
 
     def load_state(self, s):
         self.net.load_state_dict(s["net"])
@@ -82,9 +93,9 @@ def lr_at(step, steps, lr):
     return lr * (0.1 + 0.9 * 0.5 * (1.0 + np.cos(np.pi * step / steps)))
 
 
-def fit_neural(J, Wv, Y, objective, seed, steps, lr, blind=False, ckpt=None, resume=False, stop_at=None, wd=1e-4):
+def fit_neural(J, Wv, Y, objective, seed, steps, lr, blind=False, ckpt=None, resume=False, stop_at=None, wd=1e-4, arch="interaction", lam=None):
     """Full-batch training. J:(N,2,5,8) Wv:(N,2,7) Y:(N,2,2). ckpt enables save/resume; stop_at halts early."""
-    reader = NeuralReader(seed, blind)
+    reader = NeuralReader(seed, blind, arch)
     reader.ymean, reader.ystd = float(Y.mean()), float(Y.std() + 1e-9)
     Jf, Wf = _grid(torch.as_tensor(J, dtype=torch.float32), torch.as_tensor(Wv, dtype=torch.float32))
     Wf = reader._w(Wf)
@@ -102,7 +113,7 @@ def fit_neural(J, Wv, Y, objective, seed, steps, lr, blind=False, ckpt=None, res
         for g in opt.param_groups:
             g["lr"] = lr_at(step, steps, lr)
         f = reader.net(Jf, Wf).reshape(-1, 2, 2)
-        l = objectives.loss(f, y, objective, torch)
+        l = objectives.loss(f, y, objective, torch, lam)
         opt.zero_grad()
         l.backward()
         opt.step()
@@ -119,7 +130,7 @@ def save_reader(reader, path):
 
 def load_reader(path):
     s = torch.load(path, weights_only=False)
-    r = NeuralReader(s["seed"], s["blind"])
+    r = NeuralReader(s["seed"], s["blind"], s.get("arch", "interaction"))
     r.load_state(s)
     return r
 

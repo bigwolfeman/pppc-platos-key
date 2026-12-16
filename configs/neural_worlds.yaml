@@ -1,5 +1,5 @@
 # Plain OmegaConf config. Hydra and W&B are waived for this synthetic CPU study (see PROTOCOL.md).
-mode: qualify  # qualify | smoke | trial
+mode: qualify  # qualify | smoke | trial | followup
 root: ignored/neural_worlds
 seed: 0
 budget_primary: 1000
@@ -24,5 +24,10 @@ splits:
   practice: [72000000, 2000]
   test_in: [73000000, 3000]
   test_fresh: [74000000, 6000]
+  followup_practice: [75000000, 1000]
+  followup_test: [76000000, 6000]
 wandb:
   mode: disabled
+followup:
+  archs: [interaction, late_fusion, additive]
+  lams: [0.0, 4.0, 16.0]  # 0.0 is the ordinary objective

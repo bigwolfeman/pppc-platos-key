@@ -31,6 +31,14 @@
   "test_fresh": {
    "role_seed": 74000000,
    "quads": 6000
+  },
+  "followup_practice": {
+   "role_seed": 75000000,
+   "quads": 1000
+  },
+  "followup_test": {
+   "role_seed": 76000000,
+   "quads": 6000
   }
  },
  "families": {

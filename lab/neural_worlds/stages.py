@@ -219,3 +219,63 @@ def trial(cfg, root):
     with gzip.open(root / "rows.json.gz", "wt") as f:
         json.dump(rows, f, separators=(",", ":"))
     return out
+
+
+def followup(cfg, root):
+    """Objective-versus-architecture grid on fresh roles: archs x DoD weights, matched data, same matched inits."""
+    t0 = time.time()
+    practice = R.build("followup_practice", W.PRACTICE_FAMILIES, cfg)
+    test = R.build("followup_test", W.FRESH_FAMILIES, cfg)
+    earlier = [R.build(n, W.PRACTICE_FAMILIES, cfg) for n in ("dev_in", "smoke_practice", "smoke_in", "practice", "test_in")]
+    earlier += [R.build(n, W.FRESH_FAMILIES, cfg) for n in ("dev_fresh", "smoke_fresh", "test_fresh")]
+    assert R.disjoint(practice, test, *earlier), "identity overlap with earlier roles"
+    ledger_check(practice, 30)
+    ws = R.worlds_of(practice, "match")
+    Y = R.oracle_cells(practice, ws)
+    J, Wv = features.cell_tensors(practice, ws)
+    wt = R.worlds_of(test, "match")
+    Yt = R.oracle_cells(test, wt)
+    cls = R.classify(Yt)
+    inits = int(cfg.inits)
+    grades, init_both, hist = {}, {}, {}
+    for arch in cfg.followup.archs:
+        for lam in cfg.followup.lams:
+            obj = "ordinary" if float(lam) == 0.0 else "mean_dod"
+            ms = [readers.fit_neural(J, Wv, Y, obj, s, int(cfg.neural.steps), float(cfg.neural.lr), wd=float(cfg.neural.wd), arch=str(arch), lam=float(lam)) for s in range(inits)]
+            gs = [R.grade(R.grid_predict(m, test, wt), Yt) for m in ms]
+            name = f"{arch}/lam{lam:g}"
+            grades[name] = R.avg(gs)
+            init_both[name] = [float(g["both"][cls == "reversal"].mean()) for g in gs]
+            hist[name] = [m.history[-1][1] / m.history[0][1] for m in ms]
+            print(f"  {name} both={np.mean(init_both[name]):.3f} ({time.time() - t0:.0f}s)", flush=True)
+    for c in (readers.Oracle(), readers.PublicSimulator()):
+        grades[f"fixed/{c.name}"] = R.grade(R.comparator_predict(c, test, wt), Yt)
+    arms = R.summarize({k: {**v, "init_both": init_both[k]} if k in init_both else v for k, v in grades.items()}, cls)
+    cmp = {}
+    mask = cls == "reversal"
+    def diff(a, b):
+        return grades[a]["both"][mask] - grades[b]["both"][mask]
+    pairs = []
+    for arch in cfg.followup.archs:
+        for lam in cfg.followup.lams:
+            if float(lam) > 0:
+                pairs.append((f"{arch}/lam{lam:g}", f"{arch}/lam0"))
+    pairs.append(("interaction/lam16", "interaction/lam4"))
+    pairs.append(("late_fusion/lam16", "late_fusion/lam4"))
+    for a, b in pairs:
+        cmp[f"{a} - {b}"] = R.stats.paired(grades[a]["both"][mask], grades[b]["both"][mask], int(cfg.seed), int(cfg.bootstrap_draws))
+    dod = lambda arch, lam: diff(f"{arch}/lam{lam}", f"{arch}/lam0")
+    cmp["DiD: (interaction lam4 - ordinary) - (late_fusion lam4 - ordinary)"] = R.stats.paired(dod("interaction", "4"), dod("late_fusion", "4"), int(cfg.seed), int(cfg.bootstrap_draws))
+    cmp["DiD: (interaction lam16 - ordinary) - (late_fusion lam16 - ordinary)"] = R.stats.paired(dod("interaction", "16"), dod("late_fusion", "16"), int(cfg.seed), int(cfg.bootstrap_draws))
+    cmp["architecture at ordinary loss: interaction - late_fusion"] = R.stats.paired(grades["interaction/lam0"]["both"][mask], grades["late_fusion/lam0"]["both"][mask], int(cfg.seed), int(cfg.bootstrap_draws))
+    out = {
+        "counts": {k: int((cls == k).sum()) for k in ("reversal", "stable", "tied")},
+        "arms": arms,
+        "contrasts": cmp,
+        "final_over_first_loss": hist,
+        "peak_rss_mb": R.mem_mb(),
+        "seconds": time.time() - t0,
+    }
+    with gzip.open(root / "followup_rows.json.gz", "wt") as fh:
+        json.dump({"cls": [c[0] for c in cls], "arms": {a: {m: r3(g[m]) for m in ("both", "acc", "regret")} for a, g in grades.items()}}, fh, separators=(",", ":"))
+    return out

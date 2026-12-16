@@ -36,11 +36,11 @@ def partner_roll(n):
     return (np.arange(n) + 1) % n
 
 
-def loss(f, y, objective, xp):
+def loss(f, y, objective, xp, lam=None):
     """Works with numpy or torch via xp (module providing mean)."""
     ordinary = xp.mean((f - y) ** 2)
     if objective == "ordinary":
         return ordinary
     partner = partner_roll(f.shape[0]) if objective == "shuffled_dod" else None
     di = interaction(f, partner) - interaction(y, partner)
-    return ordinary + LAM * xp.mean(di**2)
+    return ordinary + (LAM if lam is None else lam) * xp.mean(di**2)
