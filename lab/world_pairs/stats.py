@@ -1,6 +1,6 @@
 """Per-pair grading, counts and the whole-stream paired bootstrap.
 
-Experiment: [World-paired decision learning](../experiments/planned/2026-12-16-world-paired-learning.md).
+Experiment: [World-paired decision learning](../experiments/refuted/2026-12-16-world-paired-learning.md).
 
 Pseudocode:
     winner(world) = option with strictly higher official profit, or None on a tie

@@ -1,6 +1,6 @@
 """Build streams of worlds, run practice, fit readers, predict, grade. No Hydra here (see run.py).
 
-Experiment: [World-paired decision learning](../experiments/planned/2026-12-16-world-paired-learning.md).
+Experiment: [World-paired decision learning](../experiments/refuted/2026-12-16-world-paired-learning.md).
 Protocol: [PROTOCOL.md](PROTOCOL.md).
 
 Pseudocode:
@@ -72,9 +72,11 @@ def _synthetic_family(
             return task, w, rng
 
 
-def build(cfg: Mapping[str, Any], design: Mapping[str, Any], smoke: bool = False) -> list[dict[str, Any]]:
-    """All streams, outcome-free. ``cfg`` supplies counts; ``smoke`` selects the disjoint smoke seed namespace."""
-    ns = worlds.NAMESPACE + (7 if smoke else 0)
+def build(
+    cfg: Mapping[str, Any], design: Mapping[str, Any], smoke: bool = False, offset: int = 0
+) -> list[dict[str, Any]]:
+    """All streams, outcome-free. ``cfg`` supplies counts; ``smoke`` selects the disjoint smoke seed namespace; ``offset`` moves to another fresh one (follow-up)."""
+    ns = worlds.NAMESPACE + (7 if smoke else 0) + offset
     official = worlds.official_triples()
     streams: list[dict[str, Any]] = []
     for s in range(cfg["streams"]):

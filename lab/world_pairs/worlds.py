@@ -1,6 +1,6 @@
 """Controlled Farm worlds that differ in starting cash only, with fixed first-action forks.
 
-Experiment: [World-paired decision learning](../experiments/planned/2026-12-16-world-paired-learning.md).
+Experiment: [World-paired decision learning](../experiments/refuted/2026-12-16-world-paired-learning.md).
 Protocol: [PROTOCOL.md](PROTOCOL.md).
 
 Pseudocode:

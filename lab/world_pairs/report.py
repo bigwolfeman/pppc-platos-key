@@ -40,7 +40,9 @@ def fmt(x: dict, a: str) -> str:
 
 
 def render(result: dict, arms: list[str]) -> str:
-    out = [f"Streams (independent units): {result['streams']}. Primary practice size: {result['primary_size']} slots.\n"]
+    out = [
+        f"Streams (independent units): {result['streams']}. Primary practice size: {result['primary_size']} slots.\n"
+    ]
     for stratum, entry in result["strata"].items():
         out.append(f"## Stratum: {stratum}\n")
         out.append(
@@ -58,7 +60,9 @@ def render(result: dict, arms: list[str]) -> str:
                 f"[{r['interval'][0]:+.4f}, {r['interval'][1]:+.4f}] | {r['a']:.4f} | {r['b']:.4f} |"
             )
         if entry.get("curve"):
-            out.append("\n| practice slots | matched minus independent centered | 95% interval | matched | independent |")
+            out.append(
+                "\n| practice slots | matched minus independent centered | 95% interval | matched | independent |"
+            )
             out.append("|---|---|---|---|---|")
             for size, r in entry["curve"].items():
                 out.append(
@@ -68,7 +72,8 @@ def render(result: dict, arms: list[str]) -> str:
         out.append("")
     if "tally_main_synthetic" in result:
         out.append(f"Main contrast pair tally (synthetic reversals): {result['tally_main_synthetic']}\n")
-        out.append(f"Context swap on matched centered: {json.dumps(result['swap'])}\n")
+        if "swap" in result:
+            out.append(f"Context swap on matched centered: {json.dumps(result['swap'])}\n")
     return "\n".join(out)
 
 

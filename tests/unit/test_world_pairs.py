@@ -173,3 +173,46 @@ def test_prediction_sees_only_public_fields(built):
     t = built[0]["tests"][0]
     pub = study.public(t["worlds"]["lo"])
     assert not set(pub) & set(study.HIDDEN) and "reference_profit" in t["worlds"]["lo"]
+
+
+def test_followup_fit_predict_and_namespaces(bench, built):
+    from lab.world_pairs import followup, readers
+
+    far = study.build({**CFG, "streams": 1}, DESIGN, smoke=True, offset=followup.OFFSET)
+    assert catalog_key(far[0]["practice"][0]["worlds"]["lo"]) not in {
+        catalog_key(p["worlds"]["lo"]) for s in built for p in s["practice"]
+    }
+    s = built[0]
+    outcomes = study.run_practice(bench, s, 1)
+    fit = followup.fit_followup(s, outcomes, 3, worlds.NAMESPACE)
+    assert fit["head"] in followup.EXPERTS
+    assert set(fit["readers"]) == {followup.arm(n, 3) for n in followup.FOLLOW_ARMS}
+    rows = followup.predict_stream(s, fit, 3)
+    assert rows and all(len(v) == 3 for r in rows for v in r["preds"].values())
+    assert followup.arm("script_best_expert", 3) in rows[0]["preds"]
+    # a corrected reader is the expert score plus its fitted correction
+    t = s["tests"][0]
+    pub = study.public(t["worlds"]["lo"])
+    pair = t["pairs"][0]
+    reader = study.reader_from(fit["readers"][followup.arm("matched_corrected", 3)])
+    a, z = study.option_rows(pub, pair)
+    want = reader.score(a, z) + followup.expert_scores(pub, pair, fit["head"])
+    assert rows[0]["preds"][followup.arm("matched_corrected", 3)][0] == str(readers.choose(want))
+
+
+def test_random_context_is_a_fixed_number_per_world_id():
+    from lab.world_pairs import followup
+
+    assert followup.random_z("w-1") == followup.random_z("w-1") != followup.random_z("w-2")
+
+
+def test_shuffled_arm_uses_another_slots_outcomes(bench, built):
+    from lab.world_pairs import followup
+
+    s = built[0]
+    outcomes = study.run_practice(bench, s, 1)
+    perm = np.array([1, 2, 0])
+    _, _, y0, _, _, _, _ = followup.arrays(s, outcomes, 3, "matched", "expert0")
+    _, _, y1, _, _, _, _ = followup.arrays(s, outcomes, 3, "matched", "expert0", perm=perm)
+    assert y0.shape == y1.shape and not np.array_equal(y0, y1)
+    np.testing.assert_array_equal(y1[:4], y0[4:8])  # slot 0 now carries slot 1's four outcomes

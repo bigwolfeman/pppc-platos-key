@@ -1,6 +1,6 @@
 # World-paired learning protocol (Farm, CPU only)
 
-Experiment: [World-paired decision learning](../experiments/planned/2026-12-16-world-paired-learning.md). Code: `worlds.py` (worlds, forks, official executor), `readers.py` (fits, scripted controls), `study.py` (build, practice, read, grade), `stats.py` (counts, bootstrap), `run.py` (Hydra stages). Config: [configs/world_pairs.yaml](../../configs/world_pairs.yaml). Not an official SelfImprove-Bench score: only the pinned Farm generator and executor are reused.
+Experiment: [World-paired decision learning](../experiments/refuted/2026-12-16-world-paired-learning.md). Code: `worlds.py` (worlds, forks, official executor), `readers.py` (fits, scripted controls), `study.py` (build, practice, read, grade), `stats.py` (counts, bootstrap), `run.py` (Hydra stages). Config: [configs/world_pairs.yaml](../../configs/world_pairs.yaml). Not an official SelfImprove-Bench score: only the pinned Farm generator and executor are reused.
 
 ## Task
 

@@ -1,6 +1,6 @@
 """Hydra stages: calibrate | prepare -> practice -> read -> grade. Hydra and W&B are waived: `wandb.mode` stays disabled.
 
-Experiment: [World-paired decision learning](../experiments/planned/2026-12-16-world-paired-learning.md).
+Experiment: [World-paired decision learning](../experiments/refuted/2026-12-16-world-paired-learning.md).
 Protocol: [PROTOCOL.md](PROTOCOL.md). One process per stage; each stage checks the previous receipt.
 
 Pseudocode:
@@ -29,7 +29,7 @@ from omegaconf import OmegaConf
 
 from lab.decision_replay.scorer import digest, write_json
 
-from . import readers, stats, study, worlds
+from . import followup, readers, stats, study, worlds
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).parent
@@ -129,7 +129,13 @@ def load_design(cfg: Any) -> dict[str, Any]:
 
 def prepare(cfg: Any, out: Path, c: dict[str, Any]) -> dict[str, Any]:
     design = load_design(cfg)
-    streams = study.build(c, design, smoke=cfg.mode == "smoke")
+    follow = cfg.experiment == "followup"
+    streams = study.build(
+        c,
+        design,
+        smoke=cfg.mode == "smoke",
+        offset=(followup.SMOKE_OFFSET if cfg.mode == "smoke" else followup.OFFSET) if follow else 0,
+    )
     for s in streams:
         practice = {
             worlds.triple(x) for p in s["practice"] for w in p["worlds"].values() for x in w["crop_catalog"].values()
@@ -152,7 +158,7 @@ def prepare(cfg: Any, out: Path, c: dict[str, Any]) -> dict[str, Any]:
     write_json(out / "streams.json", streams)
     split = {"design": digest(design), "streams": digest(streams)}
     sealed = read_json(HERE / "split.json")
-    key = cfg.mode
+    key = f"followup_{cfg.mode}" if follow else cfg.mode
     if cfg.seal:
         sealed[key] = split
         write_json(HERE / "split.json", sealed)
@@ -171,6 +177,10 @@ def practice(cfg: Any, out: Path, c: dict[str, Any]) -> dict[str, Any]:
         outcomes = study.run_practice(bench, s, design["head"])
         plays += len(outcomes)
         require(len(outcomes) == 6 * len(s["practice"]), "practice forks")
+        if cfg.experiment == "followup":
+            fits[str(s["stream"])] = followup.fit_followup(s, outcomes, int(c["primary_size"]), worlds.NAMESPACE)
+            write_json(out / f"practice_{s['stream']}.json", outcomes)
+            continue
         fitted = study.fit_all(s, outcomes, c["practice_sizes"])
         best = {int(n): study.best_script(s, outcomes, int(n)) for n in c["practice_sizes"]}
         fits[str(s["stream"])] = {
@@ -188,6 +198,9 @@ def read(cfg: Any, out: Path, c: dict[str, Any]) -> dict[str, Any]:
     preds = []
     for s in streams:
         f = fits[str(s["stream"])]
+        if cfg.experiment == "followup":
+            preds += followup.predict_stream(s, f, int(c["primary_size"]))
+            continue
         fitted = {k: study.reader_from(v) for k, v in f["readers"].items()}
         best = {int(k): v for k, v in f["best_script"].items()}
         preds += study.predict_stream(s, fitted, best, int(c["primary_size"]))
@@ -215,7 +228,10 @@ def grade(cfg: Any, out: Path, c: dict[str, Any], prior: dict[str, Any]) -> dict
     n = len(streams)
     counts = stats.per_stream(rows, arms, n)
     primary = int(c["primary_size"])
-    result = summarize(c, rows, arms, counts, primary, n)
+    if cfg.experiment == "followup":
+        result = followup.summarize(rows, arms, counts, primary, n, int(c["bootstrap_draws"]))
+    else:
+        result = summarize(c, rows, arms, counts, primary, n)
     rows_path = out / "rows.jsonl.gz"
     with gzip.open(rows_path, "wt") as fh:
         for r in rows:

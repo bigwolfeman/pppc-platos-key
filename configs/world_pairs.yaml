@@ -1,5 +1,6 @@
 # World-paired decision learning. Hydra stages in lab/world_pairs/run.py. W&B waived (mode stays disabled).
 mode: smoke
+experiment: main  # main | followup (supervision versus context features)
 stage: prepare
 root: ignored/world_pairs
 seal: false
