@@ -1,0 +1,48 @@
+{
+  "capture": {
+    "bank": "8449093e84575d63dc2b8f818e5f6e44d78326ec685982752c3afd8deb848ec3",
+    "encoding": {
+      "audit": {
+        "encoded": "7dbf1760c7176a015c5bf15ffbc64603c4a35b4a50b0900cdc8ed5dadc2bf422",
+        "max": 382,
+        "n": 5850,
+        "tokens": 2188805
+      },
+      "practice": {
+        "encoded": "7ee5a9a573e6ddbb0df50e4e116f3869db77e5335f064c8e6af9a161159aae65",
+        "max": 331,
+        "n": 512,
+        "tokens": 165456
+      }
+    },
+    "hashes": {
+      "audit": "d0c7784b1d3792ddc52d661a687ce279b66679eff801b617da201f41dae2c40c",
+      "audit-private": "2ab22a1ee79517fd895f55acd8e81619db033b56f32b5c66680ae45bc3836a49",
+      "practice": "3e70734427e9663078ffb0c9e651504a754e1657ee57fe4e5f11ead4b0077f69",
+      "practice-private": "9ab3264de7724c6570a1d1deca6b4ef51844a596dca3405c0475a88c7377c35b"
+    }
+  },
+  "smoke": {
+    "bank": "2c8493f36fcd465a3112540c44db42adf53e8b1cb676f317e8ce76f9865cacbf",
+    "encoding": {
+      "audit": {
+        "encoded": "4d1dfd5596fefeda72643fa56736040003f1d18da596bec3e7b238c244fc112f",
+        "max": 378,
+        "n": 39,
+        "tokens": 14600
+      },
+      "practice": {
+        "encoded": "9cf582ae1e666a9aff4033309d34a806ec9d1ddd1a9db225a38a5101f7f4e529",
+        "max": 330,
+        "n": 16,
+        "tokens": 5175
+      }
+    },
+    "hashes": {
+      "audit": "ecb366fc3106bf11bacb6679b06cd585b691465d508ac10bd29875638735a0f9",
+      "audit-private": "9d049d270129db047d8f08f19ffc3d8e0c760033f36cc82f056c38f9dda206cd",
+      "practice": "522af364fdb354ffb6246ddc13812317c1262b8ce6c574fbba7296b142645160",
+      "practice-private": "34f4aa243db40f1191d28b456b90a64f108ec86745f184e8f62066c8acfb4938"
+    }
+  }
+}

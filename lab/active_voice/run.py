@@ -64,13 +64,13 @@ def fixture(root):
     print("fixture ok")
 
 
-def live(cfg, root):
+def live(cfg, root, here=HERE):
     from platokey.models import load
 
     stage = cfg.mode
     allowed = {stage + ".json"}
     prior = None
-    lock = read(HERE / "lock.json")
+    lock = read(here / "lock.json")
     start = time.monotonic()
     git = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     require(not subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT), "dirty")
@@ -134,8 +134,7 @@ def live(cfg, root):
     print("complete", stage, round(elapsed, 2), round(peak / 2**30, 2), flush=True)
 
 
-@hydra.main(version_base="1.3", config_path=str(ROOT / "configs"), config_name="active_voice")
-def main(cfg):
+def execute(cfg, here=HERE):
     host = cfg.models.host
     root = Path(cfg.root).resolve()
     require(
@@ -163,14 +162,19 @@ def main(cfg):
             lock[stage] = info
             print(stage, info["encoding"])
             write_json(root / "gpujob" / (stage + ".json"), bank)
-        path = HERE / "lock.json"
+        path = here / "lock.json"
         if cfg.mode == "lock":
             require(not path.exists(), "already sealed")
             write_json(path, lock)
         require(read(path) == lock, "lock mismatch")
         return
     require(cfg.mode in ("smoke", "capture"), "mode")
-    live(cfg, root)
+    live(cfg, root, here)
+
+
+@hydra.main(version_base="1.3", config_path=str(ROOT / "configs"), config_name="active_voice")
+def main(cfg):
+    execute(cfg)
 
 
 if __name__ == "__main__":
