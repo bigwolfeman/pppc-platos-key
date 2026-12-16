@@ -1,6 +1,6 @@
 # Experiment: Single-pass plan patch
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC overnight · conditional activation sidecar
@@ -30,4 +30,16 @@ compile a vector and constant; in a new process add the predicted correction to 
 require baseline parity and zero identity; seal original and paraphrase choices before grading; evaluate same paid outcomes
 ```
 
-[Protocol and constants](../../query_patch/PROTOCOL.md). Same annotated schedules as the [paired trial](2026-12-16-sqlite-conditional-reader.md), separate prediction, not a replication.
+[Protocol and constants](../../query_patch/PROTOCOL.md). Same annotated schedules as the [paired trial](../refuted/2026-12-16-sqlite-conditional-reader.md), separate prediction, not a replication.
+
+## Results
+
+[Tables](../results/2026-12-16-single-pass-plan-patch/summary.md). Raw vs constant 1,165/1,536 optimal vs 930. Translated 1,304 vs raw 1,165, saving 2.82 pp [1.93,3.83] excess; standalone translated 1,299. Same workloads reworded: raw 739 vs bias 863; 442 corrected vs 566 damaged. Reworded raw minus bias regret saved −13.36 pp [−17.51,−9.23].
+
+## Verdict
+
+supported — raw reduced mean excess instruction cost by 4.73 pp [2.39,7.67] vs bias on the registered original format. 337 better and 102 worse across 1,536 (25/32 streams up). The reversed conclusion on the changed format precludes a general claim. A standalone classifier without native margin was competitive, and known arithmetic decisively better.
+
+## Updated hypothesis
+
+The branch can implement a conditional action prior, but consistent reads across paraphrases are unresolved. Before live hook validation test whether cross-format translation can be stabilized on fresh workloads. This is not a reason to attach the patch to arbitrary SQL traffic.

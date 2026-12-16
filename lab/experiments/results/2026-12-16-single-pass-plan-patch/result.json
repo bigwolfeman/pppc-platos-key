@@ -1,0 +1,420 @@
+{
+  "changed": {
+    "arms": {
+      "alone_translated": {
+        "both": 12,
+        "changed": 392,
+        "direct_disagreements": 6,
+        "index": 392,
+        "optimum": 734,
+        "regret": 0.22105233535919244,
+        "total": 872964
+      },
+      "bias": {
+        "both": 5,
+        "changed": 1472,
+        "direct_disagreements": 9,
+        "index": 1472,
+        "optimum": 863,
+        "regret": 0.09303516707714414,
+        "total": 811391
+      },
+      "calibrated": {
+        "both": 4,
+        "changed": 1531,
+        "direct_disagreements": 0,
+        "index": 1531,
+        "optimum": 870,
+        "regret": 0.07923772876411438,
+        "total": 805321
+      },
+      "exact": {
+        "both": 206,
+        "changed": 1026,
+        "direct_disagreements": 3,
+        "index": 1026,
+        "optimum": 1306,
+        "regret": 0.01459069500254965,
+        "total": 766014
+      },
+      "invert": {
+        "both": 0,
+        "changed": 881,
+        "direct_disagreements": 1,
+        "index": 881,
+        "optimum": 814,
+        "regret": 0.1574789403771021,
+        "total": 844372
+      },
+      "native": {
+        "both": 0,
+        "changed": 0,
+        "direct_disagreements": 0,
+        "index": 0,
+        "optimum": 674,
+        "regret": 0.28785763707763584,
+        "total": 903500
+      },
+      "raw": {
+        "both": 15,
+        "changed": 465,
+        "direct_disagreements": 8,
+        "index": 465,
+        "optimum": 739,
+        "regret": 0.22659437595496798,
+        "total": 875932
+      },
+      "standalone": {
+        "both": 23,
+        "changed": 453,
+        "direct_disagreements": 10,
+        "index": 453,
+        "optimum": 751,
+        "regret": 0.22366255612578945,
+        "total": 873683
+      },
+      "translated": {
+        "both": 14,
+        "changed": 445,
+        "direct_disagreements": 1,
+        "index": 445,
+        "optimum": 744,
+        "regret": 0.21835563765158836,
+        "total": 871326
+      }
+    },
+    "effects": {
+      "exact-bias": {
+        "better": 481,
+        "ci": [
+          0.0628886072991536,
+          0.09957397309887644
+        ],
+        "down": 0,
+        "saved": 0.07844447207459448,
+        "up": 32,
+        "worse": 38
+      },
+      "raw-alone_translated": {
+        "better": 272,
+        "ci": [
+          -0.04988080549957592,
+          0.035605672464244724
+        ],
+        "down": 6,
+        "saved": -0.0055420405957755155,
+        "up": 11,
+        "worse": 267
+      },
+      "raw-bias": {
+        "better": 442,
+        "ci": [
+          -0.175091823474758,
+          -0.09234100034022433
+        ],
+        "down": 23,
+        "saved": -0.1335592088778238,
+        "up": 4,
+        "worse": 566
+      },
+      "raw-calibrated": {
+        "better": 466,
+        "ci": [
+          -0.1916109825109916,
+          -0.10299376023950743
+        ],
+        "down": 22,
+        "saved": -0.1473566471908536,
+        "up": 4,
+        "worse": 597
+      },
+      "raw-exact": {
+        "better": 159,
+        "ci": [
+          -0.2526776087587928,
+          -0.17155989871792152
+        ],
+        "down": 32,
+        "saved": -0.21200368095241828,
+        "up": 0,
+        "worse": 726
+      },
+      "raw-invert": {
+        "better": 633,
+        "ci": [
+          -0.13844876715668442,
+          0.0023319208779597755
+        ],
+        "down": 19,
+        "saved": -0.06911543557786587,
+        "up": 13,
+        "worse": 708
+      },
+      "raw-native": {
+        "better": 264,
+        "ci": [
+          0.03103603358994178,
+          0.09601445151112491
+        ],
+        "down": 0,
+        "saved": 0.06126326112266792,
+        "up": 12,
+        "worse": 199
+      },
+      "raw-standalone": {
+        "better": 30,
+        "ci": [
+          -0.011265008619534809,
+          0.005870247314920872
+        ],
+        "down": 5,
+        "saved": -0.002931819829178484,
+        "up": 4,
+        "worse": 42
+      },
+      "raw-translated": {
+        "better": 293,
+        "ci": [
+          -0.055491179631196985,
+          0.03506230905530276
+        ],
+        "down": 6,
+        "saved": -0.008238738303379612,
+        "up": 11,
+        "worse": 298
+      },
+      "standalone-bias": {
+        "better": 454,
+        "ci": [
+          -0.17331494533936537,
+          -0.087849688297856
+        ],
+        "down": 22,
+        "saved": -0.13062738904864535,
+        "up": 4,
+        "worse": 566
+      },
+      "translated-bias": {
+        "better": 452,
+        "ci": [
+          -0.1643571390234213,
+          -0.08673166339272521
+        ],
+        "down": 22,
+        "saved": -0.12532047057444418,
+        "up": 3,
+        "worse": 571
+      }
+    },
+    "reversals": 315
+  },
+  "standard": {
+    "arms": {
+      "alone_translated": {
+        "both": 202,
+        "changed": 949,
+        "direct_disagreements": 13,
+        "index": 949,
+        "optimum": 1299,
+        "regret": 0.014156941604095233,
+        "total": 766283
+      },
+      "bias": {
+        "both": 51,
+        "changed": 1237,
+        "direct_disagreements": 37,
+        "index": 1237,
+        "optimum": 930,
+        "regret": 0.08924849078682316,
+        "total": 808074
+      },
+      "calibrated": {
+        "both": 126,
+        "changed": 1021,
+        "direct_disagreements": 13,
+        "index": 1021,
+        "optimum": 1094,
+        "regret": 0.05634699599084687,
+        "total": 788453
+      },
+      "exact": {
+        "both": 232,
+        "changed": 919,
+        "direct_disagreements": 12,
+        "index": 919,
+        "optimum": 1344,
+        "regret": 0.010527941230036688,
+        "total": 763203
+      },
+      "invert": {
+        "both": 0,
+        "changed": 5,
+        "direct_disagreements": 1,
+        "index": 5,
+        "optimum": 669,
+        "regret": 0.28923009168458574,
+        "total": 903838
+      },
+      "native": {
+        "both": 0,
+        "changed": 0,
+        "direct_disagreements": 0,
+        "index": 0,
+        "optimum": 674,
+        "regret": 0.28785763707763584,
+        "total": 903500
+      },
+      "raw": {
+        "both": 126,
+        "changed": 1008,
+        "direct_disagreements": 14,
+        "index": 1008,
+        "optimum": 1165,
+        "regret": 0.041958814039597725,
+        "total": 782748
+      },
+      "standalone": {
+        "both": 113,
+        "changed": 1046,
+        "direct_disagreements": 13,
+        "index": 1046,
+        "optimum": 1139,
+        "regret": 0.044524947221977196,
+        "total": 785567
+      },
+      "translated": {
+        "both": 208,
+        "changed": 938,
+        "direct_disagreements": 11,
+        "index": 938,
+        "optimum": 1304,
+        "regret": 0.013723441126663799,
+        "total": 765806
+      }
+    },
+    "effects": {
+      "exact-bias": {
+        "better": 482,
+        "ci": [
+          0.05582338924788946,
+          0.10930491583982077
+        ],
+        "down": 1,
+        "saved": 0.07872054955678648,
+        "up": 31,
+        "worse": 68
+      },
+      "raw-alone_translated": {
+        "better": 89,
+        "ci": [
+          -0.03795028526140497,
+          -0.018735361333222723
+        ],
+        "down": 29,
+        "saved": -0.027801872435502497,
+        "up": 3,
+        "worse": 223
+      },
+      "raw-bias": {
+        "better": 337,
+        "ci": [
+          0.023948060286994265,
+          0.07670580899776641
+        ],
+        "down": 7,
+        "saved": 0.04728967674722544,
+        "up": 25,
+        "worse": 102
+      },
+      "raw-calibrated": {
+        "better": 244,
+        "ci": [
+          0.0026810707729488345,
+          0.026412681247468112
+        ],
+        "down": 13,
+        "saved": 0.014388181951249137,
+        "up": 19,
+        "worse": 173
+      },
+      "raw-exact": {
+        "better": 71,
+        "ci": [
+          -0.04147621988516225,
+          -0.022440945829549874
+        ],
+        "down": 30,
+        "saved": -0.031430872809561035,
+        "up": 2,
+        "worse": 250
+      },
+      "raw-invert": {
+        "better": 753,
+        "ci": [
+          0.2199162145998273,
+          0.27398202273402816
+        ],
+        "down": 0,
+        "saved": 0.24727127764498796,
+        "up": 32,
+        "worse": 257
+      },
+      "raw-native": {
+        "better": 748,
+        "ci": [
+          0.2183126116679381,
+          0.272771722278177
+        ],
+        "down": 0,
+        "saved": 0.24589882303803812,
+        "up": 32,
+        "worse": 257
+      },
+      "raw-standalone": {
+        "better": 40,
+        "ci": [
+          -0.0009379196010989976,
+          0.005643388603685675
+        ],
+        "down": 6,
+        "saved": 0.002566133182379467,
+        "up": 20,
+        "worse": 14
+      },
+      "raw-translated": {
+        "better": 88,
+        "ci": [
+          -0.03834350393869927,
+          -0.019258670025639007
+        ],
+        "down": 30,
+        "saved": -0.02823537291293393,
+        "up": 2,
+        "worse": 227
+      },
+      "standalone-bias": {
+        "better": 317,
+        "ci": [
+          0.021618261143136037,
+          0.07449236872479915
+        ],
+        "down": 8,
+        "saved": 0.04472354356484597,
+        "up": 24,
+        "worse": 108
+      },
+      "translated-bias": {
+        "better": 454,
+        "ci": [
+          0.05283693168514086,
+          0.10582543259818131
+        ],
+        "down": 1,
+        "saved": 0.07552504966015937,
+        "up": 31,
+        "worse": 80
+      }
+    },
+    "reversals": 315
+  }
+}

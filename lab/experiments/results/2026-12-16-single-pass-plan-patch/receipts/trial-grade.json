@@ -1,0 +1,28 @@
+{
+  "config": {
+    "mode": "trial_grade",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/marathon-ZYvY",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "result.json": "cee371b3b26683798ffc3661e00b2b628bdd1d4937a04e7643762656d7225112"
+  },
+  "git": "73edc7ab1393790483d54365abb567786c07fb77",
+  "previous": "ef27df78611290228beb11828216ec4f80526ae6222d9ff5fff8d7818554f39b",
+  "result": {
+    "hash": "edb064defe13c7ad61b40bbc997ab7ac9da2cbb6c81830b383faadadc2732648"
+  },
+  "seconds": 0.18157332798000425
+}

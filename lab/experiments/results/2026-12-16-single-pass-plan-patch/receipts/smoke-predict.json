@@ -1,0 +1,32 @@
+{
+  "config": {
+    "mode": "smoke_predict",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/marathon-ZYvY",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "changed.npz": "a9b262acaad05f38fbf09b7cfd10f69411f40b4e2d8a9dd93f88bbd62dd0fbc5",
+    "changed_direct.npz": "3d0e7f816b238503eefc89f00ee990cd2e7d7a36ba9216362a5c16c6cede1592",
+    "standard.npz": "7f601b17108fe4305855cea3304eb4526f41a10a0c9185bf216ce32ace9394e3",
+    "standard_direct.npz": "a213a919ef160e2ef7a3fe35d1aea33d7c1ec72748e50bce3cf8fd2101541b41"
+  },
+  "git": "73edc7ab1393790483d54365abb567786c07fb77",
+  "previous": "8aadc7afe9f6158486b7634d8f0a6bc13f16f14f268228fa65d2eee6277f9910",
+  "result": {
+    "changed": 0.11251258850097656,
+    "standard": 0.11174356937408447
+  },
+  "seconds": 0.10518584901001304
+}
