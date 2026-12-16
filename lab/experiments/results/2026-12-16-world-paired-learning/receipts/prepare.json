@@ -1,0 +1,93 @@
+{
+  "config": {
+    "bootstrap_draws": 10000,
+    "calibration_families": 150,
+    "candidates": [
+      {
+        "head": 1,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich ROI continuation"
+      },
+      {
+        "head": 0,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich net-rate continuation"
+      }
+    ],
+    "design_file": "lab/world_pairs/design.json",
+    "min_reversal_rate": 0.1,
+    "mode": "trial",
+    "pairs_per_family": 4,
+    "practice_pool": 48,
+    "practice_sizes": [
+      6,
+      12,
+      24,
+      48
+    ],
+    "primary_size": 24,
+    "root": "/home/austindewolfe/work/marathon-ZYvY/farm/ignored/world_pairs",
+    "seal": false,
+    "smoke": {
+      "pairs_per_family": 2,
+      "practice_pool": 6,
+      "practice_sizes": [
+        3,
+        6
+      ],
+      "primary_size": 6,
+      "streams": 2,
+      "test_large": 2,
+      "test_official": 2,
+      "test_synthetic": 4
+    },
+    "stage": "prepare",
+    "streams": 32,
+    "test_large": 12,
+    "test_official": 16,
+    "test_synthetic": 40,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "streams.json": "4147639954e63eab51b56a9b7592a80c07e36bbc83d32b6c89bfb9bd57f852d2"
+  },
+  "git": "fa9a66ce928e736012caf664102827776a3038a9",
+  "passed": true,
+  "previous": null,
+  "result": {
+    "digest": {
+      "design": "f7196ad7e9db9ed6ac464e18fbb67940f74f0ec73545c9b76307559394da3335",
+      "streams": "87a8d86e0eb800e595e2425783302cdda2c2b0b4affb83acae0970fec7181032"
+    },
+    "streams": 32
+  },
+  "seconds": 106.82733961497433
+}

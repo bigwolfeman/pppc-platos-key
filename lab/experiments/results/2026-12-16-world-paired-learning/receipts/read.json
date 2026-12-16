@@ -1,0 +1,90 @@
+{
+  "config": {
+    "bootstrap_draws": 10000,
+    "calibration_families": 150,
+    "candidates": [
+      {
+        "head": 1,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush ROI continuation"
+      },
+      {
+        "head": 1,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich ROI continuation"
+      },
+      {
+        "head": 0,
+        "hi": 37.5,
+        "lo": 6.25,
+        "name": "lean-vs-ample net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 93.75,
+        "lo": 6.25,
+        "name": "lean-vs-flush net-rate continuation"
+      },
+      {
+        "head": 0,
+        "hi": 75.0,
+        "lo": 9.375,
+        "name": "thin-vs-rich net-rate continuation"
+      }
+    ],
+    "design_file": "lab/world_pairs/design.json",
+    "min_reversal_rate": 0.1,
+    "mode": "trial",
+    "pairs_per_family": 4,
+    "practice_pool": 48,
+    "practice_sizes": [
+      6,
+      12,
+      24,
+      48
+    ],
+    "primary_size": 24,
+    "root": "/home/austindewolfe/work/marathon-ZYvY/farm/ignored/world_pairs",
+    "seal": false,
+    "smoke": {
+      "pairs_per_family": 2,
+      "practice_pool": 6,
+      "practice_sizes": [
+        3,
+        6
+      ],
+      "primary_size": 6,
+      "streams": 2,
+      "test_large": 2,
+      "test_official": 2,
+      "test_synthetic": 4
+    },
+    "stage": "read",
+    "streams": 32,
+    "test_large": 12,
+    "test_official": 16,
+    "test_synthetic": 40,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "predictions.json": "11e60331814787657e35d1fc7944d2ce85722b63bceec8ac14469be58dc1452e"
+  },
+  "git": "fa9a66ce928e736012caf664102827776a3038a9",
+  "passed": true,
+  "previous": "e7a0693e3692de0213440789997f6e5b9896d051a349ec1ed0738a5f40027c40",
+  "result": {
+    "pairs": 8312,
+    "seal": "b2ba0a878662c920c0e29d0a371d39bf7c2d218fb967843e06ff78bf0fceeace"
+  },
+  "seconds": 43.21828059607651
+}
