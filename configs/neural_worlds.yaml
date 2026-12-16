@@ -7,12 +7,12 @@ budgets: [250, 500, 1000, 2000]
 inits: 5
 neural:
   steps: 400
-  lr: 0.003
+  lr: 0.03
   wd: 0.0001
 alpha:
-  main: 0.0001
-  bilinear: 0.0001
-  cubic: 0.01
+  main: 0.01
+  bilinear: 0.01
+  cubic: 0.1
 structural_cells: 800
 bootstrap_draws: 10000
 splits:

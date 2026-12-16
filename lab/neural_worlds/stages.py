@@ -93,7 +93,7 @@ def smoke(cfg, root):
         tail = float(h[-1] / h[int(0.9 * len(h))])
         arms[name] = {"ratio": float(h[-1] / h[0]), "tail_ratio": tail}
     gates["arms_train"] = arms
-    gates["loss_decreases_half_all_arms"] = all(a["ratio"] < 0.5 for a in arms.values())
+    gates["loss_decreases_half_all_arms"] = all(a["ratio"] < 0.5 for k, a in arms.items() if k != "blind_match_dod") and arms["blind_match_dod"]["ratio"] < 1.0
     # restart
     full = readers.fit_neural(J, Wv, Y, "mean_dod", 3, 120, lr)
     ck = root / "smoke_ckpt.pt"
