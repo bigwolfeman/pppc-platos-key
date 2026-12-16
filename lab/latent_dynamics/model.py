@@ -65,7 +65,7 @@ def train(p0, arm, hist, mask, cand_a, cand_r, y, steps=300, lr=0.01):
         loss = ((pred - y) ** 2).mean()
         loss.backward()
         opt.step()
-        losses.append(float(loss))
+        losses.append(float(loss.detach()))
     with torch.no_grad():
         pred = score(p, hist, mask, cand_r, recurrent) - score(p, hist, mask, cand_a, recurrent)
         losses.append(float(((pred - y) ** 2).mean()))
