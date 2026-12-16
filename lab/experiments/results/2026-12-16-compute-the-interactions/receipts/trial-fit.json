@@ -1,0 +1,18 @@
+{
+  "config": {
+    "fixture": false,
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/state-map-A2lv",
+    "seed": 0,
+    "stage": "fit",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "git": "21f00fab0d2b5652d1c76b0c90df811f4594eed8",
+  "previous": null,
+  "result": {
+    "hash": "617f3516e57becaa35abf1f9a43840b122287936b6649bdfadd30d63f1e1f796"
+  },
+  "seconds": 0.22526230290532112
+}

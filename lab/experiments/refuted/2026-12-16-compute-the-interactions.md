@@ -1,6 +1,6 @@
 # Experiment: Compute the interactions
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC home · state grounding
@@ -33,3 +33,15 @@ replay baseline readers exactly and compare profits on the actual evaluated sche
 ```
 
 [Rules and budget](../../state_math/PROTOCOL.md). Locked after activation launch, before any trial feature inspection or trial reward. A secondary experiment on the same cohort, not independent replication. This is an explicit tools-plus-learned-state approach, not free-form reasoning.
+
+## Results
+
+[Tables and diagnostics](../results/2026-12-16-compute-the-interactions/summary.md). The shared-state calculation reached the reference on 48/512, direct learned interactions 47/512, per-option calculation 47/512 and the no-model legal floor 46/512. Only 52 payoffs differed versus direct inferred context. Common reconstruction never got free plots exactly right.
+
+## Verdict
+
+can't tell — shared minus direct −0.00095 [95% paired stream interval −0.00861, +0.00657]; 20 better, 32 worse, 460 tied. Neither the action-only nor individual reconstruction comparison excluded zero.
+
+## Updated hypothesis
+
+When action attributes dominate, reconstructing the resources does not test much beyond a good action prior. A useful next suite should force opposite decisions for the same alternatives and test whether current inference predicts the payoff difference in each. No evidence so far that known rules repair missing quantities on their own.
