@@ -1,6 +1,6 @@
 # Experiment: Watcher verification payback
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC overnight · value of verification
@@ -32,3 +32,15 @@ bootstrap whole streams and check every selected verification cost from independ
 ```
 
 Use [watcher](../../sql_watch/README.md) five job families, 20 practice and 240 test per family, 32 streams from base seed 20261224. New disjoint 2-stream smoke at seed 20261223, 10 practice and 4 test per family. Use the amended replay gate from the start, no CPU bounds, one execution per plan for observations and one independent replay, no timing claim. No validation on test tasks. Require disjoint keys, reference prior ≥95% tick winners, genuine receipts accepted, shuffled receipts rejected, restart identity, unaltered read decisions and exact accounting. Stop on failure. Primary T_frozen−T_watch−rival−replay, in ticks (same held-out jobs, exclude practice serving costs for both). Replay is sum of both original plans on each selected comparison, not every experiment control. Excludes Python, signing, fitting and setup costs so this is optimistic relative to end-to-end. 10,000 bootstrap 32-stream means NumPy seed 0 percentile 95%, overlap inconclusive, negative contrary. Report gains, losses, number repaid, strongest fixed rule, random policy; avoid conflating VM work with runtime. Local CPU only, no external requests or paid services. A single run; disjointness enforced against recorded cohorts; earlier discarded development dry run is not available for exhaustive cross-check.
+
+## Results
+
+[Tables and logs](../results/2026-12-16-watch-payback/summary.md). The watcher's gross benefit replicated, 10.7% [8.8%,12.4%] less held-out SQLite work vs frozen, 28/32 streams better, 7,048/38,400 jobs improved, 1,623 worse. But the incremental rival and replay cost absorbed almost all of it. The strong expert without practice saved 607,740 [548,528,671,490] more ticks per stream net. Random verification, a descriptive comparator, paid back in 30/32 streams, not 19/32.
+
+## Verdict
+
+can't tell — after 1,200 new jobs per stream, mean net watcher saving 18,701 ticks [−45,663,77,941], 19/32 streams repaid. The primary interval crosses zero even without charging CPU-side learning costs. This study used an independent fresh schedule after the earlier gate amendment, not a second interpretation of the original 48 streams.
+
+## Updated hypothesis
+
+Use a transparent rule if available. Otherwise test uniform verification and a smaller budget against the conservative admission gate, and measure the marginal cost of validation itself. Reversal learning is not sufficient: the cost of acquiring the correction can dominate.

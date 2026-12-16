@@ -1,0 +1,2261 @@
+{
+  "records": [
+    {
+      "frozen": {
+        "ticks": 3826439,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3222421,
+        "gross": 604018,
+        "rival": 143115,
+        "replay": 278992,
+        "net": 181911,
+        "wins": 295,
+        "losses": 50
+      },
+      "watch_random": {
+        "ticks": 3248373,
+        "gross": 578066,
+        "rival": 99521,
+        "replay": 193257,
+        "net": 285288,
+        "wins": 348,
+        "losses": 133
+      },
+      "watch_nogate": {
+        "ticks": 3209157,
+        "gross": 617282,
+        "rival": 185832,
+        "replay": 341316,
+        "net": 90134,
+        "wins": 292,
+        "losses": 50
+      },
+      "expert_prior": {
+        "ticks": 3192827,
+        "gross": 633612,
+        "rival": 0,
+        "replay": 0,
+        "net": 633612,
+        "wins": 285,
+        "losses": 61
+      },
+      "expert_cal": {
+        "ticks": 3188693,
+        "gross": 637746,
+        "rival": 143115,
+        "replay": 278992,
+        "net": 215639,
+        "wins": 290,
+        "losses": 62
+      },
+      "table": {
+        "ticks": 3725080,
+        "gross": 101359,
+        "rival": 143115,
+        "replay": 278992,
+        "net": -320748,
+        "wins": 63,
+        "losses": 21
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3870306,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3610681,
+        "gross": 259625,
+        "rival": 152684,
+        "replay": 275116,
+        "net": -168175,
+        "wins": 214,
+        "losses": 136
+      },
+      "watch_random": {
+        "ticks": 3240295,
+        "gross": 630011,
+        "rival": 125196,
+        "replay": 245166,
+        "net": 259649,
+        "wins": 322,
+        "losses": 64
+      },
+      "watch_nogate": {
+        "ticks": 3184538,
+        "gross": 685768,
+        "rival": 147093,
+        "replay": 268178,
+        "net": 270497,
+        "wins": 340,
+        "losses": 65
+      },
+      "expert_prior": {
+        "ticks": 3225972,
+        "gross": 644334,
+        "rival": 0,
+        "replay": 0,
+        "net": 644334,
+        "wins": 279,
+        "losses": 55
+      },
+      "expert_cal": {
+        "ticks": 3201723,
+        "gross": 668583,
+        "rival": 152684,
+        "replay": 275116,
+        "net": 240783,
+        "wins": 305,
+        "losses": 52
+      },
+      "table": {
+        "ticks": 3736182,
+        "gross": 134124,
+        "rival": 152684,
+        "replay": 275116,
+        "net": -293676,
+        "wins": 71,
+        "losses": 15
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3914098,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3260451,
+        "gross": 653647,
+        "rival": 138463,
+        "replay": 269675,
+        "net": 245509,
+        "wins": 325,
+        "losses": 36
+      },
+      "watch_random": {
+        "ticks": 3321539,
+        "gross": 592559,
+        "rival": 159518,
+        "replay": 303799,
+        "net": 129242,
+        "wins": 278,
+        "losses": 56
+      },
+      "watch_nogate": {
+        "ticks": 3340174,
+        "gross": 573924,
+        "rival": 135116,
+        "replay": 269110,
+        "net": 169698,
+        "wins": 275,
+        "losses": 37
+      },
+      "expert_prior": {
+        "ticks": 3287561,
+        "gross": 626537,
+        "rival": 0,
+        "replay": 0,
+        "net": 626537,
+        "wins": 285,
+        "losses": 47
+      },
+      "expert_cal": {
+        "ticks": 3268996,
+        "gross": 645102,
+        "rival": 138463,
+        "replay": 269675,
+        "net": 236964,
+        "wins": 307,
+        "losses": 54
+      },
+      "table": {
+        "ticks": 3867465,
+        "gross": 46633,
+        "rival": 138463,
+        "replay": 269675,
+        "net": -361505,
+        "wins": 30,
+        "losses": 11
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3839414,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3528284,
+        "gross": 311130,
+        "rival": 129299,
+        "replay": 237693,
+        "net": -55862,
+        "wins": 167,
+        "losses": 29
+      },
+      "watch_random": {
+        "ticks": 3191525,
+        "gross": 647889,
+        "rival": 174044,
+        "replay": 324255,
+        "net": 149590,
+        "wins": 338,
+        "losses": 64
+      },
+      "watch_nogate": {
+        "ticks": 3266709,
+        "gross": 572705,
+        "rival": 165595,
+        "replay": 307740,
+        "net": 99370,
+        "wins": 265,
+        "losses": 70
+      },
+      "expert_prior": {
+        "ticks": 3255397,
+        "gross": 584017,
+        "rival": 0,
+        "replay": 0,
+        "net": 584017,
+        "wins": 266,
+        "losses": 64
+      },
+      "expert_cal": {
+        "ticks": 3227702,
+        "gross": 611712,
+        "rival": 129299,
+        "replay": 237693,
+        "net": 244720,
+        "wins": 292,
+        "losses": 65
+      },
+      "table": {
+        "ticks": 3844201,
+        "gross": -4787,
+        "rival": 129299,
+        "replay": 237693,
+        "net": -371779,
+        "wins": 37,
+        "losses": 47
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3740696,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3390385,
+        "gross": 350311,
+        "rival": 135375,
+        "replay": 252095,
+        "net": -37159,
+        "wins": 177,
+        "losses": 20
+      },
+      "watch_random": {
+        "ticks": 3211052,
+        "gross": 529644,
+        "rival": 136915,
+        "replay": 251430,
+        "net": 141299,
+        "wins": 280,
+        "losses": 60
+      },
+      "watch_nogate": {
+        "ticks": 3297648,
+        "gross": 443048,
+        "rival": 129105,
+        "replay": 237116,
+        "net": 76827,
+        "wins": 247,
+        "losses": 47
+      },
+      "expert_prior": {
+        "ticks": 3097905,
+        "gross": 642791,
+        "rival": 0,
+        "replay": 0,
+        "net": 642791,
+        "wins": 294,
+        "losses": 57
+      },
+      "expert_cal": {
+        "ticks": 3084416,
+        "gross": 656280,
+        "rival": 135375,
+        "replay": 252095,
+        "net": 268810,
+        "wins": 312,
+        "losses": 60
+      },
+      "table": {
+        "ticks": 3728124,
+        "gross": 12572,
+        "rival": 135375,
+        "replay": 252095,
+        "net": -374898,
+        "wins": 34,
+        "losses": 18
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3837617,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3837617,
+        "gross": 0,
+        "rival": 102142,
+        "replay": 198541,
+        "net": -300683,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch_random": {
+        "ticks": 3252214,
+        "gross": 585403,
+        "rival": 124198,
+        "replay": 222854,
+        "net": 238351,
+        "wins": 366,
+        "losses": 111
+      },
+      "watch_nogate": {
+        "ticks": 3415044,
+        "gross": 422573,
+        "rival": 137538,
+        "replay": 257452,
+        "net": 27583,
+        "wins": 231,
+        "losses": 91
+      },
+      "expert_prior": {
+        "ticks": 3260286,
+        "gross": 577331,
+        "rival": 0,
+        "replay": 0,
+        "net": 577331,
+        "wins": 287,
+        "losses": 54
+      },
+      "expert_cal": {
+        "ticks": 3261614,
+        "gross": 576003,
+        "rival": 102142,
+        "replay": 198541,
+        "net": 275320,
+        "wins": 287,
+        "losses": 54
+      },
+      "table": {
+        "ticks": 3748525,
+        "gross": 89092,
+        "rival": 102142,
+        "replay": 198541,
+        "net": -211591,
+        "wins": 45,
+        "losses": 12
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3818372,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3498483,
+        "gross": 319889,
+        "rival": 120909,
+        "replay": 240857,
+        "net": -41877,
+        "wins": 179,
+        "losses": 48
+      },
+      "watch_random": {
+        "ticks": 3382313,
+        "gross": 436059,
+        "rival": 126954,
+        "replay": 240976,
+        "net": 68129,
+        "wins": 303,
+        "losses": 178
+      },
+      "watch_nogate": {
+        "ticks": 3264890,
+        "gross": 553482,
+        "rival": 130066,
+        "replay": 234314,
+        "net": 189102,
+        "wins": 299,
+        "losses": 39
+      },
+      "expert_prior": {
+        "ticks": 3260017,
+        "gross": 558355,
+        "rival": 0,
+        "replay": 0,
+        "net": 558355,
+        "wins": 275,
+        "losses": 56
+      },
+      "expert_cal": {
+        "ticks": 3249457,
+        "gross": 568915,
+        "rival": 120909,
+        "replay": 240857,
+        "net": 207149,
+        "wins": 286,
+        "losses": 56
+      },
+      "table": {
+        "ticks": 3672036,
+        "gross": 146336,
+        "rival": 120909,
+        "replay": 240857,
+        "net": -215430,
+        "wins": 79,
+        "losses": 8
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3813226,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3480176,
+        "gross": 333050,
+        "rival": 159695,
+        "replay": 300170,
+        "net": -126815,
+        "wins": 196,
+        "losses": 38
+      },
+      "watch_random": {
+        "ticks": 3102784,
+        "gross": 710442,
+        "rival": 141270,
+        "replay": 266578,
+        "net": 302594,
+        "wins": 373,
+        "losses": 31
+      },
+      "watch_nogate": {
+        "ticks": 3138907,
+        "gross": 674319,
+        "rival": 165237,
+        "replay": 315476,
+        "net": 193606,
+        "wins": 337,
+        "losses": 41
+      },
+      "expert_prior": {
+        "ticks": 3154686,
+        "gross": 658540,
+        "rival": 0,
+        "replay": 0,
+        "net": 658540,
+        "wins": 301,
+        "losses": 52
+      },
+      "expert_cal": {
+        "ticks": 3142617,
+        "gross": 670609,
+        "rival": 159695,
+        "replay": 300170,
+        "net": 210744,
+        "wins": 327,
+        "losses": 62
+      },
+      "table": {
+        "ticks": 3746240,
+        "gross": 66986,
+        "rival": 159695,
+        "replay": 300170,
+        "net": -392879,
+        "wins": 51,
+        "losses": 29
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 4018532,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3818343,
+        "gross": 200189,
+        "rival": 96666,
+        "replay": 195198,
+        "net": -91675,
+        "wins": 131,
+        "losses": 42
+      },
+      "watch_random": {
+        "ticks": 3312635,
+        "gross": 705897,
+        "rival": 129097,
+        "replay": 240575,
+        "net": 336225,
+        "wins": 338,
+        "losses": 74
+      },
+      "watch_nogate": {
+        "ticks": 3503486,
+        "gross": 515046,
+        "rival": 117837,
+        "replay": 233819,
+        "net": 163390,
+        "wins": 263,
+        "losses": 48
+      },
+      "expert_prior": {
+        "ticks": 3369837,
+        "gross": 648695,
+        "rival": 0,
+        "replay": 0,
+        "net": 648695,
+        "wins": 273,
+        "losses": 58
+      },
+      "expert_cal": {
+        "ticks": 3859692,
+        "gross": 158840,
+        "rival": 96666,
+        "replay": 195198,
+        "net": -133024,
+        "wins": 194,
+        "losses": 317
+      },
+      "table": {
+        "ticks": 3969579,
+        "gross": 48953,
+        "rival": 96666,
+        "replay": 195198,
+        "net": -242911,
+        "wins": 69,
+        "losses": 28
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3852835,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3586317,
+        "gross": 266518,
+        "rival": 142175,
+        "replay": 264390,
+        "net": -140047,
+        "wins": 204,
+        "losses": 56
+      },
+      "watch_random": {
+        "ticks": 3249214,
+        "gross": 603621,
+        "rival": 145949,
+        "replay": 290963,
+        "net": 166709,
+        "wins": 361,
+        "losses": 102
+      },
+      "watch_nogate": {
+        "ticks": 3236255,
+        "gross": 616580,
+        "rival": 154399,
+        "replay": 280455,
+        "net": 181726,
+        "wins": 368,
+        "losses": 71
+      },
+      "expert_prior": {
+        "ticks": 3280104,
+        "gross": 572731,
+        "rival": 0,
+        "replay": 0,
+        "net": 572731,
+        "wins": 288,
+        "losses": 53
+      },
+      "expert_cal": {
+        "ticks": 3267105,
+        "gross": 585730,
+        "rival": 142175,
+        "replay": 264390,
+        "net": 179165,
+        "wins": 299,
+        "losses": 52
+      },
+      "table": {
+        "ticks": 3801770,
+        "gross": 51065,
+        "rival": 142175,
+        "replay": 264390,
+        "net": -355500,
+        "wins": 46,
+        "losses": 25
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3884168,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3636437,
+        "gross": 247731,
+        "rival": 141683,
+        "replay": 266940,
+        "net": -160892,
+        "wins": 201,
+        "losses": 60
+      },
+      "watch_random": {
+        "ticks": 3254753,
+        "gross": 629415,
+        "rival": 152122,
+        "replay": 278365,
+        "net": 198928,
+        "wins": 363,
+        "losses": 68
+      },
+      "watch_nogate": {
+        "ticks": 3277685,
+        "gross": 606483,
+        "rival": 143794,
+        "replay": 258487,
+        "net": 204202,
+        "wins": 328,
+        "losses": 67
+      },
+      "expert_prior": {
+        "ticks": 3286558,
+        "gross": 597610,
+        "rival": 0,
+        "replay": 0,
+        "net": 597610,
+        "wins": 280,
+        "losses": 57
+      },
+      "expert_cal": {
+        "ticks": 3277245,
+        "gross": 606923,
+        "rival": 141683,
+        "replay": 266940,
+        "net": 198300,
+        "wins": 291,
+        "losses": 57
+      },
+      "table": {
+        "ticks": 3819742,
+        "gross": 64426,
+        "rival": 141683,
+        "replay": 266940,
+        "net": -344197,
+        "wins": 63,
+        "losses": 19
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3810129,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3810129,
+        "gross": 0,
+        "rival": 120130,
+        "replay": 219685,
+        "net": -339815,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch_random": {
+        "ticks": 3810129,
+        "gross": 0,
+        "rival": 120646,
+        "replay": 223322,
+        "net": -343968,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch_nogate": {
+        "ticks": 3321259,
+        "gross": 488870,
+        "rival": 154095,
+        "replay": 289315,
+        "net": 45460,
+        "wins": 256,
+        "losses": 103
+      },
+      "expert_prior": {
+        "ticks": 3184066,
+        "gross": 626063,
+        "rival": 0,
+        "replay": 0,
+        "net": 626063,
+        "wins": 297,
+        "losses": 57
+      },
+      "expert_cal": {
+        "ticks": 3167636,
+        "gross": 642493,
+        "rival": 120130,
+        "replay": 219685,
+        "net": 302678,
+        "wins": 321,
+        "losses": 60
+      },
+      "table": {
+        "ticks": 3800536,
+        "gross": 9593,
+        "rival": 120130,
+        "replay": 219685,
+        "net": -330222,
+        "wins": 59,
+        "losses": 62
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3947507,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3947507,
+        "gross": 0,
+        "rival": 105184,
+        "replay": 199694,
+        "net": -304878,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch_random": {
+        "ticks": 3248664,
+        "gross": 698843,
+        "rival": 123854,
+        "replay": 237315,
+        "net": 337674,
+        "wins": 339,
+        "losses": 49
+      },
+      "watch_nogate": {
+        "ticks": 3237581,
+        "gross": 709926,
+        "rival": 135536,
+        "replay": 255806,
+        "net": 318584,
+        "wins": 330,
+        "losses": 33
+      },
+      "expert_prior": {
+        "ticks": 3312841,
+        "gross": 634666,
+        "rival": 0,
+        "replay": 0,
+        "net": 634666,
+        "wins": 272,
+        "losses": 70
+      },
+      "expert_cal": {
+        "ticks": 3305015,
+        "gross": 642492,
+        "rival": 105184,
+        "replay": 199694,
+        "net": 337614,
+        "wins": 281,
+        "losses": 75
+      },
+      "table": {
+        "ticks": 3902026,
+        "gross": 45481,
+        "rival": 105184,
+        "replay": 199694,
+        "net": -259397,
+        "wins": 42,
+        "losses": 27
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3836991,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3173402,
+        "gross": 663589,
+        "rival": 141776,
+        "replay": 268688,
+        "net": 253125,
+        "wins": 350,
+        "losses": 55
+      },
+      "watch_random": {
+        "ticks": 3209011,
+        "gross": 627980,
+        "rival": 168726,
+        "replay": 299840,
+        "net": 159414,
+        "wins": 343,
+        "losses": 82
+      },
+      "watch_nogate": {
+        "ticks": 3199541,
+        "gross": 637450,
+        "rival": 141831,
+        "replay": 263356,
+        "net": 232263,
+        "wins": 352,
+        "losses": 51
+      },
+      "expert_prior": {
+        "ticks": 3183679,
+        "gross": 653312,
+        "rival": 0,
+        "replay": 0,
+        "net": 653312,
+        "wins": 299,
+        "losses": 54
+      },
+      "expert_cal": {
+        "ticks": 3172439,
+        "gross": 664552,
+        "rival": 141776,
+        "replay": 268688,
+        "net": 254088,
+        "wins": 315,
+        "losses": 61
+      },
+      "table": {
+        "ticks": 3743990,
+        "gross": 93001,
+        "rival": 141776,
+        "replay": 268688,
+        "net": -317463,
+        "wins": 79,
+        "losses": 14
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3840460,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3276098,
+        "gross": 564362,
+        "rival": 144460,
+        "replay": 271567,
+        "net": 148335,
+        "wins": 285,
+        "losses": 61
+      },
+      "watch_random": {
+        "ticks": 3231688,
+        "gross": 608772,
+        "rival": 146234,
+        "replay": 282050,
+        "net": 180488,
+        "wins": 370,
+        "losses": 108
+      },
+      "watch_nogate": {
+        "ticks": 3252049,
+        "gross": 588411,
+        "rival": 125957,
+        "replay": 238521,
+        "net": 223933,
+        "wins": 341,
+        "losses": 72
+      },
+      "expert_prior": {
+        "ticks": 3281501,
+        "gross": 558959,
+        "rival": 0,
+        "replay": 0,
+        "net": 558959,
+        "wins": 267,
+        "losses": 69
+      },
+      "expert_cal": {
+        "ticks": 3262646,
+        "gross": 577814,
+        "rival": 144460,
+        "replay": 271567,
+        "net": 161787,
+        "wins": 289,
+        "losses": 69
+      },
+      "table": {
+        "ticks": 3782003,
+        "gross": 58457,
+        "rival": 144460,
+        "replay": 271567,
+        "net": -357570,
+        "wins": 62,
+        "losses": 27
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3694138,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3156821,
+        "gross": 537317,
+        "rival": 123908,
+        "replay": 238189,
+        "net": 175220,
+        "wins": 267,
+        "losses": 50
+      },
+      "watch_random": {
+        "ticks": 3161973,
+        "gross": 532165,
+        "rival": 127478,
+        "replay": 237984,
+        "net": 166703,
+        "wins": 330,
+        "losses": 62
+      },
+      "watch_nogate": {
+        "ticks": 3063489,
+        "gross": 630649,
+        "rival": 152328,
+        "replay": 294274,
+        "net": 184047,
+        "wins": 302,
+        "losses": 44
+      },
+      "expert_prior": {
+        "ticks": 3082009,
+        "gross": 612129,
+        "rival": 0,
+        "replay": 0,
+        "net": 612129,
+        "wins": 278,
+        "losses": 64
+      },
+      "expert_cal": {
+        "ticks": 3073911,
+        "gross": 620227,
+        "rival": 123908,
+        "replay": 238189,
+        "net": 258130,
+        "wins": 287,
+        "losses": 64
+      },
+      "table": {
+        "ticks": 3581464,
+        "gross": 112674,
+        "rival": 123908,
+        "replay": 238189,
+        "net": -249423,
+        "wins": 85,
+        "losses": 21
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3902914,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3463549,
+        "gross": 439365,
+        "rival": 105596,
+        "replay": 217705,
+        "net": 116064,
+        "wins": 260,
+        "losses": 87
+      },
+      "watch_random": {
+        "ticks": 3344545,
+        "gross": 558369,
+        "rival": 114793,
+        "replay": 215160,
+        "net": 228416,
+        "wins": 330,
+        "losses": 60
+      },
+      "watch_nogate": {
+        "ticks": 3261604,
+        "gross": 641310,
+        "rival": 111711,
+        "replay": 218713,
+        "net": 310886,
+        "wins": 325,
+        "losses": 43
+      },
+      "expert_prior": {
+        "ticks": 3262581,
+        "gross": 640333,
+        "rival": 0,
+        "replay": 0,
+        "net": 640333,
+        "wins": 296,
+        "losses": 54
+      },
+      "expert_cal": {
+        "ticks": 3245605,
+        "gross": 657309,
+        "rival": 105596,
+        "replay": 217705,
+        "net": 334008,
+        "wins": 312,
+        "losses": 52
+      },
+      "table": {
+        "ticks": 3809360,
+        "gross": 93554,
+        "rival": 105596,
+        "replay": 217705,
+        "net": -229747,
+        "wins": 79,
+        "losses": 23
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3977308,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3529942,
+        "gross": 447366,
+        "rival": 123679,
+        "replay": 259840,
+        "net": 63847,
+        "wins": 226,
+        "losses": 42
+      },
+      "watch_random": {
+        "ticks": 3273154,
+        "gross": 704154,
+        "rival": 140156,
+        "replay": 272041,
+        "net": 291957,
+        "wins": 359,
+        "losses": 66
+      },
+      "watch_nogate": {
+        "ticks": 3490049,
+        "gross": 487259,
+        "rival": 141882,
+        "replay": 262447,
+        "net": 82930,
+        "wins": 250,
+        "losses": 38
+      },
+      "expert_prior": {
+        "ticks": 3318664,
+        "gross": 658644,
+        "rival": 0,
+        "replay": 0,
+        "net": 658644,
+        "wins": 282,
+        "losses": 67
+      },
+      "expert_cal": {
+        "ticks": 3294595,
+        "gross": 682713,
+        "rival": 123679,
+        "replay": 259840,
+        "net": 299194,
+        "wins": 314,
+        "losses": 75
+      },
+      "table": {
+        "ticks": 3894011,
+        "gross": 83297,
+        "rival": 123679,
+        "replay": 259840,
+        "net": -300222,
+        "wins": 53,
+        "losses": 27
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3910500,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3275193,
+        "gross": 635307,
+        "rival": 154303,
+        "replay": 296313,
+        "net": 184691,
+        "wins": 319,
+        "losses": 72
+      },
+      "watch_random": {
+        "ticks": 3279569,
+        "gross": 630931,
+        "rival": 140658,
+        "replay": 271788,
+        "net": 218485,
+        "wins": 326,
+        "losses": 161
+      },
+      "watch_nogate": {
+        "ticks": 3282095,
+        "gross": 628405,
+        "rival": 138505,
+        "replay": 262822,
+        "net": 227078,
+        "wins": 311,
+        "losses": 60
+      },
+      "expert_prior": {
+        "ticks": 3278734,
+        "gross": 631766,
+        "rival": 0,
+        "replay": 0,
+        "net": 631766,
+        "wins": 272,
+        "losses": 56
+      },
+      "expert_cal": {
+        "ticks": 3249077,
+        "gross": 661423,
+        "rival": 154303,
+        "replay": 296313,
+        "net": 210807,
+        "wins": 309,
+        "losses": 62
+      },
+      "table": {
+        "ticks": 3791232,
+        "gross": 119268,
+        "rival": 154303,
+        "replay": 296313,
+        "net": -331348,
+        "wins": 48,
+        "losses": 32
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3945373,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3337328,
+        "gross": 608045,
+        "rival": 161543,
+        "replay": 307667,
+        "net": 138835,
+        "wins": 302,
+        "losses": 41
+      },
+      "watch_random": {
+        "ticks": 3263646,
+        "gross": 681727,
+        "rival": 171522,
+        "replay": 314919,
+        "net": 195286,
+        "wins": 374,
+        "losses": 77
+      },
+      "watch_nogate": {
+        "ticks": 3282510,
+        "gross": 662863,
+        "rival": 144397,
+        "replay": 289883,
+        "net": 228583,
+        "wins": 349,
+        "losses": 53
+      },
+      "expert_prior": {
+        "ticks": 3317719,
+        "gross": 627654,
+        "rival": 0,
+        "replay": 0,
+        "net": 627654,
+        "wins": 293,
+        "losses": 62
+      },
+      "expert_cal": {
+        "ticks": 3296244,
+        "gross": 649129,
+        "rival": 161543,
+        "replay": 307667,
+        "net": 179919,
+        "wins": 325,
+        "losses": 72
+      },
+      "table": {
+        "ticks": 3928317,
+        "gross": 17056,
+        "rival": 161543,
+        "replay": 307667,
+        "net": -452154,
+        "wins": 61,
+        "losses": 53
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3881469,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3307953,
+        "gross": 573516,
+        "rival": 135418,
+        "replay": 274262,
+        "net": 163836,
+        "wins": 277,
+        "losses": 24
+      },
+      "watch_random": {
+        "ticks": 3432871,
+        "gross": 448598,
+        "rival": 128145,
+        "replay": 230396,
+        "net": 90057,
+        "wins": 340,
+        "losses": 217
+      },
+      "watch_nogate": {
+        "ticks": 3226456,
+        "gross": 655013,
+        "rival": 145334,
+        "replay": 273057,
+        "net": 236622,
+        "wins": 365,
+        "losses": 70
+      },
+      "expert_prior": {
+        "ticks": 3276343,
+        "gross": 605126,
+        "rival": 0,
+        "replay": 0,
+        "net": 605126,
+        "wins": 285,
+        "losses": 63
+      },
+      "expert_cal": {
+        "ticks": 3268150,
+        "gross": 613319,
+        "rival": 135418,
+        "replay": 274262,
+        "net": 203639,
+        "wins": 294,
+        "losses": 61
+      },
+      "table": {
+        "ticks": 3837195,
+        "gross": 44274,
+        "rival": 135418,
+        "replay": 274262,
+        "net": -365406,
+        "wins": 36,
+        "losses": 70
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3935028,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3935028,
+        "gross": 0,
+        "rival": 138119,
+        "replay": 250810,
+        "net": -388929,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch_random": {
+        "ticks": 3935028,
+        "gross": 0,
+        "rival": 143866,
+        "replay": 262257,
+        "net": -406123,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch_nogate": {
+        "ticks": 3296529,
+        "gross": 638499,
+        "rival": 138164,
+        "replay": 251912,
+        "net": 248423,
+        "wins": 317,
+        "losses": 70
+      },
+      "expert_prior": {
+        "ticks": 3274614,
+        "gross": 660414,
+        "rival": 0,
+        "replay": 0,
+        "net": 660414,
+        "wins": 290,
+        "losses": 60
+      },
+      "expert_cal": {
+        "ticks": 3254483,
+        "gross": 680545,
+        "rival": 138119,
+        "replay": 250810,
+        "net": 291616,
+        "wins": 296,
+        "losses": 51
+      },
+      "table": {
+        "ticks": 3844455,
+        "gross": 90573,
+        "rival": 138119,
+        "replay": 250810,
+        "net": -298356,
+        "wins": 52,
+        "losses": 23
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3869009,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3296553,
+        "gross": 572456,
+        "rival": 156720,
+        "replay": 317496,
+        "net": 98240,
+        "wins": 283,
+        "losses": 97
+      },
+      "watch_random": {
+        "ticks": 3307009,
+        "gross": 562000,
+        "rival": 158961,
+        "replay": 303869,
+        "net": 99170,
+        "wins": 293,
+        "losses": 92
+      },
+      "watch_nogate": {
+        "ticks": 3205776,
+        "gross": 663233,
+        "rival": 152874,
+        "replay": 269357,
+        "net": 241002,
+        "wins": 323,
+        "losses": 41
+      },
+      "expert_prior": {
+        "ticks": 3265884,
+        "gross": 603125,
+        "rival": 0,
+        "replay": 0,
+        "net": 603125,
+        "wins": 261,
+        "losses": 66
+      },
+      "expert_cal": {
+        "ticks": 3261137,
+        "gross": 607872,
+        "rival": 156720,
+        "replay": 317496,
+        "net": 133656,
+        "wins": 268,
+        "losses": 76
+      },
+      "table": {
+        "ticks": 3773743,
+        "gross": 95266,
+        "rival": 156720,
+        "replay": 317496,
+        "net": -378950,
+        "wins": 67,
+        "losses": 39
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3906999,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3439230,
+        "gross": 467769,
+        "rival": 172485,
+        "replay": 312805,
+        "net": -17521,
+        "wins": 262,
+        "losses": 47
+      },
+      "watch_random": {
+        "ticks": 3291844,
+        "gross": 615155,
+        "rival": 139232,
+        "replay": 266360,
+        "net": 209563,
+        "wins": 336,
+        "losses": 78
+      },
+      "watch_nogate": {
+        "ticks": 3276150,
+        "gross": 630849,
+        "rival": 135846,
+        "replay": 260238,
+        "net": 234765,
+        "wins": 333,
+        "losses": 56
+      },
+      "expert_prior": {
+        "ticks": 3272296,
+        "gross": 634703,
+        "rival": 0,
+        "replay": 0,
+        "net": 634703,
+        "wins": 297,
+        "losses": 60
+      },
+      "expert_cal": {
+        "ticks": 3264084,
+        "gross": 642915,
+        "rival": 172485,
+        "replay": 312805,
+        "net": 157625,
+        "wins": 310,
+        "losses": 68
+      },
+      "table": {
+        "ticks": 3762081,
+        "gross": 144918,
+        "rival": 172485,
+        "replay": 312805,
+        "net": -340372,
+        "wins": 62,
+        "losses": 36
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3949019,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3323046,
+        "gross": 625973,
+        "rival": 153042,
+        "replay": 314423,
+        "net": 158508,
+        "wins": 336,
+        "losses": 39
+      },
+      "watch_random": {
+        "ticks": 3301085,
+        "gross": 647934,
+        "rival": 183059,
+        "replay": 337110,
+        "net": 127765,
+        "wins": 362,
+        "losses": 97
+      },
+      "watch_nogate": {
+        "ticks": 3777900,
+        "gross": 171119,
+        "rival": 142780,
+        "replay": 290551,
+        "net": -262212,
+        "wins": 214,
+        "losses": 73
+      },
+      "expert_prior": {
+        "ticks": 3313632,
+        "gross": 635387,
+        "rival": 0,
+        "replay": 0,
+        "net": 635387,
+        "wins": 295,
+        "losses": 46
+      },
+      "expert_cal": {
+        "ticks": 3289518,
+        "gross": 659501,
+        "rival": 153042,
+        "replay": 314423,
+        "net": 192036,
+        "wins": 333,
+        "losses": 56
+      },
+      "table": {
+        "ticks": 3855335,
+        "gross": 93684,
+        "rival": 153042,
+        "replay": 314423,
+        "net": -373781,
+        "wins": 74,
+        "losses": 15
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3895383,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3448965,
+        "gross": 446418,
+        "rival": 129987,
+        "replay": 244379,
+        "net": 72052,
+        "wins": 225,
+        "losses": 78
+      },
+      "watch_random": {
+        "ticks": 3235925,
+        "gross": 659458,
+        "rival": 162887,
+        "replay": 286218,
+        "net": 210353,
+        "wins": 370,
+        "losses": 106
+      },
+      "watch_nogate": {
+        "ticks": 3341491,
+        "gross": 553892,
+        "rival": 157656,
+        "replay": 296720,
+        "net": 99516,
+        "wins": 290,
+        "losses": 55
+      },
+      "expert_prior": {
+        "ticks": 3271090,
+        "gross": 624293,
+        "rival": 0,
+        "replay": 0,
+        "net": 624293,
+        "wins": 295,
+        "losses": 72
+      },
+      "expert_cal": {
+        "ticks": 3260838,
+        "gross": 634545,
+        "rival": 129987,
+        "replay": 244379,
+        "net": 260179,
+        "wins": 313,
+        "losses": 79
+      },
+      "table": {
+        "ticks": 3800621,
+        "gross": 94762,
+        "rival": 129987,
+        "replay": 244379,
+        "net": -279604,
+        "wins": 69,
+        "losses": 19
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3913551,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3315066,
+        "gross": 598485,
+        "rival": 134370,
+        "replay": 260566,
+        "net": 203549,
+        "wins": 300,
+        "losses": 84
+      },
+      "watch_random": {
+        "ticks": 3200979,
+        "gross": 712572,
+        "rival": 164274,
+        "replay": 302147,
+        "net": 246151,
+        "wins": 402,
+        "losses": 105
+      },
+      "watch_nogate": {
+        "ticks": 3245960,
+        "gross": 667591,
+        "rival": 134269,
+        "replay": 241084,
+        "net": 292238,
+        "wins": 346,
+        "losses": 84
+      },
+      "expert_prior": {
+        "ticks": 3253679,
+        "gross": 659872,
+        "rival": 0,
+        "replay": 0,
+        "net": 659872,
+        "wins": 298,
+        "losses": 45
+      },
+      "expert_cal": {
+        "ticks": 3249033,
+        "gross": 664518,
+        "rival": 134370,
+        "replay": 260566,
+        "net": 269582,
+        "wins": 308,
+        "losses": 44
+      },
+      "table": {
+        "ticks": 3811599,
+        "gross": 101952,
+        "rival": 134370,
+        "replay": 260566,
+        "net": -292984,
+        "wins": 70,
+        "losses": 11
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3990693,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3500739,
+        "gross": 489954,
+        "rival": 89370,
+        "replay": 169182,
+        "net": 231402,
+        "wins": 260,
+        "losses": 93
+      },
+      "watch_random": {
+        "ticks": 3455521,
+        "gross": 535172,
+        "rival": 134991,
+        "replay": 261228,
+        "net": 138953,
+        "wins": 299,
+        "losses": 86
+      },
+      "watch_nogate": {
+        "ticks": 3382235,
+        "gross": 608458,
+        "rival": 108504,
+        "replay": 200282,
+        "net": 299672,
+        "wins": 302,
+        "losses": 71
+      },
+      "expert_prior": {
+        "ticks": 3354646,
+        "gross": 636047,
+        "rival": 0,
+        "replay": 0,
+        "net": 636047,
+        "wins": 275,
+        "losses": 53
+      },
+      "expert_cal": {
+        "ticks": 3347559,
+        "gross": 643134,
+        "rival": 89370,
+        "replay": 169182,
+        "net": 384582,
+        "wins": 286,
+        "losses": 54
+      },
+      "table": {
+        "ticks": 3901135,
+        "gross": 89558,
+        "rival": 89370,
+        "replay": 169182,
+        "net": -168994,
+        "wins": 21,
+        "losses": 12
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 4055332,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3499725,
+        "gross": 555607,
+        "rival": 168910,
+        "replay": 313447,
+        "net": 73250,
+        "wins": 247,
+        "losses": 71
+      },
+      "watch_random": {
+        "ticks": 3372825,
+        "gross": 682507,
+        "rival": 171867,
+        "replay": 311134,
+        "net": 199506,
+        "wins": 359,
+        "losses": 113
+      },
+      "watch_nogate": {
+        "ticks": 3375995,
+        "gross": 679337,
+        "rival": 165313,
+        "replay": 310537,
+        "net": 203487,
+        "wins": 325,
+        "losses": 69
+      },
+      "expert_prior": {
+        "ticks": 3416542,
+        "gross": 638790,
+        "rival": 0,
+        "replay": 0,
+        "net": 638790,
+        "wins": 279,
+        "losses": 66
+      },
+      "expert_cal": {
+        "ticks": 3379071,
+        "gross": 676261,
+        "rival": 168910,
+        "replay": 313447,
+        "net": 193904,
+        "wins": 302,
+        "losses": 51
+      },
+      "table": {
+        "ticks": 4020667,
+        "gross": 34665,
+        "rival": 168910,
+        "replay": 313447,
+        "net": -447692,
+        "wins": 42,
+        "losses": 16
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3835409,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3308144,
+        "gross": 527265,
+        "rival": 145419,
+        "replay": 267900,
+        "net": 113946,
+        "wins": 266,
+        "losses": 83
+      },
+      "watch_random": {
+        "ticks": 3145260,
+        "gross": 690149,
+        "rival": 174716,
+        "replay": 313814,
+        "net": 201619,
+        "wins": 347,
+        "losses": 93
+      },
+      "watch_nogate": {
+        "ticks": 3160596,
+        "gross": 674813,
+        "rival": 146244,
+        "replay": 275145,
+        "net": 253424,
+        "wins": 324,
+        "losses": 66
+      },
+      "expert_prior": {
+        "ticks": 3170958,
+        "gross": 664451,
+        "rival": 0,
+        "replay": 0,
+        "net": 664451,
+        "wins": 288,
+        "losses": 65
+      },
+      "expert_cal": {
+        "ticks": 3170748,
+        "gross": 664661,
+        "rival": 145419,
+        "replay": 267900,
+        "net": 251342,
+        "wins": 287,
+        "losses": 61
+      },
+      "table": {
+        "ticks": 3787154,
+        "gross": 48255,
+        "rival": 145419,
+        "replay": 267900,
+        "net": -365064,
+        "wins": 45,
+        "losses": 10
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3915870,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3397028,
+        "gross": 518842,
+        "rival": 145847,
+        "replay": 285257,
+        "net": 87738,
+        "wins": 252,
+        "losses": 26
+      },
+      "watch_random": {
+        "ticks": 3236984,
+        "gross": 678886,
+        "rival": 177796,
+        "replay": 349448,
+        "net": 151642,
+        "wins": 361,
+        "losses": 98
+      },
+      "watch_nogate": {
+        "ticks": 3226323,
+        "gross": 689547,
+        "rival": 172436,
+        "replay": 327038,
+        "net": 190073,
+        "wins": 356,
+        "losses": 36
+      },
+      "expert_prior": {
+        "ticks": 3273750,
+        "gross": 642120,
+        "rival": 0,
+        "replay": 0,
+        "net": 642120,
+        "wins": 289,
+        "losses": 52
+      },
+      "expert_cal": {
+        "ticks": 3249083,
+        "gross": 666787,
+        "rival": 145847,
+        "replay": 285257,
+        "net": 235683,
+        "wins": 319,
+        "losses": 57
+      },
+      "table": {
+        "ticks": 3820348,
+        "gross": 95522,
+        "rival": 145847,
+        "replay": 285257,
+        "net": -335582,
+        "wins": 65,
+        "losses": 22
+      }
+    },
+    {
+      "frozen": {
+        "ticks": 3850308,
+        "gross": 0,
+        "rival": 0,
+        "replay": 0,
+        "net": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "watch": {
+        "ticks": 3381570,
+        "gross": 468738,
+        "rival": 139145,
+        "replay": 266881,
+        "net": 62712,
+        "wins": 242,
+        "losses": 58
+      },
+      "watch_random": {
+        "ticks": 3151110,
+        "gross": 699198,
+        "rival": 146873,
+        "replay": 285216,
+        "net": 267109,
+        "wins": 357,
+        "losses": 73
+      },
+      "watch_nogate": {
+        "ticks": 3280447,
+        "gross": 569861,
+        "rival": 146138,
+        "replay": 281481,
+        "net": 142242,
+        "wins": 308,
+        "losses": 64
+      },
+      "expert_prior": {
+        "ticks": 3196595,
+        "gross": 653713,
+        "rival": 0,
+        "replay": 0,
+        "net": 653713,
+        "wins": 279,
+        "losses": 54
+      },
+      "expert_cal": {
+        "ticks": 3172771,
+        "gross": 677537,
+        "rival": 139145,
+        "replay": 266881,
+        "net": 271511,
+        "wins": 304,
+        "losses": 52
+      },
+      "table": {
+        "ticks": 3791343,
+        "gross": 58965,
+        "rival": 139145,
+        "replay": 266881,
+        "net": -347061,
+        "wins": 52,
+        "losses": 2
+      }
+    }
+  ],
+  "summary": {
+    "frozen": {
+      "gross": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rival": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replay": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "net": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "repaid": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "watch": {
+      "gross": [
+        415202.5625,
+        342990.146875,
+        482455.7328125
+      ],
+      "rival": [
+        135988.03125,
+        128988.04765625,
+        142772.8265625
+      ],
+      "replay": [
+        260513.21875,
+        247377.84375,
+        273052.49140625
+      ],
+      "net": [
+        18701.3125,
+        -45662.642187499994,
+        77941.23281249999
+      ],
+      "repaid": 19,
+      "wins": 7048,
+      "losses": 1623
+    },
+    "watch_random": {
+      "gross": [
+        581986.75,
+        518344.59609375,
+        632408.50390625
+      ],
+      "rival": [
+        145484.9375,
+        138330.21640625,
+        152499.22421875
+      ],
+      "replay": [
+        272557.3125,
+        259783.48046875,
+        285183.42421875
+      ],
+      "net": [
+        163944.5,
+        104388.07968750001,
+        210424.95703125
+      ],
+      "repaid": 30,
+      "wins": 10267,
+      "losses": 2764
+    },
+    "watch_nogate": {
+      "gross": [
+        592455.15625,
+        553702.296875,
+        624596.4
+      ],
+      "rival": [
+        143856.625,
+        138113.08671875,
+        149537.875
+      ],
+      "replay": [
+        270500.0625,
+        259730.64921875,
+        281142.95546875
+      ],
+      "net": [
+        178098.46875,
+        137134.05390625,
+        212614.28359375
+      ],
+      "repaid": 31,
+      "wins": 9864,
+      "losses": 1878
+    },
+    "expert_prior": {
+      "gross": [
+        626441.25,
+        615915.60625,
+        636150.87421875
+      ],
+      "rival": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replay": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "net": [
+        626441.25,
+        615915.60625,
+        636150.87421875
+      ],
+      "repaid": 32,
+      "wins": 9100,
+      "losses": 1869
+    },
+    "expert_cal": {
+      "gross": [
+        625505.9375,
+        589546.56328125,
+        648862.77734375
+      ],
+      "rival": [
+        135988.03125,
+        128988.04765625,
+        142772.8265625
+      ],
+      "replay": [
+        260513.21875,
+        247377.84375,
+        273052.49140625
+      ],
+      "net": [
+        229004.6875,
+        197257.415625,
+        255651.6546875
+      ],
+      "repaid": 31,
+      "wins": 9563,
+      "losses": 2191
+    },
+    "table": {
+      "gross": [
+        74422.9375,
+        61050.18125,
+        87346.2171875
+      ],
+      "rival": [
+        135988.03125,
+        128988.04765625,
+        142772.8265625
+      ],
+      "replay": [
+        260513.21875,
+        247377.84375,
+        273052.49140625
+      ],
+      "net": [
+        -322078.3125,
+        -344066.48359375,
+        -299493.21171875
+      ],
+      "repaid": 0,
+      "wins": 1811,
+      "losses": 794
+    }
+  }
+}

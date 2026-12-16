@@ -51,3 +51,7 @@ Files in the store: `state.json`, `key` (random local HMAC key, 0600), `jobs.jso
 ## Limits (current)
 
 Work ticks count SQLite VM instructions, not C-level btree or sorter work; the winner by ticks and by CPU disagree on a large share of jobs (worst on `cover2_sum`), and CPU cannot be replayed exactly so only ticks are verifiable. One SQLite build, in-memory tables up to 3,200 rows, simulated jobs. The HMAC key sits next to the receipts: it detects edits and forged costs (which replay catches anyway), it is not a remote identity. Rival verification runs a whole second plan. The expert baseline was written by the same author who built the families.
+
+## Payback follow-up
+
+The [fresh 38,400-job follow-up](../experiments/results/2026-12-16-watch-payback/summary.md) charges the rival **and** replaying both choices, unlike the original rival-only report. Realized gross improvement does not establish net value. This study uses new seeds; the first study's reported rerun used the same seeds after a verification gate change. Commands for fresh output locations: `python -m lab.sql_watch.run --config-name watch_payback_smoke out=ignored/new-smoke` then `python -m lab.sql_watch.payback ignored/new-smoke`. The benchmark runner is separate from the scratch CLI.

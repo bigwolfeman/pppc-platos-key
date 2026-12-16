@@ -31,10 +31,11 @@ def run(p):
             d = v[arm]
             scores = [c[j][int(k)][0] for j, k in zip(test, d["dec"], strict=True)]
             assert sum(scores) == d["test_ticks"]
-            selected = d.get("verified_ids", [])
-            assert len(set(selected)) == len(selected) == d.get("verified", 0) and set(selected) <= train
+            payer = v["watch"] if arm in ("table", "expert_cal") else d
+            selected = payer.get("verified_ids", [])
+            assert len(set(selected)) == len(selected) == payer.get("verified", 0) and set(selected) <= train
             replay = sum(c[j][0][0] + c[j][1][0] for j in selected)
-            rival = d.get("verif_ticks", 0)
+            rival = payer.get("verif_ticks", 0)
             prior = [c[j][int(k)][0] for j, k in zip(test, v["frozen"]["dec"], strict=True)]
             rec[arm] = {
                 "ticks": sum(scores),
