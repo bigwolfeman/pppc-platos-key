@@ -39,3 +39,17 @@ def test_committed_reader_reloads_and_is_tiny():
     assert p.stat().st_size < 40_000
     r = readers.load_reader(str(p))
     assert sum(x.numel() for x in r.net.parameters()) < 5000 and r.blind is False
+
+
+def test_followup_controls_and_replay():
+    d = Path(RES).parent / "2026-12-16-neural-worlds-objective-versus-architecture"
+    t = json.loads((d / "result.json").read_text())
+    rows = json.load(gzip.open(d / "rows.json.gz", "rt"))
+    rev = np.array(rows["cls"]) == "r"
+    assert rev.sum() == t["counts"]["reversal"] == 721
+    for lam in ("0", "4", "16"):
+        assert np.all(np.array(rows["arms"][f"additive/lam{lam}"]["both"])[rev] == 0.0)
+    a, b = (np.array(rows["arms"][k]["both"])[rev] for k in ("interaction/lam4", "interaction/lam0"))
+    got = stats.paired(a, b, seed=0, draws=10000)
+    want = t["contrasts"]["interaction/lam4 - interaction/lam0"]
+    assert got["mean_diff"] == pytest.approx(want["mean_diff"], abs=2e-3) and got["lo"] > 0 and want["lo"] > 0
