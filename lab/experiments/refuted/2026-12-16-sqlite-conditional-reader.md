@@ -1,6 +1,6 @@
 # Experiment: SQLite conditional reader
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC overnight · practical activation test
@@ -33,3 +33,15 @@ run both plans on identical fresh tables and compare both-correct, single accura
 ```
 
 [Registered design](../../query_voice/PROTOCOL.md). Include native label exchange, raw and compressed activation controls, fixed and supervised quantity-based controls. Do not omit unchanged winners from economics. No changes to parent or automated database access.
+
+## Results
+
+[Tables and receipts](../results/2026-12-16-sqlite-conditional-reader/summary.md). Standard wording: the raw change loss solved 177/315 reversals vs 169 ordinary. Raw ordinary matched vs independently sampled gave 169 vs 147, +6.98 pp [+0.31,+13.85], not a reliable all-task cost benefit. With change loss translated vs raw solved 241 vs 177, +20.32 pp [+12.89,+27.19]. But on the fresh wording these became 0 vs 6 respectively. The direct cost heuristic solved 314/315 under both renderings.
+
+## Verdict
+
+can't tell — raw contrast minus ordinary +2.54 percentage points [0.00,+5.18] across 315 reversals in 32 streams (12 gained, 4 lost). Exactly zero at the lower bound fails the strict positive gate. All-case excess cost saved +0.017 pp [−0.072,+0.098]. Neither reversal emphasis nor using a neural reader is established as necessary.
+
+## Updated hypothesis
+
+Stable mapping from text to operational variables is more important here than changing the pair loss. Test the transfer of differences between renderings before believing that all the information is lost. The typed proxy wins this narrowly defined task; a real application should demand a gain on work without that shortcut.

@@ -1,6 +1,6 @@
 # SQLite plan selection under a changing workload
 
-Before measurement · 2026-12-16. [Predictions](../experiments/planned/2026-12-16-sqlite-conditional-reader.md). Pairing can make sampling **less** diverse at a fixed budget. Separately test the objective conditional on identical observations and selection at the same total cost. No RAG, no original benchmark claim.
+Before measurement · 2026-12-16. [Predictions](../experiments/refuted/2026-12-16-sqlite-conditional-reader.md). Pairing can make sampling **less** diverse at a fixed budget. Separately test the objective conditional on identical observations and selection at the same total cost. No RAG, no original benchmark claim.
 
 ```
 make one in-memory SQLite table per plan with n rows, a known fraction F matching one equality predicate
