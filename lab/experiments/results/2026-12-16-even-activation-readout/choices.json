@@ -1,0 +1,5122 @@
+[
+  {
+    "id": "farm-d5-c0-s9801104",
+    "picks": {
+      "even": 5,
+      "linear": 0,
+      "mix": 1,
+      "raw": 0
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c1-s9801109",
+    "picks": {
+      "even": 1,
+      "linear": 6,
+      "mix": 2,
+      "raw": 6
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c2-s9801111",
+    "picks": {
+      "even": 5,
+      "linear": 8,
+      "mix": 5,
+      "raw": 8
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c3-s9801118",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 4,
+      "raw": 0
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c4-s9801123",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c5-s9801126",
+    "picks": {
+      "even": 3,
+      "linear": 7,
+      "mix": 8,
+      "raw": 7
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c6-s9801136",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 1,
+      "raw": 3
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c7-s9801142",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 2,
+      "raw": 0
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c8-s9801143",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c9-s9801148",
+    "picks": {
+      "even": 0,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c10-s9801153",
+    "picks": {
+      "even": 1,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c11-s9801154",
+    "picks": {
+      "even": 11,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c12-s9801157",
+    "picks": {
+      "even": 1,
+      "linear": 4,
+      "mix": 1,
+      "raw": 4
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c13-s9801158",
+    "picks": {
+      "even": 7,
+      "linear": 4,
+      "mix": 8,
+      "raw": 4
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c14-s9801160",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 2,
+      "raw": 3
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c15-s9801164",
+    "picks": {
+      "even": 2,
+      "linear": 3,
+      "mix": 1,
+      "raw": 3
+    },
+    "stream": 0
+  },
+  {
+    "id": "farm-d5-c16-s9801166",
+    "picks": {
+      "even": 2,
+      "linear": 5,
+      "mix": 5,
+      "raw": 8
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c17-s9801167",
+    "picks": {
+      "even": 1,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c18-s9801172",
+    "picks": {
+      "even": 3,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c19-s9801176",
+    "picks": {
+      "even": 2,
+      "linear": 4,
+      "mix": 0,
+      "raw": 4
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c20-s9801181",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c21-s9801191",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c22-s9801203",
+    "picks": {
+      "even": 7,
+      "linear": 0,
+      "mix": 0,
+      "raw": 3
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c23-s9801206",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c24-s9801213",
+    "picks": {
+      "even": 0,
+      "linear": 2,
+      "mix": 10,
+      "raw": 2
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c25-s9801215",
+    "picks": {
+      "even": 4,
+      "linear": 5,
+      "mix": 6,
+      "raw": 5
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c26-s9801219",
+    "picks": {
+      "even": 7,
+      "linear": 0,
+      "mix": 9,
+      "raw": 0
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c27-s9801221",
+    "picks": {
+      "even": 9,
+      "linear": 5,
+      "mix": 0,
+      "raw": 5
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c28-s9801227",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 11,
+      "raw": 2
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c29-s9801235",
+    "picks": {
+      "even": 9,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c30-s9801237",
+    "picks": {
+      "even": 11,
+      "linear": 3,
+      "mix": 1,
+      "raw": 3
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c31-s9801243",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 9,
+      "raw": 2
+    },
+    "stream": 1
+  },
+  {
+    "id": "farm-d5-c32-s9801247",
+    "picks": {
+      "even": 0,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c33-s9801252",
+    "picks": {
+      "even": 1,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c34-s9801256",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c35-s9801257",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c36-s9801258",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c37-s9801263",
+    "picks": {
+      "even": 0,
+      "linear": 3,
+      "mix": 0,
+      "raw": 3
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c38-s9801265",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c39-s9801269",
+    "picks": {
+      "even": 4,
+      "linear": 6,
+      "mix": 0,
+      "raw": 6
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c40-s9801270",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c41-s9801272",
+    "picks": {
+      "even": 1,
+      "linear": 7,
+      "mix": 9,
+      "raw": 7
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c42-s9801273",
+    "picks": {
+      "even": 9,
+      "linear": 7,
+      "mix": 2,
+      "raw": 7
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c43-s9801282",
+    "picks": {
+      "even": 6,
+      "linear": 7,
+      "mix": 6,
+      "raw": 2
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c44-s9801285",
+    "picks": {
+      "even": 1,
+      "linear": 4,
+      "mix": 1,
+      "raw": 4
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c45-s9801286",
+    "picks": {
+      "even": 7,
+      "linear": 8,
+      "mix": 0,
+      "raw": 8
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c46-s9801295",
+    "picks": {
+      "even": 7,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c47-s9801316",
+    "picks": {
+      "even": 3,
+      "linear": 7,
+      "mix": 3,
+      "raw": 7
+    },
+    "stream": 2
+  },
+  {
+    "id": "farm-d5-c48-s9801326",
+    "picks": {
+      "even": 8,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c49-s9801329",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 6,
+      "raw": 1
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c50-s9801332",
+    "picks": {
+      "even": 2,
+      "linear": 8,
+      "mix": 8,
+      "raw": 6
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c51-s9801334",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c52-s9801335",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c53-s9801342",
+    "picks": {
+      "even": 7,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c54-s9801359",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c55-s9801367",
+    "picks": {
+      "even": 7,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c56-s9801368",
+    "picks": {
+      "even": 6,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c57-s9801373",
+    "picks": {
+      "even": 3,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c58-s9801377",
+    "picks": {
+      "even": 9,
+      "linear": 10,
+      "mix": 9,
+      "raw": 10
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c59-s9801378",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c60-s9801379",
+    "picks": {
+      "even": 4,
+      "linear": 10,
+      "mix": 4,
+      "raw": 10
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c61-s9801381",
+    "picks": {
+      "even": 2,
+      "linear": 2,
+      "mix": 2,
+      "raw": 8
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c62-s9801384",
+    "picks": {
+      "even": 4,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c63-s9801392",
+    "picks": {
+      "even": 3,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 3
+  },
+  {
+    "id": "farm-d5-c64-s9801394",
+    "picks": {
+      "even": 5,
+      "linear": 2,
+      "mix": 2,
+      "raw": 6
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c65-s9801395",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 1,
+      "raw": 0
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c66-s9801396",
+    "picks": {
+      "even": 9,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c67-s9801406",
+    "picks": {
+      "even": 3,
+      "linear": 4,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c68-s9801408",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c69-s9801414",
+    "picks": {
+      "even": 3,
+      "linear": 1,
+      "mix": 4,
+      "raw": 1
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c70-s9801423",
+    "picks": {
+      "even": 4,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c71-s9801428",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c72-s9801433",
+    "picks": {
+      "even": 5,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c73-s9801438",
+    "picks": {
+      "even": 5,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c74-s9801439",
+    "picks": {
+      "even": 4,
+      "linear": 6,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c75-s9801451",
+    "picks": {
+      "even": 2,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c76-s9801453",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c77-s9801458",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c78-s9801467",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c79-s9801468",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 4
+  },
+  {
+    "id": "farm-d5-c80-s9801472",
+    "picks": {
+      "even": 3,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c81-s9801483",
+    "picks": {
+      "even": 5,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c82-s9801489",
+    "picks": {
+      "even": 6,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c83-s9801494",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 7,
+      "raw": 10
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c84-s9801495",
+    "picks": {
+      "even": 6,
+      "linear": 9,
+      "mix": 3,
+      "raw": 9
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c85-s9801499",
+    "picks": {
+      "even": 10,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c86-s9801501",
+    "picks": {
+      "even": 0,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c87-s9801524",
+    "picks": {
+      "even": 11,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c88-s9801532",
+    "picks": {
+      "even": 10,
+      "linear": 5,
+      "mix": 8,
+      "raw": 5
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c89-s9801534",
+    "picks": {
+      "even": 10,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c90-s9801537",
+    "picks": {
+      "even": 11,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c91-s9801551",
+    "picks": {
+      "even": 9,
+      "linear": 4,
+      "mix": 3,
+      "raw": 4
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c92-s9801552",
+    "picks": {
+      "even": 11,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c93-s9801554",
+    "picks": {
+      "even": 0,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c94-s9801561",
+    "picks": {
+      "even": 1,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c95-s9801566",
+    "picks": {
+      "even": 0,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 5
+  },
+  {
+    "id": "farm-d5-c96-s9801571",
+    "picks": {
+      "even": 5,
+      "linear": 10,
+      "mix": 1,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c97-s9801572",
+    "picks": {
+      "even": 3,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c98-s9801573",
+    "picks": {
+      "even": 9,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c99-s9801574",
+    "picks": {
+      "even": 5,
+      "linear": 10,
+      "mix": 5,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c100-s9801581",
+    "picks": {
+      "even": 9,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c101-s9801584",
+    "picks": {
+      "even": 7,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c102-s9801591",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 1,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c103-s9801594",
+    "picks": {
+      "even": 5,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c104-s9801597",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c105-s9801599",
+    "picks": {
+      "even": 8,
+      "linear": 3,
+      "mix": 8,
+      "raw": 3
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c106-s9801600",
+    "picks": {
+      "even": 5,
+      "linear": 3,
+      "mix": 5,
+      "raw": 6
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c107-s9801602",
+    "picks": {
+      "even": 3,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c108-s9801604",
+    "picks": {
+      "even": 8,
+      "linear": 2,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c109-s9801606",
+    "picks": {
+      "even": 8,
+      "linear": 3,
+      "mix": 10,
+      "raw": 9
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c110-s9801618",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c111-s9801621",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 1,
+      "raw": 10
+    },
+    "stream": 6
+  },
+  {
+    "id": "farm-d5-c112-s9801624",
+    "picks": {
+      "even": 1,
+      "linear": 7,
+      "mix": 3,
+      "raw": 7
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c113-s9801635",
+    "picks": {
+      "even": 9,
+      "linear": 1,
+      "mix": 2,
+      "raw": 1
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c114-s9801637",
+    "picks": {
+      "even": 5,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c115-s9801645",
+    "picks": {
+      "even": 2,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c116-s9801646",
+    "picks": {
+      "even": 0,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c117-s9801647",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c118-s9801649",
+    "picks": {
+      "even": 0,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c119-s9801652",
+    "picks": {
+      "even": 2,
+      "linear": 8,
+      "mix": 2,
+      "raw": 8
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c120-s9801653",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c121-s9801655",
+    "picks": {
+      "even": 9,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c122-s9801661",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c123-s9801665",
+    "picks": {
+      "even": 6,
+      "linear": 7,
+      "mix": 1,
+      "raw": 7
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c124-s9801675",
+    "picks": {
+      "even": 10,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c125-s9801677",
+    "picks": {
+      "even": 11,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c126-s9801680",
+    "picks": {
+      "even": 6,
+      "linear": 3,
+      "mix": 1,
+      "raw": 3
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c127-s9801682",
+    "picks": {
+      "even": 5,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 7
+  },
+  {
+    "id": "farm-d5-c128-s9801683",
+    "picks": {
+      "even": 3,
+      "linear": 6,
+      "mix": 4,
+      "raw": 6
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c129-s9801684",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 0,
+      "raw": 6
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c130-s9801685",
+    "picks": {
+      "even": 2,
+      "linear": 4,
+      "mix": 4,
+      "raw": 3
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c131-s9801688",
+    "picks": {
+      "even": 5,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c132-s9801691",
+    "picks": {
+      "even": 4,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c133-s9801694",
+    "picks": {
+      "even": 3,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c134-s9801701",
+    "picks": {
+      "even": 3,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c135-s9801704",
+    "picks": {
+      "even": 0,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c136-s9801706",
+    "picks": {
+      "even": 1,
+      "linear": 11,
+      "mix": 8,
+      "raw": 11
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c137-s9801715",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c138-s9801718",
+    "picks": {
+      "even": 9,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c139-s9801720",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c140-s9801722",
+    "picks": {
+      "even": 5,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c141-s9801728",
+    "picks": {
+      "even": 3,
+      "linear": 4,
+      "mix": 2,
+      "raw": 4
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c142-s9801733",
+    "picks": {
+      "even": 3,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c143-s9801735",
+    "picks": {
+      "even": 2,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 8
+  },
+  {
+    "id": "farm-d5-c144-s9801739",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c145-s9801740",
+    "picks": {
+      "even": 4,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c146-s9801741",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c147-s9801744",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c148-s9801746",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c149-s9801750",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c150-s9801751",
+    "picks": {
+      "even": 2,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c151-s9801752",
+    "picks": {
+      "even": 5,
+      "linear": 1,
+      "mix": 1,
+      "raw": 8
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c152-s9801756",
+    "picks": {
+      "even": 1,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c153-s9801759",
+    "picks": {
+      "even": 8,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c154-s9801762",
+    "picks": {
+      "even": 10,
+      "linear": 2,
+      "mix": 2,
+      "raw": 1
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c155-s9801763",
+    "picks": {
+      "even": 9,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c156-s9801765",
+    "picks": {
+      "even": 7,
+      "linear": 3,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c157-s9801768",
+    "picks": {
+      "even": 2,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c158-s9801775",
+    "picks": {
+      "even": 4,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c159-s9801778",
+    "picks": {
+      "even": 7,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 9
+  },
+  {
+    "id": "farm-d5-c160-s9801783",
+    "picks": {
+      "even": 5,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c161-s9801787",
+    "picks": {
+      "even": 5,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c162-s9801788",
+    "picks": {
+      "even": 6,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c163-s9801794",
+    "picks": {
+      "even": 11,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c164-s9801800",
+    "picks": {
+      "even": 11,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c165-s9801803",
+    "picks": {
+      "even": 11,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c166-s9801809",
+    "picks": {
+      "even": 11,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c167-s9801810",
+    "picks": {
+      "even": 8,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c168-s9801814",
+    "picks": {
+      "even": 6,
+      "linear": 7,
+      "mix": 7,
+      "raw": 1
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c169-s9801818",
+    "picks": {
+      "even": 11,
+      "linear": 7,
+      "mix": 0,
+      "raw": 7
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c170-s9801822",
+    "picks": {
+      "even": 11,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c171-s9801823",
+    "picks": {
+      "even": 6,
+      "linear": 7,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c172-s9801829",
+    "picks": {
+      "even": 11,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c173-s9801832",
+    "picks": {
+      "even": 11,
+      "linear": 1,
+      "mix": 8,
+      "raw": 1
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c174-s9801836",
+    "picks": {
+      "even": 11,
+      "linear": 2,
+      "mix": 4,
+      "raw": 2
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c175-s9801844",
+    "picks": {
+      "even": 6,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 10
+  },
+  {
+    "id": "farm-d5-c176-s9801845",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c177-s9801848",
+    "picks": {
+      "even": 2,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c178-s9801852",
+    "picks": {
+      "even": 7,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c179-s9801853",
+    "picks": {
+      "even": 8,
+      "linear": 0,
+      "mix": 9,
+      "raw": 0
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c180-s9801854",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c181-s9801863",
+    "picks": {
+      "even": 9,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c182-s9801865",
+    "picks": {
+      "even": 3,
+      "linear": 8,
+      "mix": 3,
+      "raw": 4
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c183-s9801866",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c184-s9801868",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c185-s9801872",
+    "picks": {
+      "even": 5,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c186-s9801873",
+    "picks": {
+      "even": 8,
+      "linear": 9,
+      "mix": 9,
+      "raw": 3
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c187-s9801875",
+    "picks": {
+      "even": 2,
+      "linear": 2,
+      "mix": 2,
+      "raw": 0
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c188-s9801877",
+    "picks": {
+      "even": 0,
+      "linear": 3,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c189-s9801886",
+    "picks": {
+      "even": 10,
+      "linear": 9,
+      "mix": 10,
+      "raw": 9
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c190-s9801887",
+    "picks": {
+      "even": 2,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c191-s9801892",
+    "picks": {
+      "even": 8,
+      "linear": 9,
+      "mix": 2,
+      "raw": 9
+    },
+    "stream": 11
+  },
+  {
+    "id": "farm-d5-c192-s9801894",
+    "picks": {
+      "even": 9,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c193-s9801895",
+    "picks": {
+      "even": 0,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c194-s9801897",
+    "picks": {
+      "even": 4,
+      "linear": 10,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c195-s9801900",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 2,
+      "raw": 3
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c196-s9801909",
+    "picks": {
+      "even": 3,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c197-s9801915",
+    "picks": {
+      "even": 1,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c198-s9801916",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c199-s9801927",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c200-s9801937",
+    "picks": {
+      "even": 8,
+      "linear": 1,
+      "mix": 2,
+      "raw": 0
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c201-s9801938",
+    "picks": {
+      "even": 7,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c202-s9801941",
+    "picks": {
+      "even": 4,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c203-s9801945",
+    "picks": {
+      "even": 2,
+      "linear": 8,
+      "mix": 5,
+      "raw": 8
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c204-s9801952",
+    "picks": {
+      "even": 8,
+      "linear": 5,
+      "mix": 2,
+      "raw": 11
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c205-s9801955",
+    "picks": {
+      "even": 3,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c206-s9801961",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c207-s9801969",
+    "picks": {
+      "even": 4,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 12
+  },
+  {
+    "id": "farm-d5-c208-s9801970",
+    "picks": {
+      "even": 3,
+      "linear": 0,
+      "mix": 3,
+      "raw": 0
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c209-s9801976",
+    "picks": {
+      "even": 6,
+      "linear": 7,
+      "mix": 11,
+      "raw": 7
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c210-s9801979",
+    "picks": {
+      "even": 1,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c211-s9801981",
+    "picks": {
+      "even": 2,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c212-s9801982",
+    "picks": {
+      "even": 6,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c213-s9801983",
+    "picks": {
+      "even": 3,
+      "linear": 1,
+      "mix": 11,
+      "raw": 1
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c214-s9801988",
+    "picks": {
+      "even": 0,
+      "linear": 9,
+      "mix": 0,
+      "raw": 9
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c215-s9801989",
+    "picks": {
+      "even": 10,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c216-s9801990",
+    "picks": {
+      "even": 0,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c217-s9801996",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 1,
+      "raw": 9
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c218-s9802003",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c219-s9802006",
+    "picks": {
+      "even": 6,
+      "linear": 10,
+      "mix": 9,
+      "raw": 10
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c220-s9802011",
+    "picks": {
+      "even": 3,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c221-s9802015",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 1,
+      "raw": 3
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c222-s9802017",
+    "picks": {
+      "even": 6,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c223-s9802024",
+    "picks": {
+      "even": 5,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 13
+  },
+  {
+    "id": "farm-d5-c224-s9802026",
+    "picks": {
+      "even": 1,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c225-s9802028",
+    "picks": {
+      "even": 5,
+      "linear": 4,
+      "mix": 5,
+      "raw": 4
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c226-s9802032",
+    "picks": {
+      "even": 6,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c227-s9802036",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c228-s9802039",
+    "picks": {
+      "even": 0,
+      "linear": 8,
+      "mix": 3,
+      "raw": 8
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c229-s9802041",
+    "picks": {
+      "even": 1,
+      "linear": 8,
+      "mix": 2,
+      "raw": 8
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c230-s9802045",
+    "picks": {
+      "even": 2,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c231-s9802048",
+    "picks": {
+      "even": 4,
+      "linear": 9,
+      "mix": 1,
+      "raw": 9
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c232-s9802050",
+    "picks": {
+      "even": 4,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c233-s9802051",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 2,
+      "raw": 5
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c234-s9802052",
+    "picks": {
+      "even": 1,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c235-s9802057",
+    "picks": {
+      "even": 0,
+      "linear": 2,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c236-s9802058",
+    "picks": {
+      "even": 3,
+      "linear": 0,
+      "mix": 5,
+      "raw": 0
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c237-s9802069",
+    "picks": {
+      "even": 3,
+      "linear": 5,
+      "mix": 10,
+      "raw": 5
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c238-s9802073",
+    "picks": {
+      "even": 0,
+      "linear": 2,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c239-s9802074",
+    "picks": {
+      "even": 2,
+      "linear": 3,
+      "mix": 9,
+      "raw": 3
+    },
+    "stream": 14
+  },
+  {
+    "id": "farm-d5-c240-s9802078",
+    "picks": {
+      "even": 9,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c241-s9802079",
+    "picks": {
+      "even": 5,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c242-s9802083",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c243-s9802087",
+    "picks": {
+      "even": 5,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c244-s9802096",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c245-s9802105",
+    "picks": {
+      "even": 10,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c246-s9802112",
+    "picks": {
+      "even": 4,
+      "linear": 5,
+      "mix": 0,
+      "raw": 7
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c247-s9802114",
+    "picks": {
+      "even": 7,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c248-s9802127",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c249-s9802128",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c250-s9802132",
+    "picks": {
+      "even": 1,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c251-s9802133",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c252-s9802137",
+    "picks": {
+      "even": 7,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c253-s9802140",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c254-s9802142",
+    "picks": {
+      "even": 3,
+      "linear": 1,
+      "mix": 7,
+      "raw": 8
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c255-s9802144",
+    "picks": {
+      "even": 8,
+      "linear": 3,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 15
+  },
+  {
+    "id": "farm-d5-c256-s9802149",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c257-s9802155",
+    "picks": {
+      "even": 1,
+      "linear": 8,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c258-s9802159",
+    "picks": {
+      "even": 2,
+      "linear": 4,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c259-s9802167",
+    "picks": {
+      "even": 10,
+      "linear": 3,
+      "mix": 3,
+      "raw": 10
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c260-s9802168",
+    "picks": {
+      "even": 3,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c261-s9802172",
+    "picks": {
+      "even": 8,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c262-s9802175",
+    "picks": {
+      "even": 1,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c263-s9802180",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 2,
+      "raw": 3
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c264-s9802181",
+    "picks": {
+      "even": 2,
+      "linear": 8,
+      "mix": 1,
+      "raw": 8
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c265-s9802183",
+    "picks": {
+      "even": 7,
+      "linear": 6,
+      "mix": 6,
+      "raw": 10
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c266-s9802186",
+    "picks": {
+      "even": 10,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c267-s9802193",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c268-s9802195",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 9,
+      "raw": 2
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c269-s9802196",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c270-s9802200",
+    "picks": {
+      "even": 8,
+      "linear": 3,
+      "mix": 2,
+      "raw": 0
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c271-s9802201",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 16
+  },
+  {
+    "id": "farm-d5-c272-s9802202",
+    "picks": {
+      "even": 5,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c273-s9802205",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 11,
+      "raw": 2
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c274-s9802208",
+    "picks": {
+      "even": 3,
+      "linear": 5,
+      "mix": 5,
+      "raw": 1
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c275-s9802210",
+    "picks": {
+      "even": 0,
+      "linear": 10,
+      "mix": 2,
+      "raw": 10
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c276-s9802212",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c277-s9802215",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 1,
+      "raw": 4
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c278-s9802227",
+    "picks": {
+      "even": 3,
+      "linear": 0,
+      "mix": 0,
+      "raw": 4
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c279-s9802229",
+    "picks": {
+      "even": 1,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c280-s9802233",
+    "picks": {
+      "even": 4,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c281-s9802240",
+    "picks": {
+      "even": 5,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c282-s9802243",
+    "picks": {
+      "even": 2,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c283-s9802263",
+    "picks": {
+      "even": 7,
+      "linear": 4,
+      "mix": 10,
+      "raw": 4
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c284-s9802264",
+    "picks": {
+      "even": 4,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c285-s9802266",
+    "picks": {
+      "even": 2,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c286-s9802278",
+    "picks": {
+      "even": 2,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c287-s9802279",
+    "picks": {
+      "even": 3,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 17
+  },
+  {
+    "id": "farm-d5-c288-s9802290",
+    "picks": {
+      "even": 4,
+      "linear": 3,
+      "mix": 2,
+      "raw": 3
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c289-s9802292",
+    "picks": {
+      "even": 8,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c290-s9802301",
+    "picks": {
+      "even": 9,
+      "linear": 10,
+      "mix": 2,
+      "raw": 10
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c291-s9802304",
+    "picks": {
+      "even": 1,
+      "linear": 7,
+      "mix": 8,
+      "raw": 7
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c292-s9802306",
+    "picks": {
+      "even": 5,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c293-s9802307",
+    "picks": {
+      "even": 8,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c294-s9802309",
+    "picks": {
+      "even": 3,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c295-s9802311",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c296-s9802314",
+    "picks": {
+      "even": 3,
+      "linear": 3,
+      "mix": 3,
+      "raw": 0
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c297-s9802317",
+    "picks": {
+      "even": 0,
+      "linear": 9,
+      "mix": 8,
+      "raw": 9
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c298-s9802319",
+    "picks": {
+      "even": 2,
+      "linear": 8,
+      "mix": 2,
+      "raw": 8
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c299-s9802322",
+    "picks": {
+      "even": 9,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c300-s9802328",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c301-s9802334",
+    "picks": {
+      "even": 9,
+      "linear": 1,
+      "mix": 0,
+      "raw": 1
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c302-s9802338",
+    "picks": {
+      "even": 6,
+      "linear": 0,
+      "mix": 4,
+      "raw": 0
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c303-s9802350",
+    "picks": {
+      "even": 4,
+      "linear": 2,
+      "mix": 2,
+      "raw": 8
+    },
+    "stream": 18
+  },
+  {
+    "id": "farm-d5-c304-s9802351",
+    "picks": {
+      "even": 2,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c305-s9802362",
+    "picks": {
+      "even": 5,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c306-s9802364",
+    "picks": {
+      "even": 9,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c307-s9802368",
+    "picks": {
+      "even": 4,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c308-s9802373",
+    "picks": {
+      "even": 6,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c309-s9802378",
+    "picks": {
+      "even": 8,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c310-s9802380",
+    "picks": {
+      "even": 1,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c311-s9802381",
+    "picks": {
+      "even": 3,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c312-s9802389",
+    "picks": {
+      "even": 4,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c313-s9802395",
+    "picks": {
+      "even": 7,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c314-s9802403",
+    "picks": {
+      "even": 1,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c315-s9802406",
+    "picks": {
+      "even": 1,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c316-s9802408",
+    "picks": {
+      "even": 0,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c317-s9802420",
+    "picks": {
+      "even": 5,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c318-s9802422",
+    "picks": {
+      "even": 8,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c319-s9802423",
+    "picks": {
+      "even": 4,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 19
+  },
+  {
+    "id": "farm-d5-c320-s9802427",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c321-s9802431",
+    "picks": {
+      "even": 0,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c322-s9802433",
+    "picks": {
+      "even": 5,
+      "linear": 3,
+      "mix": 3,
+      "raw": 1
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c323-s9802434",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c324-s9802439",
+    "picks": {
+      "even": 11,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c325-s9802443",
+    "picks": {
+      "even": 5,
+      "linear": 4,
+      "mix": 2,
+      "raw": 4
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c326-s9802449",
+    "picks": {
+      "even": 10,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c327-s9802452",
+    "picks": {
+      "even": 0,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c328-s9802457",
+    "picks": {
+      "even": 11,
+      "linear": 2,
+      "mix": 2,
+      "raw": 5
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c329-s9802458",
+    "picks": {
+      "even": 11,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c330-s9802459",
+    "picks": {
+      "even": 11,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c331-s9802460",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c332-s9802467",
+    "picks": {
+      "even": 11,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c333-s9802468",
+    "picks": {
+      "even": 11,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c334-s9802489",
+    "picks": {
+      "even": 6,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c335-s9802490",
+    "picks": {
+      "even": 6,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 20
+  },
+  {
+    "id": "farm-d5-c336-s9802491",
+    "picks": {
+      "even": 3,
+      "linear": 7,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c337-s9802492",
+    "picks": {
+      "even": 8,
+      "linear": 11,
+      "mix": 6,
+      "raw": 11
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c338-s9802496",
+    "picks": {
+      "even": 10,
+      "linear": 2,
+      "mix": 10,
+      "raw": 2
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c339-s9802500",
+    "picks": {
+      "even": 0,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c340-s9802509",
+    "picks": {
+      "even": 2,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c341-s9802510",
+    "picks": {
+      "even": 7,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c342-s9802514",
+    "picks": {
+      "even": 5,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c343-s9802516",
+    "picks": {
+      "even": 0,
+      "linear": 4,
+      "mix": 5,
+      "raw": 4
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c344-s9802517",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c345-s9802529",
+    "picks": {
+      "even": 10,
+      "linear": 0,
+      "mix": 2,
+      "raw": 0
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c346-s9802531",
+    "picks": {
+      "even": 0,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c347-s9802537",
+    "picks": {
+      "even": 0,
+      "linear": 11,
+      "mix": 2,
+      "raw": 11
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c348-s9802538",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 3
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c349-s9802544",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c350-s9802545",
+    "picks": {
+      "even": 8,
+      "linear": 9,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c351-s9802547",
+    "picks": {
+      "even": 5,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 21
+  },
+  {
+    "id": "farm-d5-c352-s9802551",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c353-s9802562",
+    "picks": {
+      "even": 4,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c354-s9802563",
+    "picks": {
+      "even": 7,
+      "linear": 10,
+      "mix": 2,
+      "raw": 10
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c355-s9802565",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 1,
+      "raw": 3
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c356-s9802567",
+    "picks": {
+      "even": 3,
+      "linear": 9,
+      "mix": 3,
+      "raw": 9
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c357-s9802574",
+    "picks": {
+      "even": 7,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c358-s9802575",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c359-s9802579",
+    "picks": {
+      "even": 8,
+      "linear": 7,
+      "mix": 5,
+      "raw": 7
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c360-s9802581",
+    "picks": {
+      "even": 4,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c361-s9802586",
+    "picks": {
+      "even": 1,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c362-s9802587",
+    "picks": {
+      "even": 10,
+      "linear": 0,
+      "mix": 1,
+      "raw": 0
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c363-s9802590",
+    "picks": {
+      "even": 0,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c364-s9802594",
+    "picks": {
+      "even": 3,
+      "linear": 4,
+      "mix": 1,
+      "raw": 4
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c365-s9802596",
+    "picks": {
+      "even": 7,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c366-s9802597",
+    "picks": {
+      "even": 6,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c367-s9802598",
+    "picks": {
+      "even": 4,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 22
+  },
+  {
+    "id": "farm-d5-c368-s9802611",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 7,
+      "raw": 6
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c369-s9802615",
+    "picks": {
+      "even": 5,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c370-s9802617",
+    "picks": {
+      "even": 3,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c371-s9802620",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 2,
+      "raw": 10
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c372-s9802624",
+    "picks": {
+      "even": 2,
+      "linear": 10,
+      "mix": 9,
+      "raw": 10
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c373-s9802625",
+    "picks": {
+      "even": 4,
+      "linear": 2,
+      "mix": 4,
+      "raw": 2
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c374-s9802629",
+    "picks": {
+      "even": 2,
+      "linear": 6,
+      "mix": 8,
+      "raw": 6
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c375-s9802636",
+    "picks": {
+      "even": 3,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c376-s9802646",
+    "picks": {
+      "even": 4,
+      "linear": 2,
+      "mix": 9,
+      "raw": 2
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c377-s9802651",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c378-s9802654",
+    "picks": {
+      "even": 2,
+      "linear": 10,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c379-s9802655",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c380-s9802659",
+    "picks": {
+      "even": 0,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c381-s9802663",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 1,
+      "raw": 2
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c382-s9802666",
+    "picks": {
+      "even": 0,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c383-s9802673",
+    "picks": {
+      "even": 2,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 23
+  },
+  {
+    "id": "farm-d5-c384-s9802674",
+    "picks": {
+      "even": 11,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c385-s9802678",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c386-s9802689",
+    "picks": {
+      "even": 0,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c387-s9802702",
+    "picks": {
+      "even": 10,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c388-s9802703",
+    "picks": {
+      "even": 6,
+      "linear": 8,
+      "mix": 6,
+      "raw": 8
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c389-s9802707",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c390-s9802715",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c391-s9802719",
+    "picks": {
+      "even": 2,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c392-s9802720",
+    "picks": {
+      "even": 5,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c393-s9802726",
+    "picks": {
+      "even": 6,
+      "linear": 11,
+      "mix": 11,
+      "raw": 11
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c394-s9802738",
+    "picks": {
+      "even": 4,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c395-s9802740",
+    "picks": {
+      "even": 2,
+      "linear": 11,
+      "mix": 0,
+      "raw": 11
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c396-s9802745",
+    "picks": {
+      "even": 8,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c397-s9802750",
+    "picks": {
+      "even": 3,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c398-s9802754",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c399-s9802761",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 24
+  },
+  {
+    "id": "farm-d5-c400-s9802763",
+    "picks": {
+      "even": 3,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c401-s9802764",
+    "picks": {
+      "even": 8,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c402-s9802768",
+    "picks": {
+      "even": 11,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c403-s9802772",
+    "picks": {
+      "even": 9,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c404-s9802775",
+    "picks": {
+      "even": 11,
+      "linear": 3,
+      "mix": 4,
+      "raw": 3
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c405-s9802782",
+    "picks": {
+      "even": 5,
+      "linear": 4,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c406-s9802799",
+    "picks": {
+      "even": 0,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c407-s9802810",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c408-s9802811",
+    "picks": {
+      "even": 6,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c409-s9802812",
+    "picks": {
+      "even": 11,
+      "linear": 3,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c410-s9802816",
+    "picks": {
+      "even": 4,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c411-s9802818",
+    "picks": {
+      "even": 11,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c412-s9802824",
+    "picks": {
+      "even": 11,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c413-s9802825",
+    "picks": {
+      "even": 6,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c414-s9802826",
+    "picks": {
+      "even": 11,
+      "linear": 9,
+      "mix": 9,
+      "raw": 9
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c415-s9802835",
+    "picks": {
+      "even": 0,
+      "linear": 3,
+      "mix": 5,
+      "raw": 2
+    },
+    "stream": 25
+  },
+  {
+    "id": "farm-d5-c416-s9802842",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 1,
+      "raw": 10
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c417-s9802844",
+    "picks": {
+      "even": 2,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c418-s9802845",
+    "picks": {
+      "even": 4,
+      "linear": 1,
+      "mix": 4,
+      "raw": 1
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c419-s9802847",
+    "picks": {
+      "even": 7,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c420-s9802850",
+    "picks": {
+      "even": 4,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c421-s9802852",
+    "picks": {
+      "even": 8,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c422-s9802855",
+    "picks": {
+      "even": 8,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c423-s9802857",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c424-s9802869",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c425-s9802874",
+    "picks": {
+      "even": 1,
+      "linear": 2,
+      "mix": 2,
+      "raw": 2
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c426-s9802879",
+    "picks": {
+      "even": 4,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c427-s9802884",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 6,
+      "raw": 2
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c428-s9802897",
+    "picks": {
+      "even": 1,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c429-s9802899",
+    "picks": {
+      "even": 4,
+      "linear": 2,
+      "mix": 2,
+      "raw": 0
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c430-s9802903",
+    "picks": {
+      "even": 0,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c431-s9802904",
+    "picks": {
+      "even": 8,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 26
+  },
+  {
+    "id": "farm-d5-c432-s9802905",
+    "picks": {
+      "even": 2,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c433-s9802916",
+    "picks": {
+      "even": 8,
+      "linear": 7,
+      "mix": 7,
+      "raw": 4
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c434-s9802917",
+    "picks": {
+      "even": 10,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c435-s9802922",
+    "picks": {
+      "even": 11,
+      "linear": 3,
+      "mix": 5,
+      "raw": 3
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c436-s9802927",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 4,
+      "raw": 0
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c437-s9802937",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c438-s9802941",
+    "picks": {
+      "even": 8,
+      "linear": 4,
+      "mix": 4,
+      "raw": 0
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c439-s9802945",
+    "picks": {
+      "even": 10,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c440-s9802950",
+    "picks": {
+      "even": 0,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c441-s9802951",
+    "picks": {
+      "even": 1,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c442-s9802959",
+    "picks": {
+      "even": 0,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c443-s9802967",
+    "picks": {
+      "even": 1,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c444-s9802970",
+    "picks": {
+      "even": 8,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c445-s9802972",
+    "picks": {
+      "even": 0,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c446-s9802977",
+    "picks": {
+      "even": 10,
+      "linear": 6,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c447-s9802982",
+    "picks": {
+      "even": 11,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 27
+  },
+  {
+    "id": "farm-d5-c448-s9802983",
+    "picks": {
+      "even": 6,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c449-s9802984",
+    "picks": {
+      "even": 1,
+      "linear": 6,
+      "mix": 3,
+      "raw": 6
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c450-s9802987",
+    "picks": {
+      "even": 1,
+      "linear": 0,
+      "mix": 1,
+      "raw": 0
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c451-s9802995",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 10,
+      "raw": 3
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c452-s9802999",
+    "picks": {
+      "even": 2,
+      "linear": 4,
+      "mix": 5,
+      "raw": 10
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c453-s9803003",
+    "picks": {
+      "even": 6,
+      "linear": 10,
+      "mix": 3,
+      "raw": 10
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c454-s9803011",
+    "picks": {
+      "even": 2,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c455-s9803013",
+    "picks": {
+      "even": 2,
+      "linear": 5,
+      "mix": 1,
+      "raw": 5
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c456-s9803014",
+    "picks": {
+      "even": 11,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c457-s9803022",
+    "picks": {
+      "even": 8,
+      "linear": 10,
+      "mix": 7,
+      "raw": 10
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c458-s9803049",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c459-s9803051",
+    "picks": {
+      "even": 4,
+      "linear": 1,
+      "mix": 2,
+      "raw": 1
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c460-s9803055",
+    "picks": {
+      "even": 5,
+      "linear": 11,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c461-s9803059",
+    "picks": {
+      "even": 0,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c462-s9803063",
+    "picks": {
+      "even": 6,
+      "linear": 2,
+      "mix": 3,
+      "raw": 2
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c463-s9803067",
+    "picks": {
+      "even": 3,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 28
+  },
+  {
+    "id": "farm-d5-c464-s9803070",
+    "picks": {
+      "even": 5,
+      "linear": 10,
+      "mix": 5,
+      "raw": 8
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c465-s9803072",
+    "picks": {
+      "even": 1,
+      "linear": 4,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c466-s9803075",
+    "picks": {
+      "even": 0,
+      "linear": 6,
+      "mix": 2,
+      "raw": 5
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c467-s9803076",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c468-s9803094",
+    "picks": {
+      "even": 4,
+      "linear": 6,
+      "mix": 1,
+      "raw": 6
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c469-s9803102",
+    "picks": {
+      "even": 10,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c470-s9803103",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c471-s9803104",
+    "picks": {
+      "even": 0,
+      "linear": 7,
+      "mix": 0,
+      "raw": 7
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c472-s9803105",
+    "picks": {
+      "even": 3,
+      "linear": 1,
+      "mix": 7,
+      "raw": 8
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c473-s9803115",
+    "picks": {
+      "even": 7,
+      "linear": 0,
+      "mix": 7,
+      "raw": 0
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c474-s9803117",
+    "picks": {
+      "even": 1,
+      "linear": 3,
+      "mix": 1,
+      "raw": 3
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c475-s9803133",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 0,
+      "raw": 1
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c476-s9803136",
+    "picks": {
+      "even": 2,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c477-s9803139",
+    "picks": {
+      "even": 2,
+      "linear": 5,
+      "mix": 2,
+      "raw": 5
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c478-s9803142",
+    "picks": {
+      "even": 10,
+      "linear": 0,
+      "mix": 0,
+      "raw": 0
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c479-s9803143",
+    "picks": {
+      "even": 0,
+      "linear": 4,
+      "mix": 1,
+      "raw": 4
+    },
+    "stream": 29
+  },
+  {
+    "id": "farm-d5-c480-s9803144",
+    "picks": {
+      "even": 3,
+      "linear": 5,
+      "mix": 7,
+      "raw": 5
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c481-s9803152",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c482-s9803158",
+    "picks": {
+      "even": 2,
+      "linear": 5,
+      "mix": 1,
+      "raw": 6
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c483-s9803159",
+    "picks": {
+      "even": 9,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c484-s9803163",
+    "picks": {
+      "even": 1,
+      "linear": 10,
+      "mix": 10,
+      "raw": 10
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c485-s9803165",
+    "picks": {
+      "even": 10,
+      "linear": 5,
+      "mix": 5,
+      "raw": 5
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c486-s9803168",
+    "picks": {
+      "even": 9,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c487-s9803171",
+    "picks": {
+      "even": 3,
+      "linear": 11,
+      "mix": 6,
+      "raw": 6
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c488-s9803175",
+    "picks": {
+      "even": 0,
+      "linear": 7,
+      "mix": 7,
+      "raw": 7
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c489-s9803178",
+    "picks": {
+      "even": 2,
+      "linear": 0,
+      "mix": 1,
+      "raw": 6
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c490-s9803181",
+    "picks": {
+      "even": 3,
+      "linear": 11,
+      "mix": 6,
+      "raw": 11
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c491-s9803187",
+    "picks": {
+      "even": 3,
+      "linear": 4,
+      "mix": 0,
+      "raw": 4
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c492-s9803189",
+    "picks": {
+      "even": 1,
+      "linear": 8,
+      "mix": 8,
+      "raw": 8
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c493-s9803196",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 5,
+      "raw": 10
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c494-s9803203",
+    "picks": {
+      "even": 5,
+      "linear": 4,
+      "mix": 1,
+      "raw": 4
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c495-s9803208",
+    "picks": {
+      "even": 0,
+      "linear": 10,
+      "mix": 4,
+      "raw": 4
+    },
+    "stream": 30
+  },
+  {
+    "id": "farm-d5-c496-s9803209",
+    "picks": {
+      "even": 2,
+      "linear": 6,
+      "mix": 2,
+      "raw": 6
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c497-s9803213",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c498-s9803214",
+    "picks": {
+      "even": 1,
+      "linear": 5,
+      "mix": 1,
+      "raw": 5
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c499-s9803215",
+    "picks": {
+      "even": 4,
+      "linear": 2,
+      "mix": 4,
+      "raw": 2
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c500-s9803219",
+    "picks": {
+      "even": 1,
+      "linear": 6,
+      "mix": 2,
+      "raw": 6
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c501-s9803221",
+    "picks": {
+      "even": 7,
+      "linear": 1,
+      "mix": 7,
+      "raw": 1
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c502-s9803222",
+    "picks": {
+      "even": 0,
+      "linear": 1,
+      "mix": 0,
+      "raw": 1
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c503-s9803228",
+    "picks": {
+      "even": 0,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c504-s9803229",
+    "picks": {
+      "even": 1,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c505-s9803231",
+    "picks": {
+      "even": 7,
+      "linear": 4,
+      "mix": 1,
+      "raw": 4
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c506-s9803240",
+    "picks": {
+      "even": 2,
+      "linear": 2,
+      "mix": 2,
+      "raw": 7
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c507-s9803241",
+    "picks": {
+      "even": 0,
+      "linear": 1,
+      "mix": 0,
+      "raw": 1
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c508-s9803246",
+    "picks": {
+      "even": 9,
+      "linear": 5,
+      "mix": 6,
+      "raw": 5
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c509-s9803249",
+    "picks": {
+      "even": 2,
+      "linear": 3,
+      "mix": 3,
+      "raw": 3
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c510-s9803262",
+    "picks": {
+      "even": 4,
+      "linear": 6,
+      "mix": 9,
+      "raw": 6
+    },
+    "stream": 31
+  },
+  {
+    "id": "farm-d5-c511-s9803263",
+    "picks": {
+      "even": 0,
+      "linear": 1,
+      "mix": 1,
+      "raw": 1
+    },
+    "stream": 31
+  }
+]

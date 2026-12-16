@@ -1,6 +1,6 @@
 # Experiment: Even activation readout
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-16 UTC
 Owner: PPPC home · sign-independent features
@@ -34,3 +34,15 @@ report paired empirical intervals over whole streams, not independent claims on 
 ```
 
 Locked during activation extraction and **before any practice or audit outcomes from these streams**. This is a separate question on the [same original prompts, simulator, extractor, budget and split](../../active_voice/PROTOCOL.md), not an independent replication. Seed 0, all 32 streams, eight uniform pairs per stream, same 512 held-out decisions and score. No more GPU or test executions. Center only at the training endpoint mean within stream; no other anchor. Zero-length centered rows remain zero. For unit vectors u and v use L = u dot v, Q = L², H = (L+Q)/2. Train on the difference feature Gram, ridge penalty its trace divided by eight, exactly as in the first linear fit. Full rank within that span in FP64, no thresholding. Ties first alphabetic. Include an original raw-linear replay gate before grading; require equality of all unnormalized choices against the parent study. 10,000 percentile resamples of entire stream means, NumPy default_rng(0). Positive 95% interval supports, negative contrary, overlap inconclusive. CPU, at most five minutes, disjoint smoke first. No evidence of temporal dynamics follows from a kernel gain alone. This is task scoring, not a new class of long-term memory.
+
+## Results
+
+[Complete second-order comparison](../results/2026-12-16-even-activation-readout/summary.md). The mixed readout reached reference profit on 29/512 tasks, vs 26/512 centered linear and 23/512 raw linear. Mixed minus raw was +0.00753 [−0.00111, +0.01702]. Quadratic alone versus centered linear was −0.00030 [−0.01266, +0.01216]. No comparison rules out zero.
+
+## Verdict
+
+can't tell: mixed minus centered linear gave +0.00742 [−0.00018, +0.01538] mean d5 relative score. 101 tasks improved, 80 worsened and 331 tied. An interval narrowly crossing zero is still inconclusive under the locked rule.
+
+## Updated hypothesis
+
+For **Structured versus latent readouts**, test a compact task-relevant nonlinear map before paying for a full polynomial lift. A causal synthetic example of a sign-invariant representation does not imply the same encoding in a frozen language model.

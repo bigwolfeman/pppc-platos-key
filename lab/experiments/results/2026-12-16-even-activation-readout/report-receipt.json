@@ -1,0 +1,18 @@
+{
+  "config": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/committee-Wpua",
+    "seed": 0,
+    "stage": "report",
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "git": "98c8b7c9fc8bae2ae68636c7630b9caebd67ed18",
+  "previous": "756c647b72b0bb82c7267afe2a5e5f7d41f3abbb44d2f04eeced5b4a77804e01",
+  "result": {
+    "hash": "332ee6c8f5a0f788544a52d46fc0447df6fe007d9a95e87392d9653bad9c93d4"
+  },
+  "seconds": 0.057998014031909406,
+  "stage": "report"
+}
