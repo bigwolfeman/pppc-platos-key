@@ -2,6 +2,12 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · First portable checkpoint
+
+`967cedc` adds [a NumPy-only deployment replay](lab/portable_route/README.md). Exported into a new directory, ran without repository or model dependencies on the import path and checked against earlier sealed outputs. Treat these five chosen families as mechanism illustrations, not new trials. Copy this before leaving the original platform. Raw state coverage is a subset, but the archived predictions include the entire previous evaluation.
+
+Next independent questions locked `2e6d134`, `c57a809`: can return differences supervise a gate without fresh meaning tags; do verified disagreements buy more than uniform labels; and can randomized one-plan logging replace executing a rival? The tiny rehearsal caught an axis bug before main measurement; `deb0b7b` fixed and tested it. No new outcome claims in this entry.
+
 ## 2026-12-17 · Next question: can feedback teach addressing?
 
 At `1e296e5` we had a compact gate and two value functions. The gate needs a direction for expressing the current condition. Routing by closeness of whole states is too coarse; supplying the correct branch produced a large gain on the same state. That suggests **freeze both value functions first**. For each independently executed comparison, evaluate which branch would have reduced cost. Train the gate only where it could matter; count uninformative agreements, ties, and both-wrong cases. Do not train with the true sense, counterpart query or a preferred answer unless marked as a privileged comparator. Require a direct policy trained on exactly the same outcomes, an always-one-branch baseline and an oracle ceiling.
