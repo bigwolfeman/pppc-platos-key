@@ -2,6 +2,8 @@
 
 **Start here on `pppc/home-decision-replay`, not `main`.** [Current findings, open questions and restart instructions](docs/reference/continual-learning-handoff.md). [Dated research log](RESEARCH_LOG.md). Later dated updates in the log take priority over the archived instructions below.
 
+**Run a real weight update first:** with Python and NumPy, `python -m lab.portable_learn.demo`. [Clean export, SQLite compatibility and limitations](lab/portable_learn/README.md). A CPU-only clone is sufficient for the packaged public sample.
+
 > Continue the home continual learner. Test whether a frozen, replaceable parent can learn when to use a detachable correction from verifiable outcomes of its own work. Read the two links above, repository instructions and the latest study protocol. Do not restart the H100 queue or the old introspection pilots. Keep the host frozen; no private data, no deployment, no autonomous monitoring. Long-term forgetting is not the current question. Precommit hypotheses, methods, splits and gates before measurement, then file each verdict separately. Keep pushing verified progress on the research branch. Start from artifacts actually in your clone; do not assume another machine has ignored archives, credentials, tools or permission to incur new charges.
 
 ---

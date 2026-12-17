@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Rebuild a learned gate on another machine
+
+Run `python -m lab.portable_learn.demo` in a fresh clone with NumPy. [Extraction and replay directions](lab/portable_learn/README.md). This goes beyond replaying predictions: the one-stream demonstration executes SQLite, reconstructs the weight update from observed outcomes, restarts with only an inference file and frozen public test features, then checks against the measured margins. Stream zero was fixed before export, not selected for a good result. Local SQLite 3.45.1 and archived receipts reproduced 20 → 26 optimal out of 32 with six real regressions. Test this first if migrating without model access. Do not treat it as fresh evidence or represent it as a deployed agent.
+
 ## 2026-12-17 · Scope succeeded in aggregate, failed the harder generality check
 
 [Prospective crossing](lab/experiments/results/2026-12-17-crossed-scope/summary.md): 384 new families, 768 actual worlds in 4,608 presentations. The frozen activation-based domain classifier saved 2.03 pp mean excess cost vs global replacement. No clear advantage over a two-phrase rule; the reordering-only contrast did not establish savings. The [conditional value check](lab/experiments/results/2026-12-17-policy-value-gate/summary.md) saved a further 0.24 pp but made 20 more errors. Its extra practice evidence would cost far more than the savings at that horizon. The fixed typed rule is perfect here. **Stop optimizing this SQL generator as a product.** What it taught us: initial solutions can be reused and sometimes get a better address from another plan's payoff. Addressing, whether to intervene, and decision severity must be measured separately. Confidence in a known layout is not a guarantee of utility.
