@@ -1,0 +1,22 @@
+# One-receipt online deadline learning (spike: lab/spikes/one-pass-public/PLAN.md). W&B waived by the owner for this spike only.
+mode: smoke            # smoke (fabricated, all machinery) | gates (archive checks only) | main (read-only archive, 128 workspaces)
+archive: /home/austindewolfe/work/continuity-uApx/banking
+out: ignored/online_date
+tag: ${mode}
+noise: [0.0, 0.1]
+prefixes: [32, 128, 512, 1232]
+sensitivity: [0.25, 4.0]
+eps: 0.1
+alpha: 0.05
+ridge_lambda: 0.1
+restart_at: 512
+allow_dirty: false
+wandb:
+  mode: disabled
+  waived_by: owner
+hydra:
+  run:
+    dir: ignored/hydra/online_date/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
