@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Small serving checkpoint verified
+
+[Weight-only reproduction](lab/spikes/public-weight-replay/NOTES.md): collapsing the public deadline ridge to 4,096 × 4 plus center and intercept in FP32 changed **zero** actions in either raw or two-view conditions (394,240 each). Exported workspace zero only, 82,686 bytes per reader. A clean process reproduced all 3,080 archived choices for this mapping without any training rows, text, lookup or dual coefficients. This is an engineering demonstration, not proof that a new host or a new task works. The input is **pre-head**, not the layer-15 format used in the older SQLite demos. Frozen parent inference is still required for new text. Next: strict one-attempt streaming learning, currently under independent implementation.
+
 ## 2026-12-17 · Public language confirmation and cheaper practice
 
 [Banking77 adaptation](lab/experiments/results/2026-12-17-public-intent-transfer/summary.md) confirmed the final pre-vocabulary state advantage at 16 examples per intent: 305,028/394,240 local choices vs 291,204 lexical and 280,540 nearest activation. That's **3,080 public test utterances**, reused for 32 assignment blocks × four rotations; not a new benchmark accuracy. Single raw view 303,044: only 0.50 pp behind two views, likely a better engineering starting point on a Spark. A lexical nearest-example baseline led at one shot. No pretraining novelty claim. [Learning which verification to request](lab/experiments/results/2026-12-17-learned-attempt-order/summary.md) saved 41,410 of 354,816 checks at full coverage and improved decisions at 1,232 checks per workspace (+1.47 pp). Proof is conditional on exactly one correct deadline and a low-cost, repeatable checker. The execution schedule and corpus pins are in `lab/bank_dates/PROTOCOL.md`; no upstream texts are shipped here.

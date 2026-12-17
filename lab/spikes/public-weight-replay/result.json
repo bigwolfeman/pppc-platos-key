@@ -1,0 +1,34 @@
+{
+  "raw": {
+    "parent_state": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+    "n": 394240,
+    "fp64_changed": 0,
+    "fp32_changed": 0,
+    "first_workspace": 3080,
+    "bytes": 82686,
+    "digest": "aacccdf3369dc68c5ea18fcd1ac14b75585a843eaeaea5947e2784974bfccb42",
+    "dtype": "float32",
+    "label_counts": [
+      755,
+      734,
+      771,
+      820
+    ]
+  },
+  "head": {
+    "parent_state": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+    "n": 394240,
+    "fp64_changed": 0,
+    "fp32_changed": 0,
+    "first_workspace": 3080,
+    "bytes": 82686,
+    "digest": "19f057cedfe7f48c34f8ffd2b85921f2e862cc615f2296acfdb58284465d0454",
+    "dtype": "float32",
+    "label_counts": [
+      757,
+      738,
+      769,
+      816
+    ]
+  }
+}
