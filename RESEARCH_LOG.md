@@ -2,6 +2,12 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Scope succeeded in aggregate, failed the harder generality check
+
+[Prospective crossing](lab/experiments/results/2026-12-17-crossed-scope/summary.md): 384 new families, 768 actual worlds in 4,608 presentations. The frozen activation-based domain classifier saved 2.03 pp mean excess cost vs global replacement. No clear advantage over a two-phrase rule; the reordering-only contrast did not establish savings. The [conditional value check](lab/experiments/results/2026-12-17-policy-value-gate/summary.md) saved a further 0.24 pp but made 20 more errors. Its extra practice evidence would cost far more than the savings at that horizon. The fixed typed rule is perfect here. **Stop optimizing this SQL generator as a product.** What it taught us: initial solutions can be reused and sometimes get a better address from another plan's payoff. Addressing, whether to intervene, and decision severity must be measured separately. Confidence in a known layout is not a guarantee of utility.
+
+Next work: public Retail as an interface check, and an independent executable language task where the old actions can be wrong together. Require an explicit comparison to just fitting a direct learner. Track how many cases no gate can fix and whether a small value update helps there. Carry forward fresh tests with multiple renderings, expose verification economics, and keep deployable CPU checks portable. No deployment or permission to monitor personal work.
+
 ## 2026-12-17 · A correction needs an operating region
 
 [Exploratory admission replay](lab/spikes/return-admission/NOTES.md) combined the old and newly learned gates. A single linear separator trained only to distinguish their practice state distributions selected between them without a template ID at inference. On the three fixed presentation groups that gave 2,425/3,072 optimal choices, 5.62% excess. Unconditional replacement gave 2,188 and 9.48%, the original gave 2,186 and 8.80%. The earlier radius did poorly. This is not a fresh trial. It might detect template tokens or numeric distributions instead of useful case-dependent differences. [Portable replay tests](tests/unit/test_return_gate_records.py) now cover the sealed curves and the new exploratory counts.
