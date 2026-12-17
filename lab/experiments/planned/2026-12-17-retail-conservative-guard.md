@@ -76,6 +76,12 @@ ignored/bench/env/bin/python -m lab.retail_guard.run mode=check
 ignored/bench/env/bin/python -m lab.retail_guard.run mode=measure root=ignored/retail-guard/run > ignored/retail-guard/measure.log 2>&1
 ```
 
+### Amendments (dated 2026-12-17, written after the plan commit 8af80f8 and before any real measurement; no Prediction changes)
+
+- Gate G7, second clause, as written was a property of the arms rather than a check of the code. The synthetic fixture (planted rules of my own, no benchmark data) showed zero changes for both learners in the window where the plant leaves the documents right (window 0), so "optimistic makes more changes than conservative" cannot be required. G7 as run: (a) the conservative arm leaves the documented action and improves on `docs` over the planted windows, and (b) in the fixture window where the documents are right the conservative arm makes no more changes than the optimistic arm. The first fixture run (seed 0, 5 windows of 120 serving and 64 test tasks) gave conservative window scores 0.95 / 0.92 / 0.91 against optimistic 0.98 / 1.00 / 1.00 and `docs` 0.86 / 0.95 / 0.92 in the planted windows 1 to 3. That is a fixture-only observation that the conservative arm recovers more slowly; it did not set any dial.
+- Pre-run rehearsal on the real stream (no outcomes read, counts only): L1 parser coverage of the 810 serving instructions is 312 single-operation requests (169 exchange or modify, 98 return, 45 cancel) and 498 outside the actor; 48-task serving prefix for all four arms, 868 tool steps, 0 invalid steps, 0 tool-error observations, every untrained arm followed the documented decision; a one-window serving rehearsal of the conservative arm trained on 47 of 99 serving episodes in 35 s (about 0.35 s per episode, snapshot 132 KB after window 0). The cell wall time estimate is therefore about 10 to 20 minutes, 3 to 5 hours for 16 sequential cells (the snapshot grows with the stream). Charges stay zero.
+- Code refactor before launch: the per-episode reading of a frozen cell is the function `process` in `lab/retail_guard/run.py`, covered by a unit test on a fixture trace.
+
 ## Related
 
 - Prior L1 study: [`2026-12-17-retail-signal-reader.md`](../refuted/2026-12-17-retail-signal-reader.md); protocol [`lab/retail_signal/PROTOCOL.md`](../../retail_signal/PROTOCOL.md).
