@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Rehearsal alone recovered most of the balanced gain
+
+[Repeat the same gradient](lab/spikes/matched-bit-refit/NOTES.md#repeating-the-exact-same-update), same logged actions and outcomes, hold the final training mean fixed: 34,781 → 38,107 → 40,595 → 42,258 optimal out of 78,848 after 1/2/4/8 passes. Shuffled replay reached 42,283. Changing to ridge was not required to recover most of the gain on balanced assignments, but the same conclusion fails under skew. No new labels, yet additional compute and temporarily stored activation rows. This is retrospective evidence for **offline replay**, not evidence of autonomous introspection, imagined counterfactual correctness, or an independent confirmation. Next test a fixed-budget replay buffer and compare with an equal number of updates concentrated on current examples. A fresh confirmation should fix the replay schedule before any scores are opened.
+
 ## 2026-12-17 · The one-bit history contains more than the online weights
 
 [Offline refit](lab/spikes/matched-bit-refit/NOTES.md), **exploratory**. Keep the actions, bits and states of the bias-off actor. No extra labels or alternate executions. A batch uniform-partial-label fit gained 7,780/78,848 decisions over its online actor on balanced tasks; recentering alone gained 41. Separate chosen-action regressions on the same skewed log reached 55,022, beating the learned mode's 51,200 while recovering 8,013 rare actions. This is the clearest rationale yet for offline consolidation. Do not call it live improvement or tune new thresholds on the same outcomes. Next test whether repeating the *same* SGD update on the paid log or changing the estimator explains the gains, and whether serving can be compiled to fixed weights without carrying the archive.

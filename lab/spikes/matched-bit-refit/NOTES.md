@@ -36,3 +36,17 @@ for each stream: zero W; for each pass visit all training states with saved (act
 apply the same failure-aware gradient at current W to the previously observed action; save greedy test choices at checkpoints
 compare paired hit counts against the first pass and report rarer-action hits
 ```
+
+[Results](rehearsal.json) use the same count schema, with `0` original order and `1` reshuffled after pass one, suffix = total passes. First command stopped before fitting on a missing bank initialization; restored both loader calls. Both first passes matched all saved centered decisions. Rerun `rehearse.py ROOT OUT` with the prior sealed `forecast.npz` under `OUT.parent/refit64`.
+
+| Order | Pass | Balanced | Balanced noisy | Skew | Skew noisy | Rare correct, clean skew |
+|---|---:|---:|---:|---:|---:|---:|
+| Both |1|34,781|31,544|38,649|36,051|10,025|
+| Original |2|38,107|33,952|40,771|37,302|11,394|
+| Original |4|40,595|35,866|42,424|38,319|12,619|
+| Original |8|42,258|37,052|43,313|38,818|13,346|
+| Shuffled |2|37,496|34,083|40,869|37,618|11,111|
+| Shuffled |4|40,472|36,246|42,708|38,972|12,477|
+| Shuffled |8|42,283|37,230|43,940|39,405|13,480|
+
+On balanced assignments the eighth chronological pass fixed 12,743 and spoiled 5,266 decisions vs pass one, +9.48 pp [8.90,10.07] descriptive paired block bootstrap. The result is within 262 decisions of the 42,520 partial-target ridge hits. On clean skew the chronological eighth pass recovered more rare actions than the chosen-action ridge (13,346 vs 8,013), but considerably fewer total (43,313 vs 55,022). Repetition helps without revealing new outcomes. It does not solve the base-rate tradeoff or prove that keeping a full trace is necessary. These trials reuse the same 616 training observations per workspace, a batch mean, and previously scored audit data; they are not 4,928 distinct receipts. This measures replay, not model-generated dreams. It requires retaining task states during consolidation, not at inference.
