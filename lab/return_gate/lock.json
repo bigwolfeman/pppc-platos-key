@@ -1,0 +1,76 @@
+{
+  "capture": {
+    "bank": "fcdcaaa2227e42dfefc31c3871606214dd0725ace7c2b7c819ae520ef21bf3ae",
+    "encoding": {
+      "audit": {
+        "encoded": "5fa04fc88dc506aaa29d417d4c7ace34dac95aad850675f576afc41fbf8ad5c9",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 126,
+        "n": 6144,
+        "tokens": 762300
+      },
+      "practice": {
+        "encoded": "832cb23044e6ee545723cb184dd35312e4f6a95acd66f55244618ac9a8edfeee",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 126,
+        "n": 3072,
+        "tokens": 381312
+      }
+    },
+    "hashes": {
+      "tasks": "14abaf117834968e036c27c6520e4e066e2312795865e0466aa8b5537b8a91bc"
+    },
+    "sqlite": "3.45.1"
+  },
+  "smoke": {
+    "bank": "0dd23fe8e57a48b71847c2813ddcae42b769acbd05aa120f327af90eece22e4c",
+    "encoding": {
+      "audit": {
+        "encoded": "a05542f8dcd131df4736c3abb9e6f448cfd8a23e7f591a02307e5faa4a7f0035",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 126,
+        "n": 192,
+        "tokens": 23772
+      },
+      "practice": {
+        "encoded": "a519b85d2d85a74a26b9265a926a7d01d86ed5e5106804f4d77a9896474b01f2",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 126,
+        "n": 96,
+        "tokens": 11934
+      }
+    },
+    "hashes": {
+      "tasks": "e1cea1bae1b65442442fabfd83fd03628360127f6894c180a8b174e2a64f56b7"
+    },
+    "sqlite": "3.45.1"
+  }
+}
