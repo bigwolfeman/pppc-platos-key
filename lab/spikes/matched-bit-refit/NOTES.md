@@ -26,3 +26,13 @@ Before any comparison was graded, the reduced-QR gate failed at FP32 (maximum ab
 [All comparisons](tables.md), [counts per block](result.json) and [pre-score forecast digest](seal). Arrays: 32 × four conditions (balanced, 10% noisy balanced, skewed, 10% noisy skewed) × `[correct, gain, loss, correct_non_modal]` against the named actor. The full-information comparator costs four bits per request; reported identically across noisy and clean because it is privileged clean supervision. `centered` always replays bias-off SGD, so only its `eps1_zero` comparison isolates normalization. The first-block reduced QR checks uniform-target scores in both sources. `check.py ROOT OUT` reads verified public states, ledgers and archived predictions from the one-bit study and requires a new output directory.
 
 On the zero-intercept log, balanced acceptance rose from 34,740 to 42,520 for uniform partial-label ridge (+9.87 pp), whereas using only the final center in SGD gave 34,781. On skewed work, a separate fit per selected action reached 55,022 vs 38,576 online and 51,200 for the mode. It retained 8,013 infrequent hits vs zero for the mode. The uniform partial-target fit achieved 11,398 infrequent hits but fell below the modal rule in total. Neither the best setting per condition nor the full benefit of batch fitting can be assumed prospectively. `chosen` is a regression on observed rewards under an adaptive policy, not an unbiased estimator of a treatment effect. No extra practice outcomes went to A–C, but retaining the 616 practice vectors and revisiting them costs space and compute. No general weight-update or forgetting claim.
+
+## Repeating the exact same update
+
+Closed-data follow-up. Take only `eps1_zero` logs, same final training mean and SGD math as the `centered` comparator. Do **not** recompute chosen actions or request more feedback; these are logged outcomes for the original chosen action, not the new policy's own trajectory. No claim of a new independent study. Compare total passes 1, 2, 4, 8 in original order; repeat with deterministic reshuffling after the first pass (`default_rng([20261730,block,pass_index])`, 1-based). Step 1 throughout. No retraining from the test set. Require first pass parity with the archived centered choices and all outcomes sealed before comparing.
+
+```
+for each stream: zero W; for each pass visit all training states with saved (action,bit) exactly once
+apply the same failure-aware gradient at current W to the previously observed action; save greedy test choices at checkpoints
+compare paired hit counts against the first pass and report rarer-action hits
+```
