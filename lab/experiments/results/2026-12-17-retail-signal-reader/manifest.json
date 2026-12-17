@@ -1,0 +1,20 @@
+{
+ "block": 12,
+ "git": "95a235a79cb573f89c56ef2ab9947de3e46a0778",
+ "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "source": "291d0342cc477418be899ff33edd2c90f4cbbff0f808278e2d64af7153091869",
+ "upstream": "57aa919b5ae71d60c38a7ed559262447406f1e8b",
+ "versions": {
+  "hydra-core": "1.3.8",
+  "numpy": "2.5.5",
+  "openai": "2.54.0",
+  "pydantic": "2.14.4"
+ }
+}
