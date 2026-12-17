@@ -19,9 +19,9 @@ def test_sparse_equivalence():
     train = ["I paid twice", "Refund please", "Need a payment receipt", "paid for two orders", "my refund is missing"]
     test = ["Refund for two items", "Missing an order", "paid receipt"]
     rng = np.random.default_rng(0)
-    x = rng.normal(size=(5, 2, 4, 8))
-    z = rng.normal(size=(3, 2, 4, 8))
-    grams = dict(learn.grams(x, train, z, test))
+    x = rng.normal(size=(5, 3, 4, 8))
+    z = rng.normal(size=(3, 3, 4, 8))
+    grams = dict(learn.grams(x[:, :2], train, z[:, :2], test))
     books = {k: dense.vocab(train, k) for k in ("word", "char")}
     a = dense.inputs(x, train, books)
     b = dense.inputs(z, test, books)
