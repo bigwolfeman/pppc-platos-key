@@ -28,7 +28,7 @@ def inputs(src, meta, role, rows):
     x = d["x"].double().numpy()
     z = d["z"].double().numpy().reshape(-1, 2, 2)
     m = z[..., 1] - z[..., 0]
-    return x.reshape(-1, 2, x.shape[-1]).mean(2), (m[..., 0] - m[..., 1]) / 2
+    return x.reshape(-1, 2, x.shape[-1]).mean(1), (m[..., 0] - m[..., 1]) / 2
 
 
 @hydra.main(version_base="1.3", config_path=str(ROOT / "configs"), config_name="return_gate")

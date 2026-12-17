@@ -66,3 +66,18 @@ def test_primal():
     ref = np.linalg.solve(a.T @ a + 0.01 * np.sum(a * a) / len(x) * np.eye(10), a.T @ (y - y.mean()))
     np.testing.assert_allclose(w[:-1], ref, atol=1e-9)
     assert abs(learn.margin(x, w).mean() - y.mean()) < 1.0e-10
+
+
+def test_label_exchange_keeps_channels(tmp_path):
+    import torch
+
+    from lab.return_gate.offline import inputs, sha
+
+    x = torch.arange(24).reshape(4, 6)
+    z = torch.tensor([[0, 1], [1, 0], [1, 1], [1, 1]])
+    p = tmp_path / "practice.pt"
+    torch.save({"x": x, "z": z}, p)
+    meta = {"files": {p.name: sha(p)}, "roles": {"practice": {"inputs": digest([1, 2])}}}
+    data, m = inputs(tmp_path, meta, "practice", [1, 2])
+    np.testing.assert_array_equal(data, np.stack([np.arange(6) + 3, np.arange(6) + 15]))
+    np.testing.assert_array_equal(m, [1, 0])
