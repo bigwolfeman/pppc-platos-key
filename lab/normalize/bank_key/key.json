@@ -1,0 +1,5378 @@
+{
+"nb-00b3be46083a": {
+"answer": "C",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-00f7cbfc3b6d": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-013e817c3514": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-0220234217b0": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-0223fa24af6f": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-02368ca421fb": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-026df8b090fd": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-02b7a821191e": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-02c18eabf1bb": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-0321836b34ca": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-04cc89df4acd": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-052beead18eb": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-05989ee0ff44": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-05db1a351ca7": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-064521e4e314": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-06c93ba40ed1": {
+"answer": "C",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-078ddec2b4c5": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-078efff9b841": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-07c38de383d0": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-08fa000a7e24": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-092074bc70c3": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-09532c7b58ad": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-09634241fb00": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-0a66c9076935": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-0a7b4bc04881": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-0b13c5de6014": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-0b41f4fd80f2": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-0b493934cc23": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-0b7b78a779bb": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-0ba7796ce327": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-0ca81829a324": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-0cec0d956427": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-0cf052438d51": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-0d0526bdcb4d": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-0d242025dcdb": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-0d37d08a7ad2": {
+"answer": "D",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-0d525f507f54": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-0d90826c95e9": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-0db0e1e485f9": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-0deb7a408d7e": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-0ee4f11f0974": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-0f2b353d80ef": {
+"answer": "C",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-0f8aca59f5ac": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-0fbcf099d794": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-0fe4b97ba500": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-1025a40a950a": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-1049b7f8322d": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-10f8360b298d": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-11182628efb8": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-1145fa9f03c3": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-114c637f81a5": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-1198a6a7b4bf": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-11afb2c100e3": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-11cbc19e414a": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-133b99c42434": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-13a9955bf78b": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-143fbe6a67a0": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-1441b5466d3d": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-1456e6b85302": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-14965185d761": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-14dfe61bb507": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-153a04104a41": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-1544d45ff7cd": {
+"answer": "D",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-156e5cc2a3e9": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-15cf89340b45": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-162d012450c8": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-163f6623253d": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-167fa0cca59f": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-1690af037dd9": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-1716acbed167": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-180a8b3f6f2a": {
+"answer": "D",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-18138a78701b": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-18aab264aa6c": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-18c41446bbc8": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-18e4035b29f2": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-19137fa0973f": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-194361ab2aa2": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-1a04ffff831a": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-1b7e18aafee1": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-1bb11d99322a": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-1bb6e981666f": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-1bd5de7283d0": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-1c5790b6eaae": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-1cc472edd0a1": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-1d9f8f838a6c": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-1da4b2062c93": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-1df76131d4ff": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-1e017fb8b1ad": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-1e41e81da704": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-1e54163ae8c5": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-1f014d7dbce5": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-1f7fdd62df74": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-1f80f642f6a2": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-201bf31c74f6": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-207e39c90a87": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-2084aef7d8bd": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-20b60533715c": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-213811440a8c": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2161d29fe899": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-219156787871": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-21c7d7f45c69": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-22c033691c5c": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-23f454593f2f": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-240a1ba84fa6": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-262683865cfa": {
+"answer": "C",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-269554edaa07": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-27f8cc8b3782": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-291d1e44baad": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2933bd191b80": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-2938a229e82d": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-297821f4f517": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-297a15a08a42": {
+"answer": "C",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-29db8ee33e0e": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2a3176df239b": {
+"answer": "D",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-2ab34459d09a": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2b0622ac8fd9": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2b33a1b2b166": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-2b414c80909b": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-2b4b1804df32": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-2bb1d5e86c74": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-2bd04077b486": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-2bef252cfbb6": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-2c538210d09b": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2c72edb50b1b": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-2c83ddf8d4c6": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-2ca979897a3b": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2caf2e0eff6a": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2cdb037e4940": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-2d4b5cc30345": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2dca81d1d91a": {
+"answer": "D",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-2e43af604577": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-2e9e24fe119a": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-2ebb523612cb": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-2eda097d4fbd": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-2f4f73643240": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-2f8731373b4f": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-2f9a4b5cba4b": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-30303f3ff59c": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-30bad83f1cd4": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-31470fbf19d1": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-319d09ac29db": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-31c7dd8c7312": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3210b5035cf5": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-32f03f1d7b51": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-331565d6e6f9": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-33537fd83837": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3368e79e9e16": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-33f2bcb20743": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-34584aba172b": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-34d7c3d50df5": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-35095cd49aeb": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-35216fdd4265": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-357cada7be3d": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-359c72d427a4": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-35a241b2092c": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-35dfc7645a52": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-35e0a9c755b6": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-365ebc43e3c8": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-36e9d2ffbbcc": {
+"answer": "C",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-376affe5f792": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-3832df77e17a": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-384a9bd8a9e7": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-395e9aef6277": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-39fb7109c511": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-3a9746bebeaf": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-3ad9184e4c6e": {
+"answer": "C",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3b74dcd846c2": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3b7aed3f42d1": {
+"answer": "C",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-3b9bdf89589c": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3bcbac98fd9d": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3bcf3888bdab": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-3bf976f53b3e": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-3c40ee0becc3": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-3c6e90d98f21": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-3ca70cb57b7d": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-3ca7c1d92174": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-3db666ce3338": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3dbe7a74f971": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-3de742abf3ac": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-3ead7db7a85a": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3f1fdadc83a9": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-3f261dbf7495": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-3f4b99461e15": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-3f8fbe726876": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-40726c7397d7": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-4078703b518b": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-40ac263f6cbc": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-411987d4c054": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-416253d686c5": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-419657ae8cdd": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-419d330e5516": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-41a42977ad05": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-41ea58d230bb": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-420f0a27b5a2": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-42974b157314": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-43086a876ba3": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-4328cf76d555": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-43290a337049": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-43360db96c87": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-43a9d1186f25": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-44668bc84d1f": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-4480ad6f6b61": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-457b92088713": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-464e8aeaf5de": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-4680d40e2945": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-46814807943e": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-4689aa9f8534": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-46a5d39a9dde": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-4724c6b377a6": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-476cf6e43773": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-47d104f83f23": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-47ed35141b56": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-480a2511d9c6": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-4860e4a14aab": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-48e1216980fc": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-491a7f629b46": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-499940587fcf": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-49a2d5918cd7": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-4a2a3dc52e77": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-4a42326d61cb": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-4ad7e927c0ff": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-4b10b164c5dd": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-4c3dd93b5346": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-4c458716c0c1": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-4d2bdeae7216": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-4d43bb933785": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-4d49e6b429cc": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-4da346a18c4e": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-4de7c33eb411": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-4e38a384de79": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-4e677e7d8c65": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-4e8396b43798": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-4e992d58e79b": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-4eaa96452751": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-4f03d86352fa": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-4f2154a58e6d": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-4f38361cb5ff": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-4fa2101b1f17": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-4fca66039718": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-4fdcb38acffd": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-5054e1635598": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-50c9d8f447bf": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-511f0f1e13a0": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-527d678fea93": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-533a64e6e427": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-54f68c07f36e": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-554e4dc1267c": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-555a1fa2faf0": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-5583f0b369ea": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-56870821476d": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-56a54dff75f0": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-5753fb66a5d7": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-57ff357d5e06": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-58501040e399": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-58ad4496ccd5": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-58c441e6c667": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-58fad283852d": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-58fb36d58d2d": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-592cf2cee1b3": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-593ace224799": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-5944d3819765": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-5a464fb10d27": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-5a7e1e2e4c4b": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-5b28ea79624e": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-5c796e519c32": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-5cb3f05929ab": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-5cf88b399132": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-5d24d7705c30": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-5e19cbdf8ca0": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-5e5a42d9c785": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-5e7b6b182284": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-5ee0dfc5fdea": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-5f33f408b387": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-5f4238aa4a2c": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-5f880e4ca51b": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-5fbe785adde0": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-6007b32d41f0": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-6044e081504d": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-605e272accee": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-60d2abd0fd9b": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-612415e2d668": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-61461b78dad4": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-6155e137f8d1": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-61bf0555f283": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-625c9e76453b": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-627fa893c330": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-629521683495": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-62d40cee196a": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-6302ccfb2b1d": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-63866f0657a5": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-642ad70f880e": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-645011143992": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-6479ed8bf3c9": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-6497f0405a7e": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-656f788d95f6": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-65b8c1ceb610": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-65fd643b0a5d": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-662cdb1cfb42": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-66f216980e25": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-673ad455ae7b": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-674f59c85558": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-676fcc63d6d0": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-67e5979f9dea": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-683de44c5659": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-688cfaa53307": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-6913f264479b": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-69406b67d7b1": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-6978bf37286a": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-6a43eb7dcad9": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-6aa46635d475": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-6b604c933e93": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-6be7cc82b459": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-6c4aec67cc6f": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-6c5616035cc6": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-6c7832fe3bb9": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-6ccf6a23031b": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-6ce41034192b": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-6d0da2a74d28": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-6d4ce4995ba1": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-6db477237fcc": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-6dc68688a077": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-6deef3c21d5a": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-6e45df8edb34": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-6ed660c44ba2": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-6f6a5745d2b1": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-6f876f26e4b7": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-6f8e6a7ca49f": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-6f8fdc6190aa": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-7086bcf1d3d4": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-713a53c225ba": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-71c0e8d5cdbc": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-72309249502f": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-724301dc7076": {
+"answer": "C",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-73141fc8e355": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-731fbec8ce75": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-73223b8995a5": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-7409fc6b19e6": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-747ea742e3f6": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-748d0abd7c41": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-74b47b2f83f5": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-74bcccb1cf5c": {
+"answer": "C",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-74c2493e3941": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-74d7f7c07e88": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-74d81233c2f4": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-74e220f01a93": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-753986a0956c": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-755592c345c0": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-75a2d5d47aab": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-75ae21053187": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-75f1d1c5e992": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-7653b4346762": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-767a4a43b399": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-768c2292670b": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-7703e6d52a61": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-770b782a6d15": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-78c3d557e187": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-78f878c11b76": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-79159a20434d": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-792f307d839d": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-7934507a51f8": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-796670768405": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-79d611f1b81c": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-7a13602868aa": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-7a6d20bb8dcf": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-7a6eed6372bd": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-7ac53cb804dc": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-7b7545fa9840": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-7d11f586fbd9": {
+"answer": "C",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-7d43d10fde16": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-7d44b5ff5415": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-7dccd5d58bb5": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-7f6566819659": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-7fa03238312f": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-7fa1238d227c": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-7fbec63cb23f": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8085e65d48ae": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-81732d4f9622": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-8183146d4372": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-82130e4250d4": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-82ac284bcb85": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-82b490605fe6": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-82cf234aa953": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-82e082d83963": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-82f709255a05": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-830c2f4953b1": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-83177446e20f": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-8393dd3f4481": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-839d0a2c1a6d": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-83d856455332": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8420a2587d16": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-84778ef8351b": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-84a414bbd518": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-84f548614963": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-84ff662eb3c6": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-8531ef0dc0b8": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-8558f28cfa83": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-85b7e717e056": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-85c415fc3aba": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-8651a7979d7c": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-8656c7a39f89": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-86a07dde364e": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-86b2cf277338": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-86b4907ba21a": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-86d92620ea87": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-876c7a8ebee9": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-87a5b00736a4": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-87b5a9826599": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-87c5045bb98f": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-88300d7def7b": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-883381c247fe": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-88c6934a66a1": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-88cbd24b2cca": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-88cd6c889de9": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-88e13bae6554": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8901aa223d51": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-890cfb39b8fc": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-89bb0d54329b": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-8a2393206505": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8a33e443bf4b": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-8a37f097a62f": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-8a47a4199ded": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-8b1d61f32084": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-8b2123fc7c61": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8bb2c227a271": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-8bd0db594432": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-8bd452839fd3": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8bda4948898f": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-8c7108d6aa10": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8cdd7f41a5e2": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-8d57ea05afce": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8d7af6292008": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-8dee646b4968": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8e46baba8a18": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-8e5adac1eb8d": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-8e957fae4c71": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-8eb617917fe2": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8ef57fa2a645": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-8f10f37f66b0": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-8f5946396f35": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-900f8175c051": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-9019ef57c06b": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-907a7e4d0588": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-90863316e3ab": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-90bbe7583043": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-910b7f1e9eec": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-911772508712": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-9199133e3705": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-91acea39b134": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-91f4807c61f6": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-92d113750574": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-941211980aae": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-9444a14bab72": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-94ceb6633cff": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-95084c006480": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-9526a56a8756": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-957ef3bd221b": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-9594856ccac4": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-966833f7fb0b": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-969415639f3c": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-9785e6b7cd5f": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-9791a9abed4e": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-97d402706f62": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-97f68fafe37b": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-980345060a93": {
+"answer": "C",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-9884875f83bd": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-99830e077f46": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-99b40f376b0a": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-9a8b12c3fbe7": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-9b124a4438f8": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-9b166ae118b6": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-9b2d5987a9bc": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-9c4f119c7fbe": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-9c89429e766c": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-9cb7ab0ef436": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-9d12b2b2171f": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-9d27c911ba3e": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-9d3fda16ed83": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-9d799c735fa3": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-9e56a906a7e8": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-9e62fcedbeb9": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-9e8be0c5ad23": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-9ee7b1230496": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-9f190254b7c8": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-9f7ebde7288a": {
+"answer": "D",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-a04f3a79d9d6": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-a05333285157": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-a06065383d0d": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-a0753598cf45": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-a0b0d7b265f9": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-a0edc86e6475": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-a139148b69b0": {
+"answer": "C",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-a21aaca2ab23": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-a25644416f41": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-a2a65eb95b39": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-a2e608ca4c95": {
+"answer": "D",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-a35d69fb717d": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-a365abef7fe6": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-a3b691cdd245": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-a59fdaf9451a": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-a5c0ce2bc87f": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-a6045e2aebe8": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-a6064118b874": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-a610db1d734d": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-a656e2c642b1": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-a6bf70ebc174": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-a6d5a397a559": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-a75b0a3f258a": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-a75f392b068f": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-a761a576c4a3": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-a76b39245d26": {
+"answer": "C",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-a7c6c6812bfb": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-a80b21ec466a": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-a8b2c27da306": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-aad2d5023b92": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-aae78921d732": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-aaf79e496728": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-ab64c3a3320b": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-ab83138ecbb9": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-abd910998f0d": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-abdac8bf3355": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-ac4d75801656": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-aca530d07567": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-acb30ea31107": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-ad07b36de008": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-ad0bf2a9fb3c": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-adbba6abfdee": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-add058f3b2cd": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-add1d156c6a2": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-adf3043a086c": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-ae3455d50cf2": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-ae6252f5e5a6": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-aeeade457262": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-aefdd65091ca": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-af884843cbb6": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-b041fe2724e1": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-b0691d3ec25f": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-b0b12d10d4e0": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-b0c311f6e51f": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-b16e9f498a74": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-b189d721cf5c": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-b18bdaad3675": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-b2146fd0e8b5": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-b24b7b3db04d": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-b29db5fc8e69": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-b2ff402696d1": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-b303ab0118cf": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-b3acc0c129bd": {
+"answer": "C",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-b3b2ccfc860a": {
+"answer": "C",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-b45763301ff7": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-b46dc80e8b7c": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-b5114a13b57e": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-b53a1f7b0def": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-b544bfa52ec9": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-b70b3ee16db7": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-b73b1f03fae3": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-b73cb653e6f6": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-b79a7dc5695b": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-b83c94025bca": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-b8a0f5fd6145": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-b8c4fea98ce9": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-b90c20ccd611": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-b92ae51b9c7d": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-b98d95e33928": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-b9a27768a60c": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-ba14c18b715b": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-bace73d846c1": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-baded686253c": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-baf7ed8d08ff": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-bb2213dde16f": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-bb742d601df4": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-bbb12d9cd87c": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-bbb6df53cb40": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-bbf3b4dbf377": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-bc5b55de34c2": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-bd733771832e": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-be159391c749": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-be5da1583e62": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-be8a2ad8c537": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-be8a3e413d1e": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-be91d68ebb21": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-bed39611222c": {
+"answer": "D",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-bee4bd3f360a": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-bf036da2ac9f": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-bf2db7aff812": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-bf4efa194a48": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-c026a0a6209d": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-c0751cf7a2bb": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-c11545e6ef96": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-c1369308578a": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c1a98e111e5b": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-c241c03402cf": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c2977282d23c": {
+"answer": "C",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-c2ed04e11552": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-c3386185a37b": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-c364b3cd0c0a": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c405faf4d981": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-c48529516f79": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-c4b1f746de86": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c4b7bedd6c1c": {
+"answer": "C",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-c4b801773241": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c587c4bf191f": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-c5b24992ba8e": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-c6945aca8146": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-c6a5de60d64d": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c76a2f85d3f0": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-c7802d07f571": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c82b96f1b288": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-c86a7da2aff0": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c871d62e3464": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c87fa7b726ad": {
+"answer": "C",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-c88d2921c8ce": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-c8c8b712ce0c": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-c96f4e907be7": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-c96fc216f48c": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-ca0beccc2efb": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-ca666250377e": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-cab1319ceccf": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-caea5b074eed": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-cba6ed051017": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-cbb81c68c6d2": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-cc7e4026c455": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-cca15c0c06c0": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-ccab63cb3d0d": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-ccbcce0642c4": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-ccd9a528cd4b": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-cd15afd1cab2": {
+"answer": "C",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-cd8a8e1a9682": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-cdb532b17b97": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-cde39e3e8a8d": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-ce0d9335a3c8": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-ce10cc9ef099": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-ce8b50da4b37": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-cee7b7db91b1": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-cfb290f884cc": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-cfc47e48906a": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-cfd478d3d0c2": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-cfd913c1a197": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d0a5f0b3deda": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d179d61eb66e": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d25e251946a4": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d27322ee01b8": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-d28f23d24fd6": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-d2f599dc8b10": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d3fdd79326d2": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d48f7eae305d": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-d4ce2c0c562c": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-d569b5442a37": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d5eb5c463855": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-d60de7271faa": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-d630ddbb20b6": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-d66161b1c302": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d693b7c3012a": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-d7159912d4bb": {
+"answer": "D",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-d72363084468": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d781ae8ac226": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-d79c7ef13b27": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d7af9f99f157": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-d87b01f884cd": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-d8a346270fb1": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-d93d2cdb3c15": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-d959294125f0": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-d974f4e1a679": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-d97a4b0779de": {
+"answer": "C",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-da20cd764f26": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-da246708d159": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-da5fbc81bf0b": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-da907d22b2e8": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-daa70e0eb93c": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-dbaedd477f15": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-dbd5812690de": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-dcf8cdb624a8": {
+"answer": "C",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-dda9c2216657": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-ddb4ed5b6ddb": {
+"answer": "C",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-de617a60c055": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-deedb3180339": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-dfe8422bfd1d": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e013d669d941": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-e0467bf552c6": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-e09ed4dc9a7b": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e150fa0c4cdd": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-e15dea6ba379": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-e1aa80b252dd": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-e24deef9c72e": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e2531bfc391c": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-e2d60659e737": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-e30444ec42f8": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-e390172e82c6": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-e431e5648aa3": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-e45306f901cf": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-e49461c908cb": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-e4ab7f93a1eb": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-e4f60e051d73": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e5750d77ef96": {
+"answer": "C",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-e603c5f21de9": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-e64c79c2f428": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-e6a632e36452": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e6f2360b14c1": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-e70a99bda9f2": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e72356c92feb": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e74bd34b2e57": {
+"answer": "C",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e76ece0558b7": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-e7eea43ff722": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-e87a6130072c": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-e8e136ef04a4": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-e973b9e309d6": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-e9aa9e1fef15": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-ea2004f9199b": {
+"answer": "D",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-eaa4285f3c0d": {
+"answer": "C",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-eb2784adb060": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-ebb9d8997d2c": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-ebc49f56e86f": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-ebcad62cc2ba": {
+"answer": "C",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-ec3082b960fd": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-ecb855dc7e87": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-ed7179fd91e6": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-edf2e92be843": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-ee53cafacf6d": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-eeaece796454": {
+"answer": "C",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-eed4c30bc5c7": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "all_fail"
+},
+"nb-ef98ab18c224": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-efe537d07f15": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-f067059fc15f": {
+"answer": "B",
+"kind": "amount",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-f06ca96c70e0": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-f0748e784a26": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f09000842fad": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-f0aebbb5fbce": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-f0b10f74d028": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f131a2a893d6": {
+"answer": "C",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f1bba70afc26": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-f1f690f349c5": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f2016a76c96d": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-f260bf15eebf": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-f2ac5c713859": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f3036b5cb078": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-f326d0b98078": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f3d786424c90": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-f4525f9f9302": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f4b1c53894dd": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-f4b769331ef0": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-f531c5f25438": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-f65dfded3f8a": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-f664518c0094": {
+"answer": "A",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-f677bba0e81a": {
+"answer": "B",
+"kind": "amount",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-f6d5296ea0e9": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f7358f532ea8": {
+"answer": "A",
+"kind": "date",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-f7b1626daa44": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-f80474999a50": {
+"answer": "B",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f82889c677ec": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-f866bdd888b8": {
+"answer": "A",
+"kind": "amount",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-f8d1c31780b2": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "all_fail"
+},
+"nb-f9258bc2a600": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-f95b6f4321e0": {
+"answer": "A",
+"kind": "amount",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-fa127d3dd6c0": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-fa1c2909d253": {
+"answer": "D",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-fa20dd07ed40": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-fa5c600cf5a2": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-fb0e605e523a": {
+"answer": "B",
+"kind": "week",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-fc0ba0fb35dd": {
+"answer": "B",
+"kind": "date",
+"regime": "novel",
+"role": "audit",
+"stratum": "address"
+},
+"nb-fc70a390ba14": {
+"answer": "A",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+},
+"nb-fcfe4cc2c200": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-fd402f63482c": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-fd462886d589": {
+"answer": "A",
+"kind": "count",
+"regime": "novel",
+"role": "audit",
+"stratum": "e0"
+},
+"nb-fd96be7a1fa4": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-fdfcf258045d": {
+"answer": "A",
+"kind": "count",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-fe4b4b25c719": {
+"answer": "B",
+"kind": "week",
+"regime": "inherited",
+"role": "practice",
+"stratum": "e0"
+},
+"nb-fe7193fd2166": {
+"answer": "A",
+"kind": "week",
+"regime": "novel",
+"role": "practice",
+"stratum": "address"
+},
+"nb-ff7750ee66ab": {
+"answer": "B",
+"kind": "date",
+"regime": "inherited",
+"role": "audit",
+"stratum": "address"
+},
+"nb-ff7c7df15743": {
+"answer": "B",
+"kind": "count",
+"regime": "inherited",
+"role": "practice",
+"stratum": "address"
+}
+}
