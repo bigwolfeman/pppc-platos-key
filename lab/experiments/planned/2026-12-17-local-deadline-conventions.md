@@ -33,3 +33,7 @@ seal held-out dates before execution and count accepted deadlines on new languag
 ```
 
 **Design sketch only**: before measuring, lock an explicit corpus, a publicly auditable source split, date conventions, per-stream randomization and number of independent mapping vs language units, comparison count, typed-oracle ceiling, architecture, seeds and transfer controls. Candidate set is deliberately full; an oracle picking one of two beyond-menu choices is not a learned solution. Never call a repeated prompt a fresh independent unit just because it is rendered with a different date. Compare the stronger nonparametric nearest-match baseline, no-weight control, random-feedback negative control, and public generator without a host. Establish that no token, candidate order, task index, subject identity, ID, or date sequence reveals the answer by construction. If realistic records cannot be sourced, call the study synthetic. No spend or measured outcomes authorized by this sketch alone.
+
+### Execution lock · 2026-12-17 UTC, independent synthetic authors
+
+[Detailed primary and gates](../../deadline/PROTOCOL.md). Sixteen kinds of requests, 96 practice and 96 unseen requests. In each simulated workspace the local mapping is arbitrary and balanced across topics. Test new language, not new semantic categories. Reuse one public activation bank across mappings, not as independent text evidence. One paid capture if qualified. Keep each arm's within-workspace update separate and seal all choices before accessing the hidden audit policy.

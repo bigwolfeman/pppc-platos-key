@@ -1,0 +1,18 @@
+{
+  "01":"A customer wants an incorrect invoice fixed (not a payment receipt).",
+  "02":"A customer wants proof of a previous payment (not a corrected invoice).",
+  "03":"A customer wants to pause recurring shipments temporarily (not end them permanently).",
+  "04":"A customer wants to end recurring shipments permanently (not pause them).",
+  "05":"An organizer wants an existing appointment moved to a different time, not called off.",
+  "06":"An organizer wants an appointment called off with no replacement.",
+  "07":"A coworker wants a meeting's spoken discussion written down verbatim, not condensed.",
+  "08":"A coworker wants a brief recap of a meeting, not a verbatim transcript.",
+  "09":"The visitor wants to change the delivery location of a parcel already in transit, not track it.",
+  "10":"The visitor wants to locate a parcel in transit, not change its destination.",
+  "11":"Someone wants several documents joined into a single file.",
+  "12":"Someone wants one file separated into multiple smaller documents.",
+  "13":"An editor wants to correct grammar and typos in existing text without translating it.",
+  "14":"An editor wants a text translated into a different language, not just edited.",
+  "15":"The client wants to exchange a product for a replacement unit, not get their money back.",
+  "16":"The client wants to get their money back for a product, not receive a replacement unit."
+}
