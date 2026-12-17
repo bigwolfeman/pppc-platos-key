@@ -1,6 +1,6 @@
 # Experiment: Reward-free polarity correction
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-17 UTC
 Owner: PPPC · meaning and scope
@@ -31,3 +31,15 @@ seal all margins before executing any fresh test world and verify both plans
 ```
 
 [Shared protocol](../../near_scope/PROTOCOL.md). The pairing signal itself supplies semantics; no claim of automatic discovery. This is the same data as the registered scope challenge, not independent replication.
+
+## Results
+
+[Paired estimates and controls](../results/2026-12-17-polarity-bridge/summary.md). Correct correspondence restored 454/512 optimal decisions vs 225 for same-number pairs and 235 unchanged. For 286 strict reversals this meant 239 pairs both right vs six and nine. It increased false switches on 223 stable families to 50 vs 17 and 12. True typed quantities beat every learned arm.
+
+## Verdict
+
+supported — using equivalent-event targets instead of the identical number saved 24.11 pp of excess work [20.13,28.48], improving 263 decisions, hurting 34 and tying 215. This establishes the value of a **supplied** correspondence, not autonomous discovery from mere co-occurrence.
+
+## Updated hypothesis
+
+To learn cheaply from work, obtain correspondences from independently checkable equivalences rather than from surface similarity. Test whether outcome feedback alone recovers the same polarity when no correct reformulation is provided.
