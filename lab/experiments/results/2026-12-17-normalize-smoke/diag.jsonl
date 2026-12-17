@@ -1,0 +1,8 @@
+{"B": 128, "bandit_records": 128, "dec_all_fail": 0, "dec_gate_rows": 46, "dec_records": 69, "full_records": 55, "gate_records": 69, "regime": "inherited", "stream": 0}
+{"B": 512, "bandit_records": 512, "dec_all_fail": 0, "dec_gate_rows": 176, "dec_records": 286, "full_records": 232, "gate_records": 286, "regime": "inherited", "stream": 0}
+{"B": 128, "bandit_records": 128, "dec_all_fail": 0, "dec_gate_rows": 44, "dec_records": 76, "full_records": 60, "gate_records": 76, "regime": "inherited", "stream": 1}
+{"B": 512, "bandit_records": 512, "dec_all_fail": 0, "dec_gate_rows": 181, "dec_records": 297, "full_records": 240, "gate_records": 297, "regime": "inherited", "stream": 1}
+{"B": 128, "bandit_records": 128, "dec_all_fail": 6, "dec_gate_rows": 42, "dec_records": 71, "full_records": 60, "gate_records": 74, "regime": "novel", "stream": 0}
+{"B": 512, "bandit_records": 512, "dec_all_fail": 33, "dec_gate_rows": 145, "dec_records": 269, "full_records": 230, "gate_records": 292, "regime": "novel", "stream": 0}
+{"B": 128, "bandit_records": 128, "dec_all_fail": 8, "dec_gate_rows": 38, "dec_records": 73, "full_records": 62, "gate_records": 81, "regime": "novel", "stream": 1}
+{"B": 512, "bandit_records": 512, "dec_all_fail": 46, "dec_gate_rows": 122, "dec_records": 276, "full_records": 241, "gate_records": 315, "regime": "novel", "stream": 1}

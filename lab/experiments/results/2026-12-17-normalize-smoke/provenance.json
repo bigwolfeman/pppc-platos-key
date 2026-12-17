@@ -1,0 +1,31 @@
+{
+ "argv": [
+  "/home/austindewolfe/work/continuity-uApx/normalize/lab/normalize/run.py",
+  "--config-name",
+  "normalize_smoke"
+ ],
+ "branch": "local/continuity-normalize",
+ "commit": "216cf050ad4b81d4de6d6cdae8a17a91b6c60239",
+ "dirty_own_paths": [],
+ "files": {
+  "configs/normalize_bank.yaml": "ad09a5bc18bc3fe9ea6d61a630e01c74cc279c9dad2dc9222e375b3f3f85f2fb",
+  "configs/normalize_smoke.yaml": "dcd8b3932799351b0db0fb7b90da6bad289b9975da15d7e0e47350f46529596b",
+  "configs/normalize_trial.yaml": "89e46ad6a3fe33c3b3751cb0e3f3b6ebff6e9a637099f58afeeb1e7da5b54426",
+  "lab/normalize/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "lab/normalize/arms.py": "902f0345686fcd82a282ea81bf931851ff7e51953de80b98cf728c774a90dd22",
+  "lab/normalize/bank.py": "a30a6a187891132ae77a082f77e1cbf27926a013ffe3d76353938130b05d597d",
+  "lab/normalize/learn.py": "ef21a9fcf668100b2733ebdf644243879d7b102588be58d1218ee5dc69855ad6",
+  "lab/normalize/report.py": "0c5e6f7c991e3e035f9e3b4431a46c76af1586492385d436fffbc0b609461ced",
+  "lab/normalize/run.py": "7bf2088609e1d13b98ea3b2460115ee2558440a2d627972867347dca6f1b7d26",
+  "lab/normalize/stats.py": "a55f6606ffc615f1c05b2657d0b0eafd2c1b964f4dd5812edc6a056d9838ab4c",
+  "lab/normalize/world.py": "fac1b9d7e1eb115816c8edebdf50743096cb1e9a57025f7f41a6e041a2172d14"
+ },
+ "numpy": "2.5.5",
+ "python": "3.12.3",
+ "started_utc": "2026-12-17T05:49:15Z",
+ "threads": {
+  "MKL_NUM_THREADS": "1",
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1"
+ }
+}
