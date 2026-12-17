@@ -1,0 +1,15 @@
+# Tiny rehearsal on seed 20261218: 2 streams per regime, two budgets. Not evidence for any prediction.
+mode: smoke
+seed_base: 20261218
+regimes: [inherited, novel]
+streams: 2
+budgets: [128, 512]
+out: lab/experiments/results/2026-12-17-normalize-smoke
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/normalize/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING

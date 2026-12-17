@@ -86,3 +86,10 @@ Seeds are drawn from `numpy.random.default_rng([seed_base, stream, tag])`. Smoke
 ## Scaffold limits (stated before results)
 
 Hint-to-convention is a lookup the learner must discover, so a typed table can be strong. The 0.1 deviation caps every cue-based arm. Experts and the typed featurizer were written by the same author as the world. Text is templated, not natural language. One record is decided independently; no source-level pooling at test. Amount units (k, thousand) and currency decimals are not modelled. Flip twins are interventions, not natural records.
+
+## Amendments before the first run (dated 2026-12-17, after the protocol commit, before any fixture, smoke or trial)
+
+1. `typed table` uses back-off: finest key (hint + all attributes), then (kind, hint), then kind; a level is used when some valid action has at least 3 labels in the cell, else E0. The first wording (one sparse key, unseen gives E0) would have crippled the control. `kind table` and `source-id table` are single-level.
+2. Week truth dates span 2021-2028 (not 2024-2026): ISO, US and Saturday weeks only differ in years whose Jan 1 is Fri, Sat or Sun, and on Sundays. Found by inspecting generated records, no arm was run.
+3. Bandit log makes up to four sweeps over the pool so it can reach B=1024 (one sweep has only 672 records). Each later sweep submits an output not yet submitted for that record.
+4. Development tests ran the arm code once for structural assertions (receipt count, file output, oracle accepted). Their accuracies were not read.

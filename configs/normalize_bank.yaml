@@ -1,0 +1,16 @@
+# Public text-only prompt bank for a later frozen-model study. Seed 20261219 is never used in any measurement.
+mode: bank
+seed_base: 20261219
+streams: {inherited: 3, novel: 3}
+practice_per_stream: 64
+audit_per_stream: 64
+out: lab/normalize/bank
+key_out: lab/normalize/bank_key
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/normalize_bank/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
