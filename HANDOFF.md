@@ -1,5 +1,7 @@
 # PPPC home research handoff · 2026-12-17
 
+**Moving platforms?** [Start with the tested CPU-only migration checkpoint](docs/reference/transfer-checkpoint.md).
+
 **Start here on `pppc/home-decision-replay`, not `main`.** [Current findings, open questions and restart instructions](docs/reference/continual-learning-handoff.md). [Dated research log](RESEARCH_LOG.md). Later dated updates in the log take priority over the archived instructions below.
 
 **Run a real weight update first:** with Python and NumPy, `python -m lab.portable_learn.demo`. [Clean export, SQLite compatibility and limitations](lab/portable_learn/README.md). A CPU-only clone is sufficient for the packaged public sample.
