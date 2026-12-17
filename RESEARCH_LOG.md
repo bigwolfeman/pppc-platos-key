@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Only some mistakes are addressable
+
+[Opportunity bounds from the previous replay](lab/spikes/exception-coverage/bounds.json). Even a perfect switch between the learned prior and the current local policy could repair only 10,066 of 27,648 errors on skewed jobs; 17,582 cannot be corrected by switching those two outputs. The clean skewed guard must keep fewer than 0.444 times as large a fraction of harmful changes as useful ones to break even. The confidence threshold exceeded that cost. This motivates a comparison to **expanding the set of proposals**, not merely fitting a better switch. Next measure how many correct rare actions were second- or third-ranked, before designing further supervision.
+
 ## 2026-12-17 · Confidence is not override value
 
 [Fixed thresholds, retrospective](lab/spikes/exception-coverage/NOTES.md): using the local actor's own randomized probes, the independent rate estimate found the common choice in every clean skewed workspace. The high-confidence tail still hurt: at gap >4 it fixed 1,427 cases and spoiled 2,612. At gap >2 on balanced jobs it fixed 3,402 and spoiled 355. The threshold improved selection relative to equal-count random intervention, but none of the six cuts made a net gain under clean skew. Don't confuse a better ranking with a positive expected return. Next bound the opportunity for a decision-aware guard under a one-receipt budget.

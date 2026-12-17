@@ -1,0 +1,50 @@
+{
+  "balanced": {
+    "n": 78848,
+    "prior": 19752,
+    "local": 34740,
+    "opportunities": 26168,
+    "hazards": 11180,
+    "different_both_wrong": 22409,
+    "ceiling": 45920,
+    "unreachable": 32928,
+    "loss_recall_over_win_recall_limit": 2.340608228980322,
+    "max_loss_count_half_wins": 13083
+  },
+  "balanced_noisy": {
+    "n": 78848,
+    "prior": 19768,
+    "local": 31570,
+    "opportunities": 23412,
+    "hazards": 11610,
+    "different_both_wrong": 23778,
+    "ceiling": 43180,
+    "unreachable": 35668,
+    "loss_recall_over_win_recall_limit": 2.0165374677002585,
+    "max_loss_count_half_wins": 11705
+  },
+  "skew": {
+    "n": 78848,
+    "prior": 51200,
+    "local": 38576,
+    "opportunities": 10066,
+    "hazards": 22690,
+    "different_both_wrong": 7507,
+    "ceiling": 61266,
+    "unreachable": 17582,
+    "loss_recall_over_win_recall_limit": 0.44363155575143237,
+    "max_loss_count_half_wins": 5032
+  },
+  "skew_noisy": {
+    "n": 78848,
+    "prior": 50544,
+    "local": 35982,
+    "opportunities": 9642,
+    "hazards": 24204,
+    "different_both_wrong": 8687,
+    "ceiling": 60186,
+    "unreachable": 18662,
+    "loss_recall_over_win_recall_limit": 0.39836390679226574,
+    "max_loss_count_half_wins": 4820
+  }
+}
