@@ -1,6 +1,6 @@
 # Experiment: Residual writes beyond expert menu
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-17
 Algorithm: none — standard method (ridge logistic); world and arms in [lab/normalize/PROTOCOL.md](../../normalize/PROTOCOL.md)
@@ -45,6 +45,34 @@ paired difference per stream, bootstrap over 32 streams; k/n streams positive
 ```
 
 Protocol and controls: [lab/normalize/PROTOCOL.md](../../normalize/PROTOCOL.md). Reported next to these: `decomposed no residual` (isolates the residual from the changed data allocation), `value all`, `direct full`, `typed table`, `frozen E0`, `rule oracle`.
+
+## Results
+
+Novel regime (3 of 6 hints per kind map to an action no expert implements), 32 streams.
+
+| budget | decomposed | gate only | decomposed no residual | direct full | typed table | menu oracle (privileged) | frozen E0 |
+|---|---|---|---|---|---|---|---|
+| 128 | 0.742 | 0.692 | 0.685 | 0.799 | 0.753 | 0.856 | 0.562 |
+| 256 | 0.802 | 0.731 | 0.728 | 0.854 | 0.853 | 0.856 | 0.562 |
+| 512 | 0.837 | 0.755 | 0.751 | 0.885 | 0.887 | 0.856 | 0.562 |
+| 1024 | 0.866 | 0.769 | 0.765 | 0.902 | 0.889 | 0.856 | 0.562 |
+
+- Main: decomposed minus gate only at B=512: +0.0823 [+0.0710, +0.0931], positive in 32/32 streams.
+- Residual isolated from data allocation: decomposed minus decomposed-no-residual at B=512: +0.0864 [+0.0776, +0.0951], 32/32.
+- Decomposed minus the privileged menu oracle at B=1024: +0.0102 [-0.0039, +0.0237], positive in 21/32 streams.
+- All-fail test stratum (14.4% of test records; no expert correct) at B=512: gate only 0.000 exactly (by construction), decomposed 0.657 [diff +0.657, 32/32]. At B=1024 decomposed 0.750.
+- Practice cost: at B=512 the decomposed log covers 275 records, 37 of them all-fail; the gate-only log covers 302 records.
+- Not part of the prediction but decisive for use: with the same receipts, direct full (0.902 at B=1024), direct bandit (0.904) and the typed table (0.889) beat decomposed (0.866) in the novel regime.
+
+Data: [trial kit](../results/2026-12-17-normalize-trial/README.md) · [this question's summary](../results/2026-12-17-normalize-residual-beyond-menu/summary.md).
+
+## Verdict
+
+**Supported.** At B=512 the decomposed write beat the address alone by +0.0823 [+0.0710, +0.0931] in 32/32 streams, and the residual accounts for it (+0.0864 against the same log without the residual). Other predictions: the all-fail stratum behaved as stated (gate 0 exactly, decomposed 0.657); exceeding the privileged menu oracle at B=1024 is **not shown** (+0.0102 [-0.0039, +0.0237]). Gates: passed for this question.
+
+## Updated hypothesis
+
+A gate alone is capped by the unchanged menu (0.856 here) and the data show it stalls well under that cap (0.769). A residual trained only on all-fail records recovers most of the reachable gap, so for cases no inherited branch can win, the component to write is an action-value residual, not an address. However, this is not evidence that decomposition is the best way to learn: direct value models with equal receipts and a hint table score 2.3-3.6 points higher at B=1024. The residual's training set is small (about 78 all-fail records at B=1024) and probes spend receipts. Next question: does the decomposed write keep an advantage when the old expert behaviour must not change (E3), or when receipts are costlier than records.
 
 ## Related
 
