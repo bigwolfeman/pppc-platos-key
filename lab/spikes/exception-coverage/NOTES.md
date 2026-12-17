@@ -57,3 +57,17 @@ compare against 1/3 success on a random distinct second option; count extra veri
 | Noisy skewed |28,304|9,642 / 8,705 / 6,394 / 3,563|9,975|13,962|
 
 In clean skewed jobs a prior-first system with reliable rejection and exactly one distinct retry would recover 14,894/27,648 (53.87%) vs 9,216 expected by picking uniformly among three remaining options. The resulting 66,094/78,848 accepts exceed the prior two-policy ceiling of 61,266 **only because the menu and information changed**. A single extra fallback is worth less than a correct action when the additional attempt costs over 0.539 successes on average. No claim about silent production failures, probabilistic acceptance or per-user value. Confirming failure before routing is different from predicting it.
+
+## Price and reliability of replacing the answer
+
+Analytical sensitivity only on the same cases. Let B be prior hits, M misses, F recoverable misses with the first distinct candidate. A separate verifier incorrectly rejects correct outcomes at rate r and approves mistakes at rate a, independently of candidate rank given correctness. Run the distinct alternative exactly once on a rejection; it **replaces** the prior. First verification costs v per request, retry costs c per rejected request, measured in units of one correct response. Do not subtract costs already present in both arms. If the response is naturally observed use v=0; otherwise include the additional checking cost. For an equally priced uniform retry use F=M/3. There is exactly one correct output.
+
+```
+expected fixes = (1−a) F; expected spoiled = r B
+paid retries = (1−a) M + r B
+net = fixes − spoiled − c × retries − v × (M+B)
+```
+
+Evaluate symmetric rates 0, .05, .10, .20 and .30 and separate .10 cases on each side; c=.25,v=0 and v=.05. Report break-even r for a fixed .10 false approval rate, not a chosen operating point. These probabilities are hypothetical, not measured error rates. Retry and replacement are only appropriate for reversible sandbox actions.
+
+[Machine-readable sensitivity](prices.json) rows: false refusal, false approval, expected retries, conditional fallback net (no check fee), same with .05 fee, uniform fallback net (no check fee). On clean-training skew with 10% false approvals and a retry priced at .25, the refusal rate among correct outcomes must be below **11.22%** with no added fee, or below **5.06%** at .05 per check. At symmetric 10% error the two nets are +783.8 and −3,158.6 per 78,848 presentations. At the same rates the free-check uniform fallback loses 4,326.4. This is a sensitivity calculation, **not** evidence that any actual verifier meets those limits. If errors correlate with action ambiguity, use conditional rates on recoverable vs unrecoverable misses rather than the independence assumption.
