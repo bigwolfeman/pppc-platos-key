@@ -31,6 +31,8 @@ def run(p, out):
         assert digest(items) == lock["hashes"][k]
         return torch.load(f, weights_only=True, map_location="cpu").double().numpy(), items
 
+    x, _ = bank("practice")
+    z, _ = bank("audit")
     fh = read(ref / "receipts/trial-fit.json")["files"]
     out.mkdir(exist_ok=False)
     mu = x.mean(0)
