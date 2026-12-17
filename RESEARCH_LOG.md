@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Retrospective negative transfer control
+
+[Cross-fitting on an old SQL cohort](lab/spikes/outcome-only-address/NOTES.md) used price differences on **match/violate** during training, then measured **satisfy/do not match**. A cost-weighted mean contrast gave 9.46% excess vs frozen 10.17% and fixed positive 8.79%, no clear gain. The true sign would have achieved 1.62%. This is a closed-cohort analysis, not confirmation. Don't conflate it with the independent prospective trial that directly practices the two troublesome expressions. It is possible to acquire a local correction and still not transfer it to an unseen expression.
+
 ## 2026-12-17 · First portable checkpoint
 
 `967cedc` adds [a NumPy-only deployment replay](lab/portable_route/README.md). Exported into a new directory, ran without repository or model dependencies on the import path and checked against earlier sealed outputs. Treat these five chosen families as mechanism illustrations, not new trials. Copy this before leaving the original platform. Raw state coverage is a subset, but the archived predictions include the entire previous evaluation.
