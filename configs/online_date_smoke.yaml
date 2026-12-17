@@ -1,0 +1,8 @@
+# Fabricated end-to-end rehearsal at toy size: no archive, no real feature, no real score.
+defaults:
+  - online_date
+  - _self_
+mode: smoke
+tag: smoke
+prefixes: [4, 8, 16, 32]
+restart_at: 16
