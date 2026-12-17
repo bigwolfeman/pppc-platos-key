@@ -21,25 +21,60 @@ import numpy as np
 from lab.online_date.features import OnlineNormalizer
 from lab.online_date.learners import softmax
 
-NAMES = ("eps1", "eps1_zero", "eps316", "eps316_zero", "sample1", "sample1_zero", "sample316", "sample316_zero",
-         "positive", "positive_zero", "context", "fixed", "supervised", "shadow_zero", "shadow_on")
+NAMES = (
+    "eps1",
+    "eps1_zero",
+    "eps316",
+    "eps316_zero",
+    "sample1",
+    "sample1_zero",
+    "sample316",
+    "sample316_zero",
+    "positive",
+    "positive_zero",
+    "context",
+    "fixed",
+    "supervised",
+    "shadow_zero",
+    "shadow_on",
+)
 PREFIXES = (64, 192, 384, 616)
 R = 16
-NOISE = np.array([0.0] * 4 + [0.1] * 4 + [0.0] * 4 + [0.1] * 4)  # replica order: balanced clean/noisy, skewed clean/noisy
+NOISE = np.array(
+    [0.0] * 4 + [0.1] * 4 + [0.0] * 4 + [0.1] * 4
+)  # replica order: balanced clean/noisy, skewed clean/noisy
 EPS = 0.1
 FLOOR = 1.0e-12
 SENTINEL = -1
-SHADOW_SOURCE = {"shadow_zero": "eps1", "shadow_on": "eps1_zero"}  # no-bias writer on bias-on log; bias-on writer on no-bias log
+SHADOW_SOURCE = {
+    "shadow_zero": "eps1",
+    "shadow_on": "eps1_zero",
+}  # no-bias writer on bias-on log; bias-on writer on no-bias log
 # name -> (rule, actor, step, zero bias); rule fail/pos/ctx/sup/none, actor eps/sample/fixed/log (shadow: follows a source log)
 SPEC = {}
 for _n in NAMES[:8]:
-    SPEC[_n] = ("fail", _n[:3] if _n.startswith("eps") else "sample", 3.16 if "316" in _n else 1.0, _n.endswith("_zero"))
-SPEC.update(positive=("pos", "eps", 1.0, False), positive_zero=("pos", "eps", 1.0, True),
-            context=("ctx", "eps", 1.0, False), fixed=("none", "fixed", 0.0, False), supervised=("sup", "eps", 1.0, False),
-            shadow_zero=("fail", "log", 1.0, True), shadow_on=("fail", "log", 1.0, False))
+    SPEC[_n] = (
+        "fail",
+        _n[:3] if _n.startswith("eps") else "sample",
+        3.16 if "316" in _n else 1.0,
+        _n.endswith("_zero"),
+    )
+SPEC.update(
+    positive=("pos", "eps", 1.0, False),
+    positive_zero=("pos", "eps", 1.0, True),
+    context=("ctx", "eps", 1.0, False),
+    fixed=("none", "fixed", 0.0, False),
+    supervised=("sup", "eps", 1.0, False),
+    shadow_zero=("fail", "log", 1.0, True),
+    shadow_on=("fail", "log", 1.0, False),
+)
 A = len(NAMES)
-WIDX = {n: k for k, n in enumerate(m for m in NAMES if SPEC[m][0] in ("fail", "pos", "sup"))}  # arms with a weight matrix
-RECEIPT = tuple(n for n in NAMES if SPEC[n][0] in ("fail", "pos", "ctx") and SPEC[n][1] != "log")  # arms that charge one receipt per step
+WIDX = {
+    n: k for k, n in enumerate(m for m in NAMES if SPEC[m][0] in ("fail", "pos", "sup"))
+}  # arms with a weight matrix
+RECEIPT = tuple(
+    n for n in NAMES if SPEC[n][0] in ("fail", "pos", "ctx") and SPEC[n][1] != "log"
+)  # arms that charge one receipt per step
 CHARGE = {n: 1 if n in RECEIPT else 4 if n == "supervised" else 0 for n in NAMES}
 
 
@@ -133,7 +168,9 @@ def train(x, truth, uniforms, prefixes=PREFIXES, resume=None):
             charges[i] += CHARGE[n]
             if rule == "none":
                 continue
-            g = _grad(rule, zs[n], actions[i, :, k], bits[i, :, k].astype(np.float64), truth[:, t]).astype(np.float32)
+            g = _grad(
+                rule, zs[n], actions[i, :, k], bits[i, :, k].astype(np.float64), truth[:, t] if rule == "sup" else None
+            ).astype(np.float32)
             step = np.float32(eta)
             if n in WIDX:
                 W[WIDX[n]] -= (step * xh)[:, None, None] * g[None]
@@ -141,8 +178,13 @@ def train(x, truth, uniforms, prefixes=PREFIXES, resume=None):
             if zero:
                 b[i] = 0.0
         if t + 1 in prefixes:
-            snaps[t + 1] = {"W": W.copy(), "b": b.copy(), "mu_sum": norm.total.copy(), "n": np.array(norm.n, dtype=np.int64),
-                            "charges": charges.copy()}
+            snaps[t + 1] = {
+                "W": W.copy(),
+                "b": b.copy(),
+                "mu_sum": norm.total.copy(),
+                "n": np.array(norm.n, dtype=np.int64),
+                "charges": charges.copy(),
+            }
     return snaps, {"actions": actions, "bits": bits, "charges": charges.copy()}
 
 
@@ -157,7 +199,10 @@ def predict(snapshot, x_eval):
     for i, name in enumerate(NAMES):
         if SPEC[name][1] == "fixed":
             continue
-        z = b[i][None] + (xh @ W[WIDX[name]].reshape(xh.shape[1], -1)).reshape(len(xh), R, 4) if name in WIDX else \
-            np.broadcast_to(b[i], (len(xh), R, 4))
+        z = (
+            b[i][None] + (xh @ W[WIDX[name]].reshape(xh.shape[1], -1)).reshape(len(xh), R, 4)
+            if name in WIDX
+            else np.broadcast_to(b[i], (len(xh), R, 4))
+        )
         out[i] = z.argmax(-1).T
     return out
