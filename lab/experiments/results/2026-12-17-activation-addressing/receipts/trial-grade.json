@@ -1,0 +1,25 @@
+{
+  "config": {
+    "mode": "trial_grade",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/near-k8ox",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "result.json": "43b561210527649178fd662f1c1c760610629249cb7175ff5704ddb70dadcf6d"
+  },
+  "git": "2b95fe5f6b1356739e0186361a057688cff11a55",
+  "previous": "b37cbc65ddea0099ac884502273ffbade03ca97d13fbe7a5ace8867aae3f54ef",
+  "seconds": 0.9787056319182739
+}
