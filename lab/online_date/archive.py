@@ -47,7 +47,7 @@ def verify(archive):
     manifest = read(cap / "manifest.json")
     smoke = read(RESULTS / "smoke-seal.json")
     require(seal["passed"] and seal["bank"] == lock["bank"] == manifest["bank"], "bank digest")
-    require(manifest["files"] == {k: v for k, v in seal["files"].items() if k.endswith(".pt")}, "manifest files")
+    require(manifest == seal, "archive manifest equals the tracked capture seal")
     for name in ("practice.pt", "audit.pt"):
         require(sha(cap / name) == seal["files"][name], f"sha {name}")
     require(sha(cap / "start.json") == seal["files"]["start.json"], "sha start.json")
