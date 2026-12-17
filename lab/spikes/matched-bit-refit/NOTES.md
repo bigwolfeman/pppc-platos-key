@@ -50,3 +50,18 @@ compare paired hit counts against the first pass and report rarer-action hits
 | Shuffled |8|42,283|37,230|43,940|39,405|13,480|
 
 On balanced assignments the eighth chronological pass fixed 12,743 and spoiled 5,266 decisions vs pass one, +9.48 pp [8.90,10.07] descriptive paired block bootstrap. The result is within 262 decisions of the 42,520 partial-target ridge hits. On clean skew the chronological eighth pass recovered more rare actions than the chosen-action ridge (13,346 vs 8,013), but considerably fewer total (43,313 vs 55,022). Repetition helps without revealing new outcomes. It does not solve the base-rate tradeoff or prove that keeping a full trace is necessary. These trials reuse the same 616 training observations per workspace, a batch mean, and previously scored audit data; they are not 4,928 distinct receipts. This measures replay, not model-generated dreams. It requires retaining task states during consolidation, not at inference.
+
+## Bounded rehearsal vs immediate repetition
+
+Exploratory extension using the old `eps1_zero` log. Change the prior replay's batch center to the **past-only normalization at arrival**, then freeze that vector, not the final mean, for every reuse. Hold the action, bit, loss and exact eight updates per job fixed. No outcome or action resampling. This is an offline simulation on the original log, not a live actor update.
+
+```
+for consecutive chunks of size 1,16,64,256 or 616 including the shorter last chunk:
+    keep each row's state centered on its own past, chosen action and bit only
+    run eight chronological passes within this chunk before moving to the next one
+    release chunk; never access it again for updates
+require the first pass at size 616 to reproduce the original online weights and all held choices
+seal every candidate before evaluating the closed test; compare to immediate repetition and full rehearsal
+```
+
+Chunk 1 spends all eight updates on each current record. Larger chunks have the same counts but more spacing. FP32 normalized storage is 16 KiB per retained state per workspace before metadata. This simulation already has the archive in RAM; the *update access* is bounded, not a measurement of peak process memory. The earlier batch-centered 42,258 is a different normalization condition; retain it as a reference, not as the direct baseline. Report all curves and uncertainty conditional on the same 32 mapping blocks.
