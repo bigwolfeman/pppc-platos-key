@@ -78,3 +78,17 @@ Chunk 1 spends all eight updates on each current record. Larger chunks have the 
 | 616 |9.625 MiB|42124|37007|43128|38525|13595|
 
 In clean balanced jobs, complete vs immediate replay helped 15,496, hurt 6,244, +11.73 pp [10.95,12.46] descriptive block interval. Immediate repetition was **worse** than one update. Complete replay still fell below the dominant-choice baseline on skewed tasks. This comparison varies spacing, chunk boundaries and interleaving of different inputs together. At size 256 the last chunk has only 104 jobs. No claim of an exact optimal memory size or that keeping 616 states is required. The learner used the previous policy's selected actions, not the actions it would have taken itself. **Next discriminator:** recompute the feedback stream online with a bounded replay policy, not just more fits of the same closed log.
+
+## Own-policy rehearsal · closed simulation
+
+Use the same past-only normalizer, schedules, fixed learning rule and common random draws as the one-pass run, but take exactly one **own** action per incoming item. The previously seen corpus is reused; no independent verification claimed.
+
+```
+for chunk lengths 1, 64, 256, 616:
+    for each new arrival: choose epsilon-greedy before seeing the one simulated bit, then immediately update once
+    after each complete or terminal partial chunk: replay its fixed features, chosen actions and bits seven more times in original order, then release
+verify first 616-action pass exactly matches old ledger and weights, last full-buffer predictions match closed replay
+seal and report true practice and independent-of-fitting held-out accuracy vs once, and rare hits
+```
+
+No replay changes the logged label or requests additional information. Full-buffer practice must by construction match the original; smaller buffers can change the subsequent trajectory. No changes to `chunks.py` numerical controls. One actor per replica and condition. No credited win for an imagined alternative.
