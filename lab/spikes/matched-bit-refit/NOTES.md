@@ -65,3 +65,16 @@ seal every candidate before evaluating the closed test; compare to immediate rep
 ```
 
 Chunk 1 spends all eight updates on each current record. Larger chunks have the same counts but more spacing. FP32 normalized storage is 16 KiB per retained state per workspace before metadata. This simulation already has the archive in RAM; the *update access* is bounded, not a measurement of peak process memory. The earlier batch-centered 42,258 is a different normalization condition; retain it as a reference, not as the direct baseline. Report all curves and uncertainty conditional on the same 32 mapping blocks.
+
+[Block outcomes](chunks.json) with the [pre-grade seal](chunks.sha); same axes as rehearsal except gains/losses are relative to size 1. Run `chunks.py ROOT OUT`. Original one-pass weights and actions matched for all 32 blocks. Every eight-update arm used 4,928 updates but only 616 logged outcomes per workspace.
+
+| Stored rows | FP32 state payload | Balanced | Balanced noisy | Skewed | Skewed noisy | Skewed rare hits |
+|---|---:|---:|---:|---:|---:|---:|
+| Once (control) | 16 KiB |34740|31570|38576|35982|10066|
+| 1 |16 KiB|32872|29477|35375|32200|10011|
+| 16 |256 KiB|33560|30211|36307|32552|10422|
+| 64 |1 MiB|35319|31431|37594|33537|10914|
+| 256 |4 MiB|37720|33562|39854|35508|11868|
+| 616 |9.625 MiB|42124|37007|43128|38525|13595|
+
+In clean balanced jobs, complete vs immediate replay helped 15,496, hurt 6,244, +11.73 pp [10.95,12.46] descriptive block interval. Immediate repetition was **worse** than one update. Complete replay still fell below the dominant-choice baseline on skewed tasks. This comparison varies spacing, chunk boundaries and interleaving of different inputs together. At size 256 the last chunk has only 104 jobs. No claim of an exact optimal memory size or that keeping 616 states is required. The learner used the previous policy's selected actions, not the actions it would have taken itself. **Next discriminator:** recompute the feedback stream online with a bounded replay policy, not just more fits of the same closed log.

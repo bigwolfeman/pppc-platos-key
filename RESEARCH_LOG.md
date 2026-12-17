@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Immediate repetition was worse than a single update
+
+[Matched 4,928-update control](lab/spikes/matched-bit-refit/NOTES.md#bounded-rehearsal-vs-immediate-repetition) held causal feature normalization, action logs and step sizes constant. Balanced held-out hits: 34,740 once, 32,872 eight times immediately, 35,319 in chunks of 64, 37,720 at 256 and 42,124 at 616. This rules out *simply increasing the update count* as a sufficient explanation on that log. Full FP32 state storage here means about 9.6 MiB for the workspace; the raw data require consent if extended beyond this public experiment. Next: test whether changing the learner's own future exploration preserves the benefit. No claim of a live always-on agent.
+
 ## 2026-12-17 · Rehearsal alone recovered most of the balanced gain
 
 [Repeat the same gradient](lab/spikes/matched-bit-refit/NOTES.md#repeating-the-exact-same-update), same logged actions and outcomes, hold the final training mean fixed: 34,781 → 38,107 → 40,595 → 42,258 optimal out of 78,848 after 1/2/4/8 passes. Shuffled replay reached 42,283. Changing to ridge was not required to recover most of the gain on balanced assignments, but the same conclusion fails under skew. No new labels, yet additional compute and temporarily stored activation rows. This is retrospective evidence for **offline replay**, not evidence of autonomous introspection, imagined counterfactual correctness, or an independent confirmation. Next test a fixed-budget replay buffer and compare with an equal number of updates concentrated on current examples. A fresh confirmation should fix the replay schedule before any scores are opened.
