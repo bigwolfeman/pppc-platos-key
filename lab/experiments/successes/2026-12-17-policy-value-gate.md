@@ -1,6 +1,6 @@
 # Experiment: Predict correction value
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-17 UTC
 Owner: PPPC · conditional promotion
@@ -31,3 +31,15 @@ seal before opening any costs of the independent mixed test grid
 ```
 
 [Protocol](../../meta_gate/PROTOCOL.md). This uses an additional supervised batch compared with the domain-only control. The same physical evaluations serve the separate scope question.
+
+## Results
+
+[Details](../results/2026-12-17-policy-value-gate/summary.md). Value head: 3,223/4,608 optimal vs domain-only 3,243, yet less mean excess work. Saved 0.45 pp [0.19,0.70] vs validation-only. The unchecked alternative was numerically cheaper (7.46% vs 7.61%), a difference with no clear sign. No evidence of net payback.
+
+## Verdict
+
+supported — 0.242 pp [0.068,0.414] less mean excess work over domain-only activation; 22 of 32 streams better, 47 decisions improved and 67 worse. The improvement is small, involves extra reserved practice outcomes and does not imply a gain on correctness.
+
+## Updated hypothesis
+
+Loss severity matters, but this gain does not justify paying to collect additional returns here. Evaluate directly on operational costs and new task families. Do not use accuracy as a proxy for intervention value, or assume a support rule is always helpful.
