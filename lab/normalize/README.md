@@ -1,6 +1,6 @@
 # normalize
 
-**Historical run invalidated:** [gate 5 withdrawal](../spikes/normalize-invalid/NOTES.md). Original verdicts do not count. Use the records only for diagnostics. Filtered trial data are not an independent experiment.
+**Historical run invalidated:** [gate 5 withdrawal](../spikes/normalize-invalid/NOTES.md). Original verdicts do not count. Use the records only for diagnostics. Filtered trial data are not an independent experiment. For the new isolated design use [normalize_check](../normalize_check/PROTOCOL.md).
 
 Synthetic record-normalization study (dates and weeks, amounts, counts versus complements). Protocol and amendments: [PROTOCOL.md](PROTOCOL.md). Decision record: `.agents/notes/implemented/feature/2026-12-17-normalize-record-study.md`.
 

@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · New independent receipt test passed; the scope is narrow
+
+[Fresh study](lab/experiments/successes/2026-12-17-normalize-check-all-fail-residual.md), prior failure remains withdrawn. New seed, public views only, exact submission counter, randomized provider with no hidden labels. At 512 receipts in the novel regime: 10,407/12,288 correct with the residual vs 9,496 gate-only; +7.41 pp [6.52,8.33] over 32 independent streams. 1,040/1,636 jobs were rescued outside the old expert set, but another 129 successes were lost inside it. A random-receipt twin got 7,100 overall **and 820 of the 1,636 outside**. A typed table got 11,031 overall. The residual improves over an artificially limited gate but not over every simpler learner. This is compatible with learning *whether to exit* an inherited set; it does not establish learning to choose among several distinct novel outputs. Counts and both primary intervals independently replay in `tests/unit/test_normalize_check_records.py`. Proceed to the multi-option language challenge.
+
 ## 2026-12-17 · Design decision after the failed null
 
 Next candidate [local deadline conventions](lab/experiments/planned/2026-12-17-local-deadline-conventions.md): assign arbitrary local policies to meaningful kinds of work. Keep the same observable work and all candidate dates while changing the local preference between workspaces. Do not give the actual classifier an intent field. Four valid choices, two outside the old menu. Require zero-data policies to be uninformative by balancing the data-generating mechanism rather than by comparing to a weak default. The main new distinction is between learning what a request means and learning what this user wants done with it. Only the latter varies by workspace in this test. Controlled simulation, not permission to observe actual user activity.

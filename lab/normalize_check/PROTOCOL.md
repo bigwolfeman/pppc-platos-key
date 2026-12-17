@@ -1,6 +1,6 @@
 # normalize_check protocol (locked before any code or measurement of this kit)
 
-Independent CPU confirmation of one question: [all-fail residual at equal receipts](../experiments/planned/2026-12-17-normalize-check-all-fail-residual.md). It **supersedes** the invalid [original trial](../spikes/normalize-invalid/NOTES.md); nothing from that trial's data is reused. NumPy only, one thread, no network, W&B waived, Hydra required.
+Independent CPU confirmation of one question: [all-fail residual at equal receipts](../experiments/successes/2026-12-17-normalize-check-all-fail-residual.md). It **supersedes** the invalid [original trial](../spikes/normalize-invalid/NOTES.md); nothing from that trial's data is reused. NumPy only, one thread, no network, W&B waived, Hydra required.
 
 ## What is reused unchanged (imported, hash-recorded)
 
