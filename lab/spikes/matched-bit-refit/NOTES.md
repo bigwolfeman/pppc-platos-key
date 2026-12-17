@@ -92,3 +92,15 @@ seal and report true practice and independent-of-fitting held-out accuracy vs on
 ```
 
 No replay changes the logged label or requests additional information. Full-buffer practice must by construction match the original; smaller buffers can change the subsequent trajectory. No changes to `chunks.py` numerical controls. One actor per replica and condition. No credited win for an imagined alternative.
+
+[Own-policy counts](acting.json) and [seal](acting.sha). `acting.py ROOT OUT` needs the earlier `$OUT/../chunks/choices.npz` for the full-buffer endpoint gate. Same array axes as `chunks.json`, but wins and losses are vs one pass, with true cumulative practice hits added as a fifth field. Practice actors see only the chosen response; the simulator alone knows all outcomes. First-pass actions, receipts and weights matched the original; complete-buffer forecasts matched earlier 616-row rehearsal, as required. Saved activation inputs, not a live deployment. Same reused task set and repeated rotations.
+
+| Chunk | Practice correct (balanced) | Held correct (balanced) | Practice correct (skewed) | Held correct (skewed) | Rare hits (skewed) | Noisy balanced held | Noisy skewed held |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| No replay |27,204|34,740|32,342|38,576|10,066|31,570|35,982|
+| 1 |26,633|33,461|29,911|35,925|11,182|29,830|32,026|
+| 64 |28,450|35,621|32,335|37,977|11,812|32,199|33,815|
+| 256 |29,237|37,922|33,666|40,301|12,477|33,756|35,594|
+| 616 |27,204|42,124|32,342|43,128|13,595|37,007|38,525|
+
+At 256, the learner changed its future practice choices and realized 2,033 extra balanced practice successes. It fixed 11,787 held-out decisions while breaking 8,605 vs no replay. It lost 388 net held decisions under skew with noise. At 616 none of the extra updates preceded a practice choice, hence no practice gain by construction. **Chunk length changes both spacing and when the policy can benefit.** These are distinct costs of deferring or accelerating consolidation. The strongest terminal averages are not evidence that waiting until the end is the right live policy.

@@ -1,5 +1,7 @@
 # PPPC home research handoff · 2026-12-17
 
+**Most recent research direction:** [one-bit, bounded rehearsal](lab/spikes/matched-bit-refit/NOTES.md) improved decisions in a closed simulation with its own choices. The next question is whether the 256-row schedule survives a new prospective task. [Research log](RESEARCH_LOG.md) contains the numbers, negative controls and hypotheses. No inference on personal data or deployment.
+
 **Moving platforms?** [Start with the tested CPU-only migration checkpoint](docs/reference/transfer-checkpoint.md).
 
 **Start here on `pppc/home-decision-replay`, not `main`.** [Current findings, open questions and restart instructions](docs/reference/continual-learning-handoff.md). [Dated research log](RESEARCH_LOG.md). Later dated updates in the log take priority over the archived instructions below.

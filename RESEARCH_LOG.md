@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Let the updated policy choose the next action
+
+[Own-policy simulator](lab/spikes/matched-bit-refit/NOTES.md#own-policy-rehearsal--closed-simulation). With a maximum 256-row buffer and one received bit per arrival, the changing policy got 29,237/78,848 practice decisions right vs 27,204 once, and 37,922 held out vs 34,740. Immediate repetition hurt. Full-buffer consolidation reached 42,124 but could not affect the practice stream. On skewed noisy jobs, 256 lost 388 held actions. This is a closed-data diagnostic; the next meaningful test is **prospective**, not another selection from these runs. Lock 256 vs once and immediate with balanced and skewed/noisy controls on another task, measure total work during learning and after separately, and charge verifier calls, compute and temporary memory. See the [restart checkpoint](docs/reference/transfer-checkpoint.md).
+
 ## 2026-12-17 · Immediate repetition was worse than a single update
 
 [Matched 4,928-update control](lab/spikes/matched-bit-refit/NOTES.md#bounded-rehearsal-vs-immediate-repetition) held causal feature normalization, action logs and step sizes constant. Balanced held-out hits: 34,740 once, 32,872 eight times immediately, 35,319 in chunks of 64, 37,720 at 256 and 42,124 at 616. This rules out *simply increasing the update count* as a sufficient explanation on that log. Full FP32 state storage here means about 9.6 MiB for the workspace; the raw data require consent if extended beyond this public experiment. Next: test whether changing the learner's own future exploration preserves the benefit. No claim of a live always-on agent.
