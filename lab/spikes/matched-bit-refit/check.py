@@ -39,7 +39,7 @@ def run(p, out):
         verify(f, seal["files"][f.name])
         items = read(v / (k + ".json"))
         assert digest(items) == lock["hashes"][k]
-        return torch.load(f, weights_only=True, map_location="cpu").float().numpy(), items
+        return torch.load(f, weights_only=True, map_location="cpu").double().numpy(), items
 
     x, train = bank("practice")
     z, _ = bank("audit")
