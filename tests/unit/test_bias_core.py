@@ -133,7 +133,9 @@ def test_fixed_and_supervised_costs(run):
     _, l2 = train(x, tr, u, PRE)
     sup = l2["actions"][j]
     assert np.array_equal(sup[4], sup[0]) and np.array_equal(sup[12], sup[0])
-    assert not np.array_equal(l2["actions"][IDX["eps1"]][4], l2["actions"][IDX["eps1"]][0])  # control: flips do matter elsewhere
+    assert not np.array_equal(
+        l2["actions"][IDX["eps1"]][4], l2["actions"][IDX["eps1"]][0]
+    )  # control: flips do matter elsewhere
 
 
 def test_bias_intervention_is_only_a_zeroed_intercept(run):
@@ -211,7 +213,9 @@ def test_reference_math_matches_online_date_bank():
             acts[i, :, t] = a
             if rule == "sup":
                 continue
-            bits[i, :, t] = bits[IDX[core.SHADOW_SOURCE[n]], :, t] if actor == "log" else (truth[:, t] == a) ^ flip[:, t]
+            bits[i, :, t] = (
+                bits[IDX[core.SHADOW_SOURCE[n]], :, t] if actor == "log" else (truth[:, t] == a) ^ flip[:, t]
+            )
         for n, bank in banks.items():
             i = IDX[n]
             if core.SPEC[n][0] == "sup":
@@ -246,6 +250,7 @@ def test_fabricated_convergence_gate():
         assert acc(snaps[616], n) > acc(snaps[64], n) - 1e-9, n
     assert acc(snaps[616], "sample316") > 0.6
     assert (predict(snaps[616], xe)[IDX["context"]] == te).mean() < 0.4 and acc(snaps[616], "fixed") < 0.4
+
     # loss of the eps1 learner on fresh rows falls between 64 and 616 arrivals
     def loss(s, n):
         xh = (xe - s["mu_sum"] / int(s["n"])).astype(np.float64)
@@ -255,6 +260,7 @@ def test_fabricated_convergence_gate():
         lp = z - z.max(-1, keepdims=True)
         lp -= np.log(np.exp(lp).sum(-1, keepdims=True))
         return -np.take_along_axis(lp, te.T[..., None], -1).mean()
+
     assert loss(snaps[616], "eps1") < loss(snaps[64], "eps1") < np.log(4)
     # on-policy practice acceptance improves from the first to the last third (clean replicas, first 30 vs last 200)
     ok = led["bits"][IDX["eps1"], :4]
