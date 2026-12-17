@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Withdrawing the first normalization study
+
+[Full audit and evidence](lab/spikes/normalize-invalid/NOTES.md). Do not count the first three normalization findings. Gate 5 failed. Public-only reproduction of a random-receipt control explained the flaw in the expected baseline: 3,977 records had a valid proposed output outside the inherited menu, **all 3,977 had exactly one**. No training was needed to pick it. Simply choose that output when available, otherwise E0: 7,617/12,288 vs 6,907 for E0. This is a retrospective construction, not a fresh win. A separate independent trial will check strict receipt accounting, sealed public views and matched random controls. Its result can inform whether a detector should leave the menu, but this generator cannot establish learning to choose between genuinely different new outputs. That requires a different challenge with multiple valid non-expert options.
+
 ## 2026-12-17 · Rebuild a learned gate on another machine
 
 Run `python -m lab.portable_learn.demo` in a fresh clone with NumPy. [Extraction and replay directions](lab/portable_learn/README.md). This goes beyond replaying predictions: the one-stream demonstration executes SQLite, reconstructs the weight update from observed outcomes, restarts with only an inference file and frozen public test features, then checks against the measured margins. Stream zero was fixed before export, not selected for a good result. Local SQLite 3.45.1 and archived receipts reproduced 20 → 26 optimal out of 32 with six real regressions. Test this first if migrating without model access. Do not treat it as fresh evidence or represent it as a deployed agent.
