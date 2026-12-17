@@ -54,7 +54,9 @@ def sample_scenarios(seed_base: int, stream: int, regime: str, label: str, n_pra
     pub, key = [], {}
     for role, pool, n in (("practice", st["practice"], n_practice), ("audit", st["test"], n_audit)):
         got = 0
-        for k, r in enumerate(pool):
+        order = np.random.default_rng([int(seed_base), int(stream), 7]).permutation(len(pool))
+        for k in order.tolist():
+            r = pool[k]
             s = _scenario(seed_base, label, role, k, r)
             if s:
                 pub.append(s[0])
