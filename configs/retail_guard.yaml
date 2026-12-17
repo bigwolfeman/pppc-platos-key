@@ -1,0 +1,18 @@
+mode: check
+scenario: retail_l2
+root: ignored/retail-guard/run
+seeds: [0, 1, 2, 3, 4]
+kappa_optimistic: 0.8
+kappa_conservative: -0.8
+prefix: 48
+rehearse: true
+block: 12
+workers: 1
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/retail_guard/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
