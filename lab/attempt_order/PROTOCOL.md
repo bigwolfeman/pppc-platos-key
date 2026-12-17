@@ -1,6 +1,6 @@
 # Reusing accepted choices while buying feedback
 
-2026-12-17 UTC before any new main bank outcomes. [Question](../experiments/planned/2026-12-17-learned-attempt-order.md). Same [public adaptation, hash pins, calendar, attribution, costs and splits](../bank_dates/PROTOCOL.md); not an independent validation set. This protocol simulates **permitted repeated trials** in training, not sending several replies to a person. The number of verifications is the cost, not GPU seconds or a claim about financial value. Teacher matrix exists for other arms; only an isolated oracle can inspect it in the acquisition step. Reconstruct masks and require outcomes agree with the charged choices. Fit in a separate process that reads no unmasked training answers.
+2026-12-17 UTC before any new main bank outcomes. [Question](../experiments/successes/2026-12-17-learned-attempt-order.md). Same [public adaptation, hash pins, calendar, attribution, costs and splits](../bank_dates/PROTOCOL.md); not an independent validation set. This protocol simulates **permitted repeated trials** in training, not sending several replies to a person. The number of verifications is the cost, not GPU seconds or a claim about financial value. Teacher matrix exists for other arms; only an isolated oracle can inspect it in the acquisition step. Reconstruct masks and require outcomes agree with the charged choices. Fit in a separate process that reads no unmasked training answers.
 
 ```
 center and unit-normalize the mean of the two frozen pre-head states at each workspace's full unlabeled practice pool
