@@ -1,6 +1,6 @@
 # Experiment: Verify actionable disagreements
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-17 UTC
 Owner: Home learning · verification selection
@@ -32,3 +32,15 @@ score presealed choices on independent public SQL tasks; test all-case regret at
 ```
 
 [Scope, gate, costs and controls](../../return_gate/PROTOCOL.md). Shares outcomes with the registered return-trained switch. The extra computations for rollout, training and verification are not free.
+
+## Results
+
+[Work ledger and curves](../results/2026-12-17-disagreement-budget/summary.md). Actionable-first produced 255 strict disagreements in 256 comparisons, uniform 145. At eight comparisons 823/1,024 optimal vs 771 uniform, 177/314 vs 135 reversals. The advantage vs lowest-margin selection was also uncertain, 1.99 pp [−0.45,4.78].
+
+## Verdict
+
+can't tell — targeting disagreement saved 1.537 pp mean excess [−0.053,+3.152] vs uniform. 82 better and 30 worse out of 1,024, 17 streams up and five down. The interval includes zero despite the large improvement in usable feedback.
+
+## Updated hypothesis
+
+Use verified disagreements as an eligibility filter, not as a proven optimal selection strategy. Outcome quality, coverage and physical cost matter more than label count. Test repeated fresh schedules against a random baseline and report verifier cost.

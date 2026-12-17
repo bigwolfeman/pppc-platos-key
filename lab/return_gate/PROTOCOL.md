@@ -1,6 +1,6 @@
 # Learning an address from actual consequences
 
-2026-12-17 UTC. Two registered questions: [return learning](../experiments/successes/2026-12-17-return-trained-switch.md), [allocation](../experiments/planned/2026-12-17-disagreement-budget.md). Independent of the retrospective gate pilot, which used the already measured previous cohort. No practice or test grades here until after predictions and implementation committed. No model optimization or private data.
+2026-12-17 UTC. Two registered questions: [return learning](../experiments/successes/2026-12-17-return-trained-switch.md), [allocation](../experiments/refuted/2026-12-17-disagreement-budget.md). Independent of the retrospective gate pilot, which used the already measured previous cohort. No practice or test grades here until after predictions and implementation committed. No model optimization or private data.
 
 ```
 for each of 32 streams take the frozen original three-vector branch (one gate + two value rows)
