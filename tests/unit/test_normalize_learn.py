@@ -40,10 +40,12 @@ def test_logs_respect_budget_and_probe_rule(stream):
     assert all(ok == p[i].accepted(o) for i, o, ok in gate)  # receipts are the downstream verdict
 
 
-def test_shuffle_flags_keeps_counts(stream):
-    ev = L.log_full(stream["practice"], 100)
-    sh = L.shuffle_flags(ev, np.random.default_rng(0))
-    assert sum(e[2] for e in ev) == sum(e[2] for e in sh) and [e[:2] for e in ev] == [e[:2] for e in sh]
+def test_null_log_receipts_ignore_the_output(stream):
+    p = stream["practice"]
+    rng = np.random.default_rng(0)
+    ev = L.log_dec(p, 300, rng, acc=lambda r, o: bool(rng.random() < L.NULL_P))
+    assert len(ev) == 300 and 0.15 < np.mean([e[2] for e in ev]) < 0.45
+    assert sum(e[2] == p[e[0]].accepted(e[1]) for e in ev) < 0.9 * len(ev)
 
 
 def test_learners_return_one_output_per_record_and_stay_valid(stream):

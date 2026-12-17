@@ -10,7 +10,7 @@ from . import stats as S
 
 ARMS = ["rule_oracle", "menu_oracle", "frozen_e0", "best_constant", "gate_only", "decomposed", "decomposed_no_residual",
         "value_all", "direct_full", "direct_bandit", "typed_table", "kind_table", "source_id_table", "lexical_full",
-        "shuffled_decomposed", "shuffled_value_all"]
+        "null_decomposed", "null_value_all"]
 
 
 def build(rows, budgets):
@@ -45,10 +45,10 @@ def comparisons(t, rows, budgets):
         "E3 rate decomposed - value_all, novel, B=512": ("novel", "decomposed", hi, "value_all", hi, "rate"),
         "E3 false change decomposed - value_all, inherited, B=512": ("inherited", "decomposed", hi, "value_all", hi, "false_change"),
         "E3 rate decomposed - value_all, inherited, B=512": ("inherited", "decomposed", hi, "value_all", hi, "rate"),
-        "gate shuffled_decomposed - frozen_e0, novel, B=512": ("novel", "shuffled_decomposed", hi, "frozen_e0", 0, "rate"),
-        "gate shuffled_value_all - frozen_e0, novel, B=512": ("novel", "shuffled_value_all", hi, "frozen_e0", 0, "rate"),
-        "gate shuffled_decomposed - frozen_e0, inherited, B=512": ("inherited", "shuffled_decomposed", hi, "frozen_e0", 0, "rate"),
-        "gate shuffled_value_all - frozen_e0, inherited, B=512": ("inherited", "shuffled_value_all", hi, "frozen_e0", 0, "rate"),
+        "gate null_decomposed - frozen_e0, novel, B=512": ("novel", "null_decomposed", hi, "frozen_e0", 0, "rate"),
+        "gate null_value_all - frozen_e0, novel, B=512": ("novel", "null_value_all", hi, "frozen_e0", 0, "rate"),
+        "gate null_decomposed - frozen_e0, inherited, B=512": ("inherited", "null_decomposed", hi, "frozen_e0", 0, "rate"),
+        "gate null_value_all - frozen_e0, inherited, B=512": ("inherited", "null_value_all", hi, "frozen_e0", 0, "rate"),
         "explore decomposed - residual off, novel, B=512": ("novel", "decomposed", hi, "decomposed_no_residual", hi, "rate"),
         "explore decomposed - typed_table, novel, B=512": ("novel", "decomposed", hi, "typed_table", hi, "rate"),
         "explore gate_only - typed_table, inherited, B=512": ("inherited", "gate_only", hi, "typed_table", hi, "rate"),

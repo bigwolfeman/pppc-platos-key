@@ -41,6 +41,10 @@ paired difference per stream, bootstrap over 32 streams; k/n streams negative (f
 
 Protocol and controls: [lab/normalize/PROTOCOL.md](../../normalize/PROTOCOL.md). Reported next to these: `gate only`, `direct full`, `typed table`, `direct bandit`, flips, hint-shuffle drop.
 
+### Amendment 2026-12-17 (after smoke, before trial)
+
+The permuted-flag control leaked through log structure in the smoke run (see protocol amendment 5). The leak check in the second other prediction and gate 5 uses the random-receipt null arms (`null decomposed`, `null value all`) instead; the claim (neither is above `frozen E0`) is unchanged. No main prediction changed.
+
 ## Related
 
 [Protocol](../../normalize/PROTOCOL.md) · sibling experiments `2026-12-17-normalize-address-learning`, `2026-12-17-normalize-residual-beyond-menu`.

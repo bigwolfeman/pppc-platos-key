@@ -88,7 +88,8 @@ def run_stream(stream: dict, budgets, seed_base: int, sidx: int, regime: str) ->
     rng = np.random.default_rng([int(seed_base), int(sidx), 1])
     gl, dl = L.log_gate(practice, bmax), L.log_dec(practice, bmax, rng)
     fl, bl = L.log_full(practice, bmax), L.log_bandit(practice, bmax, rng)
-    srng = np.random.default_rng([int(seed_base), int(sidx), 2])
+    nrng = np.random.default_rng([int(seed_base), int(sidx), 2])  # random-receipt null control: receipts ignore the output
+    nl = L.log_dec(practice, bmax, nrng, acc=lambda r, o: bool(nrng.random() < L.NULL_P))
     flat, shuf = pair_flat(pairs), permute_hints(test, codes)
     rows, diag = [], []
 
@@ -129,9 +130,8 @@ def run_stream(stream: dict, budgets, seed_base: int, sidx: int, regime: str) ->
             "lexical_full": (L.ValueModel(practice, f, tok=L.lexical_tokens, min_df=2, max_features=L.LEX_MAX), f),
         }
         if B == 512:
-            sd = L.shuffle_flags(d_, srng)
-            arms["shuffled_decomposed"] = (L.Decomposed(practice, sd), sd)
-            arms["shuffled_value_all"] = (L.ValueModel(practice, sd), sd)
+            arms["null_decomposed"] = (L.Decomposed(practice, nl[:B]), nl[:B])
+            arms["null_value_all"] = (L.ValueModel(practice, nl[:B]), nl[:B])
         for name, (arm, ev) in arms.items():
             score(name, arm, B, len(ev), len({e[0] for e in ev}))
         ex = L.executed(d_)

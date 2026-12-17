@@ -101,20 +101,25 @@ def log_gate(recs, bmax):
     return ev[:bmax]
 
 
-def log_dec(recs, bmax, rng):
+NULL_P = 0.3  # accept rate of the random-receipt null control
+
+
+def log_dec(recs, bmax, rng, acc=None):
+    """acc(rec, output) -> accepted; default is the real downstream receipt. The null control passes a random one."""
+    acc = acc or (lambda r, o: r.accepted(o))
     ev = []
     for i, r in enumerate(recs):
         ex = uniq(r.expert_outs)
         ok = False
         for o in ex:
-            a = r.accepted(o)
+            a = acc(r, o)
             ev.append((i, o, a))
             ok = ok or a
         if not ok:
             cands = [o for o in uniq(r.outs) if o not in ex]
             rng.shuffle(cands)
             for o in cands[:PROBE_CAP]:
-                a = r.accepted(o)
+                a = acc(r, o)
                 ev.append((i, o, a))
                 if a:
                     break
@@ -158,12 +163,6 @@ def executed(events) -> dict:
 def labels(r: Rec, ex_i: dict) -> dict:
     """action -> 0/1 for actions whose output was submitted (invalid outputs are free failures, left out)."""
     return {a: int(ex_i[o]) for a, o in enumerate(r.outs) if o is not None and o in ex_i}
-
-
-def shuffle_flags(events, rng):
-    flags = [e[2] for e in events]
-    rng.shuffle(flags)
-    return [(i, o, f) for (i, o, _), f in zip(events, flags)]
 
 
 def by_kind(recs, idx):

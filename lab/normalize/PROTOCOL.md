@@ -62,7 +62,7 @@ Every learner is per kind. Typed features: bias, hint, parsed attributes (date: 
 | `kind table` | full log | key = kind only. Domain-shortcut control. |
 | `lexical full` | full log | value learner on bag of words and character 3-grams of the raw text (source id masked), no typed features. |
 | `source-id table` | full log | key = source id; test ids are fresh, so it must equal E0. Shortcut control. |
-| `shuffled decomposed`, `shuffled value all` | decomposed log with accept flags permuted across events | leakage control at B=512. |
+| `null decomposed`, `null value all` | decomposed log built from random receipts (accept w.p. 0.3, independent of the output) | leakage control at B=512 (see amendment 5). |
 
 ## Metrics
 
@@ -76,7 +76,7 @@ Inference: paired differences per stream, 10,000-resample bootstrap over streams
 2. Experts and learners consume only parsed text: expert outputs are unchanged when the hidden convention of the source is replaced.
 3. Split: no shared source ids, no identical record text, no shared template between practice and test.
 4. Each arm's receipts at budget B is at most B and equals the log prefix length.
-5. Shuffled-receipt arms are not above `frozen E0` (paired interval upper bound not above zero is not required; the lower bound must not be above zero).
+5. Null arms (random receipts) are not above `frozen E0`: the paired lower bound must not be above zero (see amendment 5).
 6. Run provenance written: git commit, tracked-file hashes, resolved Hydra config, library versions; trial refuses a dirty tree.
 
 ## Seeds and stages
@@ -93,3 +93,4 @@ Hint-to-convention is a lookup the learner must discover, so a typed table can b
 2. Week truth dates span 2021-2028 (not 2024-2026): ISO, US and Saturday weeks only differ in years whose Jan 1 is Fri, Sat or Sun, and on Sundays. Found by inspecting generated records, no arm was run.
 3. Bandit log makes up to four sweeps over the pool so it can reach B=1024 (one sweep has only 672 records). Each later sweep submits an output not yet submitted for that record.
 4. Development tests ran the arm code once for structural assertions (receipt count, file output, oracle accepted). Their accuracies were not read.
+5. Null control redefined after the smoke run (2 streams per regime, seed 20261218). The first control permuted accept flags across an already built log. In smoke it stayed above `frozen E0` because the log structure still carries information (probes are triggered only by real all-fail records, and the set of submitted actions follows). That is a flaw of the control, not evidence of leakage. Replacement: `null decomposed` and `null value all` are built from a log whose receipts are random (accept w.p. 0.3, independent of the output), so structure and flags are both uninformative. This changes only the control and gate 5; no main arm, budget, metric or prediction changes. Smoke accuracies of the main arms were seen; no main-arm setting was changed in response.
