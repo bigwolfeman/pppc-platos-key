@@ -1,0 +1,13 @@
+# Retrospective CPU spike, see lab/spikes/outcome-only-address/NOTES.md. No model, no network, W&B waived.
+archive: ???   # directory holding gpujob/farm_voice/capture/{audit.pt,manifest.json}; read-only
+out: lab/spikes/outcome-only-address
+seed: 0
+draws: 20      # random practice subsets per fold when k is below the whole practice half
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/outcome_only_address/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
