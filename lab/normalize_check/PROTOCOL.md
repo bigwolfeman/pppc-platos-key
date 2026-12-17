@@ -91,3 +91,9 @@ Hint-to-convention is a lookup, so a typed table can be strong; the 0.1 deviatio
 ## Departures from the original protocol (declared)
 
 Log builders and budget accounting (strict, mid-record stop); per-record keyed random streams; gate 5 replaced; `lexical full`, hint-shuffle and flip-pair diagnostics dropped (not needed for the question); added `random expert`, `random valid`, nulls at every B, off-menu counts. Seeds new. Learners, hyperparameters, world and statistics method unchanged.
+
+## Clarifications made while writing tested code (before any smoke or trial measurement)
+
+- When every expert output is invalid for a record (possible: no expert reading parses), `random expert` and all expert-choosing arms fall back to the E0 output, which is a known failure and uncharged.
+- A single learned arm call `decide` on the public view only; the end-to-end report supports one-regime dev runs (registered contrasts need both regimes and B=512).
+- Unit tests assert structure and invariants only (budget, poison, independence, verdict rule on synthetic numbers), never arm accuracy.
