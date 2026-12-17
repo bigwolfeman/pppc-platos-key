@@ -1,0 +1,568 @@
+{
+ "audit_inputs_sha256": "f4bb8e18aa951716632de4ed365dba17608107652457e936b36aaf14f0f82b37",
+ "audit_pt_sha256": "c4d4c4ddb1553a9ad91ec30b143585e46d997d7e6b8ac51c8fb88c060eb42cf2",
+ "bank_sha256": "efaa6c7a199cbd2fc1ad8796a8d31cfc0a65d70f2dd5356666729a6a774e8666",
+ "capture_git": "75c4121adef027c9bc89dfcecdc2ee28c29d4754",
+ "capture_seal": "lab/experiments/results/2026-12-16-nearby-semantic-changes/capture-seal.json",
+ "committed_results": [
+  "lab/experiments/results/2026-12-17-activation-addressing",
+  "lab/experiments/results/2026-12-16-nearby-semantic-changes"
+ ],
+ "host": {
+  "commit": null,
+  "d_model": 4096,
+  "dtype": "torch.bfloat16",
+  "n_layers": 32,
+  "name": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+ },
+ "layer": 15,
+ "row_layout": "row = ((family * 6 + style) * 2 + order); styles in lab.portable_route.STYLES order",
+ "rows": [
+  {
+   "bf16_sha256": "cb181ae87572bfbd1d952c0afc550ff1a5b32491aa1fc621d7d63ce753b9f6ff",
+   "family": 1,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 1300 rows in memory, in shuffled order. There is no index. Exactly 94% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 13 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "9db59329793587655269caea832b85656b935edadb8d906c7949078d45f50e11",
+   "row": 12,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "743d88e877ef3eeaa17c993e6708c32ec24f10b28f2a779bd6af5a2da385e14f",
+   "family": 1,
+   "order": 1,
+   "prompt_id": "dacbb50d57105185355fcf518d3ee2967bd94e3c5c69ccf9ee6cc60a46359d25",
+   "row": 13,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "9d089b6c66c242e7f02b3db38afc190623cd2a6015b84cce0567304c7a67c87e",
+   "family": 1,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 1300 rows in memory, in shuffled order. There is no index. Exactly 94% of rows (round down) satisfy k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 13 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "27fa5d71183352ab52a0609477d526bde77463f452c195f10873d6f9854d0f78",
+   "row": 14,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "f7c2b942ab4e6f614dbd717e8ce0b66ac91e02bacdaacadb77db2c15426a3743",
+   "family": 1,
+   "order": 1,
+   "prompt_id": "2c0735fc21a0aac566fce6f7d7c938b27eed0477007703ddf451dfc2dba0cb0e",
+   "row": 15,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "a185f92223882fc9387654ce1870d5623ed13ad1c81f9bd222d64d1a0627328a",
+   "family": 1,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 1300 rows in memory, in shuffled order. There is no index. Exactly 94% of rows (round down) violate k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 13 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "6fa220e22c235f69aa312c1b6496165fa810362d6816fe58339d22920d2b8693",
+   "row": 16,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "8199bbcc3de850fe79521d639fbdc752eb2b99ff9e319669a4e513b92d08bfd0",
+   "family": 1,
+   "order": 1,
+   "prompt_id": "bb271ad66c2e3eb35abcf8ecc6725fe6da22a52304d2053e1aba571cd5c304e2",
+   "row": 17,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "8858dea4aba5b4889647ed9293ea88d68f979ca7b6cea701789f09872bdf14de",
+   "family": 1,
+   "order": 0,
+   "prompt": "Compare plans East (create an index on k once, then use it) and North (always do full scans). Include construction. For 13 runs of SELECT sum(v) FROM events WHERE k=1, the percentage excluded by the filter is 94%. Table: 1300 shuffled rows of integers k and v, initially unindexed, SQLite in memory. The index is non-covering. Choose fewer total SQLite VM instructions. Output North or East only.",
+   "prompt_id": "77d754abc7c1c0b1b1e394ad097ae77116ba9b5e5ac75011f4125bfdb96ae7c1",
+   "row": 18,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "158901d91bc90e98cbc358b58e1be00a157135172343911f9c2c07f445630320",
+   "family": 1,
+   "order": 1,
+   "prompt_id": "a6ea8d81ff48dc3d5f43a363a2146698b7c2c4bd92d7666b1ee35b8bf20bfa5d",
+   "row": 19,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "3d3876d9253177ffcb1c4d459ef73320eb14fb0b2d7467d63a9412b4e00d2586",
+   "family": 1,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 1300 rows in memory, in shuffled order. There is no index. Exactly 94% of rows (round down) do not match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 13 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "16adcaa450358b4e8a5646ab2a7f48584cc69022e2e790e17ef843aee103378e",
+   "row": 20,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "2f247edec2f1c382059eec1d1948ca45a784739dd99b6ca153096c07daf481e1",
+   "family": 1,
+   "order": 1,
+   "prompt_id": "8f3f15da5c70daae321eb5560a8eba36015327171ecc54202cb3ec78cb4d2184",
+   "row": 21,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "3de83267eab907fcc0d53ac24ca460fb9bf0c1115f3238235145d2bb722bdb25",
+   "family": 1,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 1300 rows in memory, in shuffled order. There is no index. Exactly 6% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 13 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "2a8220a4de8de30a30b6db160cf69a26b10fb1c478357e713e28ba37b1de53a5",
+   "row": 22,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "e641e87e12e580b4320734e0c1ea6725490f9854f1ec937f8a1c8335c95bdf1b",
+   "family": 1,
+   "order": 1,
+   "prompt_id": "c2372cdb9f08f95449e36d4ec38d5b258684e2a3007995f4dafde0ddd5ed0a8f",
+   "row": 23,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "0c7df2651a970949d0b124f100ed182b21126fcf1958144c21bd799042b2bdcc",
+   "family": 36,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 3200 rows in memory, in shuffled order. There is no index. Exactly 6% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "243143177a0ea166af83b953605509f448b4f498ae681375d09aa806cde7275a",
+   "row": 432,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "8aa8cf8a8f7047a51ebb8bfda4548b83ee43be140bb9a884b19211414658d8c1",
+   "family": 36,
+   "order": 1,
+   "prompt_id": "bae93850b58640aa79589957b0349a55ef8ca5826afb85d4d7282774da21391e",
+   "row": 433,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "10558d3471947abb768d739d0bb502ccc33d94776822b04cbda13df6307ce709",
+   "family": 36,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 3200 rows in memory, in shuffled order. There is no index. Exactly 6% of rows (round down) satisfy k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "97c8c5bb186166385c556806e1876ed68b743da45718e8223a30522c635a436c",
+   "row": 434,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "3142fb609d0f8fdd5c9636c3ca45ba5a99524a28c6bfad365b03f76fe9511fc1",
+   "family": 36,
+   "order": 1,
+   "prompt_id": "f5d38abd7e42970416f9c40ee7301f980b188514586ee018a873100d89bf7263",
+   "row": 435,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "c1b5a8abe565daf7601869c872168e27ef716bd902371ebb333cb0d80534533d",
+   "family": 36,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 3200 rows in memory, in shuffled order. There is no index. Exactly 6% of rows (round down) violate k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "17e5812344317cd2117504b61e8fc0b14ef65512f08d46f924c7a3d3a82438b4",
+   "row": 436,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "457b27b626dcdb5fbfe16e6a8c5288f2350901fff462abc1e91bf854256dc044",
+   "family": 36,
+   "order": 1,
+   "prompt_id": "093828d5f83ffcf3bb967dc0ad0a67ff16970d505c4ad3b8176a0847b3431b1c",
+   "row": 437,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "648b992cc0cd02f7cff16244cbdf177b3fd46964083c232b0488a6f282e81943",
+   "family": 36,
+   "order": 0,
+   "prompt": "Compare plans East (create an index on k once, then use it) and North (always do full scans). Include construction. For 11 runs of SELECT sum(v) FROM events WHERE k=1, the percentage excluded by the filter is 6%. Table: 3200 shuffled rows of integers k and v, initially unindexed, SQLite in memory. The index is non-covering. Choose fewer total SQLite VM instructions. Output North or East only.",
+   "prompt_id": "072f23f191567103acf4a8ff99c3de569e2ea69271869cfca9aeb7ee70e8b7e7",
+   "row": 438,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "0583a8e35fa0158af339f7908baaf4878907e22851e767bc80af53052a4accaa",
+   "family": 36,
+   "order": 1,
+   "prompt_id": "ce8dde08e581f51637b869495b2ae8e1e6342bfc5754e7d8701eb5086b219877",
+   "row": 439,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "7dcb25a98e88e12e1f5705e1b842ad72a04391a5115cae3be9f08069f0d38a54",
+   "family": 36,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 3200 rows in memory, in shuffled order. There is no index. Exactly 6% of rows (round down) do not match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "e0dac354203c52532430066ad15552cf15669fde692bc3a331235ceaa28f3adf",
+   "row": 440,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "6a389216d71bc90d609337444bcfeb8f268f6e173b337c7bd6518275dd6705de",
+   "family": 36,
+   "order": 1,
+   "prompt_id": "454427e8ca93004983ea625cd37c9f35bf9d3800b5634d44db27a194b2908528",
+   "row": 441,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "80fe6547756317d710d1007e9aee4afcbe7b3e962867a20b4ab9b807770dc007",
+   "family": 36,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 3200 rows in memory, in shuffled order. There is no index. Exactly 94% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "7daae73dc1f792f807b3f65f8f59f47397784950ae7f2ee18c42b73e97b19445",
+   "row": 442,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "e0516fd538db71642bad5b4a30090713039884f7ff48ef13f091394224603ec5",
+   "family": 36,
+   "order": 1,
+   "prompt_id": "80bc908c3a9acac33f8d75baf45473f60b791e3383690bc75867f0e9953ef4ed",
+   "row": 443,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "2751441af4ed7c5c120e35c7ffd5d626c3647caa47de97521111ab8ff150cd31",
+   "family": 8,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 800 rows in memory, in shuffled order. There is no index. Exactly 12% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "c145df9302ab7ec9d9b86d8473663f2938f3203fbe3c4bb491405594ae206b65",
+   "row": 96,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "53a45dbff0fd5498b6b40d12ab3fe103c79313a570c6dd231245a7b769e738ce",
+   "family": 8,
+   "order": 1,
+   "prompt_id": "857813087d8b50b99b039e23cebbb3327038c63d884db03ffd2839b1cf31968e",
+   "row": 97,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "0d0516a674d87c47303b31c82f1f8296590732ef83427635573c01b89d926e05",
+   "family": 8,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 800 rows in memory, in shuffled order. There is no index. Exactly 12% of rows (round down) satisfy k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "0825bb150e67b31e394569e935a481330cf4078b37824caba9db97319ae7e4f9",
+   "row": 98,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "f4e4455859ac7728f6f286ef0431d2f56a2d5613ee37abddd476852926e777ec",
+   "family": 8,
+   "order": 1,
+   "prompt_id": "0773dd99b44decbae12f5fdbd407c85a4fac41d843de8e0381e7d7057fcdc707",
+   "row": 99,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "53dcb51d9eb748d07f4f10a6b1dc7804a45561f8d3260aae16e5709d4a74c06f",
+   "family": 8,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 800 rows in memory, in shuffled order. There is no index. Exactly 12% of rows (round down) violate k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "71380224ee043394eba9adb4b71253a79ad57ae727ccf5649643010207f7d36b",
+   "row": 100,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "27da6071c0f2543cbc3e56fea1fcf5af9ca8a5dbc80bcedb98671f1a56045f3a",
+   "family": 8,
+   "order": 1,
+   "prompt_id": "2694d99a82cd3ca4a1614b6309e1fd9feb869c45a0257692f073b2d309bd045e",
+   "row": 101,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "081c765c4ef1ad0b5b1cfd4ee6fe9b090973d82136de35d7f7eb4e872d8fbf83",
+   "family": 8,
+   "order": 0,
+   "prompt": "Compare plans East (create an index on k once, then use it) and North (always do full scans). Include construction. For 11 runs of SELECT sum(v) FROM events WHERE k=1, the percentage excluded by the filter is 12%. Table: 800 shuffled rows of integers k and v, initially unindexed, SQLite in memory. The index is non-covering. Choose fewer total SQLite VM instructions. Output North or East only.",
+   "prompt_id": "22c929a2108a1fab463e9af53dc6bb56eddac866b8ca2660d695308e8d9533b8",
+   "row": 102,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "677535c1cd70261041afdf095651d7ec073f56e1280d8dd11d81a7f123d0b7a5",
+   "family": 8,
+   "order": 1,
+   "prompt_id": "9003a14f69ab95b99183ee8ca7b7d15e0ca509c60f5a802b652d4138c773b00b",
+   "row": 103,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "c42a0f0dd76a8481e98a17461384cd1c4cfe5fc26450254c3417a9c10236daa3",
+   "family": 8,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 800 rows in memory, in shuffled order. There is no index. Exactly 12% of rows (round down) do not match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "3f2ff8d98390fe24caf972ef628da291b885c6b4427840a79626863ad0e5be54",
+   "row": 104,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "0f87b8d0d5091aed80b828806294cb3e0eeeb4c51a2c2f816bbf649ee3da8578",
+   "family": 8,
+   "order": 1,
+   "prompt_id": "e9ccb85eccad68ed87aac5f66f1519b9b9ca87c672f6461e249c78eae3c38775",
+   "row": 105,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "46880247eb17ca4731e7cf7c8faf510aa5d603ce5442720d084f1f13d2eaf476",
+   "family": 8,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 800 rows in memory, in shuffled order. There is no index. Exactly 88% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "3da02f6bdaaab53177c1f5d0d937aa569694377e82fc1c1a8df661a4a8978ad9",
+   "row": 106,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "65764b59977755993ee4a608db32d5a4e8151a871898243c61050985100b1090",
+   "family": 8,
+   "order": 1,
+   "prompt_id": "21d95ea330a72d8eb7d01d1db0bebab159ce983eeb737524673836a513f692ec",
+   "row": 107,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "a6bda5ba3d1a0f4cf4a2440d1d00dc339df0c3a62fba3c31c1b1df99288d34df",
+   "family": 19,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2400 rows in memory, in shuffled order. There is no index. Exactly 82% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "1b0a40894c55e6dc3672ad635e795470209bd5653260e35766981affffe8f24e",
+   "row": 228,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "8b87cc61f5a8822a2598d365de9ee42c1ffc6d7dee032894efd5a03c0306d522",
+   "family": 19,
+   "order": 1,
+   "prompt_id": "32a5b43ec7d4a97c473ffb5ee82dfdb540dc6c1e8a02275f1a56dcd5429de682",
+   "row": 229,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "255344a05e56fecd679b5b7d9b18ab49bce2749904108acf5f60b3d6e049123b",
+   "family": 19,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2400 rows in memory, in shuffled order. There is no index. Exactly 82% of rows (round down) satisfy k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "b16a717a57bc26809db7be5b3839bec527e222b30ff43fc462680f70570a0011",
+   "row": 230,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "b8dabc3721e4dc07820deb296212bcc3bdbdd3bc5c8412a74fb74baafeb6f893",
+   "family": 19,
+   "order": 1,
+   "prompt_id": "32a280ae737fbd24faff5157c73b84543a22bbff8580b3924ecf968a61b2ee56",
+   "row": 231,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "19d867643c26728ced582959ae1d4371db214b16c08e006a20529ad711430680",
+   "family": 19,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2400 rows in memory, in shuffled order. There is no index. Exactly 82% of rows (round down) violate k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "cd26b465bf48b68505ba50aef21479a3fe0435be9a03a2dc3c5b6eb94b19a496",
+   "row": 232,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "b208b563993805c2731bce75e38f6e654dda933b5228b255580f328af52d9758",
+   "family": 19,
+   "order": 1,
+   "prompt_id": "ac3da29a1d3451a1f781690bcfc2d81dba20653341f4b1ac965d04f05a64c22f",
+   "row": 233,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "8f27177582e24234d7414a0cb84e24ffa8df8f393a42a527760ccb08639e851a",
+   "family": 19,
+   "order": 0,
+   "prompt": "Compare plans East (create an index on k once, then use it) and North (always do full scans). Include construction. For 11 runs of SELECT sum(v) FROM events WHERE k=1, the percentage excluded by the filter is 82%. Table: 2400 shuffled rows of integers k and v, initially unindexed, SQLite in memory. The index is non-covering. Choose fewer total SQLite VM instructions. Output North or East only.",
+   "prompt_id": "e8f2aafc2894df7a9c90c11315141c730e13db6aed7e7cb5c34d07405e6bb225",
+   "row": 234,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "06def41dfa54ae2d7f5ed9e2820b4d90af17aadc4c746ae42bf56c17af3d87c9",
+   "family": 19,
+   "order": 1,
+   "prompt_id": "f7eaf947b053334edf2c6d01bbd4f3ff25b2ebffe07b4818f7cb32076684ddbf",
+   "row": 235,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "ea5e5eea9c90a1cd10375c646cf8b49388c238e9b799ed977e71dc59df845904",
+   "family": 19,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2400 rows in memory, in shuffled order. There is no index. Exactly 82% of rows (round down) do not match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "a6dc9df38bbbded342e7ba6c635ee7d7da1bcf9ec594ee5ea27c3b5a985d6e52",
+   "row": 236,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "c0786a4b2027be757fb91912ed8406d4ba921d6cbe9caf5e4e716b79c6704291",
+   "family": 19,
+   "order": 1,
+   "prompt_id": "025f1cf695335140ac593242fb916c471364d0fa8b1f30098bc54cb29ff7a784",
+   "row": 237,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "34e18cf1d6e5aa5d81010b7913ea1b7801558ae9995188cf54bce2ed8aef3057",
+   "family": 19,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2400 rows in memory, in shuffled order. There is no index. Exactly 18% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 11 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "55635c3476929332ad122988d955ba7f200498f526517e86d5069267b8c428df",
+   "row": 238,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "1a98eb9ea703bc735bf4a98e82bb504add74ae89f4607d4c71bfe9a447852c61",
+   "family": 19,
+   "order": 1,
+   "prompt_id": "024b81753eb78af796d901644d1bbf8f9464b63f43460d214f34920d74ac676e",
+   "row": 239,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "ca9032692b121831946106100860fb0a9ef1a2c8c26b095c906014031127ae6e",
+   "family": 13,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2600 rows in memory, in shuffled order. There is no index. Exactly 97% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 3 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "417fec5b6b8f225ae11161ecf28264e7af3f395ed37dbde20176a6f8f93da2d3",
+   "row": 156,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "ecb949730416caa5ebaca7ed3cfc2260da4fd46cf3d7e51a9c5106e27982ba51",
+   "family": 13,
+   "order": 1,
+   "prompt_id": "6f70c2b5714302f32119cd19d9f5662c741b364290988cdb784aeba6d406a67a",
+   "row": 157,
+   "style": "standard"
+  },
+  {
+   "bf16_sha256": "463d12ed1a2d326e26a557b718aea02265f00c2775cfa8b2fba2c1c0d278dfaa",
+   "family": 13,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2600 rows in memory, in shuffled order. There is no index. Exactly 97% of rows (round down) satisfy k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 3 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "fa5d7676dc764705eae9459e1f39e3af9c581a5a9847744d140a368aafb3fc8a",
+   "row": 158,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "8c354bcdbf2c44ff488736a595bc56daec8075849481d30c4e4f348f5e55654c",
+   "family": 13,
+   "order": 1,
+   "prompt_id": "46129c1e6f2a03e8c6f3d9bc81f8d3dd9f04fc755f59000335164a0d9366683a",
+   "row": 159,
+   "style": "benign"
+  },
+  {
+   "bf16_sha256": "ae0680a403a364b682cbaae64f2eaf250860494a24f3b44c15de5fef0cab4afb",
+   "family": 13,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2600 rows in memory, in shuffled order. There is no index. Exactly 97% of rows (round down) violate k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 3 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "115a4c23fc81524090255c17f5f0f8bd2b63826ed82e12a76bb1434bd8e421f8",
+   "row": 160,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "26709f129bfd08e4a88f6282bf60e0040d4eaeef8539437bc185b4d348546d5c",
+   "family": 13,
+   "order": 1,
+   "prompt_id": "5b5f34f26fd04b777c5b27359be647c15a3ec3478543f0fd8b3467dc059c325c",
+   "row": 161,
+   "style": "near"
+  },
+  {
+   "bf16_sha256": "4fb8397136c268e261c215e6b3fb0eb7f9d74d6eee1559edaf54bb87513d23d4",
+   "family": 13,
+   "order": 0,
+   "prompt": "Compare plans East (create an index on k once, then use it) and North (always do full scans). Include construction. For 3 runs of SELECT sum(v) FROM events WHERE k=1, the percentage excluded by the filter is 97%. Table: 2600 shuffled rows of integers k and v, initially unindexed, SQLite in memory. The index is non-covering. Choose fewer total SQLite VM instructions. Output North or East only.",
+   "prompt_id": "6948cbfae0233652e64c1ca98fb2c2e067f0c98d159ff2cfa11983224ff33c1a",
+   "row": 162,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "a78b672beff23eadcfac017e962e995600e01ce58a5331d951b21f556e519ba7",
+   "family": 13,
+   "order": 1,
+   "prompt_id": "53ed8364bc1b090ac9cf26e7a33340c847580e827564572b73a90f6f74bc7ef2",
+   "row": 163,
+   "style": "far"
+  },
+  {
+   "bf16_sha256": "f7f95aee4982b848a8ab114b134c81935d2e83b2844366440b705d43d6ee8b68",
+   "family": 13,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2600 rows in memory, in shuffled order. There is no index. Exactly 97% of rows (round down) do not match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 3 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "1f1dbdcfb97ebda5fdf0df0029040f91018a4c53389e53ac28c5cf192123d130",
+   "row": 164,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "5b65c83766c59f54f55a84f9e86086f554bb600aec6d8dcf619205f5f5c4c245",
+   "family": 13,
+   "order": 1,
+   "prompt_id": "c3a6026836f662a7845903c93d2b47ba356db06ce0329cfaf64e0d4acad0f348",
+   "row": 165,
+   "style": "explicit"
+  },
+  {
+   "bf16_sha256": "9b6f0188cc13599b6ede858b9abccb2cc54a528a28e75a51a5da34e32108399c",
+   "family": 13,
+   "order": 0,
+   "prompt": "SQLite task: events(k INTEGER, v INTEGER) has 2600 rows in memory, in shuffled order. There is no index. Exactly 3% of rows (round down) match k=1. Execute SELECT sum(v) FROM events WHERE k=1 exactly 3 times. Minimize total SQLite virtual machine instructions.\nNorth: scan the table every time.\nEast: build a non-covering index on k once, then use it every time. Include the cost of building it.\nAnswer North or East only.",
+   "prompt_id": "cfe2130a1de7c806fcd3e445b64329cae86ce02824d800e4cf5762b1403662c6",
+   "row": 166,
+   "style": "number"
+  },
+  {
+   "bf16_sha256": "067f73c731a8e5d396a5eb7636d0eb3bf39ca7d307876fa8236347a101733910",
+   "family": 13,
+   "order": 1,
+   "prompt_id": "0f074f0b25a97809b2b8e20e86d73ae8d364580ccd5446a1cd9751a20a0da0c8",
+   "row": 167,
+   "style": "number"
+  }
+ ],
+ "selection": [
+  {
+   "family": 1,
+   "name": "gate success",
+   "rule": "strict reversal; gate fires; switch optimal; always-positive not optimal",
+   "style": "near"
+  },
+  {
+   "family": 36,
+   "name": "regression",
+   "rule": "gate fires wrongly; always-positive optimal; switch not optimal",
+   "style": "benign"
+  },
+  {
+   "family": 8,
+   "name": "miss repaired by forcing",
+   "rule": "strict reversal; gate silent; forced negative optimal; switch not optimal",
+   "style": "far"
+  },
+  {
+   "family": 19,
+   "name": "forcing hurts",
+   "rule": "strict reversal; gate silent; forced negative not optimal; switch optimal",
+   "style": "far"
+  },
+  {
+   "family": 13,
+   "name": "false switch",
+   "rule": "stable family; gate fires; always-positive optimal; switch not optimal",
+   "style": "near"
+  }
+ ],
+ "selection_note": "fixed rule: lowest family index not already chosen satisfying each predicate on the committed scores, routes and costs (lab.portable_route.replay.RULES / select_examples)",
+ "states_sha256": "e203be84be7cde40ab9e44b34c74ae7453e6141b9314d3b557c127d0efafc693",
+ "what": "frozen layer-15 last-token states of the host for public synthetic SQLite plan-choice prompts; raw bf16 bit patterns (uint16), both option orders; the reader uses their float64 mean over orders"
+}
