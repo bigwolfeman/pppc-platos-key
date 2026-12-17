@@ -1,0 +1,14 @@
+# The switch and the value
+
+2026-12-17 UTC before main exposure. Same [precommitted cohort and cost gates](../near_scope/PROTOCOL.md), no additional GPU, outcomes, fine-tuning or seed search. Primary over standard and near only. Reader sees only a single case's two-view state; no counterfactual at read time. This is a separate hypothesis on the same held-out worlds. Never identify user work from this constrained template result.
+
+```
+inputs X+ and X− from the same 32 anchors rendered match and violate; targets Y+ standard estimates, Y− from alternate percentage in standard template
+fit mean difference direction and midpoint threshold. If dot(state−midpoint, mean(X−−X+))>0, route negative, otherwise positive
+fit separate affine coordinate corrections in the predicted four numbers with unregularized intercept and least squares
+control: one centered raw-to-four regression plus intercept for both styles; and one per style same ridge
+compose with original translated.contrast weights; save only three vectors and offsets per stream for primary gate and scorer
+verify no identifier or paired query is used; measure true SQLite outcomes after all methods seal
+```
+
+Single pooled raw map: concatenate X+,X−, aim at Y+,Y− from the frozen projection, λ=0.01 times mean centered squared length as in `lab.blind_bridge.run.ridge`. Apply to the same original decision readout. Same paired data to both; separate fits also use sense membership (derivable from prompt syntax). Fixed controls: a random Gaussian direction (seed 0) sharing midpoint, inverted switch, first branch always, oracle branch IDs, and a single affine fit to the four coordinates only. Matched separate raw ridge controls for width. No other anchors used to estimate weights. `number` is a positive-expression control, `benign` a positive generalization case, `explicit` and `far` unseen negative expressions. Success on new expressions requires more than +/− lookup. `number` and `standard` may be direct control scores; never use test ``number`` to predict test ``near``. Verify ordinal choice and direct scores after compiling. Persist one model per original practice stream. Require exact routing and logits within 1e−7 on all decisions, normal smoke and trial gates. Bootstrap mean fractional regret advantage of gated four-coordinate affine vs pooled raw averaged over standard and near per family, 10,000 resampled families percentile 95% default_rng(0), also report stream bootstrap. Positive supports, negative contrary, overlap inconclusive. Show numbers of correct choices, both on reversals, mean regret, learned vs random gate rate for each style, and held-out benign and explicit mean as a separate transfer check. Gate percentage denominators 512 each (smoke 16). Use same source hashes and prediction chain as companion. No additional budget.
