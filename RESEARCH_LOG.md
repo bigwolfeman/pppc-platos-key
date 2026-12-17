@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · The one-bit history contains more than the online weights
+
+[Offline refit](lab/spikes/matched-bit-refit/NOTES.md), **exploratory**. Keep the actions, bits and states of the bias-off actor. No extra labels or alternate executions. A batch uniform-partial-label fit gained 7,780/78,848 decisions over its online actor on balanced tasks; recentering alone gained 41. Separate chosen-action regressions on the same skewed log reached 55,022, beating the learned mode's 51,200 while recovering 8,013 rare actions. This is the clearest rationale yet for offline consolidation. Do not call it live improvement or tune new thresholds on the same outcomes. Next test whether repeating the *same* SGD update on the paid log or changing the estimator explains the gains, and whether serving can be compiled to fixed weights without carrying the archive.
+
 ## 2026-12-17 · A verifier has to be cheap and trustworthy
 
 [Analytic replay](lab/spikes/exception-coverage/prices.json), not measured prices. On the skewed queue with 10% of mistakes falsely accepted and a retry costing one quarter of a successful outcome, the verifier could wrongly refuse at most 11.22% of correct decisions to break even. Charging 0.05 per initial check reduces that tolerance to 5.06%. A retry can undo a correct answer. **Do not enable automatic intervention** based on these simulated costs. Prioritize deployable one-pass behavior and make the cost assumptions visible.
