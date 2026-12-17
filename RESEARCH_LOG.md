@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · The mode is attainable without an oracle
+
+[One-bit prevalence diagnostic](lab/spikes/learned-base/NOTES.md). A four-counter success/attempt learner found the frequent choice in **all** skewed workspaces, even with noisy practice. It got 51,200/78,848 right but zero of the less frequent cases. A contextual model adding the full estimated log prior got 49,966, including 4,693 rarer decisions right. Under balanced mappings the latter got 33,494 vs 19,792 for the prior. This closed-data diagnostic strengthens the baseline, not our claim to beat it. Test whether a model can learn *which exceptions are worth overriding*, using realized conditional benefit at fixed coverage instead of claiming a high average means it has learned details.
+
 ## 2026-12-17 · The cost of a slow prior
 
 [Closed-data seven-rate diagnostic](lab/spikes/slow-prior/NOTES.md) reproduced both endpoints exactly. Rate 1/16 kept 34,066/78,848 balanced answers right vs 34,740 with none. On skewed jobs it got 51,612 vs 38,576 without bias. But the known modal action alone scores 51,200. At 1/16 only 2,763 of 27,648 less common actions were right vs 10,066 with bias removed. **The accuracy gain mainly reflects predicting the common choice**, not stronger understanding of exceptions. The next baseline is the *learned* mode under single-bit feedback. Test allocating separate predictors to a broad prior and exceptions instead of conflating both in one score. No fresh confirmation for a chosen rate yet.
