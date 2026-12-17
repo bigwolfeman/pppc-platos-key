@@ -1,0 +1,14 @@
+mode: trial
+seed_base: 20261451
+regimes:
+- inherited
+- novel
+streams: 32
+budgets:
+- 128
+- 256
+- 512
+- 1024
+out: lab/experiments/results/2026-12-17-normalize-check-trial
+wandb:
+  mode: disabled
