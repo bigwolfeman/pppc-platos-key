@@ -32,3 +32,7 @@ measure false admission, unjustified rejection, reversal accuracy, cost and cond
 ```
 
 Planning only. Before new workloads, register exact operational problem and guard, balanced sources, new holdouts, code, checks, limits and inference procedure. Do not use the already observed distance gap to tune a gate. Do not spend for this plan without checking the common account's remaining budget, the owner's constraints and the benefit over CPU checks.
+
+### Execution lock · 2026-12-17 UTC
+
+[Exact design](../../near_scope/PROTOCOL.md). Single-word change in a repeated in-memory SQLite task. Family is the paired experimental unit, conditional on the existing frozen library. The original eligibility rule is unchanged. Ineligible means the deployed library has no rendering for these new descriptions, not that every accepted output will be incorrect. The primary does not condition on measured costs. Main and all control votes are sealed before any new test plan is run.
