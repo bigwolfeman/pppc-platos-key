@@ -1,6 +1,6 @@
 # Experiment: Crossed correction scope
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-17 UTC
 Owner: PPPC · conditions of use
@@ -32,3 +32,15 @@ estimate cost on repeated presentations with original policy stream as resamplin
 ```
 
 [Protocol and budget](../../scope_grid/PROTOCOL.md). New forecast after earlier public outcomes, distinct holdout.
+
+## Results
+
+[Counts, bounds, receipts](../results/2026-12-17-crossed-scope/summary.md). 3,243 of 4,608 optimal choices with conditional activation vs 3,062 global update, 2,998 original and 3,255 lexical control. Same layouts: +4.96 pp [3.95,6.07] saved vs global. Reordered: −0.89 pp [−2.32,0.58], not confirmed. The original comparison never updating lost overall by 2.66 pp [2.00,3.33].
+
+## Verdict
+
+supported — domain classification reduced mean excess work 2.03 pp [1.02,3.07] vs global replacement, improving 508 and worsening 327 presentations (25 of 32 streams up). The benefit on reordered text alone was not established, and there was no advantage over the exact-phrase control. Not a deployment result.
+
+## Updated hypothesis
+
+Domain discrimination can preserve useful alternate policies, but a domain is not a stable unit of meaning. Hard-coded recognition or a competent operational rule remains competitive. Test in conditions with many naturally occurring expressions and real uncertainty over which state matters.

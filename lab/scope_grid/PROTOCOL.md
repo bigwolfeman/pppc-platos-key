@@ -1,6 +1,6 @@
 # Does practice distribution membership imply a useful change?
 
-2026-12-17 UTC, before generating new outcomes. [Question](../experiments/planned/2026-12-17-crossed-scope.md). The gate patch is the [16-comparison reader](../experiments/results/2026-12-17-return-trained-switch/summary.md), the original is the [address branch](../paired_route/PROTOCOL.md). **No** new feedback in the tested correction. Frozen support betas from the earlier [CPU replay](../spikes/return-admission/NOTES.md), using only 16 practice observations and 64 old states per learner. No tuning or classification on this new test population.
+2026-12-17 UTC, before generating new outcomes. [Question](../experiments/successes/2026-12-17-crossed-scope.md). The gate patch is the [16-comparison reader](../experiments/results/2026-12-17-return-trained-switch/summary.md), the original is the [address branch](../paired_route/PROTOCOL.md). **No** new feedback in the tested correction. Frozen support betas from the earlier [CPU replay](../spikes/return-admission/NOTES.md), using only 16 practice observations and 64 old states per learner. No tuning or classification on this new test population.
 
 ```
 generate 384 new independent family descriptions with identical physical pairs across the whole wording grid

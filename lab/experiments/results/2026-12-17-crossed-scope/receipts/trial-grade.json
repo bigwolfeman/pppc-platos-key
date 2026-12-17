@@ -1,0 +1,31 @@
+{
+  "config": {
+    "mode": "trial_grade",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/continuity-uApx/grid",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "cost.npz": "86750c737bf355313f15a7dd1472d2b2295486a420dff463bc039d7c18a7f019",
+    "result.json": "69bccefe0089e7de653fa944525fa0660e9b14483818a9aa0efefd70ec40a0d4"
+  },
+  "git": "336df1774fdfd0b6867dbdaa2b5410023b0af007",
+  "previous": "a88c5494deecf8e30c1ea4606bf27d14dfb51173f1dc89acfa6643699fdb3340",
+  "result": {
+    "digest": "3a12fc4ba430e16395820ff2d466cb9bdaa8ee3d4f14a63ff419df4b453fea48",
+    "plans": 1536
+  },
+  "seconds": 5.652068524970673
+}
