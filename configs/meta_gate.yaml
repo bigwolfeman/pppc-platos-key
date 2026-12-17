@@ -1,0 +1,14 @@
+defaults:
+  - models: host_qwen35_9b
+  - _self_
+mode: check
+root: ignored/meta_gate
+seed: 0
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/meta_gate/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
