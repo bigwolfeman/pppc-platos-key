@@ -1,0 +1,55 @@
+{
+  "config": {
+    "mode": "smoke_fit",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/continuity-uApx/bias-run",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "0_16.npz": "42c15c4c599c88e8e990c1f38c63f91cbdf668bec9623530816fb0fd2568620b",
+    "0_32.npz": "dee2bc66888e46401d1617b5564afca8d0aea1a6845dfe9fc8e3a0d2c1666ef5",
+    "0_8.npz": "9615c40d38b7bcf5c2d0446425bebd61ce5b1e3722b926f6b9fd1144a061902a",
+    "ledger0.npz": "4d2d341ba1a5808c541b0dfb6315221f82a9075d5b93b40057f0979923b66809",
+    "training.npz": "26450b5c09378318de26e7ab62eae32329b332e0016cd113c668d033b52ba90f"
+  },
+  "git": "51961dae11af548212df3651d1c7dcf8dd3bfb1e",
+  "previous": null,
+  "result": {
+    "arms": [
+      "eps1",
+      "eps1_zero",
+      "eps316",
+      "eps316_zero",
+      "sample1",
+      "sample1_zero",
+      "sample316",
+      "sample316_zero",
+      "positive",
+      "positive_zero",
+      "context",
+      "fixed",
+      "supervised",
+      "shadow_zero",
+      "shadow_on"
+    ],
+    "blocks": 1,
+    "prefixes": [
+      8,
+      16,
+      32
+    ]
+  },
+  "seconds": 0.8908061910187826
+}

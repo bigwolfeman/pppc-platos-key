@@ -1,0 +1,51 @@
+{
+  "config": {
+    "mode": "smoke_predict",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/continuity-uApx/bias-run",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "picks.npz": "d7d89c14c599b0b7cb029a2f8407287cebc80c00cb89b2bd0b33c99a9b16d01c"
+  },
+  "git": "51961dae11af548212df3651d1c7dcf8dd3bfb1e",
+  "previous": "6d02377544a58c6b549ca309aa29adbb3910c10f6278e890d4cd605c9110a3d9",
+  "result": {
+    "arms": [
+      "eps1",
+      "eps1_zero",
+      "eps316",
+      "eps316_zero",
+      "sample1",
+      "sample1_zero",
+      "sample316",
+      "sample316_zero",
+      "positive",
+      "positive_zero",
+      "context",
+      "fixed",
+      "supervised",
+      "shadow_zero",
+      "shadow_on"
+    ],
+    "blocks": 1,
+    "prefixes": [
+      8,
+      16,
+      32
+    ]
+  },
+  "seconds": 0.1873469540150836
+}

@@ -1,0 +1,31 @@
+{
+  "config": {
+    "mode": "smoke_grade",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/continuity-uApx/bias-run",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "outcomes.npz": "0c791ea117e5f1b02246b334d74b4d27a058505d58548a93c526c981b63ee53b",
+    "result.json": "2e5ae7845980bc8ebd2c58d524159967729388f58eec418c2b45eb79353b5968"
+  },
+  "git": "51961dae11af548212df3651d1c7dcf8dd3bfb1e",
+  "previous": "454b159e18cf13b863abd7e1110adef35322d853f6ad643edf9b9c716aed4bb8",
+  "result": {
+    "cases": 32,
+    "digest": "d4910e9a6c8e22f500e8b8aa896a4b79b5ec09fb6e6ceae0620088cc8705588d"
+  },
+  "seconds": 0.2392544220201671
+}

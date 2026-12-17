@@ -1,0 +1,52 @@
+{
+  "config": {
+    "mode": "trial_predict",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/continuity-uApx/bias-run",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "picks.npz": "1959f351b761880ea03e01edc26fcbbcfa6893b016db93083df535f69284550b"
+  },
+  "git": "51961dae11af548212df3651d1c7dcf8dd3bfb1e",
+  "previous": "dcbdc8dde8ecd38152d2856c174788641a734f095433b7feaebf6e5a7c75d09f",
+  "result": {
+    "arms": [
+      "eps1",
+      "eps1_zero",
+      "eps316",
+      "eps316_zero",
+      "sample1",
+      "sample1_zero",
+      "sample316",
+      "sample316_zero",
+      "positive",
+      "positive_zero",
+      "context",
+      "fixed",
+      "supervised",
+      "shadow_zero",
+      "shadow_on"
+    ],
+    "blocks": 32,
+    "prefixes": [
+      64,
+      192,
+      384,
+      616
+    ]
+  },
+  "seconds": 25.18149137403816
+}
