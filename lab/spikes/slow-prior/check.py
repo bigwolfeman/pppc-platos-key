@@ -38,7 +38,7 @@ def run(p):
     ref = Path(__file__).resolve().parents[2] / "experiments/results/2026-12-17-one-bit-intercept"
     read = lambda f: json.loads(f.read_text())
     seal = read(ref / "capture-seal.json")
-    lock = read(ref.parents[1] / "bias_stream/lock.json")["capture"]
+    lock = read(ref.parents[2] / "bias_stream/lock.json")["capture"]
 
     def verify(f, h):
         assert hashlib.sha256(f.read_bytes()).hexdigest() == h
