@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Retail L2: measure action coverage first
+
+[Conservative correction trial](lab/experiments/refuted/2026-12-17-retail-conservative-guard.md), full unmodified public Runner and scripted support actor. Reversing the exploration term yielded 506/3,825 accepted presentations vs 488 optimistic, +0.47 pp [−0.19,+1.14] by window, **inconclusive**. A smaller typed model with the same pessimistic rule got 679. This is one schedule with five learner seeds, not 3,825 independent observations. Only 262/765 distinct jobs fit the available action scaffold; the other 503 scored zero for every policy. Treat a numerically near-zero interval endpoint for wrong overrides as inconclusive. Arithmetic on replays verified all 12,240 episode scores. No claim of official leaderboard quality or that one sign change solves misapplication. If revisiting Retail, expand the action repertoire and distinguish shared-context misassignment from exploration first. Do not repeatedly tune this stream. The working bottleneck here is *also* absence of the right action, not just learning when to choose among known actions.
+
 ## 2026-12-17 · The mode is attainable without an oracle
 
 [One-bit prevalence diagnostic](lab/spikes/learned-base/NOTES.md). A four-counter success/attempt learner found the frequent choice in **all** skewed workspaces, even with noisy practice. It got 51,200/78,848 right but zero of the less frequent cases. A contextual model adding the full estimated log prior got 49,966, including 4,693 rarer decisions right. Under balanced mappings the latter got 33,494 vs 19,792 for the prior. This closed-data diagnostic strengthens the baseline, not our claim to beat it. Test whether a model can learn *which exceptions are worth overriding*, using realized conditional benefit at fixed coverage instead of claiming a high average means it has learned details.
