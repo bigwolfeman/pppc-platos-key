@@ -1,6 +1,6 @@
 # Small edits, large consequences
 
-2026-12-17 UTC. [Familiarity question](../experiments/planned/2026-12-16-nearby-semantic-changes.md) · [correction question](../experiments/planned/2026-12-17-polarity-bridge.md). Main contrast tests a failure, not a proposed benefit. Frozen weights and templates from [SQLite](../query_voice/PROTOCOL.md), [format study](../format_bridge/PROTOCOL.md) and [retrospective eligibility](../spikes/style-support/NOTES.md). No claim about unconstrained decoding, external databases or an official score.
+2026-12-17 UTC. [Familiarity question](../experiments/successes/2026-12-16-nearby-semantic-changes.md) · [correction question](../experiments/successes/2026-12-17-polarity-bridge.md). Main contrast tests a failure, not a proposed benefit. Frozen weights and templates from [SQLite](../query_voice/PROTOCOL.md), [format study](../format_bridge/PROTOCOL.md) and [retrospective eligibility](../spikes/style-support/NOTES.md). No claim about unconstrained decoding, external databases or an official score.
 
 ```
 exclude all previous input triples (rows, repeats, match percentage) in both senses

@@ -1,6 +1,6 @@
 """Pure-numpy scoring for the nearby-semantic-changes plan. No model, no I/O.
 
-Plan: [nearby semantic changes](../experiments/planned/2026-12-16-nearby-semantic-changes.md)
+Plan: [nearby semantic changes](../experiments/successes/2026-12-16-nearby-semantic-changes.md)
 
 ``report(costs, accepted, scores)`` takes one row per family and returns a JSON-safe dict.
 
