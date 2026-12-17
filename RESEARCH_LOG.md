@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Design decision after the failed null
+
+Next candidate [local deadline conventions](lab/experiments/planned/2026-12-17-local-deadline-conventions.md): assign arbitrary local policies to meaningful kinds of work. Keep the same observable work and all candidate dates while changing the local preference between workspaces. Do not give the actual classifier an intent field. Four valid choices, two outside the old menu. Require zero-data policies to be uninformative by balancing the data-generating mechanism rather than by comparing to a weak default. The main new distinction is between learning what a request means and learning what this user wants done with it. Only the latter varies by workspace in this test. Controlled simulation, not permission to observe actual user activity.
+
 ## 2026-12-17 · Withdrawing the first normalization study
 
 [Full audit and evidence](lab/spikes/normalize-invalid/NOTES.md). Do not count the first three normalization findings. Gate 5 failed. Public-only reproduction of a random-receipt control explained the flaw in the expected baseline: 3,977 records had a valid proposed output outside the inherited menu, **all 3,977 had exactly one**. No training was needed to pick it. Simply choose that output when available, otherwise E0: 7,617/12,288 vs 6,907 for E0. This is a retrospective construction, not a fresh win. A separate independent trial will check strict receipt accounting, sealed public views and matched random controls. Its result can inform whether a detector should leave the menu, but this generator cannot establish learning to choose between genuinely different new outputs. That requires a different challenge with multiple valid non-expert options.
