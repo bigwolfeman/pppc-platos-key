@@ -1,0 +1,102 @@
+{
+  "capture": {
+    "bank": "317ef38aded7d32d2ee02808b0ea5bd0d484b44a4af4406711cbd0ff23907505",
+    "encoding": {
+      "audit": {
+        "actions": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "encoded": "6fa929ede283439fa893da326ece77e19f6d62af0cef86fa37687e7144a16f6c",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 110,
+        "n": 6158,
+        "tokens": 212994
+      },
+      "practice": {
+        "actions": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "encoded": "3859ac19c5bc354774ba77f7d41b931ad0c43a3873f89ae944a38ba5f0732b0d",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 128,
+        "n": 2464,
+        "tokens": 86467
+      }
+    },
+    "hashes": {
+      "audit": "d03a87adb0caed1aeec870da0c5e45c0cc9a3e2c5f9a874f1351855c09e265b4",
+      "gather": "5486e133ed0db96062a51d19987e9c26123bbc14904224d9a4d572820eaf4bd4",
+      "practice": "75832161a609c96bb6fd847995852ca2002e547d590714729f1448d33a585085"
+    }
+  },
+  "smoke": {
+    "bank": "9c708c60621a9a83279ee78490e7389a166346cf2fd4bc1870142bae6c3044b5",
+    "encoding": {
+      "audit": {
+        "actions": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "encoded": "db2b2a9da57fe9e4647c655bbcb2755bcfb2c6cf01397c1e2d85aba82a9b7d3e",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 45,
+        "n": 64,
+        "tokens": 2272
+      },
+      "practice": {
+        "actions": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "encoded": "3b5f052f0a5b9dba1cf445496fcee5d6b9b2fd018a70ca8f6cfda1d1dcd44ee4",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 45,
+        "n": 64,
+        "tokens": 2272
+      }
+    },
+    "hashes": {
+      "audit": "7b8179a79695c664563e789375c295ddfa654a32d2ad6a5487068d23893beaad",
+      "gather": "2563eb8bc3fd5be8b7d46d1e575547d26e4f64db5ea0d5c1cce8b33997e60787",
+      "practice": "fda6557613d8995257c10289923f9bf85ff70c828b8bee050b0e9f50b3bd3828"
+    }
+  }
+}
