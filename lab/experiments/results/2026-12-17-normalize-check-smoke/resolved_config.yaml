@@ -1,0 +1,12 @@
+mode: smoke
+seed_base: 20261450
+regimes:
+- inherited
+- novel
+streams: 2
+budgets:
+- 128
+- 512
+out: lab/experiments/results/2026-12-17-normalize-check-smoke
+wandb:
+  mode: disabled
