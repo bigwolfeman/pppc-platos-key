@@ -1,0 +1,34 @@
+{
+  "config": {
+    "mode": "smoke_fit",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/continuity-uApx/banking",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "1.npz": "fb2569a92cf6711bce748ea841ce1b773af10d745829e3fbc9bc634f549b13e7",
+    "2.npz": "7c99548924e97acb838d77336aa9f2f2f589c9162771d6860ebd589d36114dca",
+    "4.npz": "ac75cff4ef94381e04a51e4f590e5794f64b3d0fe8794224592e730996107f4e",
+    "receipts.npz": "1a2ba56ea66c450c2c9cb1fe11577c2528f6f60e63041d20d6e32b6af89a58fb"
+  },
+  "git": "471c41099cab4d53ea7975b0a88bbb66543ce695",
+  "previous": null,
+  "result": {
+    "1": 256,
+    "2": 512,
+    "4": 1024
+  },
+  "seconds": 0.09695771802216768
+}

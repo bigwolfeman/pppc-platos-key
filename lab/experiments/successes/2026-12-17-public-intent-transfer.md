@@ -1,6 +1,6 @@
 # Experiment: Public intent transfer
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-17 UTC
 Owner: PPPC · local conventions
@@ -32,3 +32,15 @@ seal every forecast, then read test labels and verify candidate dates under each
 ```
 
 [Full protocol and attribution](../../bank_dates/PROTOCOL.md). Custom continual-acquisition probe, not an official Banking77 intent or ServeLearnBench score.
+
+## Results
+
+[Portable counts and curves](../results/2026-12-17-public-intent-transfer/summary.md). At 16 examples per intent the final-state learner got 305,028/394,240 accepted vs lexical 291,204, layer 15 275,692 and final-state nearest 280,540. Improvements over the latter two were +7.44 pp [7.07,7.84] and +6.21 pp [5.81,6.64]. Not a universal ordering: lexical nearest won at one example. Repeated views and repeated policies do not multiply the number of independent texts.
+
+## Verdict
+
+supported — +3.51 percentage points vs word-plus-character ridge [3.09,3.92] over 32 independent assignment blocks, 55,924 better, 42,100 worse, all blocks positive. Resampling intent categories instead gives [1.86,5.13] pp on the fixed assignment set. This is an arbitrary deadline adaptation, not Banking77 leaderboard accuracy.
+
+## Updated hypothesis
+
+Use final states for the next language test, but keep a one-pass competitor: the second view added only half a point. Measure learning when the outcome is a single local event, not full feedback or teacher-supplied categories. Check practicality against cheap lexical features and a realistic pretrained text encoder.
