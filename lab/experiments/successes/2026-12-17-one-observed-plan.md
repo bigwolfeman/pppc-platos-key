@@ -1,6 +1,6 @@
 # Experiment: One observed plan
 
-Status: planned
+Status: success
 
 Date proposed: 2026-12-17 UTC
 Owner: PPPC · reduced supervision
@@ -32,3 +32,15 @@ compare to paired observation and fixed no-learning gates, include exploration s
 ```
 
 [Exact design](../../one_return/PROTOCOL.md) before new paid workload outcomes. This simulated logging policy uses precomputed SQLite outcomes under no carry-over; not an off-policy estimator from a deterministic live system.
+
+## Results
+
+[Full curves](../results/2026-12-17-one-observed-plan/summary.md). On the practiced forms 688/1,024 optimal actions vs 639 frozen, 637 without centering, and 816 for 16 paired comparisons. Savings vs plain estimator 2.72 pp [1.27,4.28]; vs paired −5.46 pp [−7.50,−3.48]. Centering helps but does not replace direct comparisons. Unpracticed expression benefit uncertain.
+
+## Verdict
+
+supported — 32 randomized single-plan observations reduced excess work vs frozen by 1.41 pp [0.09,2.72], 162 cases improved and 113 worsened out of 1,024 (21/32 streams better). A narrow conditional gain under one simulation, not evidence of learning from arbitrary nonrandom actions.
+
+## Updated hypothesis
+
+Model the predictable component of the reward when only the chosen plan can be observed. If both alternatives are cheap enough and truth can be checked independently, paired feedback is much more informative here. Study when to pay for the second outcome.
