@@ -1,0 +1,210 @@
+{
+  "old": {
+    "trained": {
+      "accepted": 0,
+      "optimal": 639,
+      "regret": 0.10907036076005579,
+      "ticks": 548428
+    },
+    "transfer": {
+      "accepted": 0,
+      "optimal": 642,
+      "regret": 0.14177918025995193,
+      "ticks": 557742
+    },
+    "prior": {
+      "accepted": 0,
+      "optimal": 905,
+      "regret": 0.013161749668757551,
+      "ticks": 512639
+    },
+    "all": {
+      "accepted": 0,
+      "optimal": 2186,
+      "regret": 0.08800376356292176,
+      "ticks": 1618809
+    }
+  },
+  "new": {
+    "trained": {
+      "accepted": 1024,
+      "optimal": 816,
+      "regret": 0.04042837930085363,
+      "ticks": 522350
+    },
+    "transfer": {
+      "accepted": 1024,
+      "optimal": 730,
+      "regret": 0.10218877155429788,
+      "ticks": 543591
+    },
+    "prior": {
+      "accepted": 1024,
+      "optimal": 642,
+      "regret": 0.14164677696673145,
+      "ticks": 552659
+    },
+    "all": {
+      "accepted": 3072,
+      "optimal": 2188,
+      "regret": 0.09475464260729431,
+      "ticks": 1618600
+    }
+  },
+  "radius": {
+    "trained": {
+      "accepted": 969,
+      "optimal": 809,
+      "regret": 0.04175315559682298,
+      "ticks": 523518
+    },
+    "transfer": {
+      "accepted": 875,
+      "optimal": 722,
+      "regret": 0.10750077326725024,
+      "ticks": 546730
+    },
+    "prior": {
+      "accepted": 923,
+      "optimal": 659,
+      "regret": 0.1310255267835421,
+      "ticks": 549049
+    },
+    "all": {
+      "accepted": 2767,
+      "optimal": 2190,
+      "regret": 0.09342648521587178,
+      "ticks": 1619297
+    }
+  },
+  "nearest": {
+    "trained": {
+      "accepted": 766,
+      "optimal": 760,
+      "regret": 0.05863380832245707,
+      "ticks": 529803
+    },
+    "transfer": {
+      "accepted": 728,
+      "optimal": 679,
+      "regret": 0.11594917030030283,
+      "ticks": 547397
+    },
+    "prior": {
+      "accepted": 128,
+      "optimal": 871,
+      "regret": 0.02516902981289755,
+      "ticks": 516835
+    },
+    "all": {
+      "accepted": 1622,
+      "optimal": 2310,
+      "regret": 0.06658400281188581,
+      "ticks": 1594035
+    }
+  },
+  "ridge": {
+    "trained": {
+      "accepted": 1006,
+      "optimal": 815,
+      "regret": 0.04263218014701855,
+      "ticks": 522757
+    },
+    "transfer": {
+      "accepted": 910,
+      "optimal": 705,
+      "regret": 0.11275057993996959,
+      "ticks": 546433
+    },
+    "prior": {
+      "accepted": 0,
+      "optimal": 905,
+      "regret": 0.013161749668757551,
+      "ticks": 512639
+    },
+    "all": {
+      "accepted": 1916,
+      "optimal": 2425,
+      "regret": 0.05618150325191523,
+      "ticks": 1581829
+    }
+  },
+  "shuffled": {
+    "trained": {
+      "accepted": 338,
+      "optimal": 685,
+      "regret": 0.0865076450687675,
+      "ticks": 540300
+    },
+    "transfer": {
+      "accepted": 365,
+      "optimal": 685,
+      "regret": 0.11441624804308739,
+      "ticks": 549543
+    },
+    "prior": {
+      "accepted": 295,
+      "optimal": 833,
+      "regret": 0.048040214169259035,
+      "ticks": 523678
+    },
+    "all": {
+      "accepted": 998,
+      "optimal": 2203,
+      "regret": 0.08298803576037131,
+      "ticks": 1613521
+    }
+  },
+  "coin": {
+    "trained": {
+      "accepted": 487,
+      "optimal": 728,
+      "regret": 0.0712347019049528,
+      "ticks": 535271
+    },
+    "transfer": {
+      "accepted": 514,
+      "optimal": 681,
+      "regret": 0.11719436379693238,
+      "ticks": 549113
+    },
+    "prior": {
+      "accepted": 496,
+      "optimal": 759,
+      "regret": 0.07740708666081064,
+      "ticks": 534354
+    },
+    "all": {
+      "accepted": 1497,
+      "optimal": 2168,
+      "regret": 0.08861205078756529,
+      "ticks": 1618738
+    }
+  },
+  "privileged": {
+    "trained": {
+      "accepted": 1024,
+      "optimal": 816,
+      "regret": 0.04042837930085363,
+      "ticks": 522350
+    },
+    "transfer": {
+      "accepted": 0,
+      "optimal": 642,
+      "regret": 0.14177918025995193,
+      "ticks": 557742
+    },
+    "prior": {
+      "accepted": 0,
+      "optimal": 905,
+      "regret": 0.013161749668757551,
+      "ticks": 512639
+    },
+    "all": {
+      "accepted": 1024,
+      "optimal": 2363,
+      "regret": 0.06512310307652103,
+      "ticks": 1592731
+    }
+  }
+}

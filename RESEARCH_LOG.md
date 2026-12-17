@@ -2,6 +2,12 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · A correction needs an operating region
+
+[Exploratory admission replay](lab/spikes/return-admission/NOTES.md) combined the old and newly learned gates. A single linear separator trained only to distinguish their practice state distributions selected between them without a template ID at inference. On the three fixed presentation groups that gave 2,425/3,072 optimal choices, 5.62% excess. Unconditional replacement gave 2,188 and 9.48%, the original gave 2,186 and 8.80%. The earlier radius did poorly. This is not a fresh trial. It might detect template tokens or numeric distributions instead of useful case-dependent differences. [Portable replay tests](tests/unit/test_return_gate_records.py) now cover the sealed curves and the new exploratory counts.
+
+Before trusting an address detector, deny it the easy domain token: mix similar and dissimilar wordings and test whether the supplied old/new choice really tracks a useful change. A separate public Retail benchmark track is testing whether credible score-only work is feasible without hidden policy access.
+
 ## 2026-12-17 · Returns can teach a local gate
 
 [New acquisition](lab/experiments/results/2026-12-17-return-trained-switch/summary.md): 16 comparisons per stream, no new sign labels. 639 → 816/1,024 optimal, 23 → 173/314 reversal pairs, 6.86 pp less mean excess work. Against the same action menu on original wording the unconditionally substituted gate cost 12.85 pp more. Against an explicitly hand-specified rule this entire task is already solved. Don't advocate the learned system for it. [Actionable disagreements](lab/experiments/results/2026-12-17-disagreement-budget/summary.md) supply more labels at eight comparisons but reward advantage is inconclusive. [A single observed plan](lab/experiments/results/2026-12-17-one-observed-plan/summary.md) helped slightly if randomized and centered; 16 complete comparisons beat 32 single outcomes. These are three readings of one study. The local gain did not repay the full rival cost over a short evaluation.
