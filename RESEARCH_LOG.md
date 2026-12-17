@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · A global write is not a local correction
+
+[Fresh single-bit result](lab/experiments/results/2026-12-17-one-bit-intercept/summary.md). Matched rate and epsilon, 616 new training and 616 disjoint evaluation utterances from the unused Banking77 training pool. Disabling the bias improved balanced test acceptance 36.45% → 44.06% (32/32 blocks), but **cost 11.11 pp when one deadline applied to 50/77 intents**. Same-action logs changed the estimates, not the sign. Thus the apparent gain from exploration alone was overstated; conditioning and update size matter. A hidden vector of unit length receives the same total update scale as the constant intercept. Only the first update's contribution is filtered by future cosine similarity. The question is not globally disable bias or not; can a slow population estimate coexist with fast contextual corrections? A [sensitivity check](lab/spikes/slow-prior/NOTES.md) is next, explicitly reusing the closed data. Check majority and rare cases separately before considering promotion.
+
 ## 2026-12-17 · One observed action, not four
 
 [Streaming pilot](lab/spikes/one-pass-public/NOTES.md), **retrospective**. The strict learner received a single bit on its own selected action and used only the past input mean. No repeated verification or labels of unchosen alternatives. On the closed Banking77 adaptation, 37.2% for a failure-aware update vs 25% fixed and 30.5% success-only. A 10%-exploration variant reached 44.0%. These comparisons are between whole policies, **not** controlled evidence for one update or exploration rule: their step sizes and realized action histories differ. Using four labels per job gave 52.7% for supervised one-pass SGD and 76.8% for ridge. The apparent gap is partly optimization, not proof that positive/negative feedback is inadequate.
