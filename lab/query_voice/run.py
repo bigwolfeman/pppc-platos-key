@@ -33,7 +33,7 @@ def encoding(tok, bank):
 
 
 @torch.inference_mode()
-def capture(e, rows, repeat):
+def capture(e, rows, repeat, output_ids=None):
     layers = (0, 1, 2) if e.fixture else (7, 15, 23)
     mods = decoder_layers(e.host.model)
     host = e.host
@@ -41,8 +41,9 @@ def capture(e, rows, repeat):
     nt = e.tokens
     N = len(rows)
     x = torch.zeros((N, 4, host.d_model), dtype=torch.bfloat16)
-    z = torch.zeros(N, 2)
-    hs = host.model.get_output_embeddings().weight[e.labels].detach().cpu()
+    selected = e.labels if output_ids is None else output_ids
+    z = torch.zeros(N, len(selected))
+    hs = host.model.get_output_embeddings().weight[selected].detach().cpu()
     padded = 0
     order = sorted(
         range(N),
@@ -78,7 +79,7 @@ def capture(e, rows, repeat):
         require(all(len(v) == 1 + repeat and torch.equal(v[0], v[-1]) for v in got), "repeat state")
         require(torch.equal(got[0 if e.fixture else 1][0].float(), f["e"]), "last token")
         x[ix] = torch.stack([a[0] for a in got] + [h], 1).cpu().bfloat16()
-        z[ix] = logits[:, e.labels].cpu().float()
+        z[ix] = logits[:, selected].cpu().float()
         padded += len(ix) * b.ids.shape[-1] * (1 + repeat)
     require(
         e.calls - start == ((N + 15) // 16) * (1 + repeat)

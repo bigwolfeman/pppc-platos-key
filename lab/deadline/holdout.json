@@ -1,0 +1,130 @@
+{
+"01":[
+"The total on the bill you sent me includes an item I never ordered, so I need a version that reflects what I actually bought.",
+"My company name is misspelled and the tax line looks off on the statement I received. I'd like a revised copy that gets those right.",
+"Whoever generated my latest bill charged me for the wrong quantity. Could you reissue it with the proper charges?",
+"I'm not asking for a receipt. I'm asking you to correct the invoice you emailed, because the total on it is wrong.",
+"Can the billing team amend the charges on my invoice? There's a duplicated line, and I don't need any proof of payment, just the corrected bill.",
+"Forget about sending confirmation that I paid. What I really need is for the mistaken invoice itself to be fixed and reissued."
+],
+"02":[
+"My accountant wants something showing that the money for my last order actually left my account and reached you.",
+"Could you send me a document confirming I already settled what I owed on that purchase? I need it for my expense report.",
+"I have to demonstrate to my employer that the charge went through, so I'm looking for official confirmation of what I paid.",
+"The invoice itself is fine, nothing to change there. I just need a receipt confirming my earlier payment went through.",
+"I'm not disputing any amounts or asking for a revised bill. Send me a paid receipt for the transaction I completed with you.",
+"Could you email a receipt for what I paid last time? Nobody needs to touch the invoice, since the figures on it are right."
+],
+"03":[
+"I'll be out of the country for a stretch and don't want boxes stacking up at my door, so hold my regular deliveries until I'm back.",
+"Could you keep my subscription active but stop sending anything until I tell you to start up again? My pantry is overflowing.",
+"My cupboard is full, and I'd like the standing deliveries to rest for a while and then pick back up where they left off.",
+"I don't want to cancel the subscription, just put the automatic shipments on hold so they can resume later.",
+"Rather than closing my membership, can you suspend the recurring orders for a bit? I want them to restart once I've used up my stock.",
+"Cancelling is too drastic for me. I only want the repeat deliveries halted for a while, with my plan kept intact so I can restart it."
+],
+"04":[
+"I've decided I no longer want anything arriving from you on a regular basis, so please remove me from the delivery program altogether.",
+"We switched to a different supplier, so the standing orders to our address should be shut down completely and never go out again.",
+"I'm done with this service. Make sure no more automatic boxes are ever sent to me after this.",
+"I don't want a break from the subscription, I want it terminated for good, with no restarting it later on.",
+"Please cancel my repeat shipments entirely. Pausing isn't what I'm after, because I won't be wanting them back.",
+"Stopping the deliveries for a while wouldn't help me, since I'm finished with them. Delete the recurring order permanently."
+],
+"05":[
+"Something came up on my end, so I'd like our session to take place at a different slot that suits both calendars, but still happen.",
+"The consultation I booked clashes with another commitment. Could we shuffle it to some other slot that works for everyone?",
+"Can you slide the interview I set up over to a more convenient hour? The same people should still attend.",
+"I'm not scrapping the appointment, I only need it shifted to some other time that works better for the attendees.",
+"Please keep the appointment on the books but relocate it in the calendar to another slot. Don't delete it.",
+"I don't want the booking removed from the schedule at all. Just reschedule it for a different slot with the same participants."
+],
+"06":[
+"I won't need the visit anymore, so you can clear it off the calendar entirely and we'll leave it there.",
+"The event I set up is no longer happening. Take it out of everyone's calendars and don't bother finding another slot.",
+"Delete the booking I made with the clinic. I've sorted the issue out and don't intend to meet at all.",
+"Please cancel my appointment outright. I'm not looking to rebook or move it, since there's nothing left to discuss.",
+"I don't want it moved to another slot, I want it called off. Remove it and let the attendees know it won't occur.",
+"Rather than pick a new time for the review, just scrap it completely so nobody shows up."
+],
+"07":[
+"Everything people said on the project call needs to exist in text form, every word as spoken, so we can quote it precisely.",
+"I need a complete word-for-word written record of what was said during the meeting, including the back-and-forth between participants.",
+"Legal wants the exact wording of each speaker's remarks from the recording turned into a document, with nothing left out.",
+"Don't boil it down. I want the full transcript of the recording, every sentence as actually spoken.",
+"Could you type up the entire audio of our team call, verbatim? A summary of the main points wouldn't be enough.",
+"Rather than a short overview, produce a literal transcription of the discussion so we have everything everyone said."
+],
+"08":[
+"I couldn't join the meeting, so I'd appreciate a short overview of the key points and decisions that came out of it.",
+"Is anyone who attended willing to put together a few sentences on what the group talked about? I only want the highlights.",
+"My manager needs a compact version of what the discussion covered, just the main takeaways and outcomes.",
+"No need to transcribe everything that was said. A short summary of the meeting's main points is plenty.",
+"Could you condense the team call into a brief recap? I don't want the word-for-word text, only what mattered.",
+"I'm after the short version of the meeting, not a full transcript, so just give me the key takeaways."
+],
+"09":[
+"I'll be at a different address when my package gets here, so it needs to be delivered there instead of where it's currently addressed.",
+"Is it possible to send the parcel that's already traveling toward me to my office rather than my home?",
+"I gave the wrong street address at checkout, and the box has already left the warehouse. It should end up at the corrected address.",
+"I'm not asking where the package is at the moment. I want its drop-off address switched to a different one.",
+"Could the courier reroute my shipment to a pickup point near my work? I don't need a status update, just the destination altered.",
+"Don't bother telling me where my parcel is. What I need is for the driver to deliver it to a neighbor's address instead."
+],
+"10":[
+"My order left the warehouse and I'd like to know where it is along its journey.",
+"Which city is my package currently passing through? It's somewhere between the seller and my door.",
+"Has the box shipped to me reached my local depot yet? I'd like to see its present position.",
+"I don't need to alter where it's headed, since the address is right. I only want to see where the parcel is.",
+"Could you look up the whereabouts of my shipment? Nothing about the delivery address needs modifying, I just want to follow its progress.",
+"Rerouting isn't what I'm after. Just tell me what location my package last scanned at on its way to me."
+],
+"11":[
+"I have a bunch of separate reports and want them all stitched into a single file I can send around.",
+"Can the scanned pages from different sources be put together into a PDF so my reviewer opens a single attachment?",
+"I'd like all these chapters assembled into a combined document instead of lying around as individual files.",
+"I'm usually breaking things apart, but this time I want the opposite: join my invoices together into a big file.",
+"Rather than slicing the document up, I need the reverse. Attach these separate files end to end so they become a document.",
+"Don't split anything. Take all the PDFs in this folder and merge them into a single file for me."
+],
+"12":[
+"This enormous PDF is too unwieldy to share. I'd like it carved into smaller documents, each covering a chapter.",
+"The scanned bundle has separate letters all stuffed into a single file, and I need every letter to be its own standalone document.",
+"Could the big report be broken into smaller sections that I can hand to different departments individually?",
+"I don't want to join anything this time. Break up this large PDF into separate documents, a new file for each section.",
+"Instead of combining files, take apart the file I attached so each part becomes independent.",
+"Merging is not what I mean. Pull this long document apart into several smaller files, a file per chapter."
+],
+"13":[
+"Something's off with the spelling and punctuation in this paragraph. I'd like it polished so every sentence is correct.",
+"Make my cover letter free of mistakes, the way a careful reader would leave it, without changing what it says.",
+"I'm worried my article has misspelled words and clumsy grammatical errors. I'd like a clean version ready to publish.",
+"Proofread the following text for typos and grammar. It's already in the language I want, so leave the language alone.",
+"I don't need this in another language. The text just needs its grammar slips and misspellings fixed up.",
+"Fix the mistakes in this blog post, grammar and spelling mostly. Translating isn't part of the job, since it's staying in its current language."
+],
+"14":[
+"A reader overseas only understands French, so I'd like this announcement rewritten so they can read it.",
+"Can this product description be made available for our German-speaking customers? The current wording is only in English.",
+"I need the attached paragraph to come out in Japanese so colleagues abroad can read it.",
+"Don't just polish the wording. Convert this text into Portuguese, since the readers there don't know English.",
+"This isn't a proofreading request. I'd like the document translated into Italian, with the meaning preserved.",
+"Rather than checking spelling and grammar, put the following message into Korean for me."
+],
+"15":[
+"The blender I received has a cracked jug, so I'd like a working one sent to me in its place.",
+"What I got doesn't fit properly. I'd like a unit that does, shipped out to me instead of this one.",
+"My headphones arrived with a dead earcup. Please send out a fresh pair so I end up with a product that works.",
+"I'd rather have another of the same item than my payment returned, so swap this defective one for a new one.",
+"Please send a replacement for my broken kettle. I'm not looking for my payment back, I still want the product.",
+"Don't refund me for the faulty vacuum. Ship me a replacement unit so I still have a working vacuum."
+],
+"16":[
+"The jacket didn't work out and I have no wish to keep anything from this order, so I'd like the funds returned to my card.",
+"I'm finished with this gadget and don't want another. I'd like my purchase price credited back to me.",
+"Return my payment for the defective speaker. I'm just going to send it back and be done with the whole thing.",
+"I don't want a new unit sent out. Please reimburse me for the faulty toaster.",
+"Rather than swapping this item for another, I'd like the money put back on my original payment method.",
+"Refund the charge for the broken monitor. A replacement won't help me, since I've lost interest in owning it."
+]
+}

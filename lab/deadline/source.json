@@ -1,0 +1,130 @@
+{
+  "01": [
+    "The invoice you sent has the wrong amount on it, so could you issue a corrected version for our accounts team?",
+    "I think there's a mistake in the billing document I received, because it lists an item we never ordered. Please send a revised invoice.",
+    "Our company name is misspelled and the billing address is wrong on your invoice, so we need a fixed copy reissued.",
+    "Can you amend the bill? It charges us for far more quantity than what actually arrived at our warehouse.",
+    "Hi, the tax line on the invoice looks off. I'd like a revised invoice with the right figures, please.",
+    "Please reissue the invoice for my order, because the totals don't match what we agreed in our quote."
+  ],
+  "02": [
+    "Could you send me a receipt confirming that my payment went through? I need it for my expense report.",
+    "I need something in writing showing that we already paid your company, for our bookkeeping records.",
+    "Can I get a confirmation document for the money I transferred to you? My accountant wants evidence it was settled.",
+    "Please email proof that my card was charged for my order, since the bank statement alone isn't enough for reimbursement.",
+    "Do you provide payment confirmations? I'd like one for the balance we cleared on our account so I can file it.",
+    "Hey, can you pull up a paid receipt for my purchase? I lost the original confirmation message."
+  ],
+  "03": [
+    "We're going away for a bit, so please hold off on our regular deliveries until I tell you to start them up again.",
+    "Could you put my subscription box on hold? I'm overstocked at home, but I do want it to carry on afterward.",
+    "I'd like to skip our standing order while the office is being renovated, but please keep the arrangement in place.",
+    "Please suspend the repeat shipments on my account for now; I intend to continue with them once things settle down.",
+    "Can you freeze our scheduled deliveries without cancelling anything? We just want a break from them.",
+    "Could you pause my monthly pet food shipments while we're travelling, then restart them when I'm back home?"
+  ],
+  "04": [
+    "Please cancel my subscription completely; I don't want any more shipments of this product ever arriving at my door.",
+    "We've switched suppliers, so terminate our standing order with you for good and stop all further deliveries.",
+    "I'd like to close out my recurring delivery plan altogether. No more boxes, and please don't restart it.",
+    "Can you permanently remove us from the automatic shipment program? We're finished with it.",
+    "Cancel the repeat order on my account and make sure nothing else gets sent out. I won't be using the service anymore.",
+    "Hi, I want to unsubscribe from the regular deliveries and end the arrangement entirely."
+  ],
+  "05": [
+    "Something came up on my side, so could we shift our appointment to a different slot that suits you better?",
+    "I need to reschedule our meeting with the vendor; please find another time that works for everyone and send a fresh invite.",
+    "Can we move the consultation to some other time? I still want to meet, the current slot just doesn't work for me.",
+    "Would it be possible to rebook my dental cleaning for a different slot? I still want to come in.",
+    "Let's push the design review to a time that fits the team's calendars better; it still needs to happen.",
+    "Our client call clashes with another commitment, so please reschedule it and propose some alternative times."
+  ],
+  "06": [
+    "Please cancel my appointment. I no longer need the visit and don't want to rebook.",
+    "I need to call off the site inspection altogether; the project has been dropped, so nothing needs to replace it.",
+    "Remove the interview from the calendar and let the candidate know it's not going ahead.",
+    "Could you scrap our catch-up meeting? There's nothing left to discuss, so there's no need to find a substitute slot.",
+    "I won't be attending the fitting at all, so go ahead and cancel the booking without offering another opening.",
+    "Cancel the vet appointment for my dog; we've sorted the problem out and won't be coming in."
+  ],
+  "07": [
+    "Could you produce a word-for-word transcript of the team meeting? I want every sentence exactly as each person said it.",
+    "I need the full written record of what everyone said in the call, with nothing left out or paraphrased.",
+    "Please transcribe the recording of the strategy discussion in full, exactly as spoken, including all the back-and-forth.",
+    "Can you type up the whole conversation from the board meeting verbatim? Our legal group wants every word on paper.",
+    "Write out the complete dialogue from the workshop session, with each speaker's exact words and no summarizing.",
+    "Would you convert the audio of our review meeting into a complete text transcript, capturing precisely what was said?"
+  ],
+  "08": [
+    "Can you give me a short summary of what was covered in the meeting? I just want the main takeaways.",
+    "I missed the call, so please send a quick rundown of what was decided and who agreed to do what.",
+    "Please write up a brief overview of the discussion in the planning session; nothing detailed, only the highlights.",
+    "Could you boil the team meeting down to a few key points for people who weren't there?",
+    "Just give me the gist of the board discussion, a compact recap that's easy to skim.",
+    "Would you mind condensing the workshop into short notes on the main outcomes?"
+  ],
+  "09": [
+    "My package is already on its way, but I'll be away from home. Can you redirect it to a different address instead?",
+    "I entered the wrong street on my order and it has shipped. Please change where the courier drops it off.",
+    "Could the parcel currently with the carrier be rerouted to my office rather than my house?",
+    "I need to update the destination for the shipment that's out with the courier, because I've moved to a new place.",
+    "Please deliver my in-transit order to a pickup locker instead of the address I gave originally.",
+    "Is it possible to send the package heading to me to a neighbor's house instead? Nobody will be home to receive it."
+  ],
+  "10": [
+    "Where is my parcel right now? It left the warehouse and I'd like to see how far along it is.",
+    "Could you tell me the current whereabouts of my shipment? I want to know which city it's in.",
+    "Can you look up the position of my order with the courier? The tracking page isn't loading for me.",
+    "I'd like an update on my package's journey so far, just to know where it currently is.",
+    "My order has shipped and I'm curious which depot it's passing through at the moment.",
+    "Please check the location of my package in the carrier's network and tell me where it is."
+  ],
+  "11": [
+    "Could you combine these separate reports into a single PDF so I can send them to the client together?",
+    "Please join the scanned contract pages and the cover letter into a single file for our records.",
+    "I have a pile of invoices saved separately; can you stitch them together into a unified document?",
+    "Merge all of these chapter files into a combined manuscript I can read from start to finish.",
+    "Would you put the appendices and the main proposal together in a unified document?",
+    "Can you bundle the receipts I attached into a single file? The expense portal only takes a single upload."
+  ],
+  "12": [
+    "Can you break this big PDF up into separate documents, with a new file for each chapter?",
+    "Please divide the scanned bundle into individual files so each contract stands alone.",
+    "I'd like the combined report pulled apart into smaller documents, each section saved on its own.",
+    "Split my huge document into several smaller files that are easier to email.",
+    "The portfolio PDF contains every client's paperwork together. Could you separate it into a different file for each client?",
+    "Take this long manuscript and cut it into standalone documents, one per chapter."
+  ],
+  "13": [
+    "Please proofread this paragraph and fix any spelling mistakes or grammar problems, but leave the wording and language as it is.",
+    "Could you clean up the typos and awkward grammar in my cover letter? Keep it in English, just polish it.",
+    "Go through the draft and correct punctuation, grammar, and misspelled words without rewriting what it says.",
+    "I'd appreciate a copyedit of this article for errors and typos; the content should stay as written.",
+    "Can you tidy up the grammar in my email before I send it? Only repair the mistakes.",
+    "Look over the report text and fix the slips: wrong tenses, doubled words, misspellings."
+  ],
+  "14": [
+    "Could you translate this paragraph into Spanish for our partners abroad?",
+    "I need the attached brochure rendered in German so our overseas customers can read it.",
+    "Please convert my message into French; I don't speak it well enough to write it myself.",
+    "Can you put this product description into Japanese while preserving the meaning?",
+    "We'd like our website copy available in Portuguese. Please produce a version in that language.",
+    "Turn this letter from English into Italian for the recipient, who only reads Italian."
+  ],
+  "15": [
+    "The blender I received stopped working, so I'd like a replacement sent out instead of a refund.",
+    "These shoes are the wrong size. Could I swap them for a pair that fits? I don't need my money returned.",
+    "My headset arrived with a cracked earpiece; please ship me a new unit to replace it.",
+    "Can I exchange the lamp for a fresh one? It came damaged, but I still want the item.",
+    "I'd like to trade in the faulty tablet for a working model of the same kind, rather than being reimbursed.",
+    "Please send a substitute for the defective kettle I got. I'd rather keep shopping with you than cancel the purchase."
+  ],
+  "16": [
+    "The vacuum I bought doesn't do what the listing promised, so I'd like my money back instead of another one.",
+    "I'm returning this jacket and want a refund to my card. Please don't send a different one.",
+    "Can you reimburse me for the faulty speaker? I've lost interest in owning it and don't want a new one.",
+    "Please credit the purchase price of the damaged lamp back to me; I don't want the item replaced.",
+    "I'd like to return the broken blender and get repaid in full, as I won't be buying another.",
+    "Refund my order, please. The product disappointed me and I'd rather just have my funds returned."
+  ]
+}

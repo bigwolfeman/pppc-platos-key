@@ -1,0 +1,100 @@
+{
+  "capture": {
+    "bank": "3029e1160839cd5a42248e8e07da9ada41ac540f7cbe3a1d00b526a36d88cd9b",
+    "encoding": {
+      "audit": {
+        "actions": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "encoded": "6fd63d85e25b35a950baae922af1e3a33e5229eb7263caf4db121998999be45b",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 130,
+        "n": 288,
+        "tokens": 20551
+      },
+      "practice": {
+        "actions": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "encoded": "346ada02d5dd75cf72341adabffefaf812825536c781f79f173f3d0cfb874583",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 126,
+        "n": 288,
+        "tokens": 19692
+      }
+    },
+    "hashes": {
+      "audit": "0f7669354a7c2bcf87ff919d173167b7140fe7f9478e1d60643dfad891c83c43",
+      "practice": "ce27b24a0209ddc9c1af3dda6ae09c7b6ba639e155186c0aecf5da66fc3291e6"
+    }
+  },
+  "smoke": {
+    "bank": "8616c2db18f806b680170841773f8240f472f8031916f218400834d51d26bfa5",
+    "encoding": {
+      "audit": {
+        "actions": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "encoded": "03f56d908505519ee1830842af74f891386b681279ff29422fe828b7c005abcf",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 114,
+        "n": 48,
+        "tokens": 3013
+      },
+      "practice": {
+        "actions": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "encoded": "1fbe00b342564823ba6df7e55e705d98af167fefd8dafadd3710aac05a0a3ae6",
+        "labels": [
+          [
+            24420
+          ],
+          [
+            35139
+          ]
+        ],
+        "max": 113,
+        "n": 48,
+        "tokens": 2965
+      }
+    },
+    "hashes": {
+      "audit": "7bb06a4cbbbd82dda5fe7e03a93a00b56194526d36710f2519a5648ec72cd67e",
+      "practice": "8e3cc0aa16249390bd26e7064b2df43fb415ed9d5c9a7a76f89b12b6d72d85bb"
+    }
+  }
+}
