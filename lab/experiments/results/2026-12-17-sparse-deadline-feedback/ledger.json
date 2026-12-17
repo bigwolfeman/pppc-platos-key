@@ -1,0 +1,92 @@
+{
+  "192.breadth": {
+    "accepted": 6144,
+    "paid": 24576,
+    "resolved": 6144,
+    "seen": 12288
+  },
+  "192.complete": {
+    "accepted": 6144,
+    "paid": 24576,
+    "resolved": 6144,
+    "seen": 6144
+  },
+  "192.economical": {
+    "accepted": 8186,
+    "paid": 24576,
+    "resolved": 10894,
+    "seen": 10974
+  },
+  "24.breadth": {
+    "accepted": 768,
+    "paid": 3072,
+    "resolved": 768,
+    "seen": 3072
+  },
+  "24.complete": {
+    "accepted": 768,
+    "paid": 3072,
+    "resolved": 768,
+    "seen": 768
+  },
+  "24.economical": {
+    "accepted": 1011,
+    "paid": 3072,
+    "resolved": 1344,
+    "seen": 1408
+  },
+  "384.breadth": {
+    "accepted": 12288,
+    "paid": 49152,
+    "resolved": 12288,
+    "seen": 12288
+  },
+  "384.complete": {
+    "accepted": 12288,
+    "paid": 49152,
+    "resolved": 12288,
+    "seen": 12288
+  },
+  "384.economical": {
+    "accepted": 9216,
+    "paid": 27648,
+    "resolved": 12288,
+    "seen": 12288
+  },
+  "48.breadth": {
+    "accepted": 1536,
+    "paid": 6144,
+    "resolved": 1536,
+    "seen": 6144
+  },
+  "48.complete": {
+    "accepted": 1536,
+    "paid": 6144,
+    "resolved": 1536,
+    "seen": 1536
+  },
+  "48.economical": {
+    "accepted": 2034,
+    "paid": 6144,
+    "resolved": 2698,
+    "seen": 2779
+  },
+  "96.breadth": {
+    "accepted": 3072,
+    "paid": 12288,
+    "resolved": 3072,
+    "seen": 12288
+  },
+  "96.complete": {
+    "accepted": 3072,
+    "paid": 12288,
+    "resolved": 3072,
+    "seen": 3072
+  },
+  "96.economical": {
+    "accepted": 4099,
+    "paid": 12288,
+    "resolved": 5446,
+    "seen": 5516
+  }
+}

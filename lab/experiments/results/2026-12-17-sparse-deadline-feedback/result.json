@@ -1,0 +1,437 @@
+{
+  "breadth_minus": {
+    "192": {
+      "breadth.lexical": {
+        "better": 1575,
+        "ci": [
+          -0.056722005208333336,
+          -0.030354817708333332
+        ],
+        "down": 28,
+        "mean": -0.04361979166666667,
+        "up": 4,
+        "worse": 2111
+      },
+      "breadth.semantic": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "down": 0,
+        "mean": 0.0,
+        "up": 0,
+        "worse": 0
+      },
+      "breadth.yes": {
+        "better": 1193,
+        "ci": [
+          0.029866536458333332,
+          0.046630859375
+        ],
+        "down": 3,
+        "mean": 0.03824869791666667,
+        "up": 28,
+        "worse": 723
+      },
+      "complete.lexical": {
+        "better": 2509,
+        "ci": [
+          0.018473307291666668,
+          0.06339721679687498
+        ],
+        "down": 9,
+        "mean": 0.040852864583333336,
+        "up": 23,
+        "worse": 2007
+      },
+      "complete.semantic": {
+        "better": 1553,
+        "ci": [
+          0.006996663411458335,
+          0.041178385416666664
+        ],
+        "down": 10,
+        "mean": 0.024251302083333332,
+        "up": 20,
+        "worse": 1255
+      },
+      "economical.lexical": {
+        "better": 1232,
+        "ci": [
+          -0.11076049804687502,
+          -0.07999674479166667
+        ],
+        "down": 31,
+        "mean": -0.095703125,
+        "up": 1,
+        "worse": 2408
+      },
+      "economical.semantic": {
+        "better": 655,
+        "ci": [
+          -0.07820638020833333,
+          -0.05916341145833333
+        ],
+        "down": 32,
+        "mean": -0.06868489583333334,
+        "up": 0,
+        "worse": 1499
+      }
+    },
+    "24": {
+      "breadth.lexical": {
+        "better": 2162,
+        "ci": [
+          0.03311971028645833,
+          0.05908203125
+        ],
+        "down": 4,
+        "mean": 0.04630533854166667,
+        "up": 28,
+        "worse": 1593
+      },
+      "breadth.semantic": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "down": 0,
+        "mean": 0.0,
+        "up": 0,
+        "worse": 0
+      },
+      "breadth.yes": {
+        "better": 1439,
+        "ci": [
+          0.03572591145833333,
+          0.053466796875
+        ],
+        "down": 1,
+        "mean": 0.04475911458333333,
+        "up": 31,
+        "worse": 889
+      },
+      "complete.lexical": {
+        "better": 3300,
+        "ci": [
+          0.10294392903645833,
+          0.13777872721354165
+        ],
+        "down": 1,
+        "mean": 0.12076822916666667,
+        "up": 30,
+        "worse": 1816
+      },
+      "complete.semantic": {
+        "better": 2687,
+        "ci": [
+          0.015950520833333336,
+          0.059814453125
+        ],
+        "down": 10,
+        "mean": 0.03776041666666667,
+        "up": 22,
+        "worse": 2223
+      },
+      "economical.lexical": {
+        "better": 2899,
+        "ci": [
+          0.034912109375,
+          0.08162638346354165
+        ],
+        "down": 8,
+        "mean": 0.05810546875,
+        "up": 24,
+        "worse": 2185
+      },
+      "economical.semantic": {
+        "better": 2261,
+        "ci": [
+          -0.030517578125,
+          0.011800130208333332
+        ],
+        "down": 17,
+        "mean": -0.009440104166666666,
+        "up": 15,
+        "worse": 2377
+      }
+    },
+    "384": {
+      "breadth.lexical": {
+        "better": 1204,
+        "ci": [
+          -0.045572916666666664,
+          -0.014322916666666664
+        ],
+        "down": 24,
+        "mean": -0.029947916666666664,
+        "up": 8,
+        "worse": 1572
+      },
+      "breadth.semantic": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "down": 0,
+        "mean": 0.0,
+        "up": 0,
+        "worse": 0
+      },
+      "breadth.yes": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "down": 0,
+        "mean": 0.0,
+        "up": 0,
+        "worse": 0
+      },
+      "complete.lexical": {
+        "better": 1204,
+        "ci": [
+          -0.045572916666666664,
+          -0.014322916666666664
+        ],
+        "down": 24,
+        "mean": -0.029947916666666664,
+        "up": 8,
+        "worse": 1572
+      },
+      "complete.semantic": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "down": 0,
+        "mean": 0.0,
+        "up": 0,
+        "worse": 0
+      },
+      "economical.lexical": {
+        "better": 1204,
+        "ci": [
+          -0.045572916666666664,
+          -0.014322916666666664
+        ],
+        "down": 24,
+        "mean": -0.029947916666666664,
+        "up": 8,
+        "worse": 1572
+      },
+      "economical.semantic": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "down": 0,
+        "mean": 0.0,
+        "up": 0,
+        "worse": 0
+      }
+    },
+    "48": {
+      "breadth.lexical": {
+        "better": 2231,
+        "ci": [
+          0.004069010416666668,
+          0.030192057291666664
+        ],
+        "down": 10,
+        "mean": 0.017252604166666664,
+        "up": 22,
+        "worse": 2019
+      },
+      "breadth.semantic": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "down": 0,
+        "mean": 0.0,
+        "up": 0,
+        "worse": 0
+      },
+      "breadth.yes": {
+        "better": 1628,
+        "ci": [
+          0.035481770833333336,
+          0.055745442708333336
+        ],
+        "down": 3,
+        "mean": 0.04581705729166667,
+        "up": 29,
+        "worse": 1065
+      },
+      "complete.lexical": {
+        "better": 3663,
+        "ci": [
+          0.10139973958333334,
+          0.1552734375
+        ],
+        "down": 1,
+        "mean": 0.12825520833333334,
+        "up": 31,
+        "worse": 2087
+      },
+      "complete.semantic": {
+        "better": 2927,
+        "ci": [
+          0.034016927083333336,
+          0.08097534179687498
+        ],
+        "down": 5,
+        "mean": 0.05729166666666667,
+        "up": 27,
+        "worse": 2223
+      },
+      "economical.lexical": {
+        "better": 2851,
+        "ci": [
+          -0.018798828125,
+          0.026611328124999997
+        ],
+        "down": 16,
+        "mean": 0.0032552083333333313,
+        "up": 16,
+        "worse": 2811
+      },
+      "economical.semantic": {
+        "better": 2019,
+        "ci": [
+          -0.0712890625,
+          -0.03914388020833333
+        ],
+        "down": 29,
+        "mean": -0.054850260416666664,
+        "up": 3,
+        "worse": 2693
+      }
+    },
+    "96": {
+      "breadth.lexical": {
+        "better": 2056,
+        "ci": [
+          -0.046470133463541674,
+          -0.01953125
+        ],
+        "down": 24,
+        "mean": -0.033203125,
+        "up": 8,
+        "worse": 2464
+      },
+      "breadth.semantic": {
+        "better": 0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "down": 0,
+        "mean": 0.0,
+        "up": 0,
+        "worse": 0
+      },
+      "breadth.yes": {
+        "better": 1525,
+        "ci": [
+          0.008138020833333336,
+          0.028727213541666664
+        ],
+        "down": 8,
+        "mean": 0.018147786458333332,
+        "up": 22,
+        "worse": 1302
+      },
+      "complete.lexical": {
+        "better": 3409,
+        "ci": [
+          0.05444132486979167,
+          0.097412109375
+        ],
+        "down": 4,
+        "mean": 0.07560221354166667,
+        "up": 28,
+        "worse": 2480
+      },
+      "complete.semantic": {
+        "better": 2514,
+        "ci": [
+          -0.001871744791666667,
+          0.025065104166666664
+        ],
+        "down": 11,
+        "mean": 0.011800130208333332,
+        "up": 20,
+        "worse": 2369
+      },
+      "economical.lexical": {
+        "better": 2237,
+        "ci": [
+          -0.09342447916666667,
+          -0.05338541666666667
+        ],
+        "down": 30,
+        "mean": -0.0732421875,
+        "up": 2,
+        "worse": 3137
+      },
+      "economical.semantic": {
+        "better": 1536,
+        "ci": [
+          -0.11621297200520833,
+          -0.07958984375
+        ],
+        "down": 30,
+        "mean": -0.09822591145833333,
+        "up": 2,
+        "worse": 2743
+      }
+    }
+  },
+  "correct": {
+    "192.breadth.lexical": 9726,
+    "192.breadth.semantic": 9190,
+    "192.breadth.yes": 8720,
+    "192.complete.lexical": 8688,
+    "192.complete.semantic": 8892,
+    "192.economical.lexical": 10366,
+    "192.economical.semantic": 10034,
+    "24.breadth.lexical": 4511,
+    "24.breadth.semantic": 5080,
+    "24.breadth.yes": 4530,
+    "24.complete.lexical": 3596,
+    "24.complete.semantic": 4616,
+    "24.economical.lexical": 4366,
+    "24.economical.semantic": 5196,
+    "384.breadth.lexical": 10632,
+    "384.breadth.semantic": 10264,
+    "384.breadth.yes": 10264,
+    "384.complete.lexical": 10632,
+    "384.complete.semantic": 10264,
+    "384.economical.lexical": 10632,
+    "384.economical.semantic": 10264,
+    "48.breadth.lexical": 5940,
+    "48.breadth.semantic": 6152,
+    "48.breadth.yes": 5589,
+    "48.complete.lexical": 4576,
+    "48.complete.semantic": 5448,
+    "48.economical.lexical": 6112,
+    "48.economical.semantic": 6826,
+    "96.breadth.lexical": 7797,
+    "96.breadth.semantic": 7389,
+    "96.breadth.yes": 7166,
+    "96.complete.lexical": 6460,
+    "96.complete.semantic": 7244,
+    "96.economical.lexical": 8289,
+    "96.economical.semantic": 8596
+  },
+  "n": 12288
+}

@@ -1,0 +1,25 @@
+{
+  "config": {
+    "mode": "smoke_fit",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/continuity-uApx/deadline",
+    "seed": 0,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "checkpoint.npz": "9c79e8c2633dea2071a19ef22515ccac17a69bef84d5df04777179e93f9c602c"
+  },
+  "git": "f36c82ab565d5448d016dbafd5c868b573e91ffa",
+  "previous": "6fcd4e8ea39e977e83bbc4a63222e703741d935334d3dbca2516f43eb21872ab",
+  "seconds": 0.09298978908918798
+}

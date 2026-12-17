@@ -1,6 +1,6 @@
 # Experiment: Sparse deadline feedback
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-17 UTC
 Owner: PPPC · available supervision
@@ -31,3 +31,15 @@ report held-out acceptance and the cost of the information actually made visible
 ```
 
 [Companion protocol](../../deadline_sparse/PROTOCOL.md), same trial, before any held-out measurement. No new GPU calls.
+
+## Results
+
+[Results](../results/2026-12-17-sparse-deadline-feedback/summary.md). At 96 charged decisions per workspace: breadth 7,389/12,288, complete 7,244, successes alone 7,166, lexical breadth 7,797. Using rejected attempts helped vs success-only by 1.81 pp [0.81,2.87]. Single observations lost to lexical breadth by 3.32 pp [1.95,4.65]. Early stopping on logically determined labels achieved 8,596.
+
+## Verdict
+
+can't tell — single-attempt breadth minus exhaustive +1.18 pp [−0.19,+2.51], 2,514 improved, 2,369 worse over 12,288 repeated policy assignments. Twenty blocks up, eleven down, one tied. The economical control is more competitive than either.
+
+## Updated hypothesis
+
+When exactly one of a finite set can succeed, stop when it is logically determined. Test uncertainty over the remaining candidates before paying for a second attempt. Compare against the economical baseline explicitly, not a wasteful exhaustion baseline.
