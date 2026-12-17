@@ -1,0 +1,3 @@
+# Retail conservative guard: compact report
+
+Files: `manifest.json` (code commit 3a4e092, source digest, pin), `cells.json` (16 cells: counts, seconds, hashes), `result.json` (all aggregates, gates, intervals, verdict words from the frozen rule), `rows.json` (12,240 held-out test episodes: 765 tasks under hashed ids times 16 cells; fields listed in the file; no upstream text, no outcomes of serving). Recompute: `ignored/bench/env/bin/python -m lab.retail_guard.run mode=verify root=<this folder>` with `PYTHONPATH=.:ignored/bench/serve`. Interpretation: [experiment record](../../refuted/2026-12-17-retail-conservative-guard.md). Not an official ServeLearnBench score.
