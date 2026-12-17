@@ -32,3 +32,7 @@ save and reopen weights, seal forecasts before audit rewards, compare both prequ
 ```
 
 Design sketch only. Before acquiring features, specify the precise splits, balanced/skewed mappings, receipt corruption sensitivity, estimator, seeds, available reward policies, matched-log replay control, call limits, compliance, and gates. This is a new held-out cohort, not permission to repeat the previous score. A bias ablation is not a claim to solve arbitrary language.
+
+### Execution lock · 2026-12-17 UTC
+
+[Full lock](../../bias_stream/PROTOCOL.md). The new tests use previously unembedded, disjoint texts of all 77 categories from the public train release; no published test utterance can enter this run. The loader checked availability, not outcomes, before this amendment. One previous diagnostic benefited from a different combination of exploration rule and learning rate. Test matched cells and fixed logs. The prospective prediction is about the bias update with the entire rest of the learner held fixed. Do not silently reinterpret the previous reported learning rates as equivalent.
