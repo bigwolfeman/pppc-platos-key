@@ -2,6 +2,12 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · Returns can teach a local gate
+
+[New acquisition](lab/experiments/results/2026-12-17-return-trained-switch/summary.md): 16 comparisons per stream, no new sign labels. 639 → 816/1,024 optimal, 23 → 173/314 reversal pairs, 6.86 pp less mean excess work. Against the same action menu on original wording the unconditionally substituted gate cost 12.85 pp more. Against an explicitly hand-specified rule this entire task is already solved. Don't advocate the learned system for it. [Actionable disagreements](lab/experiments/results/2026-12-17-disagreement-budget/summary.md) supply more labels at eight comparisons but reward advantage is inconclusive. [A single observed plan](lab/experiments/results/2026-12-17-one-observed-plan/summary.md) helped slightly if randomized and centered; 16 complete comparisons beat 32 single outcomes. These are three readings of one study. The local gain did not repay the full rival cost over a short evaluation.
+
+Next investigate conditional activation of a learned gate. Can a controller choose old vs updated gate using only information available before acting? Compare against leaving the old gate alone, global replacement and a direct action learner. Check both errors a gate can fix and errors that no existing branch could fix. Move next to an executable task with more than a few fixed templates; controlled SQL is useful for identification, not evidence of open-ended coding skill.
+
 ## 2026-12-17 · Retrospective negative transfer control
 
 [Cross-fitting on an old SQL cohort](lab/spikes/outcome-only-address/NOTES.md) used price differences on **match/violate** during training, then measured **satisfy/do not match**. A cost-weighted mean contrast gave 9.46% excess vs frozen 10.17% and fixed positive 8.79%, no clear gain. The true sign would have achieved 1.62%. This is a closed-cohort analysis, not confirmation. Don't conflate it with the independent prospective trial that directly practices the two troublesome expressions. It is possible to acquire a local correction and still not transfer it to an unseen expression.
