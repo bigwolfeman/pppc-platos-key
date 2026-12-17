@@ -118,7 +118,7 @@ def synthetic(n=64, d=24, seed=0):
 def test_crossfit_learns_sign_from_outcomes_and_never_sees_test_costs():
     x, cost, pos, neg = synthetic()
     tab = L.job_table(pos, neg, cost)
-    frozen = np.zeros(len(x), bool)
+    frozen = np.zeros((len(x), 6), bool)
     plans, info = L.crossfit(x, tab, pos, neg, frozen, scheme="halves", variant="paired", k=4, draw=0, seed=0)
     # outcome-only labels recover the sign on every style, including unseen ones
     assert (plans["gate_sign"] == L.SIGN[None].astype(int)).all()
@@ -146,7 +146,7 @@ def test_zero_information_jobs_do_not_train():
     tab = L.job_table(pos, pos, cost)  # branches always agree: no job carries a label
     assert (tab["kind"] == 0).all() and tab["w_sign"].sum() == 0 and tab["w_cost"].sum() == 0
     plans, info = L.crossfit(
-        x, tab, pos, pos, np.zeros(len(x), bool), scheme="halves", variant="paired", k=2, draw=0, seed=0
+        x, tab, pos, pos, np.zeros((len(x), 6), bool), scheme="halves", variant="paired", k=2, draw=0, seed=0
     )
     assert info["fallback"]["gate_sign"] == info["folds"]
     assert (plans["gate_sign"] == 0).all()

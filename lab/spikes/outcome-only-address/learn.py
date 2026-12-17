@@ -198,7 +198,7 @@ def crossfit(x, tab, pos, neg, frozen, *, scheme, variant, k, draw, seed):
             plans["random"][sl] = _to_plan(neg, pos, apply_gate(random_gate(xt, rng), xs), sl)
     plans["always_pos"] = pos.astype(np.int8)
     plans["always_neg"] = neg.astype(np.int8)
-    plans["frozen"] = np.where(frozen[:, None], neg, pos).astype(np.int8)
+    plans["frozen"] = np.where(frozen, neg, pos).astype(np.int8)
     plans["oracle_sign"] = np.where(SIGN[None, :], neg, pos).astype(np.int8)
     plans["best_branch"] = np.where(tab["c_neg"] < tab["c_pos"], neg, pos).astype(np.int8)
     return plans, info
