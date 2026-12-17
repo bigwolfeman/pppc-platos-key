@@ -34,3 +34,26 @@ never use these oracle counts for action selection or claim a new test
 ```
 
 [Bounds](bounds.json): 10,066 wins vs 22,690 losses in 40,263 clean skewed disagreements. At most 61,266/78,848 correct using these proposals; 17,582 errors remain outside the menu. If exactly half the wins are retained, accept at most 5,032 losses for a positive return, about 22.2% of losses. The existing >2 threshold captured 4,819 wins but accepted 10,072 losses. In other words, about twice as many damaging changes as break-even at that coverage. Rounding in `bounds.py` defines the integer half as floor(W/2). Aggregates condition on the same 616 held-out requests under different simulated preferences.
+
+## Candidate ranks, 2026-12-17
+
+Closed data only. How much of V's unreachable mass reflects the local reader choosing the same date as the prior? A single refusal of the prior, when noiseless, would make that date ineligible. This is a *hypothetical* extra-verification setting and not a one-action intervention. Never use an audit label to construct rankings. No claim of viability without the extra feedback.
+
+```
+verify all 32 archived bias-off weight hashes and first-choice identity; rebuild probe-only B from the earlier logged bits
+rank all 4 options from archived candidate logits, ties ascending by index
+fix both policies: local alone and prior B followed by local ranks excluding B (no repeated guesses)
+then on the saved answers tabulate full rank, rank given prior miss, and next unique option after B
+compare against 1/3 success on a random distinct second option; count extra verification jobs needed
+```
+
+[Rank histograms](ranks.json) per block and regime, rank one first. `all`: original candidate ranks; `miss`: those counts on a prior miss only; `distinct`: prior removed from ranking; `duplicates`: local top action repeated a wrong prior. All 315,392 local top choices across four conditions matched. Training feedback corruption does not affect the assumption of **clean** hypothetical refusal at test.
+
+| Practice | Prior misses (extra checks) | Correct at ranks 1 / 2 / 3 / 4 on misses | Repeated bad prior | Hits on first distinct alternative |
+|---|---:|---:|---:|---:|
+| Balanced |59,096|26,168 / 13,873 / 10,526 / 8,529|10,519|30,658|
+| Noisy balanced |59,080|23,412 / 14,550 / 11,608 / 9,510|11,890|28,372|
+| Skewed |27,648|10,066 / 8,844 / 5,886 / 2,852|10,075|14,894|
+| Noisy skewed |28,304|9,642 / 8,705 / 6,394 / 3,563|9,975|13,962|
+
+In clean skewed jobs a prior-first system with reliable rejection and exactly one distinct retry would recover 14,894/27,648 (53.87%) vs 9,216 expected by picking uniformly among three remaining options. The resulting 66,094/78,848 accepts exceed the prior two-policy ceiling of 61,266 **only because the menu and information changed**. A single extra fallback is worth less than a correct action when the additional attempt costs over 0.539 successes on average. No claim about silent production failures, probabilistic acceptance or per-user value. Confirming failure before routing is different from predicting it.

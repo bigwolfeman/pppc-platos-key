@@ -2,6 +2,10 @@
 
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
+## 2026-12-17 · A retry changes the question
+
+[Closed rank diagnostic](lab/spikes/exception-coverage/NOTES.md): on the 27,648 cases a learned frequent-choice prior missed, the local top choice repeated the same bad answer 10,075 times. Excluding it **after** a reliable refusal and trying one additional option could rescue 14,894 vs 9,216 expected at random. This is not a one-bit, one-action improvement; it adds verification and another attempt. A better next decomposition is to study whether the **ranking excluding the prior** carries useful information independent of the initial decision, then quantify reliable vs mistaken feedback before recommending any retry.
+
 ## 2026-12-17 · Only some mistakes are addressable
 
 [Opportunity bounds from the previous replay](lab/spikes/exception-coverage/bounds.json). Even a perfect switch between the learned prior and the current local policy could repair only 10,066 of 27,648 errors on skewed jobs; 17,582 cannot be corrected by switching those two outputs. The clean skewed guard must keep fewer than 0.444 times as large a fraction of harmful changes as useful ones to break even. The confidence threshold exceeded that cost. This motivates a comparison to **expanding the set of proposals**, not merely fitting a better switch. Next measure how many correct rare actions were second- or third-ranked, before designing further supervision.
