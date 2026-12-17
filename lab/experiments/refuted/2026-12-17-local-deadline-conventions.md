@@ -1,6 +1,6 @@
 # Experiment: Learning deadline conventions
 
-Status: planned
+Status: refuted
 
 Date proposed: 2026-12-17 UTC
 Owner: PPPC home · semantic transfer
@@ -37,3 +37,15 @@ seal held-out dates before execution and count accepted deadlines on new languag
 ### Execution lock · 2026-12-17 UTC, independent synthetic authors
 
 [Detailed primary and gates](../../deadline/PROTOCOL.md). Sixteen kinds of requests, 96 practice and 96 unseen requests. In each simulated workspace the local mapping is arbitrary and balanced across topics. Test new language, not new semantic categories. Reuse one public activation bank across mappings, not as independent text evidence. One paid capture if qualified. Keep each arm's within-workspace update separate and seal all choices before accessing the hidden audit policy.
+
+## Results
+
+[All conditions](../results/2026-12-17-local-deadline-conventions/summary.md). Primary layer 15 ridge got 10,264 of 12,288 simulated assignments right vs 10,632 word+character TF-IDF. Outside the inherited menu 5,680/6,144 correct conditional on being told to choose between the two outside actions. Shuffled feedback 2,772/12,288. A secondary probe on pre-head states reached 11,792 correct; this motivated an independent follow-up, not a replacement primary.
+
+## Verdict
+
+not supported — −2.99 percentage points [−4.56,−1.43] on unseen requests, 1,204 improved vs lexical, 1,572 worse. Eight mapping blocks up, 24 down. Resampling eight intent pairs instead gives [−10.09,+4.36], indicating sensitivity to the specific text set.
+
+## Updated hypothesis
+
+The final pre-vocabulary representation may expose the intended operation more cleanly than an earlier layer. Test that specific prediction against both layer 15 and the strongest lexical control on independently sourced text; distinguish nearest-example access from a fitted weight-only score. The word overlap between synthetic descriptions may favor lexical models but is not grounds to omit them.

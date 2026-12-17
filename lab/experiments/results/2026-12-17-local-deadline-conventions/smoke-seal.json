@@ -1,0 +1,63 @@
+{
+  "bank": "8616c2db18f806b680170841773f8240f472f8031916f218400834d51d26bfa5",
+  "estimate": 358.2,
+  "files": {
+    "audit.pt": "191f8ad4c310ab7d64f453f97c4e7cca0bec0b658df56a3af8df7818810895a8",
+    "practice.pt": "3d60dc2c1e670a7efd346396bf2756f34d47d49f5c8166b7a297748dbe28dd43",
+    "start.json": "d1aac4b785944f254c25988ab0319bd57bc93431b0a534e41d7deba15cf3cfc7"
+  },
+  "gates": [
+    "repeat",
+    "zero",
+    "last",
+    "spread",
+    "pin",
+    "resume",
+    "budget"
+  ],
+  "git": "a95d2fd0743fcf268b72075d58adbfd7bbb8a15c",
+  "gpu": "NVIDIA L40S",
+  "host": {
+    "commit": null,
+    "d_model": 4096,
+    "dtype": "torch.bfloat16",
+    "n_layers": 32,
+    "name": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "mode": "smoke",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "passed": true,
+  "peak": 18574841856,
+  "previous": null,
+  "roles": {
+    "audit": {
+      "cost": {
+        "calls": 6,
+        "padded": 6080,
+        "prefills": 96,
+        "tokens": 6026
+      },
+      "inputs": "09bb115afa6f7d1bab164c6237e92fb3a3c4926b4be818731944d234153311b6"
+    },
+    "practice": {
+      "cost": {
+        "calls": 6,
+        "padded": 5984,
+        "prefills": 96,
+        "tokens": 5930
+      },
+      "inputs": "ba14d9222efaa50d13af62f068d0f4b73766ee9f6f21507e16090d54b68050d4"
+    }
+  },
+  "seconds": 2.4488589700000034,
+  "setup_seconds": 67.634960285,
+  "total": 47719186432,
+  "versions": {
+    "accelerate": "1.16.0",
+    "hydra-core": "1.3.8",
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.27.0"
+  }
+}

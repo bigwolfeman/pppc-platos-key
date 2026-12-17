@@ -1,0 +1,44 @@
+{
+  "config": {
+    "mode": "trial_fit",
+    "models": {
+      "donors": [],
+      "host": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "root": "/home/austindewolfe/work/continuity-uApx/deadline",
+    "seed": 0,
+    "tiny": false,
+    "wandb": {
+      "mode": "disabled"
+    }
+  },
+  "files": {
+    "nearest.npz": "09abd26b6a55f385e910fad98d19a15a5f29096c3c08f58263866d8d4beadb58",
+    "point.npz": "3a358cc968d6b793e8642852c45314ea4d02f5dbcda87d9ca932f409122bc4dc",
+    "receipts.npz": "332267bdd8b482e6ec30792ddf2b6cb7b63471506f8fb7093fe71cb5876cbaee",
+    "vocab.json": "15bf3b633aaaaa39bfcb4d27f866a7c14e698ba8bcd2b1ca6c260fdb774396df"
+  },
+  "git": "a95d2fd0743fcf268b72075d58adbfd7bbb8a15c",
+  "previous": null,
+  "result": {
+    "charged": 49152,
+    "ranks": {
+      "calendar": 95,
+      "char": 95,
+      "early": 95,
+      "head": 95,
+      "late": 95,
+      "lexical": 95,
+      "op": 95,
+      "raw": 95,
+      "semantic": 95,
+      "word": 95
+    }
+  },
+  "seconds": 2.3105374560691416
+}

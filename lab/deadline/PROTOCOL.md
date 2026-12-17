@@ -1,6 +1,6 @@
 # Deadline conventions · new expressions, same local work
 
-[Original question](../experiments/planned/2026-12-17-local-deadline-conventions.md). 2026-12-17 before any measurement of model features, lexical baselines or outcomes. This is a constructed administrative routing environment. Two separate writers generated language from [one glossary](intents.json), not human subjects or a natural benchmark. No label, reference answer, stream/intent ID, classifier target or chosen option in the representations. No confirmation of learning arbitrary work or foundation-model adaptation.
+[Original question](../experiments/refuted/2026-12-17-local-deadline-conventions.md). 2026-12-17 before any measurement of model features, lexical baselines or outcomes. This is a constructed administrative routing environment. Two separate writers generated language from [one glossary](intents.json), not human subjects or a natural benchmark. No label, reference answer, stream/intent ID, classifier target or chosen option in the representations. No confirmation of learning arbitrary work or foundation-model adaptation.
 
 ```
 16 intents × six requests per role, two separate authors, disjoint text, one deadline mapping per workspace
