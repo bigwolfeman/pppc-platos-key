@@ -1,12 +1,20 @@
-# PPPC home research handoff · 2026-12-12
+# PPPC home research handoff · 2026-12-17
+
+**Start here on `pppc/home-decision-replay`, not `main`.** [Current findings, open questions and restart instructions](docs/reference/continual-learning-handoff.md). [Dated research log](RESEARCH_LOG.md). Later dated updates in the log take priority over the archived instructions below.
+
+> Continue the home continual learner. Test whether a frozen, replaceable parent can learn when to use a detachable correction from verifiable outcomes of its own work. Read the two links above, repository instructions and the latest study protocol. Do not restart the H100 queue or the old introspection pilots. Keep the host frozen; no private data, no deployment, no autonomous monitoring. Long-term forgetting is not the current question. Precommit hypotheses, methods, splits and gates before measurement, then file each verdict separately. Keep pushing verified progress on the research branch. Start from artifacts actually in your clone; do not assume another machine has ignored archives, credentials, tools or permission to incur new charges.
+
+---
+
+## Archived handoff · 2026-12-12 (historical, not the current priority)
 
 **Resume on `pppc/home-decision-replay`, not `main`.** This branch contains the home studies and the correction to the H100 evaluation. The [CPU writer and checker](lab/authority/CPU.md) are implemented and sealed. The [9B authority result](lab/experiments/results/2026-12-11-authority-follows-evidence/summary.md) is filed. No new run is approved. The original H100 instructions and earlier budget estimates are historical, not authorization.
 
-## Paste this into the next session
+## Historical prompt (superseded)
 
 > Continue PPPC toward continual learning on a home DGX Spark. Read `HANDOFF.md`, `AGENTS.md`, `docs/constitution.md`, `lab/experiments/AGENTS.md` and the [episode localization protocol](lab/introspection/PROTOCOL.md). Treat the prediction as fixed. Verify the frozen authority fixture and CPU writer outputs before any model run. Keep the 30 lexical ties as a separate diagnostic, never a replacement for the full trial. Do not launch jobs, rent hardware, train, push, or use private data without a new go-ahead. Report which decisions were fixed **and** broken, with denominators and family-level uncertainty. Separate tests of a model's tendency to fail from explanations written after a failure.
 
-## Current priority · locating the weak belief
+## Historical priority · locating the weak belief
 
 The [controlled 9B Farm attempt](lab/spikes/revision-audit/invalid/README.md) was **invalid**: the actor made a constant initial choice across 384 audit offers. Neither localization nor future transfer was established. Do not rerun the old lock. The [retrospective diagnostic](lab/spikes/revision-audit/NOTES.md) motivates a [directed support loss test](lab/experiments/planned/2026-12-12-directed-support-loss.md) against a first-change control. First qualify the response format with independent matched examples; insist on causal sensitivity, not a single exceptional action. No paid work without a new go-ahead.
 
