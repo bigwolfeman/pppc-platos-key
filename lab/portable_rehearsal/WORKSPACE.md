@@ -37,3 +37,27 @@ Each action index maps to a fixed delay: 0→1, 1→2, 2→4, 3→7 weekdays. Us
 ## Persistence and limits
 
 `state.npz` is a local writer checkpoint. It contains the four weights per feature, cumulative feature sum, counters, current unflushed normalized vectors, associated bits and chosen actions, and at most one pending unnormalized state. It contains no original text. **Treat it as private**: neither activations nor trained weights guarantee confidentiality. Never commit your workspace. It is not encrypted. Single-host locks only, one outstanding event per workspace. Use trusted local storage, not a network share. An integrity digest is not authentication. Discarding a pending observation with `skip` makes no update, including to the center. A learning flush is irreversible without your own backup. Don't interpret a single positive demonstration as a promotion gate. Export only when no pending observation or unrehearsed rows remain. The serving NPZ has no receipt or training rows. A clean process can use `serve.predict` on two-dimensional floating-point input. It returns indices, not calibrated probabilities.
+
+## Optional new-text path: local Qwen, no API
+
+This is separate from the NumPy-only demos. The offline capture adapter uses **public or synthetic requests only** and reads the pinned model from your own existing Hugging Face cache. It does not fetch weights, install packages, evaluate a supplied script or use an API. Load a local environment with compatible PyTorch, Transformers, NumPy and the pinned tokenizer/model first. Reference model `Qwen/Qwen3.5-9B`, revision `c202236235762e1c871ad0ccb60c8ee5ba337b9a`, BF16, reference software Transformers 5.27.0. Use a CUDA device supporting BF16. Budget substantially more memory than the 17 GiB observed for short forward passes. Do not use a quantized, merged, differently templated, or renamed model as though it were the same interface.
+
+```text
+render exactly one user message with thinking disabled; reject an unexpected tokenizer fingerprint
+load only local, revision-pinned safetensors; verify the frozen parameter hash and output dimensions
+observe the final true token entering the vocabulary projection (not logits or layer 15)
+remove the hook even on failure and export one 4,096-wide floating-point feature vector
+```
+
+Example in a **new private scratch directory**, with the repo root as your current working directory:
+
+```bash
+D=$(mktemp -d)
+python -m lab.portable_rehearsal.workspace init "$D/demo"
+printf '%s\n' 'Please send a copy of the payment receipt.' | python -m lab.portable_rehearsal.capture "$D/request.npy"
+python -m lab.portable_rehearsal.workspace propose "$D/demo" --vector "$D/request.npy"
+# Use the event ID printed by propose and answer only for your own simulated local convention.
+# python -m lab.portable_rehearsal.workspace feedback "$D/demo" EVENT yes
+```
+
+A newly initialized model has zero weights. By design the first greedy choice is index zero. A rejected guess only downweights that guess. The user-supplied feedback need not be valid; the code cannot certify it. Never send exploratory actions to a real customer. If you need many public inputs use the Python `LocalEncoder` class once per process and call `encode(text)` repeatedly, rather than reloading the host. The local adapter is tested with a tiny architecture and a pinned tokenizer fixture; it has **not** been run end-to-end on a DGX Spark. Different hardware and package revisions may change features. The full host-hash check costs an additional read of the model parameters. Move only the repository to the next platform, not any local session or cache credentials.
