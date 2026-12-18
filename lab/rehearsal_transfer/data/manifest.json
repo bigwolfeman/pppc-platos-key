@@ -1,0 +1,21 @@
+{
+  "source": "https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Casanueva et al., 2020. https://arxiv.org/abs/2003.04807",
+  "origin": "471c41099cab4d53ea7975b0a88bbb66543ce695",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "bank": "317ef38aded7d32d2ee02808b0ea5bd0d484b44a4af4406711cbd0ff23907505",
+  "disjoint_from": "ba4e44efdf694beb9e01c79ddeafec8e1c877eb509cc9bd65231a21b8edb2559",
+  "representation": "Selected BF16 pre-head raw view; gather restored all rows. Synthetic workspace policy. No source text.",
+  "files": {
+    "practice-0000.npz": "ed9e14e411ab81913a47e1ab3e3d22cf60fc5394c0f10357e69d04a04fc760e1",
+    "practice-0768.npz": "90ee3a120144f373a6198e4834e7e56e8ad0f62ccf5ec0d576000c060ed60b25",
+    "practice.json": "7c1e096d02451dbaf894599430ca8ef767ec91a2bea66f85971c8cec0c45e963",
+    "audit-0000.npz": "e77e00b1da8037d3896aaaba3fc504067ef2e0941499d8401bf186db4398ca3a",
+    "audit-0768.npz": "1dab97aabd70ffb79f68c6eb8950123125c9f65691579d26502e26faf933fe8d",
+    "audit-1536.npz": "4e6b67b4435aa504ceaee8e7757580264e89f9bb6168fbc6685626cdf3c4ff42",
+    "audit-2304.npz": "218dae023ff0971fbb888d00fe109e994de4d7aaed7571fc1ce5a807d4dca0e5",
+    "audit-3072.npz": "644b3e54c47d04937ac0f8b3f4b1fb8850f11b7237563b18d3318167bf3407d2",
+    "audit.json": "36fc3413d00a7c0156e30e2242b7ff952530057157a46569a4b5b7c9f72f77b2"
+  }
+}
