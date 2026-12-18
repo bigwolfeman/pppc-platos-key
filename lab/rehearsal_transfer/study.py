@@ -152,11 +152,11 @@ def interact(x, coins, provider, arm, folder, small):
     return actions, bits
 
 
-def fit_block(args):
+def fit_block(args, *, loader=features):
     path, i, small = args
     folder = path / str(i)
     folder.mkdir(exist_ok=False)
-    x = features("practice", small)
+    x = loader("practice", small)
     order, u = schedule(i, len(x))
     x = x[order]
     y = oracle("practice", i, small)[:, order]
@@ -182,10 +182,10 @@ def fit_block(args):
     return i
 
 
-def choose_block(args):
+def choose_block(args, *, loader=features):
     path, i, small = args
     folder = path / "fit" / str(i)
-    z = features("audit", small)
+    z = loader("audit", small)
     pred = np.zeros((len(steps(small)), 5, 16, len(z)), dtype="u1")
     for j, k in enumerate(steps(small)):
         for a, arm in enumerate(ARMS[:3]):

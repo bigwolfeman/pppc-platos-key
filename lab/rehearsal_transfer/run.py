@@ -24,6 +24,13 @@ def files(p):
 @hydra.main(version_base="1.3", config_path=str(ROOT / "configs"), config_name="rehearsal_transfer")
 def main(cfg):
     started = time.monotonic()
+    fit_fn, read_fn = fit_block, choose_block
+    if cfg.get("encoder", "qwen") == "lexical":
+        from .lexical_control import forecasting, training
+
+        fit_fn, read_fn = training, forecasting
+    elif cfg.get("encoder", "qwen") != "qwen":
+        raise ValueError("unknown encoder")
     git = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     mode = cfg.mode
     stage = cfg.stage
@@ -36,11 +43,20 @@ def main(cfg):
     chain = None
     stages = ["fit", "predict", "grade"]
     if not small:
-        require(read(root / "smoke/grade/receipt.json")["git"] == git, "smoke check")
+        smoke = read(root / "smoke/grade/receipt.json")
+        require(
+            smoke["git"] == git and smoke["cfg"].get("encoder", "qwen") == cfg.get("encoder", "qwen"), "smoke check"
+        )
     for part in stages[: stages.index(stage)]:
         f = p / part / "receipt.json"
         h = read(f)
-        require(h["previous"] == chain and h["git"] == git and h["files"] == files(p / part), "integrity failure")
+        require(
+            h["previous"] == chain
+            and h["git"] == git
+            and h["files"] == files(p / part)
+            and h["cfg"].get("encoder", "qwen") == cfg.get("encoder", "qwen"),
+            "integrity failure",
+        )
         chain = sha(f)
     if chain:
         require(chain == os.environ["PREV"], "seal")
@@ -51,7 +67,7 @@ def main(cfg):
     else:
         n = 2 if small else 32
         args = [(out if stage == "fit" else p, i, small) for i in range(n)]
-        fn = fit_block if stage == "fit" else choose_block
+        fn = fit_fn if stage == "fit" else read_fn
         with ProcessPoolExecutor(max_workers=cfg.workers) as pool:
             for j, i in enumerate(pool.map(fn, args)):
                 require(i == j, "order")
