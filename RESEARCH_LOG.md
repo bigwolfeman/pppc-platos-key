@@ -1,5 +1,10 @@
 # PPPC research continuation log
 
+
+## 2026-12-18 · Spacing confirmed on the other public request bank
+
+[Registered transfer](lab/experiments/results/2026-12-18-rehearsal-transfer/summary.md): +6.00 pp vs once and +8.34 pp vs equal-count immediate repetition on nearly balanced clean tasks. Frequency alone wins on skew. [Local workflow](lab/portable_rehearsal/WORKSPACE.md) and offline reports replace dependence on the original machine. Full pilot replay matched in a fresh NumPy-only environment.
+
 Read latest dated entries first, then [the technical handoff](docs/reference/continual-learning-handoff.md). This is the decision trail, not a list of every run. The experiment records are authoritative for predictions and results.
 
 ## 2026-12-17 · Let the updated policy choose the next action

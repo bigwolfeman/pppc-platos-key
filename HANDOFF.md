@@ -1,14 +1,28 @@
-# PPPC home research handoff · 2026-12-17
+# PPPC · home research handoff · 2026-12-18
 
-**Most recent research direction:** [one-bit, bounded rehearsal](lab/spikes/matched-bit-refit/NOTES.md) improved decisions in a closed simulation with its own choices. The next question is whether the 256-row schedule survives a new prospective task. [Research log](RESEARCH_LOG.md) contains the numbers, negative controls and hypotheses. No inference on personal data or deployment.
+**Use `pppc/home-decision-replay`, not `main`.** [Latest study](lab/experiments/results/2026-12-18-rehearsal-transfer/summary.md) · [manual local learner](lab/portable_rehearsal/WORKSPACE.md) · [research log](RESEARCH_LOG.md). Open `lab/rehearsal_transfer/explorer.html` locally to explore what changes with noise, workload and error cost. No account, server or downloads needed after cloning and installing NumPy.
 
-**Moving platforms?** [Start with the tested CPU-only migration checkpoint](docs/reference/transfer-checkpoint.md).
+```sh
+git clone --single-branch -b pppc/home-decision-replay https://github.com/bigwolfeman/pppc-platos-key.git
+cd pppc-platos-key
+python3 -m venv .portable
+. .portable/bin/activate
+python -m pip install 'numpy==2.5.5'
+python -m lab.portable_rehearsal.demo
+python -m lab.rehearsal_transfer.audit
+```
 
-**Start here on `pppc/home-decision-replay`, not `main`.** [Current findings, open questions and restart instructions](docs/reference/continual-learning-handoff.md). [Dated research log](RESEARCH_LOG.md). Later dated updates in the log take priority over the archived instructions below.
+Python 3.12 tested. First command after installation really refits separate policy weights. Default is one illustrative block; `--full` runs all 32 blocks of the original study. Second audits **the other cohort**, including actual per-request feedback and held-out predictions. [Re-run training](lab/rehearsal_transfer/README.md) with Hydra. The two latest feature banks ship in Git. Older large captures and model checkpoints do not. No automatic deployment, parent training, or private monitoring.
 
-**Run a real weight update first:** with Python and NumPy, `python -m lab.portable_learn.demo`. [Clean export, SQLite compatibility and limitations](lab/portable_learn/README.md). A CPU-only clone is sufficient for the packaged public sample.
+## What to carry forward
 
-> Continue the home continual learner. Test whether a frozen, replaceable parent can learn when to use a detachable correction from verifiable outcomes of its own work. Read the two links above, repository instructions and the latest study protocol. Do not restart the H100 queue or the old introspection pilots. Keep the host frozen; no private data, no deployment, no autonomous monitoring. Long-term forgetting is not the current question. Precommit hypotheses, methods, splits and gates before measurement, then file each verdict separately. Keep pushing verified progress on the research branch. Start from artifacts actually in your clone; do not assume another machine has ignored archives, credentials, tools or permission to incur new charges.
+On 3,080 held-out public request rows with simulated local rules, spacing eight updates among 256 records reached 225,491/394,240 vs 201,822 once, 192,626 for eight immediately. Reusing verified outcomes improved decisions **during** practice too. This is not a test of human dreaming or general language learning. With a common action, a frequency-only learner beat our rehearsed policy 256,000 to 229,936. Make the expensive policy earn the right to override the cheap one.
+
+## Prompt for the next research session
+
+> Continue PPPC for a home DGX Spark. Read AGENTS.md, the draft constitution, this handoff and the latest RESEARCH_LOG.md entries. Start with both NumPy commands. Do not restart historical H100 queues. Keep the parent frozen and the inference artifact detachable. Treat a verified refusal as evidence against the action taken, not a label for another. Compare against strong simple, lexical and frequency policies. Before adding a more expressive memory, test whether a tiny learned switch can profitably choose between a common default and a contextual exception on a different domain. Charge every extra outcome, report both rescues and regressions, and use held-out workspaces. Start in simulation. Do not deploy, use private data or assume a compute budget. Priorities are actionable learning and credible transfer, not retention research or self-generated truth.
+
+For earlier lines of work see [the migration checkpoint](docs/reference/transfer-checkpoint.md), [prior technical brief](docs/reference/continual-learning-handoff.md) and [the SQLite weight update](lab/portable_learn/README.md).
 
 ---
 

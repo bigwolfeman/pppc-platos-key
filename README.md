@@ -1,6 +1,6 @@
 # pppc-platos-key
 
-**Continuing the home-learning research? Start with [HANDOFF.md](HANDOFF.md).** It links the findings, CPU replay and the next unrun test. The H100 queue below is a separate, paused program.
+**Home continual learning:** [Current handoff](HANDOFF.md) · [NumPy learner](lab/portable_rehearsal/) · [transfer study](lab/rehearsal_transfer/). The original H100 program below is historical.
 
 Can different language models share one activation space well enough to carry a **memory** between them?
 

@@ -1,3 +1,7 @@
+# Current migration · 2026-12-18
+
+Start at [HANDOFF.md](../../HANDOFF.md). Both [the public pilot](../../lab/portable_rehearsal/) and [larger transfer study](../../lab/rehearsal_transfer/) now have tracked input states and CPU reproduction paths. The complete pilot matched in a fresh NumPy-only environment. Older limitations below apply to the earlier snapshot.
+
 # Migration checkpoint · 2026-12-17
 
 ## Shortest independent check
