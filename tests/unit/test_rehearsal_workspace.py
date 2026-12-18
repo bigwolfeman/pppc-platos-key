@@ -84,3 +84,42 @@ def test_concurrent_feedback_charged_once(tmp_path):
     out = [s.communicate(timeout=30) for s in jobs]
     assert sorted(j.returncode for j in jobs) == [0, 1], out
     assert ws.status(folder)["observed"] == 1
+
+
+def test_representations_do_not_mix(tmp_path):
+    from lab.portable_rehearsal.lexical import vector
+
+    folder = tmp_path / "a"
+    ws.initialize(folder, encoder="lexical")
+    x = vector("A request")
+    with pytest.raises(ValueError, match="representation"):
+        ws.propose(folder, x)
+    assert not ws.status(folder)["pending"]
+    e, _ = ws.propose(folder, x, encoder="lexical")
+    ws.feedback(folder, e, "yes")
+    ws.flush(folder)
+    assert ws.export(folder).name.startswith("reader-lexical-")
+    with pytest.raises(FileExistsError):
+        ws.initialize(folder, encoder="qwen")
+
+
+def test_text_only_end_to_end(tmp_path):
+    def cli(*args, stdin=""):
+        return subprocess.run(
+            [sys.executable, "-m", "lab.portable_rehearsal.workspace", *map(str, args)],
+            cwd=Path(__file__).resolve().parents[2],
+            input=stdin,
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout
+
+    f = tmp_path / "scratch"
+    cli("init", f, "--encoder", "lexical")
+    event = cli("propose", f, "--text", stdin="Fix a billing mistake").split()[1]
+    cli("feedback", f, event, "yes")
+    cli("flush", f)
+    reader = Path(cli("export", f).strip().split(" ", 1)[1])
+    state = (f / "state.npz").read_bytes()
+    assert "read-only index" in cli("read", reader, stdin="Fix an invoice error")
+    assert state == (f / "state.npz").read_bytes()

@@ -61,3 +61,23 @@ python -m lab.portable_rehearsal.workspace propose "$D/demo" --vector "$D/reques
 ```
 
 A newly initialized model has zero weights. By design the first greedy choice is index zero. A rejected guess only downweights that guess. The user-supplied feedback need not be valid; the code cannot certify it. Never send exploratory actions to a real customer. If you need many public inputs use the Python `LocalEncoder` class once per process and call `encode(text)` repeatedly, rather than reloading the host. The local adapter is tested with a tiny architecture and a pinned tokenizer fixture; it has **not** been run end-to-end on a DGX Spark. Different hardware and package revisions may change features. The full host-hash check costs an additional read of the model parameters. Move only the repository to the next platform, not any local session or cache credentials.
+
+## New text on a CPU: no model needed
+
+You can use a **different**, small hashed-text baseline instead of the Qwen features in a fresh workspace. This is not the Qwen trial. Use a trusted empty parent, a private folder and synthetic cases. Only the user decides what a yes or no means. The program will not read or change email, files or a calendar. The following artificial example assumes the desired first choice is one weekday, so the deliberately cold and greedy index 0 receives `yes`.
+
+```sh
+D=$(mktemp -d)
+python -m lab.portable_rehearsal.workspace init "$D/demo" --encoder lexical
+result=$(printf '%s\n' 'Please correct the total on my invoice.' | python -m lab.portable_rehearsal.workspace propose "$D/demo" --text)
+echo "$result"
+event=$(printf '%s\n' "$result" | awk '{print $2}')
+python -m lab.portable_rehearsal.workspace feedback "$D/demo" "$event" yes
+python -m lab.portable_rehearsal.workspace status "$D/demo"
+# For the toy demo, finish this one-item block. Normally let the 256-item schedule run.
+python -m lab.portable_rehearsal.workspace flush "$D/demo"
+python -m lab.portable_rehearsal.workspace export "$D/demo"
+printf '%s\n' 'There is a mistake in the bill.' | python -m lab.portable_rehearsal.workspace read "$D/demo"/reader-lexical-*.npz
+```
+
+This demonstrates the disk interface only, not adequate training. Flushing after every job amounts to the immediate-repetition control, which did worse in the study. For subsequent exports use the specific filename printed, not a wildcard. Use `no` for a known bad choice, not a missing rating; `skip` drops that pending item. For Qwen checkpoints use `workspace read READER --vector INPUT.npy`. The workspace enforces a schema for proposals, while an exported file carries its convention in its name. Do not rename, mix or trust arbitrary NPZs. A `read` call makes no changes to a writer. The actor records feature summaries and stores a bounded buffer until rehearsal; input-derived features should still be considered sensitive. Never use these synthetic policy weights for actual customer obligations.

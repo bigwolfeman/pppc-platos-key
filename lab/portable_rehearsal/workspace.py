@@ -20,6 +20,7 @@ HERE = Path(__file__).resolve().parent
 WIDTH = 4096
 DELAYS = (1, 2, 4, 7)
 SCHEMA = "pppc-one-bit/1:qwen35-9b:raw-prehead:1,2,4,7"
+SCHEMAS = {"qwen": SCHEMA, "lexical": "pppc-one-bit/1:signed-char-word:1,2,4,7"}
 
 
 def checksum(values):
@@ -35,7 +36,7 @@ def save(path, m, tag):
         raise ValueError("invalid pending state")
     queue = m.buffer
     v = {
-        "schema": np.array(SCHEMA),
+        "schema": np.array(SCHEMAS[m.encoder]),
         "meta": np.array([m.chunk, m.passes, m.n, m.updates], dtype="i8"),
         "weight": m.weight,
         "sum": m.total,
@@ -54,7 +55,7 @@ def load(path):
         raise ValueError("expected a local writer file")
     with np.load(path, allow_pickle=False) as f:
         v = dict(f)
-    if str(v.pop("integrity", "")) != checksum(v) or str(v["schema"]) != SCHEMA:
+    if str(v.pop("integrity", "")) != checksum(v) or str(v["schema"]) not in SCHEMAS.values():
         raise ValueError("wrong contract or corrupted checkpoint")
     size, passes, n, updates = map(int, v["meta"])
     tag = str(v["event"])
@@ -75,6 +76,7 @@ def load(path):
         return t
 
     m = Writer(WIDTH, 1, size, passes)
+    m.encoder = next(k for k, schema in SCHEMAS.items() if schema == str(v["schema"]))
     m.n = n
     m.updates = updates
     m.weight = field("weight", (WIDTH, 1, 4), "f")
@@ -115,17 +117,23 @@ def locked(folder):
         os.close(fd)
 
 
-def initialize(folder, chunk=256, passes=8):
+def initialize(folder, chunk=256, passes=8, encoder="qwen"):
+    if encoder not in SCHEMAS:
+        raise ValueError("unknown representation")
     if type(chunk) is not int or chunk not in range(1, 617) or passes not in (1, 8):
         raise ValueError("schedule")
     folder.mkdir(mode=0o700, parents=False, exist_ok=False)
     with locked(folder) as p:
-        save(p, Writer(WIDTH, 1, chunk, passes), "")
+        m = Writer(WIDTH, 1, chunk, passes)
+        m.encoder = encoder
+        save(p, m, "")
 
 
-def propose(folder, vector, explore=False):
+def propose(folder, vector, explore=False, *, encoder="qwen"):
     with locked(folder) as p:
         model, _ = load(p)
+        if encoder != model.encoder:
+            raise ValueError("wrong representation for this workspace")
         coin = np.random.default_rng().random(2) if explore else [0.99, 0.5]
         k = int(model.choose(vector, coin)[0])
         tag = secrets.token_hex(12)
@@ -151,6 +159,7 @@ def status(folder):
     with locked(folder) as p:
         model, tag = load(p)
         q = {
+            "encoder": model.encoder,
             "observed": model.n,
             "updates": model.updates,
             "buffered": len(model.buffer),
@@ -175,7 +184,7 @@ def export(folder):
         model, tag = load(p)
         if tag or model.buffer or model.n == 0:
             raise ValueError("need observations and no pending or buffered events; use feedback or flush first")
-        out = folder / ("reader-" + secrets.token_hex(8) + ".npz")
+        out = folder / ("reader-" + model.encoder + "-" + secrets.token_hex(8) + ".npz")
         model.export(out)
         return out
 
@@ -203,18 +212,35 @@ def demo():
             raise RuntimeError("planted learning check")
 
 
+def text_input():
+    from .lexical import vector
+
+    raw = sys.stdin.read(8194)
+    if len(raw) > 8193:
+        raise ValueError("request too long")
+    return vector(raw.strip())
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("demo")
+    ro = sub.add_parser(
+        "read",
+        help="Read a workspace export without updating it. Provide one public request on stdin for a lexical reader.",
+    )
+    ro.add_argument("reader", type=Path)
+    ro.add_argument("--vector", type=Path)
     for name in ("init", "propose", "feedback", "flush", "export", "status"):
         p = sub.add_parser(name)
         p.add_argument("folder", type=Path)
         if name == "init":
+            p.add_argument("--encoder", choices=tuple(SCHEMAS), default="qwen")
             p.add_argument("--chunk", type=int, default=256)
             p.add_argument("--passes", type=int, choices=[1, 8], default=8)
         if name == "propose":
             g = p.add_mutually_exclusive_group(required=True)
+            g.add_argument("--text", action="store_true", help="read one synthetic request on stdin (lexical only)")
             g.add_argument("--row", type=int)
             g.add_argument("--vector", type=Path)
             p.add_argument("--explore", action="store_true")
@@ -224,16 +250,31 @@ def main():
     a = parser.parse_args()
     if a.cmd == "demo":
         return demo()
+    if a.cmd == "read":
+        encoder = "qwen" if a.vector is not None else "lexical"
+        if not a.reader.name.startswith("reader-" + encoder + "-"):
+            parser.error("keep the corresponding reader filename and use --vector only for Qwen")
+        vector = np.load(a.vector, allow_pickle=False) if a.vector is not None else text_input()
+        if not isinstance(vector, np.ndarray) or vector.shape != (WIDTH,):
+            parser.error("expected one vector")
+        out = predict(a.reader, vector[None, :])
+        if out.shape != (1, 1):
+            parser.error("expected a one-workspace reader")
+        k = int(out[0, 0])
+        print("read-only index", k, "weekdays", DELAYS[k])
+        return
     if a.cmd == "init":
-        initialize(a.folder, a.chunk, a.passes)
+        initialize(a.folder, a.chunk, a.passes, a.encoder)
     if a.cmd == "propose":
-        if a.row is not None:
+        if a.text:
+            vector = text_input()
+        elif a.row is not None:
             if not 0 <= a.row < 616:
                 parser.error("row must be in 0..615")
             vector = states(HERE / "data/practice.npz")[a.row]
         else:
             vector = np.load(a.vector, allow_pickle=False)
-        event, k = propose(a.folder, vector, a.explore)
+        event, k = propose(a.folder, vector, a.explore, encoder="lexical" if a.text else "qwen")
         print("event", event, "index", k, "weekdays", DELAYS[k])
         return
     if a.cmd == "feedback":
