@@ -1,5 +1,7 @@
 # PPPC · home research handoff · 2026-12-18
 
+**Follow-up: [Self-Consolidating Language Models and the missing write-control test](docs/reference/self-consolidation.md).** Separate the decision of where to store an outcome from when to use it.
+
 
 **New: [Nine-source review and next experiment](docs/reference/pppc-nine-sources.md).** The cheap text baseline narrowly won on balanced final choices. See [the comparator](lab/spikes/lexical-rehearsal/NOTES.md) and [decision-space stress test](lab/spikes/decision-reflection/NOTES.md).
 
