@@ -1,0 +1,20 @@
+{
+  "files": {
+    "practice.npz": "2eb0972c13eb69f0f558921a7c5d42801c8f87ce87ec1912d04e6cff768f57a2",
+    "practice.json": "e0b4c5cce9026a500c6e232ecfb9124bb50e02e60f53de3e0e00699d3596d5f6",
+    "audit.npz": "22c2831092e959dd2be8682f66df1d0abbb82258df5a5bbfaf3b1d9a749738a4",
+    "audit.json": "c781d719f646a7a5962b66053ce3a57d3cf83d586af1f0f4f49f89ae462e1654",
+    "acting.json": "f569ca9865fe62930807664e173108536bcf28e6d44ecaab516264767ab9949d"
+  },
+  "origin": "51961dae11af548212df3651d1c7dcf8dd3bfb1e",
+  "parent": "9678f43119766dc0f06705c306b56cd3bbed856bbac54514a582d5ec2c23fff0",
+  "bank": "ba4e44efdf694beb9e01c79ddeafec8e1c877eb509cc9bd65231a21b8edb2559",
+  "source_tensor_hashes": {
+    "practice": "d68eb66090900401f837fb31c7b6dacb237ee2282aa27db21e4b03ec8b8235d6",
+    "audit": "cc3fc94a902e452259fb81e816063bed11f4e932744ef4e19786adfccb670b96"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Casanueva et al. (2020), https://arxiv.org/abs/2003.04807",
+  "source": "https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data",
+  "transformation": "Selected public train-only requests -> raw pre-head BF16 states; synthetic local deadline simulation. No original text."
+}
