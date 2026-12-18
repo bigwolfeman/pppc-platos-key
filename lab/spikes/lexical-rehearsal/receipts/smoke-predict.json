@@ -1,0 +1,22 @@
+{
+  "cfg": {
+    "encoder": "lexical",
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/last-transfer-UyJa/textcontrol",
+    "stage": "predict",
+    "wandb": {
+      "mode": "disabled"
+    },
+    "workers": 2
+  },
+  "files": {
+    "0.npy": "dae1e38175c756defd24f9adf8e412204022babe51a1adf273f4c463cca66dc0",
+    "1.npy": "8b00a4a6dc9cb581837595b3f3b8d9a20ef1650d41f9e46af254fcaf6c2b9640"
+  },
+  "git": "9c03c533f9c840c8c2b78807b8970eb1c21b4c1b",
+  "manifest": "9d2bbd33d1bd66dd6fea7cfb5611c3818c15de7294889d7fa3ee4dfad2b973f7",
+  "numpy": "2.5.5",
+  "previous": "4156381f7bb5c9bf526a2cf10578e5e28755d767c8dd606c7faf9cf478b3eae2",
+  "python": "3.12.3",
+  "seconds": 0.15992357395589352
+}

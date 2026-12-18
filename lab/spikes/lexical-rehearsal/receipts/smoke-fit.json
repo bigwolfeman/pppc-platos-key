@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "encoder": "lexical",
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/last-transfer-UyJa/textcontrol",
+    "stage": "fit",
+    "wandb": {
+      "mode": "disabled"
+    },
+    "workers": 2
+  },
+  "files": {
+    "0/immediate-16.npz": "777620406c6129d6c4582d9369730978c4fcdc6a6b392d383724851bc6371bc5",
+    "0/immediate-32.npz": "6f8c5acc2fc5e465d29b9c73e07dccfaf804268f090e8e1e7ede812487ac7c4b",
+    "0/ledger.npz": "3fd49e259976509cdd2cd65bb6e6a932272f266bd9ee7e9cd155e9140ea5cd01",
+    "0/once-16.npz": "d58f61e484aa903e483948f2709f1c78e8b457c9103adc38b959c03ceff29ccb",
+    "0/once-32.npz": "206eed0d914a11a81c45208ca27ced1d7783e4b78610c8953c8213458b768d4b",
+    "0/prior.npy": "4db3d3d03e9afbd85207dc1ec449c44815190d34e28ad191a1db144225e316e4",
+    "0/probe/spaced-16.npz": "fdf6269b7545c918dc437d1cbacf0d56a526e53c733c07d8c8637c6aba823c1f",
+    "0/probe/spaced-32.npz": "5e56cd8e0a7a0e0875fca98ed9988a9e3994089055ce67437dab6656c1b40943",
+    "0/spaced-16.npz": "fdf6269b7545c918dc437d1cbacf0d56a526e53c733c07d8c8637c6aba823c1f",
+    "0/spaced-32.npz": "5e56cd8e0a7a0e0875fca98ed9988a9e3994089055ce67437dab6656c1b40943",
+    "1/immediate-16.npz": "f99a97a3284f388ca6b20c0903b6998927d0f1a4ff3a3a5e42b6eb8ab3ed6c2b",
+    "1/immediate-32.npz": "138e33e74469b941fd5bf4082d7cb9778852311be9418d98d9a70c304003c580",
+    "1/ledger.npz": "4125ba4742b4d8b2f7743f21333f852c81b2ccee6768c92f180c6709e68cce57",
+    "1/once-16.npz": "76db0b94ad42b2e483e8f4588819fc50714393d91f9ccf9cfccbb032120cb97d",
+    "1/once-32.npz": "d8ed19f9c6514865755bf5910d0c9f73b312bcc67b6661c59c2ada2867a0b31e",
+    "1/prior.npy": "e1364b3e976ba74b2d012c1f25b92b24189859d12a12d9cc3a48c06bed476fc5",
+    "1/probe/spaced-16.npz": "bc490bbf18a7e696da16a436a75929bc85e4133513c95de29ad82bf9605b2399",
+    "1/probe/spaced-32.npz": "e609ab6c8621cc8a2bf473e354b340ff3bcdbb0fc8d19784b2baa13bb2e1ebf3",
+    "1/spaced-16.npz": "bc490bbf18a7e696da16a436a75929bc85e4133513c95de29ad82bf9605b2399",
+    "1/spaced-32.npz": "e609ab6c8621cc8a2bf473e354b340ff3bcdbb0fc8d19784b2baa13bb2e1ebf3"
+  },
+  "git": "9c03c533f9c840c8c2b78807b8970eb1c21b4c1b",
+  "manifest": "9d2bbd33d1bd66dd6fea7cfb5611c3818c15de7294889d7fa3ee4dfad2b973f7",
+  "numpy": "2.5.5",
+  "previous": null,
+  "python": "3.12.3",
+  "seconds": 0.9856799240224063
+}
