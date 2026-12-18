@@ -1,0 +1,21 @@
+{
+  "cfg": {
+    "mode": "trial",
+    "root": "/home/austindewolfe/work/last-transfer-UyJa/experiment",
+    "stage": "grade",
+    "wandb": {
+      "mode": "disabled"
+    },
+    "workers": 2
+  },
+  "files": {
+    "blocks.npz": "fae2bb0d8dfa68caa47564dab6558d2552d5a607e32262424ac0f2ae76dd819f",
+    "result.json": "da062135f394656ccfd1cf8669857555b75ecc61f1201e4561821e2e3cec8071"
+  },
+  "git": "192fffb5e909aa4a8e23620264ad1f2c6a405792",
+  "manifest": "9d2bbd33d1bd66dd6fea7cfb5611c3818c15de7294889d7fa3ee4dfad2b973f7",
+  "numpy": "2.5.5",
+  "previous": "9e049df8e44c65339373a158858e3c5bc54d5b4a606c078756a265d5bb607260",
+  "python": "3.12.3",
+  "seconds": 2.5439524760004133
+}

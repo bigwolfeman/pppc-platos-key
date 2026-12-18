@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "mode": "smoke",
+    "root": "/home/austindewolfe/work/last-transfer-UyJa/experiment",
+    "stage": "fit",
+    "wandb": {
+      "mode": "disabled"
+    },
+    "workers": 2
+  },
+  "files": {
+    "0/immediate-16.npz": "d5b67a42e3a99a64a62a081bb972c0989822ba8a820f85e2a6c03b603f1055a1",
+    "0/immediate-32.npz": "d97c66f2d4c910faf833687b671dd32ff49d0a5cf27f22f14b3029f22c7c9a11",
+    "0/ledger.npz": "4520dcc6f7b41e3ed83baaaf9d650c06b2eb15cbaf6f8acd4a770b5e2d6263b7",
+    "0/once-16.npz": "02b6089a98b91f0e23caacce4e52e8ed154e8d854647d73dd7435ded47880210",
+    "0/once-32.npz": "63d3bef6307cebad1bb3f14d77acc7c593d5401d07065adb20b65f4e0daf565e",
+    "0/prior.npy": "4db3d3d03e9afbd85207dc1ec449c44815190d34e28ad191a1db144225e316e4",
+    "0/probe/spaced-16.npz": "72a36fff75e7dc609dd5e81a96a4f9f2fc0f5290ae5b7a3b46471bb4a8cdcf05",
+    "0/probe/spaced-32.npz": "476707cd756525ff1e8569975617fe15e5114c60c772e0304a21d3b68beecdeb",
+    "0/spaced-16.npz": "72a36fff75e7dc609dd5e81a96a4f9f2fc0f5290ae5b7a3b46471bb4a8cdcf05",
+    "0/spaced-32.npz": "476707cd756525ff1e8569975617fe15e5114c60c772e0304a21d3b68beecdeb",
+    "1/immediate-16.npz": "a4c1a5d3e48cf6fe377cfa89a5b15d3c656f0bd1c84cca306c72a584cc523eb1",
+    "1/immediate-32.npz": "208ea998571d0a772d6c3e7c96a104befe766424800e394fc6e067b7ba91a156",
+    "1/ledger.npz": "fda0d977a8ebf635750d234b4a9d4b98baa6d5d9db79d4c4a6b8149572314b4c",
+    "1/once-16.npz": "9131bdaca3d3a7b012ad5c5a40e7eb23399a97cee7f0e3d7d0c00265a3887010",
+    "1/once-32.npz": "f20e5a902f403ddf203de7dd290cd65ee10b5340f91fa3dfa00231c6cff1b0e3",
+    "1/prior.npy": "e1364b3e976ba74b2d012c1f25b92b24189859d12a12d9cc3a48c06bed476fc5",
+    "1/probe/spaced-16.npz": "5f4000879916ec1d384312b0b9ad3d0d5b31d71b143facf1b069979126ba4169",
+    "1/probe/spaced-32.npz": "3f7bb313537805a4e9bad8daf4462bf02f94701aabaed587c4ba751be8f7fab5",
+    "1/spaced-16.npz": "5f4000879916ec1d384312b0b9ad3d0d5b31d71b143facf1b069979126ba4169",
+    "1/spaced-32.npz": "3f7bb313537805a4e9bad8daf4462bf02f94701aabaed587c4ba751be8f7fab5"
+  },
+  "git": "192fffb5e909aa4a8e23620264ad1f2c6a405792",
+  "manifest": "9d2bbd33d1bd66dd6fea7cfb5611c3818c15de7294889d7fa3ee4dfad2b973f7",
+  "numpy": "2.5.5",
+  "previous": null,
+  "python": "3.12.3",
+  "seconds": 0.18975355697330087
+}
