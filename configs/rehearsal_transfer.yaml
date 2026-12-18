@@ -1,0 +1,12 @@
+mode: smoke
+stage: fit
+root: ignored/rehearsal-transfer
+workers: 2
+wandb:
+  mode: disabled
+hydra:
+  run:
+    dir: ignored/hydra/rehearsal_transfer/${now:%Y-%m-%d_%H-%M-%S}
+  job_logging:
+    root:
+      level: WARNING
