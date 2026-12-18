@@ -1,5 +1,8 @@
 # PPPC · home research handoff · 2026-12-18
 
+
+**New: [Nine-source review and next experiment](docs/reference/pppc-nine-sources.md).** The cheap text baseline narrowly won on balanced final choices. See [the comparator](lab/spikes/lexical-rehearsal/NOTES.md) and [decision-space stress test](lab/spikes/decision-reflection/NOTES.md).
+
 **Use `pppc/home-decision-replay`, not `main`.** [Latest study](lab/experiments/results/2026-12-18-rehearsal-transfer/summary.md) · [manual local learner](lab/portable_rehearsal/WORKSPACE.md) · [research log](RESEARCH_LOG.md). Open `lab/rehearsal_transfer/explorer.html` locally to explore what changes with noise, workload and error cost. No account, server or downloads needed after cloning and installing NumPy.
 
 ```sh

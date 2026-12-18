@@ -1,5 +1,8 @@
 # PPPC research continuation log
 
+## 2026-12-18 · Literature review and two adversarial controls
+
+[Nine sources and a proposed one-outcome switch](docs/reference/pppc-nine-sources.md). [Lexical](lab/spikes/lexical-rehearsal/NOTES.md) narrowly won final balanced clean 228,299 vs 225,491. [Policy-dependent reflection](lab/spikes/decision-reflection/NOTES.md) preserves distances yet flips every decision. No actual host transfer inferred.
 
 ## 2026-12-18 · Spacing confirmed on the other public request bank
 

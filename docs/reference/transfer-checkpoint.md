@@ -28,3 +28,7 @@ Verified on a new **GitHub clone** at `fde58f0`, not the development checkout, w
 - [Retail L2](../../lab/experiments/refuted/2026-12-17-retail-conservative-guard.md). A learned preference cannot rescue jobs the actor cannot represent. Don't optimize a policy against a small action menu without measuring that ceiling.
 
 The next host needs its own cache and authorization. Do not copy credentials, verifier keys, logs containing personal data or a whole `ignored/` tree. For public benchmark regeneration use pinned source releases and their terms. For existing compact artifacts use the instructions next to each study. No guarantee of parity on a different base model, layer, tokenizer or numerical stack.
+
+## 2026-12-18 verification addendum
+
+The clean GitHub checkout at `46c6a1e` passed `python -m pytest tests -m 'not gpu' -q` with the existing full project environment: 2,542 passed, 28 skipped, 18 subtests passed. Separate NumPy-only replay matched all original pilot schedules and conditions. Newer reporting scripts and geometric diagnostics have their own execution checks; the full GPU path and a full 9B capture on Spark remain untested here. The [nine-source brief](pppc-nine-sources.md) supersedes older recommendations about the next study.
